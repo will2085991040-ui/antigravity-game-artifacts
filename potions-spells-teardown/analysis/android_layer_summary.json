@@ -1,0 +1,1055 @@
+{
+  "dex_summary": [
+    {
+      "name": "classes.dex",
+      "status": "ok",
+      "ver": "037",
+      "size": 7212568,
+      "classes": 4293,
+      "methods": 65339,
+      "strings": 51874
+    },
+    {
+      "name": "classes10.dex",
+      "status": "ok",
+      "ver": "037",
+      "size": 7340032,
+      "classes": 6634,
+      "methods": 65473,
+      "strings": 64087
+    },
+    {
+      "name": "classes11.dex",
+      "status": "corrupt",
+      "size": 0
+    },
+    {
+      "name": "classes13.dex",
+      "status": "ok",
+      "ver": "037",
+      "size": 8235944,
+      "classes": 7252,
+      "methods": 65449,
+      "strings": 65559
+    },
+    {
+      "name": "classes2.dex",
+      "status": "ok",
+      "ver": "037",
+      "size": 8017276,
+      "classes": 7281,
+      "methods": 65478,
+      "strings": 63517
+    },
+    {
+      "name": "classes3.dex",
+      "status": "ok",
+      "ver": "037",
+      "size": 8640228,
+      "classes": 7840,
+      "methods": 65428,
+      "strings": 64362
+    },
+    {
+      "name": "classes4.dex",
+      "status": "ok",
+      "ver": "037",
+      "size": 5022984,
+      "classes": 5233,
+      "methods": 40324,
+      "strings": 42622
+    },
+    {
+      "name": "classes5.dex",
+      "status": "ok",
+      "ver": "037",
+      "size": 105808,
+      "classes": 41,
+      "methods": 360,
+      "strings": 820
+    },
+    {
+      "name": "classes6.dex",
+      "status": "ok",
+      "ver": "037",
+      "size": 7334992,
+      "classes": 4307,
+      "methods": 65186,
+      "strings": 51243
+    },
+    {
+      "name": "classes7.dex",
+      "status": "ok",
+      "ver": "037",
+      "size": 8252980,
+      "classes": 5822,
+      "methods": 65196,
+      "strings": 63203
+    },
+    {
+      "name": "classes8.dex",
+      "status": "ok",
+      "ver": "037",
+      "size": 8419172,
+      "classes": 6055,
+      "methods": 65485,
+      "strings": 69067
+    },
+    {
+      "name": "classes9.dex",
+      "status": "ok",
+      "ver": "037",
+      "size": 8075608,
+      "classes": 6143,
+      "methods": 65488,
+      "strings": 65096
+    },
+    {
+      "name": "assets/audience_network/classes.dex",
+      "status": "ok",
+      "ver": "035",
+      "size": 5455144,
+      "classes": 3605,
+      "methods": 30913,
+      "strings": 32685
+    }
+  ],
+  "top_pkg2": [
+    [
+      "com.google",
+      14571
+    ],
+    [
+      "io.bidmachine",
+      5486
+    ],
+    [
+      "com.facebook",
+      4729
+    ],
+    [
+      "androidx.compose",
+      4353
+    ],
+    [
+      "com.bytedance",
+      3201
+    ],
+    [
+      "com.mbridge",
+      2895
+    ],
+    [
+      "com.ironsource",
+      2733
+    ],
+    [
+      "com.moloco",
+      2584
+    ],
+    [
+      "com.unity3d",
+      1957
+    ],
+    [
+      "androidx.media3",
+      1805
+    ],
+    [
+      "sg.bigo",
+      1728
+    ],
+    [
+      "com.applovin",
+      1709
+    ],
+    [
+      "com.inmobi",
+      1573
+    ],
+    [
+      "com.fyber",
+      1444
+    ],
+    [
+      "io.ktor",
+      1331
+    ],
+    [
+      "androidx.core",
+      864
+    ],
+    [
+      "com.explorestack",
+      850
+    ],
+    [
+      "com.iab",
+      808
+    ],
+    [
+      "kotlinx.coroutines",
+      782
+    ],
+    [
+      "gatewayprotocol.v1",
+      730
+    ],
+    [
+      "androidx.datastore",
+      645
+    ],
+    [
+      "com.vungle",
+      584
+    ],
+    [
+      "androidx.appcompat",
+      348
+    ],
+    [
+      "kotlinx.serialization",
+      335
+    ],
+    [
+      "org.checkerframework",
+      324
+    ],
+    [
+      "androidx.constraintlayout",
+      304
+    ],
+    [
+      "androidx.work",
+      286
+    ],
+    [
+      "com.safedk",
+      283
+    ],
+    [
+      "com.helpshift",
+      266
+    ],
+    [
+      "com.bykv",
+      194
+    ],
+    [
+      "androidx.room",
+      189
+    ],
+    [
+      "androidx.recyclerview",
+      189
+    ],
+    [
+      "androidx.activity",
+      187
+    ],
+    [
+      "android.support",
+      170
+    ],
+    [
+      "com.android",
+      165
+    ],
+    [
+      "okhttp3.internal",
+      163
+    ],
+    [
+      "androidx.privacysandbox",
+      161
+    ],
+    [
+      "com.singular",
+      158
+    ],
+    [
+      "androidx.lifecycle",
+      147
+    ],
+    [
+      "com.apm",
+      143
+    ],
+    [
+      "androidx.browser",
+      136
+    ],
+    [
+      "kotlin.collections",
+      132
+    ],
+    [
+      "androidx.collection",
+      129
+    ],
+    [
+      "androidx.fragment",
+      126
+    ],
+    [
+      "kotlin.jvm",
+      125
+    ],
+    [
+      "com.tiktok",
+      115
+    ],
+    [
+      "androidx.webkit",
+      109
+    ],
+    [
+      "androidx.media",
+      84
+    ],
+    [
+      "com.amplitude",
+      84
+    ],
+    [
+      "kotlin.sequences",
+      77
+    ],
+    [
+      "kotlin.text",
+      73
+    ],
+    [
+      "coil.compose",
+      70
+    ],
+    [
+      "org.chromium",
+      69
+    ],
+    [
+      "kotlinx.io",
+      67
+    ],
+    [
+      "androidx.annotation",
+      66
+    ],
+    [
+      "kotlin.io",
+      60
+    ],
+    [
+      "com.squareup",
+      59
+    ],
+    [
+      "com.pgl",
+      55
+    ],
+    [
+      "kotlin.coroutines",
+      45
+    ],
+    [
+      "com.digitalturbine",
+      44
+    ],
+    [
+      "androidx.sqlite",
+      43
+    ],
+    [
+      "org.slf4j",
+      41
+    ],
+    [
+      "androidx.vectordrawable",
+      41
+    ],
+    [
+      "kotlin.reflect",
+      40
+    ],
+    [
+      "kotlin.time",
+      40
+    ],
+    [
+      "javax.annotation",
+      37
+    ],
+    [
+      "androidx.loader",
+      34
+    ],
+    [
+      "kotlin.ranges",
+      33
+    ],
+    [
+      "androidx.viewpager",
+      29
+    ],
+    [
+      "coil.request",
+      29
+    ],
+    [
+      "org.jetbrains",
+      29
+    ],
+    [
+      "androidx.profileinstaller",
+      28
+    ],
+    [
+      "org.intellij",
+      27
+    ],
+    [
+      "androidx.swiperefreshlayout",
+      27
+    ],
+    [
+      "androidx.coordinatorlayout",
+      25
+    ],
+    [
+      "androidx.legacy",
+      24
+    ],
+    [
+      "kotlin.internal",
+      24
+    ],
+    [
+      "coil.decode",
+      23
+    ],
+    [
+      "kotlin.comparisons",
+      23
+    ],
+    [
+      "androidx.drawerlayout",
+      22
+    ]
+  ],
+  "top_pkg3": [
+    [
+      "com.google.android",
+      10842
+    ],
+    [
+      "com.facebook.ads",
+      3715
+    ],
+    [
+      "com.mbridge.msdk",
+      2895
+    ],
+    [
+      "com.bytedance.sdk",
+      2628
+    ],
+    [
+      "com.moloco.sdk",
+      2584
+    ],
+    [
+      "io.bidmachine.media3",
+      2174
+    ],
+    [
+      "com.google.common",
+      1841
+    ],
+    [
+      "sg.bigo.ads",
+      1728
+    ],
+    [
+      "com.inmobi.media",
+      1495
+    ],
+    [
+      "androidx.compose.ui",
+      1484
+    ],
+    [
+      "com.fyber.inneractive",
+      1409
+    ],
+    [
+      "com.unity3d.ads",
+      1204
+    ],
+    [
+      "androidx.compose.foundation",
+      1184
+    ],
+    [
+      "com.applovin.impl",
+      989
+    ],
+    [
+      "com.ironsource.adqualitysdk",
+      980
+    ],
+    [
+      "androidx.media3.exoplayer",
+      960
+    ],
+    [
+      "androidx.compose.material",
+      927
+    ],
+    [
+      "com.explorestack.protobuf",
+      850
+    ],
+    [
+      "com.iab.omid",
+      808
+    ],
+    [
+      "com.google.firebase",
+      784
+    ],
+    [
+      "io.bidmachine.protobuf",
+      695
+    ],
+    [
+      "com.vungle.ads",
+      584
+    ],
+    [
+      "io.bidmachine.rendering",
+      544
+    ],
+    [
+      "io.bidmachine.analytics",
+      536
+    ],
+    [
+      "com.bytedance.adsdk",
+      519
+    ],
+    [
+      "io.ktor.client",
+      493
+    ],
+    [
+      "androidx.datastore.preferences",
+      492
+    ],
+    [
+      "com.unity3d.services",
+      481
+    ],
+    [
+      "androidx.compose.runtime",
+      434
+    ],
+    [
+      "androidx.media3.extractor",
+      384
+    ],
+    [
+      "com.google.protobuf",
+      375
+    ],
+    [
+      "com.applovin.shadow",
+      358
+    ],
+    [
+      "kotlinx.coroutines.flow",
+      342
+    ],
+    [
+      "androidx.media3.common",
+      333
+    ],
+    [
+      "androidx.compose.animation",
+      324
+    ],
+    [
+      "com.google.unity",
+      314
+    ],
+    [
+      "com.applovin.mediation",
+      303
+    ],
+    [
+      "io.ktor.http",
+      296
+    ],
+    [
+      "io.bidmachine.ads",
+      294
+    ],
+    [
+      "com.safedk.android",
+      283
+    ],
+    [
+      "io.bidmachine.util",
+      275
+    ],
+    [
+      "io.bidmachine.iab",
+      238
+    ],
+    [
+      "org.checkerframework.checker",
+      232
+    ],
+    [
+      "com.facebook.appevents",
+      224
+    ],
+    [
+      "com.google.zxing",
+      215
+    ],
+    [
+      "androidx.work.impl",
+      213
+    ],
+    [
+      "androidx.core.view",
+      206
+    ],
+    [
+      "androidx.core.app",
+      202
+    ],
+    [
+      "com.ironsource.mediationsdk",
+      196
+    ],
+    [
+      "com.bykv.vk",
+      194
+    ],
+    [
+      "androidx.recyclerview.widget",
+      184
+    ],
+    [
+      "androidx.appcompat.widget",
+      181
+    ],
+    [
+      "com.unity3d.player",
+      171
+    ],
+    [
+      "io.ktor.util",
+      170
+    ],
+    [
+      "com.ironsource.sdk",
+      166
+    ],
+    [
+      "io.ktor.utils",
+      162
+    ],
+    [
+      "androidx.privacysandbox.ads",
+      161
+    ],
+    [
+      "com.facebook.internal",
+      160
+    ],
+    [
+      "com.android.billingclient",
+      149
+    ],
+    [
+      "com.facebook.share",
+      146
+    ],
+    [
+      "androidx.constraintlayout.core",
+      144
+    ],
+    [
+      "com.apm.insight",
+      143
+    ],
+    [
+      "com.singular.sdk",
+      143
+    ],
+    [
+      "android.support.v4",
+      140
+    ],
+    [
+      "androidx.datastore.core",
+      139
+    ],
+    [
+      "io.bidmachine.internal",
+      139
+    ],
+    [
+      "kotlinx.serialization.json",
+      126
+    ],
+    [
+      "com.facebook.gamingservices",
+      126
+    ],
+    [
+      "kotlinx.coroutines.channels",
+      120
+    ],
+    [
+      "com.facebook.login",
+      119
+    ],
+    [
+      "kotlinx.serialization.internal",
+      116
+    ],
+    [
+      "androidx.fragment.app",
+      113
+    ],
+    [
+      "com.google.gson",
+      108
+    ],
+    [
+      "io.ktor.network",
+      102
+    ],
+    [
+      "androidx.constraintlayout.motion",
+      99
+    ],
+    [
+      "androidx.media3.datasource",
+      97
+    ],
+    [
+      "io.bidmachine.nativead",
+      88
+    ],
+    [
+      "io.ktor.websocket",
+      83
+    ],
+    [
+      "kotlin.jvm.internal",
+      80
+    ],
+    [
+      "androidx.appcompat.app",
+      77
+    ],
+    [
+      "androidx.core.content",
+      76
+    ],
+    [
+      "androidx.browser.customtabs",
+      74
+    ],
+    [
+      "com.tiktok.appevents",
+      70
+    ],
+    [
+      "kotlinx.coroutines.internal",
+      62
+    ],
+    [
+      "androidx.activity.result",
+      59
+    ],
+    [
+      "com.squareup.picasso",
+      59
+    ],
+    [
+      "androidx.webkit.internal",
+      58
+    ],
+    [
+      "com.pgl.ssdk",
+      55
+    ],
+    [
+      "androidx.core.graphics",
+      54
+    ],
+    [
+      "androidx.core.util",
+      54
+    ],
+    [
+      "com.amplitude.api",
+      52
+    ],
+    [
+      "androidx.appcompat.view",
+      51
+    ],
+    [
+      "androidx.core.location",
+      51
+    ],
+    [
+      "androidx.core.widget",
+      47
+    ],
+    [
+      "org.checkerframework.common",
+      47
+    ],
+    [
+      "androidx.core.text",
+      47
+    ],
+    [
+      "androidx.constraintlayout.widget",
+      46
+    ],
+    [
+      "com.helpshift.proactive",
+      45
+    ],
+    [
+      "com.facebook.bolts",
+      44
+    ],
+    [
+      "com.digitalturbine.ignite",
+      44
+    ],
+    [
+      "com.inmobi.ads",
+      44
+    ],
+    [
+      "com.unity3d.mediation",
+      43
+    ],
+    [
+      "androidx.sqlite.db",
+      41
+    ],
+    [
+      "com.applovin.sdk",
+      41
+    ],
+    [
+      "okhttp3.internal.http2",
+      41
+    ],
+    [
+      "com.facebook.unity",
+      39
+    ],
+    [
+      "org.checkerframework.framework",
+      38
+    ],
+    [
+      "androidx.activity.compose",
+      38
+    ],
+    [
+      "androidx.core.os",
+      35
+    ],
+    [
+      "com.fyber.marketplace",
+      35
+    ],
+    [
+      "com.unity3d.ironsourceads",
+      35
+    ],
+    [
+      "io.bidmachine.utils",
+      35
+    ],
+    [
+      "org.chromium.support_lib_boundary",
+      35
+    ],
+    [
+      "okhttp3.internal.platform",
+      34
+    ],
+    [
+      "org.chromium.net",
+      34
+    ],
+    [
+      "kotlinx.coroutines.debug",
+      32
+    ],
+    [
+      "android.support.customtabs",
+      30
+    ],
+    [
+      "com.ironsource.environment",
+      29
+    ],
+    [
+      "org.jetbrains.annotations",
+      29
+    ],
+    [
+      "androidx.browser.trusted",
+      29
+    ]
+  ],
+  "permissions": [
+    "android.permission.INTERNET",
+    "android.permission.ACCESS_NETWORK_STATE",
+    "BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.android.vending.CHECK_LICENSE",
+    "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+    "com.google.android.gms.permission.AD_ID",
+    "android.permission.VIBRATE",
+    "android.permission.ACCESS_ADSERVICES_TOPICS",
+    "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+    "android.permission.ACCESS_ADSERVICES_AD_ID",
+    "android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE",
+    "android.permission.WAKE_LOCK",
+    "com.android.vending.BILLING",
+    "android.permission.ACCESS_WIFI_STATE",
+    "android.permission.FOREGROUND_SERVICE",
+    "com.amazon.privacypass.ATTEST",
+    "com.rogueharbour.potionsandspells.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+    "android.permission.POST_NOTIFICATIONS"
+  ],
+  "versions": {
+    "androidx.activity_activity-compose.version": "1.9.0",
+    "androidx.activity_activity-ktx.version": "1.9.0",
+    "androidx.activity_activity.version": "1.9.0",
+    "androidx.annotation_annotation-experimental.version": "1.4.1",
+    "androidx.appcompat_appcompat-resources.version": "1.4.2",
+    "androidx.appcompat_appcompat.version": "1.2.0",
+    "androidx.arch.core_core-runtime.version": "task ':arch:core:core-runtime:writeVersionFile' property 'version'",
+    "androidx.asynclayoutinflater_asynclayoutinflater.version": "1.0.0",
+    "androidx.autofill_autofill.version": "1.0.0",
+    "androidx.browser_browser.version": "1.9.0",
+    "androidx.cardview_cardview.version": "1.0.0",
+    "androidx.compose.animation_animation-core.version": "1.2.1",
+    "androidx.compose.animation_animation.version": "1.2.1",
+    "androidx.compose.foundation_foundation-layout.version": "1.2.1",
+    "androidx.compose.foundation_foundation.version": "1.2.1",
+    "androidx.compose.material_material-icons-core.version": "1.2.1",
+    "androidx.compose.material_material-ripple.version": "1.2.1",
+    "androidx.compose.material_material.version": "1.2.1",
+    "androidx.compose.runtime_runtime-saveable.version": "1.2.1",
+    "androidx.compose.runtime_runtime.version": "1.2.1",
+    "androidx.compose.ui_ui-geometry.version": "1.2.1",
+    "androidx.compose.ui_ui-graphics.version": "1.2.1",
+    "androidx.compose.ui_ui-text.version": "1.2.1",
+    "androidx.compose.ui_ui-unit.version": "1.2.1",
+    "androidx.compose.ui_ui-util.version": "1.2.1",
+    "androidx.compose.ui_ui.version": "1.2.1",
+    "androidx.coordinatorlayout_coordinatorlayout.version": "1.0.0",
+    "androidx.core_core-ktx.version": "1.13.0",
+    "androidx.core_core.version": "1.13.0",
+    "androidx.cursoradapter_cursoradapter.version": "1.0.0",
+    "androidx.customview_customview-poolingcontainer.version": "1.0.0",
+    "androidx.customview_customview.version": "1.0.0",
+    "androidx.datastore_datastore-core.version": "1.1.7",
+    "androidx.datastore_datastore-preferences-core.version": "1.1.7",
+    "androidx.datastore_datastore-preferences.version": "1.1.7",
+    "androidx.datastore_datastore.version": "1.1.7",
+    "androidx.documentfile_documentfile.version": "1.0.0",
+    "androidx.drawerlayout_drawerlayout.version": "1.0.0",
+    "androidx.exifinterface_exifinterface.version": "1.3.6",
+    "androidx.fragment_fragment.version": "1.3.0",
+    "androidx.interpolator_interpolator.version": "1.0.0",
+    "androidx.legacy_legacy-support-core-ui.version": "1.0.0",
+    "androidx.legacy_legacy-support-core-utils.version": "1.0.0",
+    "androidx.legacy_legacy-support-v4.version": "1.0.0",
+    "androidx.lifecycle_lifecycle-livedata-core.version": "task ':lifecycle:lifecycle-livedata-core:writeVersionFile' property 'version'",
+    "androidx.lifecycle_lifecycle-livedata.version": "task ':lifecycle:lifecycle-livedata:writeVersionFile' property 'version'",
+    "androidx.lifecycle_lifecycle-process.version": "task ':lifecycle:lifecycle-process:writeVersionFile' property 'version'",
+    "androidx.lifecycle_lifecycle-runtime-compose.version": "task ':lifecycle:lifecycle-runtime-compose:writeVersionFile' property 'version'",
+    "androidx.lifecycle_lifecycle-runtime-ktx.version": "task ':lifecycle:lifecycle-runtime-ktx:writeVersionFile' property 'version'",
+    "androidx.lifecycle_lifecycle-runtime.version": "task ':lifecycle:lifecycle-runtime:writeVersionFile' property 'version'",
+    "androidx.lifecycle_lifecycle-service.version": "task ':lifecycle:lifecycle-service:writeVersionFile' property 'version'",
+    "androidx.lifecycle_lifecycle-viewmodel-ktx.version": "task ':lifecycle:lifecycle-viewmodel-ktx:writeVersionFile' property 'version'",
+    "androidx.lifecycle_lifecycle-viewmodel-savedstate.version": "task ':lifecycle:lifecycle-viewmodel-savedstate:writeVersionFile' property 'version'",
+    "androidx.lifecycle_lifecycle-viewmodel.version": "task ':lifecycle:lifecycle-viewmodel:writeVersionFile' property 'version'",
+    "androidx.loader_loader.version": "1.0.0",
+    "androidx.localbroadcastmanager_localbroadcastmanager.version": "1.0.0",
+    "androidx.media_media.version": "1.6.0",
+    "androidx.print_print.version": "1.0.0",
+    "androidx.privacysandbox.ads_ads-adservices-java.version": "1.1.0-beta11",
+    "androidx.privacysandbox.ads_ads-adservices.version": "1.1.0-beta11",
+    "androidx.profileinstaller_profileinstaller.version": "1.3.1",
+    "androidx.recyclerview_recyclerview.version": "1.3.0",
+    "androidx.room_room-ktx.version": "2.5.2",
+    "androidx.room_room-runtime.version": "2.5.2",
+    "androidx.savedstate_savedstate-ktx.version": "1.2.1",
+    "androidx.savedstate_savedstate.version": "1.2.1",
+    "androidx.slidingpanelayout_slidingpanelayout.version": "1.0.0",
+    "androidx.sqlite_sqlite-framework.version": "2.3.1",
+    "androidx.sqlite_sqlite.version": "2.3.1",
+    "androidx.startup_startup-runtime.version": "1.1.1",
+    "androidx.swiperefreshlayout_swiperefreshlayout.version": "1.0.0",
+    "androidx.tracing_tracing.version": "1.0.0",
+    "androidx.vectordrawable_vectordrawable-animated.version": "1.1.0",
+    "androidx.vectordrawable_vectordrawable.version": "1.1.0",
+    "androidx.versionedparcelable_versionedparcelable.version": "1.1.1",
+    "androidx.viewpager_viewpager.version": "1.0.0",
+    "androidx.webkit_webkit.version": "1.12.1",
+    "androidx.work_work-runtime-ktx.version": "2.8.1",
+    "androidx.work_work-runtime.version": "2.8.1",
+    "kotlinx_coroutines_android.version": "1.10.2",
+    "kotlinx_coroutines_core.version": "1.10.2",
+    "kotlinx_coroutines_play_services.version": "1.10.2",
+    "kotlinx_coroutines_slf4j.version": "1.10.2"
+  },
+  "props": {
+    "billing.properties": "version=8.0.0 | client=billing | billing_client=8.0.0",
+    "firebase-analytics.properties": "version=23.0.0 | client=firebase-analytics | firebase-analytics_client=23.0.0",
+    "firebase-encoders-proto.properties": "version=16.0.0 | client=firebase-encoders-proto | firebase-encoders-proto_client=16.0.0",
+    "firebase-encoders.properties": "version=17.0.0 | client=firebase-encoders | firebase-encoders_client=17.0.0",
+    "firebase-measurement-connector.properties": "version=20.0.1 | client=firebase-measurement-connector | firebase-measurement-connector_client=20.0.1",
+    "hsdp.properties": "version=2.0.1 | client=hsdp | hsdp_client=2.0.1",
+    "info.txt": "name: Singular-v12.11.0-03ae108.master | env: release | git_commit: 03ae108 | git_branch: master | version_name: 12.11.0 | version_code:1 | build_date: Mon, 26 Jan 2026 14:28:26 +0000",
+    "play-services-ads-api.properties": "version=25.5.0 | client=play-services-ads-api | play-services-ads-api_client=25.5.0",
+    "play-services-ads-identifier.properties": "version=18.0.1 | client=play-services-ads-identifier | play-services-ads-identifier_client=18.0.1",
+    "play-services-ads.properties": "version=25.5.0 | client=play-services-ads | play-services-ads_client=25.5.0",
+    "play-services-appset.properties": "version=16.0.2 | client=play-services-appset | play-services-appset_client=16.0.2",
+    "play-services-base.properties": "version=18.10.0 | client=play-services-base | play-services-base_client=18.10.0",
+    "play-services-basement.properties": "version=18.10.0 | client=play-services-basement | play-services-basement_client=18.10.0",
+    "play-services-cronet.properties": "version=18.0.1 | client=play-services-cronet | play-services-cronet_client=18.0.1",
+    "play-services-games-v2.properties": "version=21.0.0 | client=play-services-games-v2 | play-services-games-v2_client=21.0.0",
+    "play-services-location.properties": "version=19.0.0 | client=play-services-location | play-services-location_client=19.0.0",
+    "play-services-measurement-api.properties": "version=23.0.0 | client=play-services-measurement-api | play-services-measurement-api_client=23.0.0",
+    "play-services-measurement-base.properties": "version=23.0.0 | client=play-services-measurement-base | play-services-measurement-base_client=23.0.0",
+    "play-services-measurement-impl.properties": "version=23.0.0 | client=play-services-measurement-impl | play-services-measurement-impl_client=23.0.0",
+    "play-services-measurement-sdk-api.properties": "version=23.0.0 | client=play-services-measurement-sdk-api | play-services-measurement-sdk-api_client=23.0.0",
+    "play-services-measurement-sdk.properties": "version=23.0.0 | client=play-services-measurement-sdk | play-services-measurement-sdk_client=23.0.0",
+    "play-services-measurement.properties": "version=23.0.0 | client=play-services-measurement | play-services-measurement_client=23.0.0",
+    "play-services-nearby.properties": "version=18.5.0 | client=play-services-nearby | play-services-nearby_client=18.5.0",
+    "play-services-places-placereport.properties": "version=17.0.0 | client=play-services-places-placereport | play-services-places-placereport_client=17.0.0",
+    "play-services-stats.properties": "version=17.0.2 | client=play-services-stats | play-services-stats_client=17.0.2",
+    "play-services-tasks.properties": "version=18.4.1 | client=play-services-tasks | play-services-tasks_client=18.4.1",
+    "user-messaging-platform.properties": "version=4.0.0 | client=user-messaging-platform | user-messaging-platform_client=4.0.0"
+  }
+}

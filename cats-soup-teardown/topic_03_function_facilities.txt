@@ -1,0 +1,1258 @@
+=== 03_function_facilities (337 types) ===
+
+[class] AquaFishData : System.Object
+  Fields: _assetIndex, _count
+
+[class] AquariumBGM_Player : UnityEngine.MonoBehaviour
+  Fields: bgm, targetUI
+  Methods: OnEnable(), OnDisable()
+
+[class] AquariumCat : UnityEngine.MonoBehaviour
+  Fields: CatIndex, onAnimationEventAction
+  Methods: SetAnimationEvent(_callback), RaiseAnimationEvent(isStart), AnimEvent_CloseCatEyes(), AnimEvent_ReOpenCatEyes(), PropTool_To_Unit(speed), PropTool_To_Prop(speed), pt_A_desk01_full(val), pt_A_scratcher_full(val)
+
+[class] AquariumData : System.Object
+  Fields: fishList, deployCatList, themeID, themeList
+  Methods: Clear(), SetFish(_fishID, _fishCount), AddFish(_fishID, count), RemoveFish(_fishID), DeployCat(_catID), RemoveDeployCat(_catID), CheckDeployCat(_catID), SetTheme(_themeID), AddTheme(_themeID)
+
+[class] Aquarium_Intro : UnityEngine.MonoBehaviour
+  Fields: m_aqua_intro_source, m_aqua_intro_sound, pt_aqua_intro, callbackTime, _callbackAction, _stopCallbackAction
+  Methods: Awake(), OnEnable(), OnDisable(), SetCallbak(_callback, _stopCallback), PlayIntro(), StopIntro(), CoPlayIntro(), OnParticleSystemStopped()
+
+[class] AsyncGPUReadbackRequestAwaiterConfiguredSource : System.Object
+  Fields: pool, nextNode, asyncOperation, cancellationToken, cancellationTokenRegistration, cancelImmediately, core
+  Methods: Create(asyncOperation, timing, cancellationToken, cancelImmediately, token), GetResult(token), Cysharp.Threading.Tasks.IUniTaskSource.GetResult(token), GetStatus(token), UnsafeGetStatus(), OnCompleted(continuation, state, token), MoveNext(), TryReturn()
+
+[class] Balloon : UnityEngine.MonoBehaviour
+  Fields: parent_goldPile, parent_pt_fire
+
+[class] BalloonContainer : UnityEngine.MonoBehaviour
+  Fields: balloonRoot, copyBalloons, MaxCopyBalloons, _showBalloonCoroutine, specialTouchCount, specialActiveCopy, specialClaimed, _specialShowPending, _specialPendingStartTime, balloonPositions
+  Methods: Init(), ShowBalloon(_super), ShowBalloonCoroutine(_super, copyBalloonCount), OnDisable(), SetBalloonSkin(), GetEventObjects(), GetBalloonTransforms(), SetAuto(auto), AddSpecialTouchCount(), TryClaimSpecialBalloonReward(count), OnCopyBalloonGone(count)
+
+[class] BalloonManager : 
+  Methods: OnInit(), OnDispose(), GetBalloonReward(times), BallonGone(), ReqBallonGone(jsonMsg, reqJson), ChangeSceneBalloonGone()
+
+[class] Balloon_Root : UnityEngine.MonoBehaviour
+  Fields: GoldPlie_Pos, GoldPlie_Rot, Pt_Fire_Pos, Pt_Fire_Rot, goldPile, pt_gold, pt_shine, pt_fire, balloon_dic, myTransform, myRenderer, count, myAnimation, mouse, mouse_og, anim_mouse, isSuper, Auto [prop], maxKeys, keys, curKind, isPreview, speed, moveDir, finish, duration, balloonContainer, isCopyBalloon
+  Methods: Awake(), OnDestroy(), OnOptionChanged(), BalloonEvent(), Auto_BalloonEvent(), ShowBalloon(_super, setPosition, onComplete), ShowPreviewBalloon(skinKind, complete), SetBalloon(_super, setPosition), SetRandomValues(), SetPositionAndMoveDir(position, dir), SpawnMouse(), SetBalloonSkin(complete), SetBalloonSkin(skinKind, complete), SetBalloonObject(complete), OnUpdateBalloonObject(complete), SetBalloonContainer(container, isCopy), LateUpdate()
+
+[class] ButtonFish : UnityEngine.MonoBehaviour
+  Fields: myFish
+  Methods: UpdateFish(myFish), MinusFish(), UpdateView()
+
+[class] ChapterMissionYearType : System.Object
+  Fields: SellFood, Gacha, Equip, Feed, Balloon, ViewAds, CaptureMission, Jar, Crane, Fishing, Miniroom, EventAll
+
+[class] CommonCraneBall : UnityEngine.MonoBehaviour
+  Fields: iconRenderer, RewardType, RewardValue
+  Methods: SetBallIcon(assetIndex), GetBallIconPath(asset)
+
+[class] CraneAnimReceiver : UnityEngine.MonoBehaviour
+  Fields: target
+  Methods: GetCapsule()
+
+[class] DailyTab : System.Object
+  Fields: btn, lb_tab, spr_tab, panelLock, _isLock
+  Methods: SetLock(isLock)
+
+[class] Entity_BalloonSkin : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_CatGift : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_ChapterMission : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindAll(seasonIndex, unlockChapter), FindAll(seasonIndex)
+
+[class] Entity_ChapterMissionYear : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindAll(chapter)
+
+[class] Entity_DailyPlayPoint : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_DailyReward : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_DiceBoard : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_DouyinQuest : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_EventCardGameMission : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_EventDaily_Day : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_EventDaily_Season : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindAll(seasonIndex)
+
+[class] Entity_EventObservatory : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindAllBySeason(seasonId)
+
+[class] Entity_EventPassMission : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindAll(seasonIndex)
+
+[class] Entity_EventTwoFesMission : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_EventWishPool : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_EventWishPoolMission : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_Fish : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_FishPond : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_FishRandom : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_FishShop : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_Lamp : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_MiniGame : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_MiniGameReward : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_Mission : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_MissionYear : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_NewEventPassMission : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_New_ChapterMission : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_New_DailyAds : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_New_DailyLogin : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_New_DailyQuest : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_New_DailySeason : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_New_EventDailyLogin : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_PhotoOutline : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_PhotoSticker : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_PlatformQuest : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_Quest : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_Questionnaire : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_ReturnDailyLogin : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_ReturnMission : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: MaxActiveDay(version), GetList(version), GetCompleteMissions(version), GetRelayMissions(version), GetDatasByDay(day, version)
+
+[class] Entity_SeasonMission : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindAll(seasonIndex), Find(seasonIndex, index), Find(index)
+
+[class] Entity_SeasonSubGame : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_SeasonSubGameCollect : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_SeasonSubGameReward : UnityEngine.ScriptableObject
+  Fields: list, mapRewardGroup
+  Methods: GetDatasByRewardGroup(rewardGroup)
+
+[class] Entity_ShopSYOrder : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_SoupPassMinigame : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_StampCollect : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_Theme : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_ThemeAqua : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_ThemeDecorate : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindAllBytheme(theme, mapSize)
+
+[class] Entity_ThemeHiddenNpc : UnityEngine.ScriptableObject
+  Fields: list, mapThemeType
+  Methods: GetDatasByThemeType(themeType)
+
+[class] Entity_ThemeMagnet : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_ThemeShop : UnityEngine.ScriptableObject
+  Fields: list, mapThemeType
+  Methods: GetDatasByThemeType(themeType), Find(index)
+
+[class] Entity_ThemeSpecial : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(type)
+
+[class] Entity_WishList : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] EventCraneBall : .CommonCraneBall
+  Fields: ballIndex, ballRenderer, isInit, eventIconName
+  Methods: Start(), Init_EventData(), GetBallIconPath(asset)
+
+[class] EventDailyDay : System.Object
+  Fields: _eventData, _dateTime
+  Methods: Reset()
+
+[class] EventObservatorySeasonID : System.Object
+  Fields: ONE, TWO
+
+[class] EventWishPoolData : System.Object
+  Fields: start, count, usedCount, ltRewardRecords, payRewardCount, ltDailyTasks, dailyTaskStatus, getCount
+  Methods: Update(data)
+
+[class] EventWishPoolTaskData : System.Object
+  Fields: id, value, status
+  Methods: Update(dataArr)
+
+[class] Fish : System.Object
+  Fields: _body, _anim, _delay, _targetPos
+
+[class] Fish : System.Object
+  Fields: _body, _anim, _delay, _targetPos
+
+[class] Fish : System.Object
+  Fields: _trans, _anim, _targetPos, _isActive, _speed, _grade
+
+[class] FishInvenData : System.Object
+  Fields: fishID, isAquarium, isFeedItem, isNew
+  Methods: GetFishType(fishID), GetFishType()
+
+[class] FishPlane : System.Object
+  Fields: _body, _targetPos
+  Methods: SetBoxCollider(), FitBoxColliderToChildRenderers(root)
+
+[class] FishPlaneGroup : System.Object
+  Fields: _show, _time, _speed, _data, _dir, _fishPlane, _baseY, _jellyPhase, _jellyAmplitude, _jellySpeed
+
+[class] FishQuality : System.Object
+  Fields: NORMAL, RARITY, LEGEND, SPECIAL
+
+[class] InGame_MiniGameBase : UnityEngine.MonoBehaviour
+  Fields: PrevGameState [prop], m_GameState, m_enumMinigameType, deafultPosition, startPosition, emittPosition, yOffset, miniGameSfxAudioSource, outlineColor, outlineWidth, ambientColor, rimLightColor, CatTrans [prop], CatBody [prop], sfx_volume, farClipBackup
+  Methods: BackAndSetMainCameraFarClip(), ResoreMainCameraFarClip(), Awake(), Update(), OnEnable(), OnDisable(), SetBindUI(_ui), SetCatBody(_catScale), ResetCatBody(), InitGame(), ReadyGame(), StartGame(), EndGame(isForceExit), PauseGame(), ContinueGame(), ExitGame(), UpdateGame(), IsValidMinigameType(), ViewCatBody_Acce_Pets(_sampleCat, _viewPet, _viewAcce, _viewHideAcce), HitObjectCollider(trans), CleanUp()
+
+[class] InGame_MiniGame_01_Seashore : .InGame_MiniGameBase
+  Fields: m_KrakenBulletPrefab, octopusMouth, octopusAnim, pt_explode, ef_smash_light, ef_smash_heavy, ef_smash_counter, seaMeshRenderer, hitAnim, stage5_ground, sfx_counterAttack, sfx_fireBulletk, sfx_hitOctopus, MiniGameUI [prop], _CurrentRemainHeartCount, bulletObjectPool, maxBulletFireDelay, currentBulletFireDelay, limit_PositionX, targetMovePos, lt_smash_light, lt_smash_heavy, lt_smash_counter, shootingDelay, moving, forceMoveCheck, resolutionFactor, weightedRandomSelector, _startTime
+  Methods: Update(), OnDisable(), SetBindUI(_ui), CleanUp(), InitGame(), ReadyGame(), CoReadyGame(), StartGame(), EndGame(isForceExit), ExitGame(), PauseGame(), ContinueGame(), UpdateGame(), SetUVCoordinates(sprite, meshRenderer), SetMove(_moving), CalculateFlightTime(vy, g, deltaY), CoBulletFly(), CounterAttack(type, bullet, targetPos, speedDir), GetBullet(type), ShowSmashLight(pos), ShowSmashHeavy(pos), ShowSmashCounter(pos)
+
+[class] InGame_MiniGame_02_Nightsky : .InGame_MiniGameBase
+  Fields: rocket, rocketAnim, bg, pt_dash, pt_shoot, pt_shoot_2, hurdle_og, fuel_og, d_ground, pt_getStar, pt_crash, pt_booster, pt_rocketIdle, pt_rocketIdleColor, sfx_combo, sfx_crash, CAT_SCALE, MIN_ANGLE, MAX_ANGLE, SPEED_METER_ROTATION_SPEED, CAMERA_ZOOM_FACTOR, CAMERA_ZOOM_BASE_SPEED, CAMERA_MIN_SIZE, CAMERA_ZOOM_LERP_SPEED, GAME_OVER_SPEED, MiniGameUI [prop], spaceObjects, characterDefaultPosition, pt_rocketIdleAlpha_og, pos, rocketSpeed, angle_needle, cameraSize_og, cameraSize, speedPosY, limit_PositionX, resolutionFactor, rocketPos, rocketRot, rocketPos_origin, rocketScale_origin, bgPos_origin, readyCorotuine, speedGrade, rocketDirX, dy, hurdleRate, changeRate, comboCount
+  Methods: Awake(), Update(), OnDisable(), SetBindUI(_ui), ResetCatBody(), InitGame(), ReadyGame(), CoReadyGame(), StartGame(), PauseGame(), ContinueGame(), EndGame(isForceExit), ExitGame(), UpdateGame(), SetSpeedGrade(grade), SetRocketState(dx), GetHurdle(type, index), SpawnObject(), HitObjectCollider(hitTrans), ShowGetStarEf(type, hitTrans), GetSpeedMeterAngle()
+
+[class] InGame_MiniGame_03_Bicycleroad : .InGame_MiniGameBase
+  Fields: hurdle_og, item_og, bike, anim_bike, bikeFxObj, bikeFxObj_revive, sfx_jump, sfx_crash, CAT_SCALE, MiniGameUI [prop], _CurrentRemainHeartCount, roadObjects, characterDefaultPosition, bikePos_origin, bikeFxPos_origin, bikeFxPos_revive_origin, bikeFxPos, bikeFxPos_revive, hurdleRate, totalDistance, keyDown, jumpCount, revive, vy, crashTime, delay, pos, rot, curRot, landRot, blink, extraObjSpeed
+  Methods: Awake(), Update(), OnDisable(), SetBindUI(_ui), InitGame(), ReadyGame(), CoReadyGame(), StartGame(), PauseGame(), ContinueGame(), EndGame(isForceExit), ExitGame(), CleanUp(), Revive(), UpdateGame(), GetHurdle(type, index), SpawnObject(), HitObjectCollider(trans)
+
+[class] InGame_MiniGame_04_Greenhouse : .InGame_MiniGameBase
+  Fields: d_mandra, mandra_og, enemy_og, line_og, escapeMandraTrans, pt_catch, pt_catch_wrong, bag, sign, rope_idle, tool_og, tool_poison_og, sfx_escapeStep, sfx_catch, CAT_SCALE, MiniGameUI [prop], characterDefaultPosition, tool_rope, layer_object, remainSlot, mandras, lines, speed, spawnDelay, targetSpawnDelay, isPoisoned, escapeDelay, escapeStep, escape_speed, tool_poison, escapeMandra, shootDuration, curTime, badMandraCount
+  Methods: Awake(), OnDisable(), SetBindUI(_ui), ResetCatBody(), SetCatTools(handIndex, scaleFactor), CreateCatTools(_prefab, _handIndex), RemoveCatTools(_catTool), InitGame(), ReadyGame(), CoReadyGame(), StartGame(), PauseGame(), ContinueGame(), EndGame(isForceExit), ExitGame(), CleanUp(), UpdateGame(), SpawnMandra(), DisapearMandra(mandra, isSearch), SetEscapeStep(value), Search(d)
+
+[class] InGame_MiniGame_05_Cookinglab : .InGame_MiniGameBase
+  Fields: item_og, slot_og, table, sloth, pt_pot, pt_success, pt_fail, Adv_05_Putitem, Adv_05_Complete, Adv_05_Fail, MAX_ITEM_SLOT_BG_COUNT, ITEM_SLOT_BG_PADDING, CAT_SCALE, MiniGameUI [prop], characterDefaultPosition, remainTime, slots, sprIndexPool, quizItems, answer, gameOver, table_original_scale, selectItem, gameOverTypeIsSuccess
+  Methods: Awake(), OnDisable(), SetBindUI(_ui), ResetCatBody(), InitGame(), ReadyGame(), CoReadyGame(), StartGame(), PauseGame(), ContinueGame(), EndGame(isForceExit), ExitGame(), CleanUp(), UpdateGame(), OnDragStart(dragItem, itemIndex), OnDragEnd(dragItem, itemIndex, isSuccess, slotIndex, otherItemIndex, otherSlotIndex), GameOver(countStrike), ResetSlotIndex(itemIndex, newSlotIndex)
+
+[class] InGame_SubGameBase : UnityEngine.MonoBehaviour
+  Fields: PrevGameState [prop], m_GameState, _isPracticeMode, _subGameEventData, _subGameAsset, _subGameCollectAsset, _isShowAds, _extData, m_SubGameType, resultRoot, rewardRoot, finalScoreLabel, exitButton, m_stResultRewards, guideRoot, startButton
+  Methods: Awake(), SetPreInfo(isPractice, isShowAds, extData), OnStartUI(), OnClickStartButton(), InitGame(), ReadyGame(), StartGame(), EndGame(), ExitGame(), SetResult(currentScore), HideResult()
+
+[class] InGame_SubGame_01_Butterfly : .InGame_SubGameBase
+  Fields: TotalTime, SpawnInterval, SpecialButterflyLifeMs, PhaseLifeMs, settingData, readyStateCountObjs, playArea, playAreaBounds, butterflyPrefab, scoreLabel, timerLabel, timerNormalColor, timerUrgentColor, transGameOver, Subgame_01_Catch, butterflyHalfSize, _gameIncludesSpecialButterfly, _specialButterflySpawned, _phase2SpawnScheduleCursor, _score, _timeLeft, _elapsed, _isPlaying, _timerCo, _spawnCo, _readyCo, _butterflyPool, _poolRoot
+  Methods: Awake(), OnDisable(), InitGame(), ReadyGame(), CoReady(), StartGame(), CoTimer(), CoSpawnLoop(), CoSpawnDelayed(delay, lifeMs, phaseIndex, phase2SpawnScheduleIndex), ResetSpecialButterflyPlan(), RollButterflyType(phaseIndex, phase2SpawnScheduleIndex), PickSpecialButterflyTypeExcludingCollected(), RentButterfly(), ReleaseButterfly(obj), GetPhaseIndex(elapsed), RollSpawnCountForPhase(phaseIndex), GetSpawnCountRangeForPhase(phaseIndex, minCount, maxCount), GetSpawnBounds(minX, maxX, minY, maxY), ClearPlayArea(), DestroyRemainingButterflies(), UpdateHud(), SetTimerVisual(urgent), OnCatchButterfly(obj), EndGame(), StopGameInternal(), ExitGame()
+
+[class] InGame_SubGame_02_Mole : .InGame_SubGameBase
+  Fields: TotalTime, SpecialSpawnChance, settingData, readyStateCountObjs, holes, scoreLabel, timerLabel, timerNormalColor, timerUrgentColor, transGameOver, _score, _timeLeft, _elapsed, _isPlaying, _readyCo, _timerCo, _spawnCo, _rollCollectThisGame, _collectAttemptResolved
+  Methods: Awake(), OnDisable(), InitGame(), ResetCollectRoll(), ReadyGame(), CoReady(), StartGame(), CoTimer(), CoSpawnLoop(), CoSpawnOneDelayed(delay, mole, staySec, phaseIndex, isCollectAttempt), ShuffleIndices(list), PickCollectTypeExcludingCollected(), CountFreeHoles(), DespawnAllMoles(), GetSpawnIntervalForPhase(phaseIndex), GetStaySecondsForPhase(phaseIndex), GetPhaseIndex(elapsed), RollSpawnCountForPhase(phaseIndex), UpdateHud(), SetTimerVisual(urgent), OnMoleCaught(mole), OnMoleSpecialCaught(mole), EndGame(), StopGameInternal(), ExitGame()
+
+[class] JarEffect : UnityEngine.MonoBehaviour
+  Fields: myTransform, pos, index
+  Methods: Start(), PosChange()
+
+[class] LampSkinDisplayInfo : .ISkinDisplayInfo
+  Fields: Entity_LampSkin
+
+[struct] LampSkinsResult : System.ValueType
+  Fields: SkinDisplayInfos
+
+[class] MagnetTheme : System.Object
+  Fields: ThemeId, ltThemeObjs
+
+[class] MiniGameAnimationOffset : UnityEngine.MonoBehaviour
+  Fields: offset, speed, myAnimator, myAnimation
+  Methods: Awake(), Play(), SetOffsetAndPlay(_offset, _speed), OnEnable(), Rewind(), GetAnimation(), AnimationRewind(_anim, _clipName)
+
+[class] MiniGameBGM_Player : UnityEngine.MonoBehaviour
+  Fields: targetUI
+  Methods: OnEnable(), OnDisable()
+
+[class] MiniGameBubbleType : UnityEngine.MonoBehaviour
+  Fields: type, game
+  Methods: Start(), SetType(_type, _game), OnTriggerEnter(other)
+
+[class] MiniGameCBubble : UnityEngine.MonoBehaviour
+  Fields: meshRenderer, force, targetForce, changeForce, limitX
+  Methods: Awake(), Reset(), Update()
+
+[class] MiniGameData : System.Object
+  Fields: _type, _index, _resType, _lastPlayDate, _remainTryCount, _totalScore, _highScore, _miniGameTypeTotalScore, _miniGameTypeHighScore, _miniGameTopScoreList, _rewardComplete_period, _ltDailyRewarded, asset
+  Methods: GetMiniGameType(), DecreaseTryCount(), CheckReceivedPeriodReward(_reward_idx), GetTotalScore(), GetTotalScore(_type), AddTotalScore(_addScore), AddTotalScore(_type, _addScore), SetTotalScore(_setScore), SetTotalScore(_type, _setScore), GetHighScore(), GetHighScore(_type), SetHighScore(_type, _setScore), GetTopScoreAtRank(_rank), UpdateData(msgData)
+
+[class] MiniGameDragAndDropContainer : .UIDragDropContainer
+  Fields: m_SlotIndex
+  Methods: SetSlotIndex(index)
+
+[class] MiniGameDragAndDropItem : .UIDragDropItem
+  Fields: ItemIndex, SlotIndex, itemHomeTransform, OnDragStartAction, OnDragEndAction
+  Methods: SetItem(index, onDragStart, onDragEnd), ReleaseItem(), OnDragDropStart(), OnDragDropRelease(surface), SwapItems(other), ReturnToParent()
+
+[class] MiniGameEffectAnimationLoopSimple : UnityEngine.MonoBehaviour
+  Fields: uvAnimationTileX, uvAnimationTileY, framesPerSecond, loop, index, oldindex, starttime, lastframe, size, offset, uIndex, vIndex, myrenderer, finishCB
+  Methods: Awake(), OnEnable(), SetFinishCB(_cb), Update()
+
+[class] MiniGameHurdle : UnityEngine.MonoBehaviour
+  Fields: game, imgTrans, rndRot_min, rndRot_max, randomRotation
+  Methods: Init(_game, rndRot_min, rndRot_max), SetRotation(), OnEnable(), OnTriggerEnter(other), Update()
+
+[class] MiniGameImpactObject : UnityEngine.MonoBehaviour
+  Fields: targetObj, lookPosZ, impactType, ani_impact_key
+  Methods: Awake(), Start(), Impact(_fireTyp)
+
+[class] MiniGameInfiniteSprite : UnityEngine.MonoBehaviour
+  Fields: speed, isReverse, isAutoPlay, spriteCount, sprList, addWidth, width, posX, coroutine
+  Methods: Start(), Play(), Stop(), ScrollSprite()
+
+[class] MiniGameRandomParticlePlay : UnityEngine.MonoBehaviour
+  Fields: particle, delay_min, delay_max, startDelay, targetDelay, delay
+  Methods: Awake(), Update()
+
+[class] MiniGameRandomParticleRotation : UnityEngine.MonoBehaviour
+  Fields: targetParticle, min, max, targetTransform
+  Methods: Awake(), OnEnable(), RandomRotation()
+
+[class] MiniGameRandomRotationSprite : UnityEngine.MonoBehaviour
+  Fields: myTransform, randomRange, randomStart, speed
+  Methods: Awake(), OnEnable(), Update()
+
+[class] MiniGameSFXPlayComponent : UnityEngine.MonoBehaviour
+  Fields: clip, isLoop, isPlayOnAwake, isPlayOnEnable, delay, playQueued, delayTimer
+  Methods: OnEnable(), Start(), Play(), PlayQueued(), Update()
+
+[class] MiniGameWorldToScreenPos : UnityEngine.MonoBehaviour
+  Fields: target, targetPos, extraPos, gameCamera, mTrans
+  Methods: Awake(), OnEnable(), SetTargetPos(_pos), SetTarget(_target, _cam), LateUpdate()
+
+[class] MinigamePlatform : System.Object
+  Fields: ios, android, ohos, ohos_pc, windows, mac, devtools
+
+[class] MyFish : System.Object
+  Fields: id, feedType, heartValue, count, type
+
+[class] NewEventDailyLoginData : System.Object
+  Fields: start [prop], lastSign [prop], signDays [prop], index_list, received_common_list, received_paid_list
+  Methods: GetDailyRewardArrayIndex(dayIndex), UpdateData(data)
+
+[class] NewEventDailyLoginManager : 
+  Methods: OnInit(), OnDispose(), CheckEnablePaySevenDailyEvent(), GetActivityEndTime(), GetFullReceivedDayCount(), GetReceivedNoramlRewardDayCount(), IsHaveReceivedNormalReward(dayIndex), IsHaveReceivedPaidPassReward(dayIndex), IsHaveReceivedNormalOrPaid(dayIndex), SendReceiveRewardRequest(dayIndex), UpdateEventData(responseData, bUpdate), OnReceiveEventDataQuery(responseData, reqData), OnReceiveRewardResponse(responseData, reqData)
+
+[class] Npc_Frog : .Npc_Base
+  Fields: m_AudioSource, m_FrogAnimaiton, m_Chatting
+  Methods: Awake(), ActiveNPC(), DeactiveNPC(), CheckSprite()
+
+[class] Npc_Snail : .Npc_Base
+  Fields: m_SnailAnimaiton, m_Chatting
+  Methods: ActiveNPC(), DeactiveNPC()
+
+[class] PtTheme14Lightning : UnityEngine.MonoBehaviour
+  Fields: pt, interval, isPlaying, coroutine
+  Methods: OnEnable(), OnDisable(), Play(), Stop(), StopCo(), PlayCoroutine()
+
+[class] RedDotNode_EventCardGameTaskDaily : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop], CheckRedDotAct [prop]
+  Methods: OnUpdateUIRedDotEventCardGame(), OnCheckRedDotEventCardGame()
+
+[class] RedDotNode_EventWishPool : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop]
+  Methods: OnUpdateUIRedDotEventWishPool()
+
+[class] RedDotNode_EventWishPoolCount : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop], CheckRedDotAct [prop]
+  Methods: OnUpdateUIRedDotEventWishPoolCount(), OnCheckRedDotEventWishPoolCount()
+
+[class] RedDotNode_EventWishPoolDailyTask : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop], CheckRedDotAct [prop]
+  Methods: OnUpdateUIRedDotEventWishPoolDailyTask(), OnCheckRedDotEventWishPoolDailyTask()
+
+[class] RedDotNode_EventWishPoolMain : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop]
+  Methods: OnUpdateUIRedDotEventWishPoolMain()
+
+[class] RedDotNode_EventWishPoolPayTask : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop], CheckRedDotAct [prop]
+  Methods: OnUpdateUIRedDotEventWishPoolPayTask(), OnCheckRedDotEventWishPoolPayTask()
+
+[class] RedDotNode_NewEventPassMission : Engine.RedDotNode
+  Fields: CheckRedDotAct [prop], UpdateRedDotAct [prop]
+  Methods: OnCheckRedCount()
+
+[struct] ResourceRequestAwaiter : System.ValueType
+  Fields: asyncOperation, continuationAction
+  Methods: GetResult(), OnCompleted(continuation), UnsafeOnCompleted(continuation)
+
+[class] ResourceRequestConfiguredSource : System.Object
+  Fields: pool, nextNode, asyncOperation, progress, cancellationToken, cancellationTokenRegistration, cancelImmediately, completed, core, continuationAction
+  Methods: Create(asyncOperation, timing, progress, cancellationToken, cancelImmediately, token), GetResult(token), Cysharp.Threading.Tasks.IUniTaskSource.GetResult(token), GetStatus(token), UnsafeGetStatus(), OnCompleted(continuation, state, token), MoveNext(), TryReturn(), Continuation(_)
+
+[class] ScratchHandler : System.MulticastDelegate
+  Methods: Invoke(position), BeginInvoke(position, callback, object), EndInvoke(result)
+
+[class] SetSpriteOrder : UnityEngine.MonoBehaviour
+  Fields: order
+  Methods: SetOrder()
+
+[class] SnailRewardData : System.Object
+  Fields: _lastRewardDate, _snailRewardCount
+  Methods: ResetRewardCount(), AddRewardCount()
+
+[class] SpecialThemeManager : 
+  Methods: OnInit(), OnDispose(), OnInitData(msgData), OnUpdateData(msgData, isUpdate), SendThemeShopBuy(index), ReceiveThemeShopBuy(repObject, reqObject), SendGetThemeNpcReward(rewardType, extData), ReceiveGetRewardThemeMoney(repObject, reqObject), SendGetQuestionNpcReward(index, isAnswer, rewardType, extData), ReceiveGetQuestionNpcReward(repObject, reqObject), SendGetRareNpcReward(isRare, isAnswer, rewardType, extData), ReceiveGetRareNpcReward(repObject, reqObject)
+
+[class] SubGameButterfly : UnityEngine.MonoBehaviour
+  Fields: CatchReleaseDelayNormal, CatchReleaseDelaySpecial, wingSprites, wingTextures, leftWing, rightWing, btn, pt_catch, pt_catchSpecial, pt_special, _owner, _state, _wingSeq, _moveTween, _fadeTween, _lifeCo, _delayedMoveCo, _catchFinishCo, _tintAlphaTargets, _currentType
+  Methods: OnDestroy(), Setup(owner, lifetimeMs, move, minX, maxX, minY, maxY, butterflyType), PrepareVisualForSpawn(), ApplyButterflyType(type), SetSpecialParticleForType(type), EnableTintTextures(on), SetButtonInteractable(on), CollectAlphaFadeTargets(), FadeTintAlphaTo(endAlpha, duration, onComplete), StartWingFlutter(), CoStartMove(delay, durationSec, targetX, targetY), CoLife(lifetimeMs), OnCatch(), CoCatchFinish(delaySeconds), DespawnImmediate(), ResetForPool(), PlayCatchEffectForCurrentType(), KillTweens()
+
+[class] SubGameData : System.Object
+  Fields: type, index, _isActive, lastPlayDate, remainFreeCount, remainAdsCount, subGameTypeTotalScore, subGameTypeTopScore, rewardComplete_period, collectComplete, collectRewarded
+  Methods: GetSubGameType(), DecreaseTryCount(), CheckReceivedPeriodReward(_reward_idx), CheckCollected(collectIdx), CheckRefreshTryCount(), GetTotalScore(), GetTotalScore(_type), AddTotalScore(_addScore), AddTotalScore(_type, _addScore), CheckTotalScore(type), SetTotalScore(_setScore), SetTotalScore(_type, _setScore), CheckTopScore(type), SetTopScore(_setScore), SetTopScore(_type, _setScore), GetTopScore(), GetTopScore(_type), UpdateData(msgData)
+
+[class] SubGameData_01_Butterfly : UnityEngine.ScriptableObject
+  Fields: Phase1_MinSpawnCount, Phase1_MaxSpawnCount, Phase2_MinSpawnCount, Phase2_MaxSpawnCount, Phase3_MinSpawnCount, Phase3_MaxSpawnCount
+
+[class] SubGameData_02_Mole : UnityEngine.ScriptableObject
+  Fields: Phase1_StayTime, Phase2_StayTime, Phase3_StayTime, Phase1_Interval, Phase2_Interval, Phase3_Interval
+
+[class] SubGameMole : UnityEngine.MonoBehaviour
+  Fields: CatchFinishDelayBasic, CatchPressScaleY, CatchPressScaleX, CatchPressDuration, CatchHitStopDuration, CatchPopDuration, CatchPopScaleY, CatchBackToPressDuration, TimerLabelUpdateIntervalSeconds, moleRoot, motionTarget, hatObject, btn, lb_timer, moleTexture, moleTexturesByType, moleHitTexturesByType, offsetHitSpritesInSameArray, pt_specialHit, pt_catchNormal, pt_catchRare, pt_rareGlow, hiddenLocalOffsetY, showTweenDuration, hideTweenDuration, showEase, hideEase, Subgame_02_SpecialHit, Subgame_02_Hit, Subgame_02_RareHit, _owner, _state, _currentType, _currentGrade, _lifeCo, _catchFinishCo, _timerCo, _lifeSecondsLeft, _lifeEndTime, _restLocalPos, _restLocalScale, _moleTextureRestLocalScale, _moveTween, _catchSeq
+  Methods: IsSpecialHitParticleAlive(), StopRareGlow(), PlayRareGlowFromBeginningIfNeeded(), Awake(), OnDestroy(), Show(owner, staySeconds, moleType, grade), BeginLifeTimer(staySeconds), HideTimerLabel(), ApplyVisuals(), ApplyBaseSpriteForCurrentType(), ApplyHitSpriteForCurrentType(), SetButtonInteractable(on), CoLife(staySeconds), OnHit(), PlayFinalHitSfxForCurrentType(), PlayPtSpecialHitFromBeginning(), StopPtSpecialHitImmediate(), PlayPtCatchForCurrentType(), BeginCatchBasic(), BeginCatchSpecialFinal(), PlayCatchMoleMotion(), CoCatchFinish(delaySeconds), FinishCatchCleanup(), BeginHideTween(), HideVisual(animate), KillMoveTween(), KillCatchSequence(), DespawnImmediate()
+
+[class] SubGameRankingData : System.Object
+  Fields: name, userNo, profileIndex, profileFrameIndex, score, recordTime
+
+[class] SugarFairy : .GuestObject
+  Fields: root, pt_effect, anims, headBone, normalAnim, touchAnim
+  Methods: InitObject(), SetEnableObject(), SetScale(moveRand), OnClick_SugarFairy(), IsInStateOrTransitionTo(stateName, layer)
+
+[class] Temp_UI_DiceBoardGuid_ver17x_OnlyUse : UnityEngine.MonoBehaviour
+  Fields: localizeComponent, img_snail, img_snailShadow, bg_inner, changeText, macaronRoundText, changeTextLocalPos, changeTextBoundSize, changeLocalizationKey1, macaronChangeText
+  Methods: Awake()
+
+[class] ThemeContainer : UnityEngine.ScriptableObject
+  Fields: themeRecources
+  Methods: GetThemeResource(themeType)
+
+[class] ThemeResource : System.Object
+  Fields: JiniBody, JiniHand
+
+[class] TravelPhotoData : System.Object
+  Fields: _index, _kittyId, _kittyType, _travelDestination, _equipSlot, _posIndex, _petIndex, _petPos, _getTime, _likeTime, _createTime, _samplePos
+  Methods: OverWrite(data), UpdateData(msgData)
+
+[class] UI_AquaInven : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, set_total_normal, set_total_special, txtTitle, tabs, slotCount, _normalFishes, _specialFishes, _normalFishBookDataDic, _specialFishBookDataDic, _ui_Aquarium, _ui_Fishing, selectedTabIndex
+  Methods: Awake(), OnStartUI(), ShowUI(_isFirst), ShowTotalEffect_Normal(), ShowTotalEffect_Special(), JudgeMaxCount(), OnCloseUI(), SetItemData(go, wrapIndex, realIndex), OnTab(), SetAquariumInvenData()
+
+[class] UI_Aquarium : UnityEngine.MonoBehaviour
+  Fields: set_title, lb_title_main, fish_og, set_aqua_og, set_msg, tr_drag_guide, tr_pinch_guide, uiAnchors, bt_guide, set_catParent, controller_aqua_cat, controller_aqua_kitty, set_changeTheme, spr_curTheme, lb_curThemeName, icon_check, bt_select_theme, set_buy_theme, bt_buy_theme, icon_buy_lock, bt_prev_theme, bt_next_theme, bt_fishInven, bt_changeTheme, bt_deployCat, bt_hideUI, spr_hideUI, set_hide_group_left, set_hide_group_right, spr_bg, aquariumSfxSource, aquariumCatSfxSource, aquariumSfxSound, set_focus_guide, focusFishOrthographicSize, focusZoomOutDuration, panelFocusControl, lb_focusFishName, bt_cancelFocus, bt_toInvenFocus, bt_toInvenAll, bt_openInven, m_ExtraCamBackgroundColor, CurrentAquaMenu [prop], CurrentTutorial [prop], SelectThemeIndex [prop], DeployCatDic [prop], DeployKittyCatDic [prop], aquaThemaControl, focusTarget, fishePlanes, set_aqua, parent_fish, MAXSHOWFISH, pool_plane, pt_bubbleTrans, pt_bubble, bubbleTargetFish, fish_limitX, RefMaxCameraSize, RefFishLimitX, RefFishSpawnYMin, RefFishSpawnYMax, RefFishWanderDeltaYMin, RefFishWanderDeltaYMax, RefFishWanderClampMinY, RefFishWanderClampMaxY, RefJellyBaseYAbs, _fishSpawnYMin, _fishSpawnYMax, _fishWanderDeltaYMin, _fishWanderDeltaYMax, _fishWanderClampMinY, _fishWanderClampMaxY, _jellyBaseYAbs, liveFishType, offFishType, _hideUICor, MoveAmount_Relative, MoveTime ...(+40)
+  Methods: Awake(), RecalcFishLimitsByMaxCameraSize(), RefreshAquariumCameraBounds(), SyncFishData(), OnStartUI(), CheckInvenReddot(), OnCloseUI(), Update(), CoActionUpdate(), CoPlayAquariumSound(), CoLookAtMe(_catName), CoFocusFish(), CoFocusFinish(), ShowUI(), CheckTutorial(), CreateNewSampleBody(cat_index, isKitty), GetSampleBody(cat_index, isKitty), UpdateSampleBody(cat_index, cat, isKitty), SetDeployCats(), SetTitle(_isOn, _main, _sub), GetRndPos(), GetRndFish(_fish, _data, _reset), ShowFish(), GetRndData(), ReturnFish(_fish), ReturnPlane(_fish), SetAquariumTitleOnOff(_isOn), SetAquariumThemeUI(_themeID), SideUIControl(direct), SetHideUISprite(), StartSideUI(hideSide, startTime, direct), SetHideAllAnchorUI(_hideUI), SetHideAnchorUI(_index, _hideUI), OnDeployCat(_catIndex, _isDeploy), CheckInput(), UpdateFocusGuideScreenPosition(), CameraMove(), ResizeDeployCat(), CoIntroZoomIn(), CameraMouseZoom(increase), CameraTouchZoom(increase), TryGetWorldPointOnZPlane(cam, screenPos, planeZ, worldPoint), ViewCatBody_Acce_Pets(_sampleCat, _viewPet, _viewAcce, _viewHideAcce), SetAllDeployCatPosition(_isOn), SetDeployCatPosition(_isOn, cat_index, _isKitty), OnClick_BG(), UIOn_AquaInven(), UIOn_FishInven(targetIndex), OnClick_FishInven(), OnClick_MenuHidden(), OnClick_ChangeTheme(), OnClick_DeployCat(), OnClick_Camera(), UIOn_Fishing(), OnClick_Exit(), OnClick_Theme_PrevSelect(), OnClick_Theme_NextSelect(), OnClick_Skin_SelectDone(), OnClick_Skin_Buy(), OnTakeScreenshotDone(), OnCloseAquaInven(), OnCloseFishInven(), OnCloseDeployCat(), OnAnimationEvent(isStartAnimation, catIndex), OnClick_Guide(), OnClick_FocusCancel(), RemoveFishData(), RemoveFishDataAll(), OnBuyThemeComplete(), OnChangeThemeComplete(), IsShowDeployCat(), OnClick_ToInvenFocus(), OnClick_ToInvenAll(), OnClick_OpenInven(targetIndex), SetFocus(isOn), CheckTutorialValue(), OffTutorial(), SetHideAllUIFalse()
+
+[class] UI_BingoBoard : .UI_EventUseDiceBoard
+  Fields: scrollView, bingoBoard, rouletteEffect, bingoSlots, bingolines_H, bingolines_V, bingolines_C, Scroll_MaxDiff, bingoResetCount, curBingoNum, rewardList
+  Methods: InitUI(), Initialize(), OnStartGame(), SetRoundUI(round, scrollRefresh), ShowIndex(), InitBingoBoard(), SetBingoSlots(), SetBingoBoard(), SetRouletteEffectPos(index), SetBingoCurrent(), CheckBingoBoard(), CheckBingoLines(), GetScrollItemData(realIndex), OnPreSendData(bAds, extData, param), StartRollGame(bAds, extData, param), ShowUI(), AdsWatchIndex(), RollBingo(bAds, extData), ResetBingo(), UIOn_Guide(), WaitForRewardTipsPopup(lstRewardData), WaitForResetTipsPopup(lstRewardData), OnReconnect(), OnEventBingoResult()
+
+[class] UI_ChangeForestSize : UnityEngine.MonoBehaviour
+  Fields: prefab_WrapContentChild, scrollView, wrapContent, wrapContentChild_ButtonCount, changeMapSize
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetItemData(obj, wrapIndex, realIndex), ChangeForest(), Select_WrapContent(changeMapSize, isCanChange)
+
+[class] UI_ChapterMission : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, cherryblossomCount, remainTimeLabelTotal, activeButtonSpriteName, activeButtonColor, deactiveButtonColor, chapterLabel, book, panel_missionLock, panel_chapter, panel_reward, set_purchase_daily, dic_chapterMissions, curMissionList, seasonTimeAsset, chapterInfo, chapterReward, timeFlowCoroutine, curEventData, eventIndex, maxMissionCount, isCreateDone, curChapter, SlotCount, ChapterFormat, _lastDotCount
+  Methods: Awake(), OnStartUI(), Initialize(), SetCurrentChapter(chapter), AddMissionItem(), GetChapterMissionList(chapter), SetMissionData(), GetMissionReward(), SetMissionItemData(go, wrapIndex, realIndex), OnCloseUI(), ShowUI(_continue), ShowMissionScroll(_continue), ChangeChapter(next), PrevChapter(), NextChapter(), ShowBook(), ShowChapter(), ShowReward(), UIOn_Reward(), UnlockChapter(), Set_EventItemCount(), RefreshUI(), ChapterReward(), UIOn_Make(), UIOn_Guide(), PurchaseDaily(), SetPurchaseButtons(), GetEventItemType(buttonIndex), TimeFlow(), GetMissionRewardReceive(), ScrollIndex(), OnReconnect()
+
+[class] UI_Crane : UnityEngine.MonoBehaviour
+  Fields: ball_og, balls, set_ball, ready, bt_get, bt_right, bt_left, bt_earnAds, machine_og, machine, crane, line, ef_glass, myWork, lb_waitMsg, set_wifi, lb_adsBtn, lb_adsCount, _eventMode, _start, lb_EventTime, crane_subPanel, buy_auto_crane_btn, buy_auto_crane_bg, buy_auto_crane_icon, auto_crane_btn, auto_crane_bg, auto_crane_icon, auto_crane_box, eventTimeFlowCoroutine, remainSecond, nextTime, coTimeFlow, set_bait, coinCount, speed, coCraneMove, moveDown, ef_show, set_item, removeIndex, cacheBalls, coUpdateBalls, coRefreshBalls, bClickMoveLeft, bClickMoveRight
+  Methods: Awake(), Start(), OnStartUI(), EventTimeFlow(), ForceSpawnBall(), StartCrane(), OnCloseUI(), TimeFlow(), ShowTimeUI(), ShowUI(), GlassOn(), ReadyCrane(), CheckRespawnBall(maxBall), RemoveBalls(), RespawnBalls(maxBall), SpawnBall(maxBall), CraneMoveLeft(), CraneMoveRight(), MoveCoroutine(_speed), CraneMoveDown(), CraneMoveStartCoroutine(), SetAdsButton(), ShowBall(_index, _targetPos, _trans), TestPos(), SetAdsButtonInfo(_bt, enableBtn), RewardAds(extData), AddExtraCrane(), SetEventMode(active), SetAutoCraneUI(), SetAutoCrane(), BuyAutoCrane(), RefreshUI(), SendCraneResult(), OnCraneUpdate(bEvent), OnCraneResult(bEvent), OnCraneResultFaild(bEvent), OnAddExtraCapsuleCount(), OnAddEventCraneCount(), UpdateBallsCoroutine(), ShowAdsCount(), ReRefreshBalls(), RefreshBallsCoroutine(), IsCanAddCount(), IsViewAdsButton(), SetTouchEnable(enable), CmdRefreshBalls(), SetAdsButtonActive(bt_ads), CheckRefreshRedDot(), OnReconnect(), ShowPlayCraneGuideOn()
+
+[class] UI_DayGiftPop : UnityEngine.MonoBehaviour
+  Fields: gotoBtn, ignoreBtn, ignoreGa, _popInvitation, _isIgnore
+  Methods: Awake(), OnChangeIsShow(), UpdatePop(popInvitation), Goto(), OnStartUI(), OnCloseUI(), RefreshUI()
+
+[class] UI_DiceBoard : .UI_EventUseDiceBoard
+  Fields: diceBoard, MaxDiceSlot, dice, dice_slots, curDiceSlot, curDiceNum, Cat_Show_Name, Cat_Num_Name, Cat, DiceFormat, moveIndexQueue
+  Methods: InitUI(), OnStartGame(), SetRoundUI(round, scrollRefresh), InitDiceBoard(), SetDiceSlots(), SetDiceBoard(), ShowCat(slotIndex), PlayNumberCat(slotIndex, diceNum), SetDice(num, diceEffect), GetScrollItemData(realIndex), StartRollGame(bAds, extData, param), AdsWatchIndex(), RollDice(diceNum), UIOn_Guide(), OnClickRollDice_free(), OnClickRollDice_ads(), SetRollButton(), RollCompleteSuccess(type, diceNum), RollCompleteFail(), RefreshFreeCount(seasonData), OnReconnect()
+
+[class] UI_DiceBoardImageReward : UnityEngine.MonoBehaviour
+  Fields: root_reward, rewardList
+  Methods: Set(rewardStory)
+
+[class] UI_DiceBoardImageRewardList : UnityEngine.MonoBehaviour
+  Fields: wrapContent, item, slotCount, remainTimeLabel, dataList, curEventData, seasonTimeAsset, eventIndex, timeFlowCoroutine, isContinue
+  Methods: Awake(), OnStartUI(), Set(), SetUI(), OnCloseUI(), JudgeMaxCount(), SetItemData(go, wrapIndex, realIndex), OnClick_Slot(asset), TimeFlow()
+
+[class] UI_DiceBoardImageRewardListSlot : UnityEngine.MonoBehaviour
+  Fields: lb_title, lb_index, obj_disable, lb_openDate, bt_open, bg_state, onClickSlot, asset, curEventData, isOpen
+  Methods: Awake(), Set(asset, index, isLast, onClickSlot), OnClick_Slot()
+
+[class] UI_EnterWishlist : UnityEngine.MonoBehaviour
+  Fields: wishOnObjs, catPos
+  Methods: OnStartUI(), OnCloseUI(), ShowUI(), OnClick_Costume(), OnClick_KittyCostume(), OnClick_Furniture(), OnClick_TowerProp(), OnClick_Work(), OnClick_Forest(), OnClick_Guide()
+
+[class] UI_EventDaily_Day : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, eventGroupAsset, eventCount, groupIndex, bt_passBuy, slotCount, set_top, passPurchase, ltDailyEventDayAsset, _lastPlayIndex, lb_remainTime, coTimeFlow
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ShowUI(index), ShowUI(_reset, _continue, _isOpen), SetItemData(go, wrapIndex, realIndex), UIOn_PlayBGM(), UIOn_MiniPopUP(), GetReward(), ShowAdsAndGetAdditionalReward(asset, buttonIndex, slot), RefreshUI(), TimeFlow(), RewardBack()
+
+[class] UI_EventDaily_Monthly : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, lb_title, lb_subTitle, lb_remainTime, slotCount, itemCount, _lastIndex, ltDailyEventAsset, eventCount, eventIndex, coTimeFlow
+  Methods: Awake(), OnStartUI(), ShowUI(_reset), SetItemData(go, wrapIndex, realIndex), SetItemSlotData(trans, index), UIOn_MiniPopUP(), RefreshUI(), TimeFlow()
+
+[class] UI_EventDaily_Return : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, eventCount, slotCount, set_top, coTimeFlow, lb_remainTime
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ShowUI(_reset), SetItemData(go, wrapIndex, realIndex), UIOn_MiniPopUP(), GetRewardReq(), RefreshUI(), TimeFlow()
+
+[class] UI_EventDaily_Season : UnityEngine.MonoBehaviour
+  Fields: slotCount, item, wrapContent, lb_title, lb_remainTime, seasonTimeAsset, set_top, passPurchase, ltDailyEventAsset, eventCount, eventIndex, bt_passBuy, _lastPlayIndex, coTimeFlow
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ShowUI(_reset, _continue, _isOpen, isResetScrollPos), SetItemData(go, wrapIndex, realIndex), UIOn_PlayBGM(), UIOn_MiniPopUP(), GetRewardReq(), GetReward(rewardDataList), ShowAdsAndGetAdditionalRewardReq(buttonIndex, asset, slot), PurchasePass(), RefreshUI(), TimeFlow()
+
+[class] UI_EventObservatoryRebate : UnityEngine.MonoBehaviour
+  Fields: _item, _wrapContent, _btn_goto, _btn_guide, _lb_remainTime, _eventObservatoryParamList, _unicornCellIndexInParamList, rewarded, curSeasonId
+  Methods: Awake(), SetItem(go, wrapIndex, realIndex), OnStartUI(), OnCloseUI(), ShowUI(), GetPoint(), OnClickReceiveRewardBtn(), SendReceiveRewardRequest(cellIndex), OnReceiveRewardResponse(rewardList), GotoObservatory(), OnClickRewardBtn(index), OpenObservatoryGuide(), StartDay(seasonId), EndDay(seasonId)
+
+[class] UI_EventPassMission : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, pointCount, remainTimeLabel, remainTimeLabelTotal, fontEffectColor, deactiveFontColor, activeButtonSpriteName, activeButtonColor, deactiveButtonColor, passMissionList, seasonTimeAsset, timeFlowCoroutine, curEventData, eventIndex, maxMissionCount, isCreateDone, SlotCount
+  Methods: Awake(), OnStartUI(), Initialize(), AddMissionItem(), GetMissionReward(), SetMissionItemData(go, wrapIndex, realIndex), OnCloseUI(), ShowUI(), RefreshPointCount(), RefreshUI(), TimeFlow(), OnRewardEventPassTask(), ScrollIndex(), OnReconnect()
+
+[class] UI_EventUseDiceBoard : 
+  Methods: Initialize(), CheckDisableRoll(), GetSlotAsset(index), GetRewardInfoFromAsset(asset)
+
+[class] UI_EventWishPool : UnityEngine.MonoBehaviour
+  Fields: lb_RemainWishNumber, lb_remainTime, openTaskViewBtn, lb_remainReward, bt_wish, lb_wishMaxDesc, coTimeFlow
+  Methods: OnStartUI(), RefreshUI(), ShowUI(), RefreshRedDot(), TimeFlow(), OnClickOpenTask(), OnClickOpenGuide(), OnClickOpenRecording(), OnClickWish()
+
+[class] UI_EventWishPoolPop : UnityEngine.MonoBehaviour
+  Fields: gotoBtn, ignoreBtn, ignoreGa, _popInvitation, _isIgnore
+  Methods: Awake(), OnChangeIsShow(), UpdatePop(popInvitation), Goto(), OnStartUI(), OnCloseUI(), RefreshUI()
+
+[class] UI_EventWishPoolRecording : UnityEngine.MonoBehaviour
+  Fields: COLUMN, itemReward, _wrapContent, ltEventWishPoolAsset
+  Methods: Awake(), OnStartUI(), OnCloseUI(), OnRefreshItemIndex(go, wrapIndex, realIndex), UIOn_MiniPopUP()
+
+[class] UI_EventWishPoolTask : UnityEngine.MonoBehaviour
+  Fields: ltTaskTrans, normalTaskName, normalTaskValue, normalBtn, dailyBtn, normalCheck, dailyCheck, normalTitle, normalTip, normalNumTile, lb_remainTime, coTimeFlow, proWishProgress, lb_ProgressDesc, lb_dailyMaxDesc, lb_payMaxDesc
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ShowUI(), OnClickGetDailyTaskReward(), OnClickPayTaskReward(), RefreshUI(), RefreshRedDot(), TimeFlow()
+
+[class] UI_FishBaitChose : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, ltFishBaitData, maxItemCount, isSelect, slotCount, colume
+  Methods: Awake(), Initialize(), OnStartUI(), OnSelectItem(), SetItemData(go, wrapIndex, realIndex), SetSlotData(trans, index), JudgeMaxCount(), RefreshUI(_continue), UIOn_MiniPopup(), UIOn_OpenFishShop(), OnCloseUI()
+
+[class] UI_FishInven : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, msg, tabs, fishCountLabel, dots, slotCount, colume, tabDot, _invenFishes, _ui_Aquarium, _ui_Fishing, PrevScrollPosition [prop], _msgLabel, selectedTabIndex
+  Methods: Awake(), Set(targetTabIndex), OnStartUI(), ShowUI(_isFirst), JudgeMaxCount(), CheckReddot(), OnCloseUI(), SetItemData(go, wrapIndex, realIndex), UIOn_FishPopUP(), OnTab(), CheckFishNew()
+
+[class] UI_FishPicture : UnityEngine.MonoBehaviour
+  Fields: item, scrollView, itemTitle, titleHeight, goodsHeight, curFishPondId, dicFishQuality, dicFishPictureItemView, dicTitleView
+  Methods: Awake(), OnStartUI(), Initialize(), ShowUI(isOpenUI), RefreshScroll(isReset), OnCloseUI(), OnClickPicture(), UIOn_FishPopUP(index), RefreshItem(itemView, fishAsset), OnUpdatePictureItemView(completIndex), GetFishPictureRewardIndex(), GetFishShow(fishIndex)
+
+[class] UI_FishPopup : UnityEngine.MonoBehaviour
+  Fields: lb_info, lb_amount, bt_min, bt_minus, bt_plus, bt_max, set_msg, lb_msg, bt_yes, bt_no, bt_blackBG, myTransform, bt_sell, bt_aqua, bt_cancelDeploy, lb_aqua_count, _curAmount, _amountMax, _amountMin, _fishAsset, _isSpecialFish, _msgMode, _closeCallback, targetFishDatas, fishIndex
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetFishes(_fishDatas, _sprName, _title, _callback), SetFish(_fishData, _sprName, _title, _callback), RefreshInfo(), SetCounting(_fishDatas), RefreshCounting(), SellFish(), ToAqua(), CancelDeploy(), OnClick_Min(), OnClick_Minus(), OnClick_Plus(), OnClick_Max(), OnClick_Yes(), OnClick_No()
+
+[class] UI_FishPreview : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, top_Effect, content, coShow, slotCount, colume, fishes, curFishpondId, nextFishpondId, unLockDisableInputCoroutine
+  Methods: Awake(), SetFishpond(fishpondIndex, nextFishpondIndex), OnStartUI(), ShowUI(), SetFishPondInfo(fishPondIcon, fishpondAsset), JudgeMaxCount(), OnCloseUI(), SetItemData(go, wrapIndex, realIndex), OnEnable(), Show(), UnLockDisableInput(), StopUnLockDisableInput(), GetReviewList(nextFishpondId)
+
+[class] UI_FishRateUp : .UI_RateUp
+  Methods: InitConfig(), UIOn_Open(), RefreshSpecialUI(), SpecialClose()
+
+[class] UI_FishShop : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, lb_fishCoin, ltFishShop, maxItemCount, slotCount, colume
+  Methods: Awake(), Initialize(), OnStartUI(), BuyNow(), IsUniqueReward(rewardType), SetItemData(go, wrapIndex, realIndex), SetSlotData(trans, index), JudgeMaxCount(), RefreshUI(_continue), UIOn_MiniPopup(), OnCloseUI(), OnPurchaseSync(index, bSuccess), RefreshFishCoin()
+
+[class] UI_FishUpgradePop : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, slotCount, colume, fishes, curFishpondId, unLockDisableInputCoroutine
+  Methods: Awake(), SetFishpond(index), OnStartUI(), ShowUI(), JudgeMaxCount(), OnCloseUI(), SetItemData(go, wrapIndex, realIndex), GetReviewList(fishpondId)
+
+[class] UI_Fishing : UnityEngine.MonoBehaviour
+  Fields: MAXFISH, bt_catch, quill_og, fish_og, bt_earnAds, bt_fishInven, set_quill, fishes, waitCatching, targetFish, quillPos, biteCount, biteSpeed, impact, existFeed, set_fishPlane, bt_box, line, pt_waterSplash, myWork, lb_waitMsg, sprFish, bt_vibration, lb_adsCount, preFishIndex, loadFishComplete, set_guide, isTutorial, set_wifi, vibration, coTimeFlow, anim_quill, set_bait, baitCount, FishSize, bt_aqua
+  Methods: Awake(), OnStartUI(), FishingStart(), SetVibrationIcon(), OnClickVibration(), TimeFlow(), ShowTimeUI(), QuillStart(), FishMoveStart(), OnCloseUI(), Init(), ShowUI(), SetAdsButton(_bt), LateUpdate(), OnClickRaise(), ShowFishPlane(_on, asset), ShowGuideMessage(_pos, _msgIndex), Vibrate(), Reload(_firstStart, fishIndex), PutFish(_trans, _targetPos), OnClickFishInven(), RewardAds(extData), AddExtraBait(), UIOn_Aqua(), UIOn_RewardGuide(), SyncResult(success, call), OnFishingResult(success, fishIndex), OnAddExtraFishingCount(), ShowAdsCount(), UIOn_RuleFishTime(), OnReconnect()
+
+[class] UI_Fishpond : UnityEngine.MonoBehaviour
+  Fields: MAXFISH, bt_catch, bt_box, quill_og, fish_og, bt_earnAds, bt_fishInven, set_quill, fishes, waitCatching, targetFish, quillPos, biteCount, biteSpeed, impact, existFeed, set_fishPlane, line, pt_waterSplash, myWork, lb_waitMsg, sprFish, bt_vibration, lb_adsCount, lb_baitNum, fishing_subPanel, buy_auto_fishing_btn, buy_auto_fishing_bg, buy_auto_fishing_icon, auto_fishing_btn, auto_fishing_bg, auto_fishing_icon, auto_fishing_box, isPurchasing, preFishIndex, preUseBaitId, loadFishComplete, pt_catchSpecial, set_guide, isTutorial, set_wifi, vibration, coTimeFlow, anim_quill, set_bait, baitCount, FishSize, bt_aqua, fishpondProgress, fishpondIcon, fishpondReward1, fishpondReward2, fishpondReward3, bt_autoFish, bt_bait, bt_fishShop, fish_tag, fishpondLevBottom, lb_fishCoin, bt_fishPicture, fishDouble_tag, lb_title, moveProgressCoroutine, levelTrans, isAutoFish, cur_OldExp
+  Methods: Awake(), OnStartUI(), CheckInvenReddot(), FishingStart(), SetVibrationIcon(), OnClickVibration(), TimeFlow(), ShowTimeUI(), QuillStart(), FishMoveStart(), OnCloseUI(), Init(), ShowUI(), SetAdsButton(_bt), LateUpdate(), OnClickRaise(), ShowFishPlane(_on, asset), ShowGuideMessage(_pos, _msgIndex), Vibrate(), Reload(_firstStart, fishIndex), PutFish(_trans, _targetPos), OnClickFishInven(), RewardAds(extData), CheckFakeAdShow(extData), AddExtraBait(), UIOn_Aqua(), UIOn_RewardGuide(), SetAutoFishingUI(), SetAutoFishing(), BuyAutoFishing(), RefreshUI(), ShowFishEffect(), UIOn_RuleFishTime(), SyncResult(success, call), ShowAdsCount(), IsValidFishingCount(), OnFishingResult(success, fishIndex), OnAddExtraFishingCount(), OnReconnect(), InitProgress(), RefreshFishpondTitle(level), UIOn_OpenFishPicture(), RefreshAutoFishIcon(), RefreshFishCoin(), RefreshBait(), RefreshFishpondLevel(), RefreshFishpondProgress(oldExp, isUpdate), MoveProgress(oldExp, newExp), ChangeExp(exp, maxExp), RefreshFishpondUpgradeEffect(), RefreshFishpondStageReward(), SetFishpondReward(trns, assetFish), OnClickAutoFish(), OnClickFishpond(), SetAutoFish(), UIOn_OpenFishShop(), UIOn_OpenFishBaitChose(), OnClickStageReward(), UIOn_StageRewardPopUP(rewardType, rewardValue), RefreshFishPictureRedDot(), RefreshFishBaitRedDot(), RefreshFishShopRedDot()
+
+[class] UI_FollowGifts : UnityEngine.MonoBehaviour
+  Fields: _wrapContent, item_og, bt_reward, bt_goto, rewardInfos
+  Methods: Awake(), OnStartUI(), OnCloseUI(), OnChangeTab(tab), ShowUI(), SetItemData(go, wrapIndex, realIndex), UIOn_MiniPopup(), UIOn_MiniPopUP(itemInfo), UIOn_GetReward(), UIOn_Goto(), OnReceiveReward(), OnReportMiniGameStatus(), OnShowResultWithMinigame(), OnHideResultWithMinigame()
+
+[class] UI_ForestExpansion : UnityEngine.MonoBehaviour
+  Fields: catBody, catRenderer, catAnimation, lb_title, obj_reward1, btn_reward1, spr_reward1, lb_reward1, obj_reward2, btn_reward2, spr_reward2, lb_reward2, inputLockTime, sampleBody, coroPlaySampleCatAnimation, coroInputLock, mapSizeAsset, rewardGold, closeOtherUI, sequence
+  Methods: Awake(), OnStartUI(), SetRewardSlot(icon, count, rewardType, rewardValue), OnCloseUI(), ForceCloseUI(), PrevCloseUI(), SetData(index, rewardGold, sequence), PlaySampleCatAnimation(), InputLock(), OnClickReward1(), OnClickReward2(), UIOn_MiniPopUP(isGoldReward), CreateSampleBody(body, renderer), ResetSampleBody(catTypeIndex)
+
+[class] UI_Frog : .UI_NpcGift
+  Fields: contentType, npcType, newSnailSeasonList
+  Methods: Awake(), OnStartUI(), ShowUI(), OnCloseUI(), SetContentType(type, _npcType), ShowJiniUI(), ShowFrogUI(), ShowSnailUI(), Reward_Gold(), RewardAds_Gold(), Reward_Jini_Inner(particleCount), Reward_Energy(), RewardAds_Energy(), Reward_Frog_Inner(particleCount), Reward_EventItem(), RewardAds_EventItem(), GetReward(), GetRewardAds(), GetIncome_NewSnail(), GetRewardText_SnailNew(), UIOn_ClickAds(), UIOn_ClickNormal(), SetNdReward(), RefreshUI()
+
+[class] UI_GiftFriend : UnityEngine.MonoBehaviour
+  Fields: list_giftItem01, wrapContent, bt_getAll, lb_getCount, lb_noGifts, Show_Intimacy_Pos, Hide_Intimacy_Pos
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ShowUI(isContinue), SetItemData(go, wrapIndex, realIndex), UIOn_Friend(), UIOn_GetGift(), UIOn_GetAllGift(), UpdateGiftLimit(), UpdateGiftRed(), OnUpdateAcceptGift(), OnUpdateBatchAcceptGift(), OnUpdateGiftData()
+
+[class] UI_GiftResult : UnityEngine.MonoBehaviour
+  Fields: list_giftItem02, wrapContent, lb_totalCoinVaule
+  Methods: Awake(), OnStartUI(), ShowUI(), SetItemData(go, wrapIndex, realIndex), UIOn_Friend()
+
+[class] UI_GuideCatGift : UnityEngine.MonoBehaviour
+  Fields: Scroll_CommonItem_Count, Scroll_LimitedItem_Count, item_commonRewards_og, item_limitedReward_og, banner_Probability, probability_Grid, InactivePanel, ActivePanel, lb_title, guide_confirmBtn, guide_catGiftBtn, _commonRewards, _limitedRewards, _dropUpRewards, _wrapContent_CommonRewards, _wrapContent_LimitedRewards, _isFirstView, banner_Probability_new
+  Methods: Awake(), InitUI(), OnStartUI(), OnCloseUI(), ShowUI(guideView), SetProbability_Banner(), CheckDropUpRewards(), SetSampleBody(on, diff), SetCommonRewardScroll(go, wrapIndex, realIndex), SetCommonRewardItemData(trans, index), SetLimitedRewardItemData(go, wrapIndex, realIndex), ConfirmGuide(), ShowGuide(), UIOn_MiniPopup_CommonReward(), UIOn_MiniPopup_LimitedReward(), UIOn_MiniPopUP(asset), SetProbability_BannerNew()
+
+[class] UI_GuideEventObservatory : UnityEngine.MonoBehaviour
+  Fields: _guide_ItemTitle, _lb_Progress
+  Methods: SetGuideItemInfo(require), OnCloseUI()
+
+[class] UI_GuideMissionYear : UnityEngine.MonoBehaviour
+  Fields: missionYearTask, shopYear, missionYear
+  Methods: Awake(), OnStartUI(), OnCloseUI(), OnClickClose()
+
+[class] UI_LTVJarShop : UnityEngine.MonoBehaviour
+  Fields: pt_LtvItem, set_uiBg_1, set_uiBg_2, set_ui1, set_ui2, lb_time1, lb_time2, coShow, timeFlowCoroutine, welcomePackageTrans_1, welcomePackageTrans_2, wrapContent1, wrapContent2, ltPackageReward1, ltPackageReward2, packageAsset1, packageAsset2
+  Methods: Awake(), OnStartUI(), OnStartShowUI(), ShowUI(), UnpackPackage(_asset), RefreshRewardItem(ui, context, _asset), RefreshUI(), RefreshItemBgResetSize(bgTrans), BuyNow1(), BuyNow2(), SetRewardItemData1(go, wrapIndex, realIndex), SetRewardItemData2(go, wrapIndex, realIndex), TimeFlow()
+
+[class] UI_MiniGameEnter : UnityEngine.MonoBehaviour
+  Fields: m_objSeasonMiniGameInfo, m_sprTryCounts, m_lbRemainTime, item, wrapContent, m_btnStart, m_sprStartButton, m_lbStartButton, m_validColorStartButton, m_invalidColorStartButton, m_lbWaitMsg, m_lbTotalScore, _timeFlowCoroutine, _miniGameAsset, _miniGameRewardAsset, _rewardCount, _itemDic, _miniGameEventData, _miniGameTypeBanner, color_invalid, _currentGameType
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ShowUI(_reset, _continue, _isOpen), GetWaitMessage(), ShowTimeUI(), SetItemData(go, wrapIndex, realIndex), Show_Guide(), Start_Season_MiniGame(), OnClick_Show_TopRecord(), Start_Practice_MiniGame(), PlayPracticeMiniGame(), TimeFlow(), RefreshGetSeasonReward()
+
+[class] UI_MiniGameEnterRewardItem : UnityEngine.MonoBehaviour
+  Fields: m_ID, m_lbScore, m_sprLock, m_btnGetReward, m_lbGetReward, m_sprGetReward, m_sprRewardItemIcon, m_lbRewardItemValue, m_sprCenter, m_sprLineL, m_sprLineR, color_activeLine, color_lockLine, color_lock, _rewardAssetData, _miniGameData, _callback
+  Methods: SetRewardItem(_rewardAsset, _data, _refreshCallback), UpdateRewardButton(), OnClick_GetReward(), CanNotRewardPopup(), OnClick_ShowRewardInfo()
+
+[class] UI_MiniGameGuide : UnityEngine.MonoBehaviour
+  Fields: m_Content, _currentMinigameType, _guideBannerObject
+  Methods: OnEnable(), OnCloseUI()
+
+[class] UI_MiniGameResult : UnityEngine.MonoBehaviour
+  Fields: m_enumMinigameType, m_sprStateGameOver, m_sprStateFinish, m_sprStateSuccess, root_result_info, m_lbHighScore, m_lbCurrentScore, m_NewRecordReward, m_NewRecordRewardIcon, m_NewRecordRewardValue, m_lbNewRecord, m_stResultRewards, _miniGameRewardGroup
+  Methods: SetResult_GameOver(_rewardGroup, _currentScore), SetResult_Finish(_rewardGroup, _currentScore), SetResult_Success(_rewardGroup, _currentScore), CheckAndSetScore(_currentScore), SetReward(_currentScore, _newRecordScore)
+
+[class] UI_MiniGameUIBase : UnityEngine.MonoBehaviour
+  Fields: m_enumMinigameType, m_btnGuide, m_btnExit, m_InGameUI, m_GuideInfoUI, m_GameStartButton, m_GameContinueButton, m_ResultUI, m_sprTryCounts, sfx_openResult, _miniGameAsset, IsShowGuideInfo [prop], IshowInGameUI [prop], IsShowResultUI [prop], color_invalid, CurrentGamePoint [prop], MaxGamePoint [prop], RemainCumulativePoint [prop], _UICheckNameList, _miniGameEventData, exitCoroutine
+  Methods: OnStartUI(), OnCloseUI(), InitInGameUI(), ShowInGameGuideUI(_isShow, _isContinue), ShowInGameUI(_isShow), ShowInGameResultUI(_resultType, _currentScore, _isShow, isForceExit), SetGameEndUI(_clearType, _state, isForceExit), ShowGuideExitButton(_isShowGuideBtn, _isShowExitBtn), IsOpenPopupUI(), IsUIClick(), IsOverNGUI(), AddGamePoint(_point), ResetGamePoint(), IsValidMinigameType(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame(), OnClick_Show_TopRecord(), ShowInGameResultUISuccess(_resultType, _currentScore), StopExitCoroutine(), OnExitCoroutine(), OnTryExitCoroutine()
+
+[class] UI_MiniGame_01_Seashore : .UI_MiniGameUIBase
+  Fields: m_ExtraCamBackgroundColor, m_SeashorePrefab, m_sldHPGauge, m_lbHPPercent, m_lbTargetName, m_sprLeftEnd, m_sprRightEnd, m_sprReadyState, m_sprCountdownNumber, m_sprStartState, m_sprHeartCounts, _seaShore, MAX_POINT
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitInGameUI(), ResetGamePoint(), AddGamePoint(_point), UpdateGamePointUI(), CheckReachMaxPoint(), SetRemainHeartCountUI(_curRemainCount), CoReadyCountDown(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame()
+
+[class] UI_MiniGame_02_Nightsky : .UI_MiniGameUIBase
+  Fields: m_ExtraCamBackgroundColor, m_SpeedMeterPanel, m_lbDistanceCount, m_trSpeedNeedle, m_lbCurrentSpeed, m_sprReadyState, m_sprStartState, _nightSky, MAX_POINT, digit, suffix, extraCam_cullingMask
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitInGameUI(), ResetGamePoint(), AddGamePoint(_point), UpdateGamePointUI(_value), SetPointDigit(_suffix, _digit), CheckReachMaxPoint(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame()
+
+[class] UI_MiniGame_03_Bicycleroad : .UI_MiniGameUIBase
+  Fields: m_ExtraCamBackgroundColor, m_BicycleroadPrefab, m_lbDistanceCount, m_sprReadyState, m_sprCountdownNumber, m_sprStartState, m_sprHeartCounts, _bicycleroad, MAX_POINT, digit, suffix, UI_UPDATE_INTERVAL, _uiUpdateTimer, _lastText
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitInGameUI(), ResetGamePoint(), AddGamePoint(_point), UpdateGamePointUI(_value), SetPointDigit(_suffix, _digit), SetRemainHeartCountUI(_curRemainCount), CoReadyCountDown(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame()
+
+[class] UI_MiniGame_04_Greenhouse : .UI_MiniGameUIBase
+  Fields: m_ExtraCamBackgroundColor, m_GreenhousePrefab, m_lbScore, m_sprReadyState, m_sprCountdownNumber, m_sprStartState, m_lbTimer, m_PoisonEffect, _greenhouse, MAX_POINT, digit, suffix
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitInGameUI(), ResetGamePoint(), AddGamePoint(_point), CheckHighScore(), GetGamePoint(), UpdateGamePointUI(_value), UpdateGameTimerUI(_value), SetTimerDigit(_suffix, _digit), CoReadyCountDown(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame()
+
+[class] UI_MiniGame_05_Cookinglab : .UI_MiniGameUIBase
+  Fields: m_ExtraCamBackgroundColor, m_sprReadyState, m_sprCountdownNumber, m_sprStartState, m_trSpeech, txt_remainTime, txt_hint, itemContainer, itemBgRoot, itemSlotBGArray, slotContainer, anim_speech, pointAnim, _cookinglab, MAX_POINT, digit, suffix
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitInGameUI(), ResetGamePoint(), AddGamePoint(_point), CheckHighScore(), GetGamePoint(), UpdateGamePointUI(_value), CoReadyCountDown(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame()
+
+[class] UI_MiniPopup_MissionGuide : UnityEngine.MonoBehaviour
+  Fields: lb_title, lb_desc, spr_icon
+  Methods: Set(title, desc, icon)
+
+[class] UI_MissionYear : UnityEngine.MonoBehaviour
+  Fields: itemReward, wrapContentReward, itemTask, wrapContentTask, lb_point, lb_cherryblossomCount, lb_daily, remainTimeLabel, set_purchase_daily, bt_make, pointTrans, Task_SlotCount, Score_SlotCount, ltScoreYear, ltMissionYear, timeFlowCoroutine, scoreCoroutine, color_lock, minLocalScale, maxLocalScale, duration
+  Methods: Awake(), Initialize(), SortTask(a, b), OnStartUI(), OnRefreshInfo(), Skip(), SetItemData(go, wrapIndex, realIndex), UIOn_MiniPopUP(), GetReward(), SetTaskItemData(go, wrapIndex, realIndex), GetTaskReward(), UIOn_MissionYearShop(), TimeFlow(), GetEventItemType(buttonIndex), PurchaseDaily(), SetPurchaseButtons(), OnCloseUI(), RefreshTask(), RefreshScoreInfo(), UpdateWrapConterPage(), UpdateWrapContent(startIndex), UIOn_GuideMissionYear(), CheckRedDot(), RefreshUI(), PlayScoreEffect(), ScoreEffect(), CheckPurchaseDaily(), OnReconnect()
+
+[class] UI_MissionYearPop : UnityEngine.MonoBehaviour
+  Fields: gotoBtn, ignoreBtn, ignoreGa, _popInvitation, _isIgnore
+  Methods: Awake(), OnChangeIsShow(), UpdatePop(popInvitation), Goto(), OnStartUI(), OnCloseUI(), RefreshUI()
+
+[class] UI_MissionYearShop : UnityEngine.MonoBehaviour
+  Fields: itemRenderView, remainTimeLabel, cherryblossomCount, wrapContent, btn_probGuide, btn_blindBoxShop, lb_emptyBoxCount, ltShopYear, slotCount, colume, maxItemCount, timeFlowCoroutine, _lastPlayIndex
+  Methods: Awake(), Initialize(), OnStartUI(), RefreshBlindBoxShopCurrencyCount(), RefreshCherryblossomCount(), JudgeMaxCount(), SetItemData(go, wrapIndex, realIndex), SetItemRewardData(trans, shopYearAsset), UIOn_PlayBGM(), GetReward(), UIOn_MiniPopup(), TimeFlow(), GetRewardSuccess(), OnCloseUI(), OpenBlindBoxProbPreview(), OpenBlindBoxShop(), CheckRedDot(), OnReconnect()
+
+[class] UI_NewChapterMission : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, cherryblossomCount, cherryblossomCountIcon, remainTimeLabelTotal, activeButtonSpriteName, activeButtonColor, deactiveButtonColor, book, panel_missionLock, panel_chapter, panel_reward, set_purchase_daily, dic_chapterMissions, curMissionList, seasonTimeAsset, chapterInfo, timeFlowCoroutine, curSeasonList, seasonEventId, eventId, maxMissionCount, isCreateDone, curChapter, SlotCount, ChapterFormat, _lastDotCount
+  Methods: Awake(), OnStartUI(), Initialize(seasonEventId, eventId), SetCurrentChapter(chapter), AddMissionItem(), GetChapterMissionList(chapter), SetMissionData(), GetMissionReward(), SetMissionItemData(go, wrapIndex, realIndex), OnCloseUI(), ShowUI(_continue), ShowMissionScroll(_continue), ChangeChapter(next), PrevChapter(), NextChapter(), ShowBook(), ShowChapter(), ShowReward(), UIOn_Reward(), UnlockChapter(), Set_EventItemCount(), RefreshUI(), ChapterReward(), UIOn_Make(), UIOn_Guide(), PurchaseDaily(), SetPurchaseButtons(), GetEventItemType(buttonIndex), TimeFlow(), GetMissionRewardReceive(), ScrollIndex()
+
+[class] UI_NewEventDailyEvent : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, lb_title, bt_passBuy, pn_purchaseComplete, slotCount, set_top, ltEventAsset, passPurchase, buttonIndex, dailyCount, coTimeFlow, lb_remainTime, _lastPlayIndex
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ShowUI(_reset), SetItemData(go, wrapIndex, realIndex), UIOn_MiniPopUP(), GetReward(), GetRewardViewEffect(rewardList), PurchasePass(), RefreshUI(), TimeFlow(), UIOn_PlayBGM()
+
+[class] UI_NewEventDaily_Season : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, lb_title, slotCount, set_top, passPurchase, ltDailyEventAsset, eventCount, bt_passBuy, coTimeFlow, curRound, requireValue, isSuccess, lb_remainTime
+  Methods: Awake(), SetRound(roundId), OnStartUI(), ShowUI(_reset), SetItemData(go, wrapIndex, realIndex), UIOn_MiniPopUP(), GetReward(), ShowAdsAndGetAdditionalReward(asset, slot), PurchasePass(), RefreshUI(), TimeFlow()
+
+[class] UI_NewEventPassMission : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, pointCount, remainTimeLabel, remainTimeLabelTotal, fontEffectColor, deactiveFontColor, activeButtonSpriteName, activeButtonColor, deactiveButtonColor, seasonTimeAsset, timeFlowCoroutine, curEventData, eventIndex, maxMissionCount, isCreateDone, SlotCount
+  Methods: Awake(), OnStartUI(), Initialize(), InitMissionList(), AddMissionItem(), GetMissionReward(), SetMissionItemData(go, wrapIndex, realIndex), OnCloseUI(), ShowUI(), RefreshPointCount(), RefreshUI(), TimeFlow(), OnRewardEventPassTask(), ScrollIndex(), OnReconnect()
+
+[class] UI_NewSeasonEventGuidePalaceStamp : UnityEngine.MonoBehaviour
+  Fields: curSeasonId, curEventId
+  Methods: SetSeasonId(seasonId, eventId), OnStartUI(), SetSampleBody(), OnCloseUI(), OnClickBg()
+
+[class] UI_NewSeasonEventPalaceDaily : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, lb_title, slotCount, set_top, top_banner, passPurchase, ltDailyEventAsset, eventCount, bt_passBuy, coTimeFlow, curEventId, curSeasonId, requireValue, curDay, assetNewSeasonList, lb_remainTime
+  Methods: Awake(), SetEventId(seasonId, eventId), OnStartUI(), OnCloseUI(), ShowUI(_reset), SetItemData(go, wrapIndex, realIndex), UIOn_MiniPopUP(), GetReward(), ShowAdsAndGetAdditionalReward(asset, slot), RefreshUI(), TimeFlow()
+
+[class] UI_NewSeasonEventPalaceStamp : UnityEngine.MonoBehaviour
+  Fields: bt_chapter, bt_artifact, bt_travelPalace, bt_daily, lb_remainTime, set_overUI, tf_ScratchCard, bt_preview, bt_palaceReward, bt_share, lb_code, set_scratchGuide, set_lock, curSeasonId, curEventId, assetNewSeasonList, coTimeFlow, scratchCardManager
+  Methods: Awake(), OnStartUI(), OnCloseUI(), OnDestroy(), SetSeasonId(seasonId, eventId), ShowUI(), OnRefreshStampCard(cardItemTrans, collectType, seasonData), OnClickStampCollectReward(), OnClickNewYear(), OnClickTravelPalace(), OnClickArtifact(), OnClickDaily(), GetStampCollectAsset(type), OnEraseProgress(progress), DisableScratch(), JudgeEnableScratch(), SetGreen(btnTransform), SetGary(btnTransform), UIOn_PalaceStampPreviewReward(), UIOn_MiniPopUP(rewardType, rewardIndex), OnRefreshGetPalaceReward(seasonData), SetOpenShareBt(isOpen), OnGetPalaceReward(), TimeFlow(), OnUI_OpenNewSeasonEventPalaceStampGuide(), ShowOverUI(), HideOverUI(), SetRepairCompleteSortOrder(value), OnShareClick(), OnShareButtonImp(action), UIOn_NewSeasonEventPalaceStampReward()
+
+[class] UI_NewSeasonEventQuest : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, cherryblossomCount, imgNewSeasonMoneyIcon, remainTimeLabel, remainTimeLabelTotal, fontEffectColor, deactiveFontColor, activeButtonSpriteName, activeButtonColor, deactiveButtonColor, title, title1, set_purchase_daily, curNewSeasonQuestAssetList, timeFlowCoroutine, curNewSeasonId, curNewSeasonAsset, curEventId, maxQuestCount, SlotCount
+  Methods: Awake(), SetNewSeasonData(newSeasonId, eventId), OnStartUI(), RefreshTitle(), Initialize(), AddSeasonEventQuestItem(), GetNewSeasonEventQuestReward(), SetMissionItemData(go, wrapIndex, realIndex), OnCloseUI(), ShowUI(), RefreshUI(), UIOn_Make(), UIOn_Guide(), PurchaseDaily(), TimeFlow(), OnGetRewardComplete(), OnOpenNewSeasonExchangeShop(), ScrollIndex()
+
+[class] UI_NpcGift : UnityEngine.MonoBehaviour
+  Fields: lb_title, lb_info, lb_num, lb_ndDesc, bt_ads, bt_normal, bt_removeAds, trans_Bottom, DefaultDivide
+  Methods: SetButtons(), SetRewardText(text), SetTitleText(text), SetInfoText(text), AfterReward(viewAds, extData), UIOn_ClickAds(), UIOn_ClickNormal(), UIOn_BuyRemoveAds(), SetNdReward(), SetBottomPos()
+
+[class] UI_Observatory : UnityEngine.MonoBehaviour
+  Fields: observatory_og, observatory, bt_open, doorAnim, set_bts, m_lb_bts_title, m_lb_bts_info, m_switch_bg_group, m_lb_bts_infoSkill, m_obj_cat_info_prev, m_cat_info_btn_prevUI, m_obj_cat_info_next, m_cat_info_btn_nextUI, m_obj_prev_next_menu_slot_root, m_obj_subSide_root, m_fatTypeCatChangeView, set_extUI, bt_select, m_obj_cat_arrow1, m_obj_cat_arrow2, set_room, set_innerBg, set_planeRoot, set_core, ball, pt_txt_list, pt_colume, pt_dash, pt_whiteOut, pt_homing, pt_catColor, pt_explode, pt_explodeEx, mainStar, pt_catStar, spr_innerBg, spr_core, spr_sky, msg_outDoor, set_beam, myUnit, myWork, lb_catType, bt_skip, set_skill, icon_skill_og, pt_showSkill, skillPrice, curSelectLimitedChangeTicketType, curSelectChangeSelectTicketFatType, lb_num, bt_ads, ltv_Root, set_extUI_In, inside_bell, isShowNext, UnitButtonCount, ObservatoryBoardKind, set_observatory_boards, btn_CheckPropability, btn_guide, set_dot, _menu_index_list, _cur_menu_slot_index, MAX_SUB_MENU_SLOT_INDEX [prop], _cur_sub_menu_slot_index, coWaitForGuideFinish, isInside, coRotateBall, showing, coConvertStart, coShakeBg, rotateSpeed, isOpenSelectLimitedCat, readyAdsOn, remainSecond, nextTime, coTimeFlow
+  Methods: Awake(), OnStartUI(), WaitForGuideFinish(), OnCloseUI(), View_CheckPropability(), UpdateMenuSlot(), NextSlot(), PrevSlot(), NextSubSlot(), PrevSubSlot(), SetCatIcon(bt, catType), SetSkillIcon(bt, skillIndex, level), Show_Random_Search(), Show_AnotherAppearance_Search(), Show_Kitty_AnotherAppearance_Search(), Show_AnotherSkill_Search(), Show_SelectCat_Change(), Show_LimitCat_Change(_main_menu_index, _sub_menu_index), SetCatInfoPrev(_effectOn), SetCatInfoNext(_view_iconCat, _view_iconSkill, _catType), SetBtsDots(_main_menu_index), ShowUI(_effectOn), CheckLTVPackage(), BuyLTVPackage(), RefreshUI(), ShowNewSkillParticle(_existSpecial), UIOn_MiniPopup(), UIOn_SkillInfo(), SetUnit(_unit), ShowUnit(), OpenDoor(), OpenDoorImmediate(), FinishTutorial(), GoInside(isImmediate), CloseAction(), IsDirection(), GoOut(), UIOn_SelectCat(), ConvertStart(), ShakeBg(_duration, _dy, _wave), ConvertFinish(), Skip(), RotateBall(_trans), CheckPopupMsg(checkSkill, checkAppearance), ChangeNewCat(), ChangeNewCat_Inner(), Confirm_AllChange(), Confirm_AllChange_Inner(data), ChangeNewLook(), ChangeNewLookAds(), ChangeNewLook_Check(useAds), ChangeNewLook_Inner(useAds), RewardAds_NewLook(popupMsg), ConfirmNewLook(_isAds, type), ChangeNewSkill(), ChangeNewSkill_Inner(), ChangeSkillShopIndex(), Confirm_NewSkill(), Confirm_NewSkill_Inner(unitData), OpenURL_GachaInfo(), CalculateNextTime(), ShowSkill(), ShowAdsButton(), TimeFlow(), OnClick_Guide(), ReqChangeNewSkill(), UIOn_SelectCat_Inside(), OnEnable(), OnDisable(), UIOn_RuleObservatory(), FinishGuideObservatory(), UseSelectChangeRefresh(catType)
+
+[class] UI_Quest : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, set_banner, scratchCardManager, SlotCount, slotIndex, _curMissions, _curQuests, coTimeFlow, tabs, checkAchieveIndex, maxQuestCount, maxMissionCount, lb_month, lb_day, set_dailyReward, bt_dailyReward, receiveDailyReward, set_lock, set_guide, roundPos, checkOn, lb_remainTime
+  Methods: Awake(), OnDestroy(), OnStartUI(), OnTab(), SetSampleBody(), CheckTab(), CheckTabsAll(), ShowUI(_isContinue), ViewScrollBar(), Sort(a, b), Sort(a, b), OnEraseProgress(progress), ShowMoneyParticle(), DisableScratch(), JudgeEnableScratch(), SetDailyReward(), OnCloseUI(), SetPos(_pos), OpenDailyRewardComplete(), SetItemData(go, wrapIndex, realIndex), GetReward(), TimeFlow(), UIOn_MiniPopUP(asset), RefreshUI()
+
+[class] UI_RecommendQuest : UnityEngine.MonoBehaviour
+  Fields: _lastSeason, _assetRecommend, _shareItemList, _resultItemList, bt_left, bt_right, lb_info, bt_share, bt_share_reward, bt_link_01, spr_link_01, lb_link_01, check_link_01, bt_link_02, spr_link_02, lb_link_02, check_link_02, bt_link_03, spr_link_03, lb_link_03, check_link_03, bt_result, grid_result_reward, bt_result_reward, spr_result_reward_bg, lb_result_reward, panel_share, panel_link, _action, _isFirstShare, DefaultKey, KeyFormat
+  Methods: Awake(), OnApplicationPause(pause), GetRewardAsync(), OnStartUI(), OnCloseUI(), CheckData(), ShowUI(), SetSampleBody(on), SetShareRewardItemData(), SetResultRewardItemData(), SetLinkData(), UIOn_MiniPopup(), UIOn_MiniPopupResult(), UIOn_MiniPopUP(itemInfo), ReceiveReward(), ExcuteAction(), OnClickShare(), SetContentPanel(isShare), OnClickLeft(), OnClickRight(), OnClick_Link01(), OnClick_Link02(), OnClick_Link03(), OnClickResultReward()
+
+[class] UI_ReturnMissionV2 : UnityEngine.MonoBehaviour
+  Fields: lb_remainTime, completePrefab, compRoot, dailyPrefab, wrapContent_daily, relayMissionSlot, tabs, bt_guideBook, bt_guide, lb_endTime, input_Name, lb_name, lb_balloon, root_cat, root_bodycat, catBody, catRenderer, defalutAnimatorController, bt_cat, _dragArea, _dragRotateSpeed, slotCount_comp, slotCount_daily, openDay, curTabIdx, missions_comp, missions_daily, tabDot, focusAmount, coTimeFlow, coDragRotate, lastMouseX, version, compSlots, targetUnit, sampleBody, _randomAniName, _relayAniName, EnableCatPosition, DisableCatPosition, _coCatAnim
+  Methods: Awake(), Set(), OnStartUI(), FindCompIndex(), CheckTabs(), OnCloseUI(), OnTab(idx), RefreshTabUI(), CheckReddot(), RefreshDailyDatas(), Sort(a, b), SetItemData_Comp(go, wrapIndex, realIndex), RefreshItemData_Comp(), SetItemData_Daily(go, wrapIndex, realIndex), GetMoneyType(rewardType), UIOn_MiniPopUP(rt, rv), GetReward_Comp(), GetReward_Daily(), GetReward_Relay(), TimeFlow(), ShowName(), OnChange_InputField(), SetName(), OnClick_Cat(), CoCatAnim(isRelayAnim), StartRelayAnim(), IsPointerOverDragArea(inputPos), DragRotate(), RefreshCat(), CreateSampleBody(body, renderer), RefreshRelayMission()
+
+[class] UI_SpecialOrder : UnityEngine.MonoBehaviour
+  Methods: OnStartUI()
+
+[class] UI_SubGameCollectReward : UnityEngine.MonoBehaviour
+  Fields: lbDesc, ltCollectIcon, ltCollectComplete, ltCollectDots, rewardInfoButton, rewardIcon, rewardComplete, btRewardBgmPlay, rewardDot, getButtonOn, getButtonOff, _collectAsset, _isAllCollected, _isCollectRewarded, _subGameIndex, _lastPlayIndex
+  Methods: Awake(), OnStartUI(), OnCloseUI(), RefreshState(), SetReward(), OnClick_GetReward(), OnClick_RewardInfo(), OnClick_PlayBGM(), GetCollectRewardResponse()
+
+[class] UI_SubGameEnterUI : UnityEngine.MonoBehaviour
+  Fields: m_lbTitle, titleImage, m_lbRemainTime, item, wrapContent, m_btnStart, m_sprStartButton, m_lbStartButton, m_validColorStartButton, m_invalidColorStartButton, m_FreeStart, m_AdsStart, m_lbShowAds, m_lbAdsT, m_lbAdsRemainCnt, m_lbWaitMsg, m_lbTotalScore, m_btnCollectReward, _subGameData, _subGameAsset, _subGameRewardDatas, color_invalid, _rewardCount, _timeFlowCoroutine, _subGameIndex
+  Methods: Awake(), OnStartUI(), CheckCollectReward(), OnCloseUI(), ShowUI(_reset, _continue, _isOpen), SetItemData(go, wrapIndex, realIndex), TimeFlow(), ShowTimeUI(), GetWaitMessage(), OnClick_Guide(), OnClick_Start(), OnClick_Practice(), OnClick_Reward(), OnClick_Ranking(), GetRewarSuccess(), OnReconnect()
+
+[class] UI_SubGameGuide : UnityEngine.MonoBehaviour
+  Fields: lb_desc1, lb_desc2, lb_desc3, ltCollectIcon, rewardIcon, _gameType, _collectAsset
+  Methods: Set(gameType, index), OnCloseUI()
+
+[class] UI_Theme : UnityEngine.MonoBehaviour
+  Fields: curTheme, curLamp, selectTheme, selectLamp, isReady, set_ready, set_active, scratchCardManager, set_guide, guestEffectLabel, maxSpecialGuestPage, ltGuests, _lamp, _curSGPage, SgToggleCount, maxLamp, openThemeList, set_guide_longPress, guidelongPressCoroutine
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ChangeTheme(dirRight), NextTheme(), PrevTheme(), ChangeLamp(dirRight), NextLamp(), PrevLamp(), SelectTheme(), ReqSelectTheme(curTheme), SelectLamp(), ReqSelectLamp(selectLamp), Buy(), ShowUI(), RefreshSGPage(), GuestOnOff(), SetGuestIcon(spr_icon, spr_bg, guestValue, setIcon), NextSGPage(), PrevSPPage(), OnEraseProgress(progress), CheckGuestEffect(), UIOn_Guide(), UpdateUI(), ShowLongPressGuideOn(), ShowMsgHud_Coroutine(_txt)
+
+[class] UI_ThemeMsg : UnityEngine.MonoBehaviour
+  Fields: lb_title, lb_num, decos, themeContainer, adsAction, normalAction, bt_ads, bt_normal, lb_normal, m_ShowAdsButton, showAdsButton, theme_type
+  Methods: OnStartUI(), OnCloseUI(), SetAction(_txt, _num, _adsAction, _normalAction, _themeType, _showAdsButton), OnClickAds(), RewardAds(extData), OnClickNormal(), ShowAdsButton()
+
+[class] UI_ThemeShop : UnityEngine.MonoBehaviour
+  Fields: item, scrollView, wrapContent, lbMoneyCount, slotCount, column, maxItemCount, themeAsset, shopList, curMoneyType, curMoneyCount, curMoneyName, _lastPlayIndex
+  Methods: Awake(), OnStartUI(), ShowUI(), RefreshShopList(), CheckReddot(), JudgeMaxCount(), GetReward(), SetItemData(go, wrapIndex, realIndex), SoldOut(asset), UIOn_PlayBGM(), UIOn_MiniPopup(), UIOn_Guide(), RefreshUI(), OnRefreshUIShopBuy(index)
+
+[class] UI_TowerExpand : UnityEngine.MonoBehaviour
+  Fields: ScrollItemCount, TabSize, _menuType, wrapContent, item, _mainTabs, _mainTabCount, tutorial_menu
+  Methods: Awake(), InitUI(), OnStartUI(), OnCloseUI(), OnTab(), SetMenuType(type, isNoExcute), ShowUI(refresh), Expand_Target(), SetSizeTabs(tabs, viewCount), SetExpandScroll(go, wrapIndex, realIndex), OnTowerAppendLayer()
+
+[class] UI_TowerMagazinePhoto : UnityEngine.MonoBehaviour
+  Fields: border, leftDown, rightUp
+  Methods: ResetSizeUI(), OnClickClose(), OnClickScreenShot()
+
+[class] UI_TravelPhotoAgree : UnityEngine.MonoBehaviour
+  Fields: kitty_TexList, new_Tex, btn_prev, btn_next, txt_curPage, btn_confirm, _oldDatas, curKittyTexIndex, selectedIndex, _albumTexture, _btTex, _newDataIndex, loadAlbumTextureCoroutine, _callBack, closeConfirm, _displayName
+  Methods: Awake(), OnStartUI(), OnCloseUI(), Set(callBack, albumTexture, oldDatas, newData, btTex, displayName), SetOldDatas(), LoadAlbumTexture(pDataList), GetNewAlbumTexture(pData, _endAction), MergeTexture(_a, _b), SelectedTexture(index), OnClick_Prev(), OnClick_Next(), OnClick_Confirm()
+
+[class] UI_UnitGift : UnityEngine.MonoBehaviour
+  Fields: set_adsPopup, set_select, set_complete, giftBox_og, giftBox, lb_title, bt_catGift_og, icon_complete_og, pool_complete, myTransform, localPosition_GiftBoxes, tex_giftBox, pattern, targetUnit, finish, getComplete, SpecialSlotInfo, moveSampleBodyCoroutine, getAdCatsGiftCoroutine
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetUnit(_targetUnit), GiftDrop(), MoveGiftBox(), ClickNo(), OnButtonGetReward(), SetAdsButton(), GetAdCatsGiftReq(_index, rewardData), RewardAds(extData), GetRewardAll(), GetRewardAllCoroutine(extData), ResetSpecialSlotInfo(), MoveSampleBody(), MoveSampleBody(targetPos), MoveSampleBodyCoroutine(targetPos), GetAdCatsGiftReq(rewardData1, rewardData2), GetRewardAllCoroutineReq(rewardData1, rewardData2)
+
+[class] UI_WishCardGamePop : UnityEngine.MonoBehaviour
+  Fields: gotoBtn, ignoreBtn, ignoreGa, _popInvitation, _isIgnore
+  Methods: Awake(), OnChangeIsShow(), UpdatePop(popInvitation), Goto(), OnStartUI(), OnCloseUI(), RefreshUI()
+
+[class] UI_Wishlist : UnityEngine.MonoBehaviour
+  Fields: m_title, m_subTitle, m_panelScroll, m_panelScroll_prop, m_WrapContent_normal, m_WrapContent_prop, m_Item, panelNoList, lb_maxCount, ltTypeTabs, m_filterBg, m_filterList, m_filterArrow, m_curFilterIcon, m_curFilterText, dots, _curType, maxItemCount, column, _focusTabIdx, _subsTabIdx, _subTabOpened, _filter0_y, _prevScrollPosition, _prevScrollPosition_TP, _costumeMap, _costumeKittyMap, _furnitureMap, _towerPropMap, _towerPropDatas, _workMap, _forestMap, _isReopen
+  Methods: Awake(), OnDisable(), SetWishlistType(type), OnStartUI(), OnCloseUI(), SetTitle(), ShowUI(), RefreshDots(), GetConstMax(), GetMaxCount(), GetPrevScrollPos(), SetPrecScrollPos(index1, index2), CustomSort(list, getIndex, getEnable), MakeData_Costume(), MakeData_KittyCostume(), MakeData_Furniture(), MakeData_TowerProp(), MakeSubData_TowerProp(), MakeData_Work(), MakeData_Forest(), SetItemData(go, wrapIndex, realIndex), SetSlotData_Costume(trans, index), SetSlotData_KittyCostume(trans, index), SetSlotData_Furniture(trans, index), SetSlotData_TowerProp(trans, index), PopupAction(), SetSlotData_Work(trans, index), SetSlotData_Forest(trans, index), OnClickFilter(), SetCurFilter(), OnSubFilter(idx), RefreshSubFilters(), OnTab_Costume(), OnTab_KittyCostume(), OnTab_Furniture(), OnTab_TowerProp(), OnTab_Work(), OnTab_Forest(), RefreshData(), OnClick_Guide()
+
+[class] UI_Wishlist_Reddot : UnityEngine.MonoBehaviour
+  Fields: type, dots
+  Methods: RefreshDots_Costume(map), RefreshDots_Furniture(map), RefreshDots_TowerProp(map), RefreshDots_WorkAndForest(map)
+
+[class] WrapContent_ChangeForestSize : UnityEngine.MonoBehaviour
+  Fields: button, button_Sprite, image_Slot, label_Count, parent, curStartMapSize, isCanChanges
+  Methods: Awake(), OnClick_0(), OnClick_1(), OnClick_2(), OnClick(index), SetUp(parent), SetUpData(startMapSize)
+
+[class] Xmas24Balloon : .GuestObject
+  Fields: anims, headBone
+  Methods: InitObject(), SetEnableObject(), SetDisableObject()
+
+[class] _OrderedAsyncEnumerator : Cysharp.Threading.Tasks.MoveNextSource
+  Fields: parent, cancellationToken, buffer, map, index, Current [prop]
+  Methods: MoveNextAsync(), CreateSortSource(), DisposeAsync()
+
+[class] bt_wishlist : UnityEngine.MonoBehaviour
+  Fields: panelBg, imgIcon, lbCount, panelPlayMark, panelWishMark, button
+  Methods: Awake(), Set_Costume(asset, enableWish), Set_Furniture(asset, enableWish), Set_TowerProp(asset, enableWish, prevPopupAction), Set_Work(type, data, enableWish, index), Set_Forest(type, data, enableWish, index, prevPopupAction)
+
+[class] defDyQuestType : System.Object
+  Fields: IntoStation, Sign, SignLoop
+
+[class] defFrogRewardType : System.Object
+  Fields: NORMAL, AD
+
+[class] defMinigameTouchEvent : System.Object
+  Fields: NULL, Subscribe, Questionnaire, BuildSubscribe, AllClickSubscribe, agreePrivacyContract, disagreePrivacyContract, GameStation, FeedSubscribe, CustomerService1, CustomerService2, CollaboBanner
+
+[class] defNewChapterMissionType : System.Object
+  Fields: EventAll
+
+[class] defNewStampCollectType : System.Object
+  Fields: Chapter, Travel, Artifact, Daily
+
+[class] defThemeSpcialType : System.Object
+  Fields: None, Halloween
+
+[class] defThemeType : System.Object
+  Fields: Forest, Snow, Cherry, Beach_Standard, Halloween, Beach_Pink, Autumn, Cherry_Purple, Yellow_Autumn, Halloween2, Christmas, Green_Blossom, Coral, Jazz, HalloweenSpecial, SugarFairySpecial, Wisteria, SkyIsland, GreatWall, GreatWall2, GuGong, Beach_LanYanLei, ZhuLin, SnowWorld, CakeForest, AiLiSiForest
+
+[class] defWXQuestState : System.Object
+  Fields: Complete, Lock, Receive
+
+[class] defWXQuestType : System.Object
+  Fields: IntoClub, Like, Sign, Sign2, CommentNum, Posting
+
+[class] list_ReturnMission : UnityEngine.MonoBehaviour
+  Fields: lb_quest_title, btTrans, lb_reward, sprBg, lb_rewardTxt, icon, completeTrans, gauge, lb_gauge, bt_shortCut, bt_info, sprListBg, panelRelayStatus, lb_relayStatus, panelTomorrow, panelRelayComplete, catIcon, _asset_mission
+  Methods: Awake(), Set(asset_mission, curTabIdx, unitIndex), GetMoneyType(rewardType)
+
+[class] list_ReturnMissionReward : UnityEngine.MonoBehaviour
+  Fields: lb_days, spr, lb, panelComplete, bt_reward, trans_playMark, panelEffect, panelEnableGetReward, color_activeLine, color_lockLine, color_lock
+  Methods: Set(asset, openDay)
+
+[class] list_SubGameRanking : UnityEngine.MonoBehaviour
+  Fields: lb_rank, spr_top3, profileSlot, lb_name, lb_score
+  Methods: Set(rank, data)
+
+[class] list_subGamePeriodReward : UnityEngine.MonoBehaviour
+  Fields: m_ID, m_lbScore, m_sprLock, m_btnGetReward, m_lbGetReward, m_sprGetReward, m_sprRewardItemIcon, m_lbRewardItemValue, m_sprCenter, m_sprLineL, m_sprLineR, color_activeLine, color_lockLine, color_lock, _rewardAsset, _subGameData, _callback
+  Methods: SetRewardItem(rewardAsset, data, refreshCallback), UpdateRewardButton(), OnClick_GetReward(), OnClick_ShowRewardInfo()
+
+[class] CnS.AdventureGameData_08_forest : UnityEngine.ScriptableObject
+  Fields: m_GameLimitTime, m_MaxBullet, m_BubbleSpawnDelayMin, m_BubbleSpawnDelayMax, m_BubbleProbability_Type0, m_BubbleProbability_Type1, m_BubbleProbability_Type2, m_BubbleProbability_Type3, m_BubbleScore_Type0, m_BubbleScore_Type1, m_BubbleScore_Type2, m_BubbleScore_Type3, m_BulletSpeed, m_BulletGravity, m_DotSpacing, m_DotCount, m_DotGravityMultiplier, m_DotMinYDirection, m_CatRotationLerpSpeed
+
+[class] CnS.AdventureGameData_09_fishing : UnityEngine.ScriptableObject
+  Fields: m_GameLimitTime, m_MaxNet, m_FishSpawnDelayMin, m_FishSpawnDelayMax, m_MaxActiveFishCount, m_FishSpeedMin, m_FishSpeedMax, m_FishAnimBaseSpeed, m_FishAnimSpeedMultiplier, m_FishGrade3Threshold, m_FishGrade3Size, m_FishGrade2Threshold, m_FishGrade2Size, m_FishGrade1Size, m_FishGrade1Score, m_FishGrade2Score, m_FishGrade3Score, m_CatchRangeSizeChangeSpeed, m_CatchRangeMinSizeMultiplier, m_CatchRangeBaseSize, m_NetScaleMultiplier, m_FishCatchRangeMultiplier, m_NetReturnSpeed, m_NetReturnDistance, m_FishFlyingSpeed, m_FishFlyingRandomMin, m_FishFlyingRandomMax, m_SpawnAreaWidth, m_SpawnAreaHeight, m_FishDirectionFactor, m_RangeRotationSpeed, m_CatRotationLerpSpeed, m_FishPileThreshold1, m_FishPileThreshold2, m_FishPileThreshold3
+
+[class] CnS.Aquarium_Theme : UnityEngine.MonoBehaviour
+  Fields: m_ThemeID, m_ThemeAtlas, m_Background, m_DeployBottom, m_ThemeDeco, m_CatParent, m_CatDeploySlots, m_ThemeEffect_Prefab, m_ThemeEffectObjectList [prop], set_aqua_cat_root
+  Methods: Awake(), Start(), SetTheme(_id), ActiveThemeEffect(isActive), GetEmptyDeploySlot(), GetRandomEmptyDeploySlot(ignore_slot_id), GetDeploySlotByCatIndex(_catIndex), ResetDeploySlot()
+
+[class] CnS.FishAquariumData : System.Object
+  Fields: AquaEnergyAmountBonusFactor [prop], AquaSellFoodBonusFactor [prop], MaxAquariumDeployCatCount [prop], _isInitialize, _isSetCloudFishData, _isSetCloudAquariumData
+  Methods: Awake(), OnDestroy(), GetInvenFishCount(), GetInvenFishCount(_type), GetAllFeedItemCount(), GetFeedItemCount(_feedItemID), GetFishInvenAllCount(), GetFishInvenAllCount(_targetID), GetFishInvenData(_targetID), GetAllFishDataList(), GetFishDataList(_type, _includeAquarium), GetFishData(_targetFishID), GetAllFeedItemDataList(), GetFeedItemData(_targetItemID), GetAllFishInvenDataListByDeployAqurium(), GetAquariumFishCount(), StoreToAqua(_moveFishData), StoreToAquaBatch(fishes, moveCount), RemoveFromAqua(_targetFishData), RemoveFromAquaAll(_targetFishDatas), RemoveFromAquaBatch(fishes, removeCount), IsDeployAquariumCat(_unitData), DeployAquariumCat(_unitData), RemoveDeployAquariumCat(_unitData), GetDeployAquariumCatList(), AddAquariumTheme(_themeID), SetAquariumTheme(_themeID), RegistFishBook(_fishID, num), GetFishBookData(_fishID), GetFishBookDataList(_type), GetFishBookCount(), CalculateFishBookEnergyBonus(), CalculateFishBookSellFoodBonus(), AddFish(_addID, isAquarium, isNewFish), RemoveFish(_removeFishData), GetRemoveFishNeoRewardType(d), RemoveFishBatch(items), SellFishBatch(fishes, sellCount), GetFishAssetData(_fishType), AddNewFish_Inner(_fishType, _useMail, isManualFishing, _index, makeMailTime), IsValidFishID(_fishID), IsValidFeedID(_feedID), GetAquariumDataByFishId(fishId), ClearAllFishBook()
+
+[class] CnS.GameCameraManager : 
+  Methods: SetAsInstance(), InitManager(), DestroyManager(), OnSceneChanged(sceneName), ApproximatelyCameraPositionX(curPosition_x, targetPosition_x, tol)
+
+[class] CnS.GameThemeManager : 
+  Fields: m_themeInfoRegistry, m_RefreshSecTime, creatureNpcList, hiddenGuestNpcList, _elapsedSecTime, IsStartUpdate [prop], _isReady, CreatureNpc [prop], HiddenGuestNpc [prop], _curThemeType, _balloonTouch, _screenshopReward, _sellFood, _treeFarObjSpritePool
+  Methods: SetAsInstance(), InitManager(), DestroyManager(), OnSceneChanged(sceneName), OnThemeChanged(), Update(), InitSpecialTheme(), UpdateSpecialTheme(), CheckSpecialTheme(), ResetNPCs(), InstantiateCreatrue(), Deactive_Creature(), IsActiveCreature(), ReceivedCreatureReward(), IsCreaturePosition(pos), InstantiateHiddenGuest(), Deactive_HiddenGuest(), IsActiveHiddenGuest(), FinishedHiddenGuestReward(), ReceivedHiddenGuestReward(), IsHiddenGuestPosition(pos), Check_HiddenGuest_LifeTime(), AddCondition(type), IsMeetCondition(), ResetCoditions(), ActiveAll(), IsThemeShopReddotOn(), SetThemeFarTreeSprite(renderer, themeType), GetRandomTreeSpriteName(dataList), ConvertThemeTypeFromInteger(_typeValue)
+
+[class] CnS.InGame_MiniGame_06_Vegetable : .InGame_MiniGameBase
+  Fields: d_item, item_og, pt_slash, pt_mole, tool_og, pt_finger, CAT_SCALE, MiniGameUI [prop], characterDefaultPosition, tool_knife, layer_object, curTime, items, gameStart, gameOver, limitX, dic_slash, combo, keyDown, comboGrade, targetCatRot, targetCatLandPos, targetCatJumpPos, spawnDelay, targetSpawnDelay, oldMousePos, speed, gSpeed, landing
+  Methods: Awake(), OnDisable(), SetBindUI(_ui), ResetCatBody(), SetCatTools(handIndex, scaleFactor), CreateCatTools(_prefab, _handIndex), RemoveCatTools(_catTool), InitGame(), ReadyGame(), CoReadyGame(), StartGame(), PauseGame(), ContinueGame(), EndGame(isForceExit), ExitGame(), CleanUp(), UpdateGame(), GetChopItem(), GetSlashFx(type), Slash(target, slashDir), ShootItem(), ItemFly(chopItem, trans, startPos, speedX, speedY)
+
+[class] CnS.InGame_MiniGame_07_herbroom : .InGame_MiniGameBase
+  Fields: d_other, d_box, box_og, spr_box, spr_brokenBox, npc, spr_name_r, spr_name_b, pt_correct_L, pt_correct_R, pt_wrong, Adv_07_CollectR, Adv_07_CollectL, Adv_07_Wrong, CAT_SCALE, MiniGameUI [prop], layer_object, characterDefaultPosition, curTime, sprDelay_r, sprDelay_b, boxIndexes, box_on, box_off, lt_ptCorrect_L, lt_ptCorrect_R, lt_ptWrong, isProcessingInput
+  Methods: Awake(), OnDisable(), SetBindUI(_ui), ResetCatBody(), InitGame(), ReadyGame(), CoReadyGame(), StartGame(), PauseGame(), ContinueGame(), EndGame(isForceExit), ExitGame(), CleanUp(), UpdateGame(), Update(), SpawnBox(), MoveBox(dir), ThrowBox(boxTrans, dir), BreakBox(boxTrans, dir), Click_Red_Button(), Click_Blue_Button()
+
+[class] CnS.InGame_MiniGame_08_forest : .InGame_MiniGameBase
+  Fields: bubble_og, containerBubble, pt_bubblePopTrans, tool_og, bullet_og, containerBullets, bullets, containerDots, dot_og, Adv_08_Bird, Adv_03_Jump, CAT_SCALE, MiniGameUI [prop], _curBulletCount, layer_object, characterDefaultPosition, tool_gun, dic_bubble, pt_bubblePop, delay, dots, lastShootDir, minX, maxX, maxY, d, probablityDatas, valueDatas, keyDown
+  Methods: Awake(), OnEnable(), OnDisable(), SetBindUI(_ui), ResetCatBody(), SetCatTools(handIndex, scaleFactor), CreateCatTools(_prefab, _handIndex), RemoveCatTools(_catTool), InitGame(), ReadyGame(), CoReadyGame(), StartGame(), PauseGame(), ContinueGame(), EndGame(isForceExit), ExitGame(), CleanUp(), UpdateGame(), LineDraw(inputPos), GetBubble(_type), NewBubble(_type), BubbleHit(bullet, hitTrans, type), Shoot(), GetRandomIndexByProbablity(probablity)
+
+[class] CnS.InGame_MiniGame_09_fishing : .InGame_MiniGameBase
+  Fields: boat, d_fish, line_fishing, spr_fishPile, fishPileRenderer, d_fishPile, hud_point_og, fish_og, catchedFish_og, set_fishes, pt_catch, net_og, nets, spr_net, tool_og, Adv_09_Lure, CAT_SCALE, MiniGameUI [prop], m_netCount, layer_object, characterDefaultPosition, d, tool_fishing_rod, d_rod, sizeT, fishes, catchedFishes, ltHud_point, activeFishCount, spawnDelay, keyDown, catchRange, isBackupDefault, defaultCatTransPosition, defaultCatTransRotation, startDPosition, startDRotation, mouse_input_pos
+  Methods: Awake(), OnEnable(), OnDisable(), SetBindUI(_ui), ResetCatBody(), SetCatTools(handIndex, scaleFactor), CreateCatTools(_prefab, _handIndex), RemoveCatTools(_catTool), InitGame(), ReadyGame(), CoReadyGame(), StartGame(), PauseGame(), ContinueGame(), EndGame(isForceExit), ExitGame(), CleanUp(), UpdateGame(), Update(), Catch(net, catchPos), Catch_p(findFish, catchPos), ShowCatchFish(_fishTrans, catchPos), Flying(_trans, catchPos), SpawnFish(), ReadyFish()
+
+[class] CnS.OnAquariumState : UnityEngine.StateMachineBehaviour
+  Fields: useRandomMove, useRandomNextState, randomMinValue, randomMaxValue, useForceEndLoop, useLoopTimeStep, _elapsedTime, _loopTime, _moveStart, _target_pos, _moveSpeed, _ui_Aquarium, aquariumCat, isIdleRotate
+  Methods: OnStateEnter(animator, stateInfo, layerIndex), OnStateUpdate(animator, stateInfo, layerIndex), OnStateExit(animator, stateInfo, layerIndex)
+
+[class] CnS.ThemeInfo : System.Object
+  Fields: m_themeType, m_themeTreeFarObjNameList, m_themeTreeFarObjInfoList, m_themeTreeFarEffectPrefabList, m_themeFieldScatterPrefabList
+
+[class] CnS.ThemeInfoRegistry : UnityEngine.ScriptableObject
+  Fields: themaInfos
+  Methods: GetThemeInfoByType(_themeType)
+
+[class] CnS.ThemeNpc_AiLiSi : CnS.ThemeNpc_Base
+  Fields: pt_Loop, canEvent
+  Methods: Awake(), Init(), OnNpcEvent(), ActiveNPC(), DeactiveNPC(), AfterReward(viewAds, extData), IsLoop(), ShowParticle(end)
+
+[class] CnS.ThemeNpc_Base : UnityEngine.MonoBehaviour
+  Fields: m_NPCSpwanWaitTime, theme_idx, theme_type, NPCPosition [prop], LastActiveTime [prop], LastDeactiveTime [prop], LastReceiveRewardTime [prop], NpcRewardState [prop]
+  Methods: Awake(), Init(), OnNpcEvent(), ActiveNPC(), CheckSpawnTime(), DeactiveNPC(), CheatDeactiveNPC(), DestroyNPC(), ResetNPC(), ReceiveReward()
+
+[class] CnS.ThemeNpc_Bat : CnS.ThemeNpc_Base
+  Fields: pt_Loop, pt_End, canEvent
+  Methods: Awake(), Init(), OnNpcEvent(), ActiveNPC(), DeactiveNPC(), AfterReward(viewAds, extData), IsLoop(), IsEnd(), ShowParticle(end)
+
+[class] CnS.ThemeNpc_Fairy : CnS.ThemeNpc_Base
+  Fields: pt_Loop, canEvent
+  Methods: Awake(), Init(), OnNpcEvent(), ActiveNPC(), DeactiveNPC(), AfterReward(viewAds, extData), IsLoop(), ShowParticle(end)
+
+[class] CnS.ThemeNpc_HiddenGuest : CnS.ThemeNpc_Base
+  Fields: m_NPCLifeTime, m_BalloonTouch, m_ScreenshotReward, m_SellFood
+  Methods: Awake(), ActiveNPC(), DeactiveNPC(), CheckLifeTime(), ReceiveReward(), FinishReward()
+
+[class] CnS.ThemeNpc_HiddenGuest_Theme1007 : CnS.ThemeNpc_HiddenGuest
+  Fields: _curQuizNum
+  Methods: Init(), OnNpcEvent(), AfterReward(), ResetReward()
+
+[class] CnS.ThemeNpc_HiddenGuest_Theme14 : CnS.ThemeNpc_HiddenGuest
+  Fields: _curQuizNum
+  Methods: Init(), OnNpcEvent(), AfterReward(), ResetReward()
+
+[class] CnS.ThemeNpc_HiddenGuest_Theme15 : CnS.ThemeNpc_HiddenGuest
+  Fields: anim, _startIndex, _moveIndex, _isRare
+  Methods: Init(), OnNpcEvent(), AfterReward(), ResetReward()
+
+[class] CnS.ThemeTreeFarObjectInfo : System.Object
+  Fields: Index, ObjectName, Probability, EffectIndex
+
+[class] CnS.UI_HiddenGuest_Theme1007 : UnityEngine.MonoBehaviour
+  Fields: _lbTitle, _lbDesc, _lbQuizTitle, _lbQuizChoices, _sprQuizChoices, _lbQuizConfirm, _sprQuizConfirm, listChoices, quizData, _curThemeIndex, _curThemeType, _selectAnswerIndex, _callback, _finishCallback, _viewAds
+  Methods: Awake(), Set(themeType, curQuiz, callback, finishCallback), OnStartUI(), OnSelectChoices(idx), OnConfirm(), GetFinalReward(viewAds, amount), OnRefreshUIAnswerConfirm(index, isAnswer)
+
+[class] CnS.UI_HiddenGuest_Theme14 : UnityEngine.MonoBehaviour
+  Fields: _lbTitle, _lbDesc, _lbQuizTitle, _lbQuizChoices, _sprQuizChoices, _lbQuizConfirm, _sprQuizConfirm, listChoices, quizData, _curThemeIndex, _curThemeType, _selectAnswerIndex, _callback, _finishCallback, _viewAds
+  Methods: Awake(), Set(themeType, curQuiz, callback, finishCallback), OnStartUI(), OnSelectChoices(idx), OnConfirm(), GetFinalReward(viewAds, amount), OnRefreshUIAnswerConfirm(index, isAnswer)
+
+[class] CnS.UI_HiddenGuest_Theme15 : UnityEngine.MonoBehaviour
+  Fields: _lbTitle, _lbDesc, _anim, _allAButtons, _allBButtons, _panelAnim, _panelModeA, _panelModeB, _candy, _ptSuccess, _ptFail, _normalHats, _rareHats, _hatTrans, _normalSelect, _rareSelect, _stateAnim, _normalAmount, _rareAmount, _curThemeIndex, _curThemeType, _callback, _finishCallback, _isInteraction, _curState, _isRare, _startIndex, _moveIndex, _startAnimName, _moveAnimName, _idleAnimName, _endAnimName, _answerIndex, _isAnswer, _coPlay, _viewAds
+  Methods: Awake(), Set(themeType, isRare, startIndex, moveIndex, callback, finishCallback), FindAnswer(), OnStartUI(), OnCloseUI(), StopPlayCoroutine(), CoPlay(), GetAnimLength(animName), SetCandyTransform(idx), OnClick_Select(idx), OnConfirm(), GetFinalReward(viewAds, amount), SetSelectOnoff(normalOn, rareOn), OnRefreshUIAnswerConfirm()
+
+[class] CnS.UI_MiniGameTopScore : UnityEngine.MonoBehaviour
+  Fields: topScoreDataList
+  Methods: Awake(), OnStartUI(), OnCloseUI()
+
+[class] CnS.UI_MiniGame_06_Vegetable : .UI_MiniGameUIBase
+  Fields: m_ExtraCamBackgroundColor, m_sprReadyState, m_sprCountdownNumber, m_sprStartState, tr_ScoreRoot, txt_score, tr_ComboRoot, txt_combo_score, tr_TimerRoot, txt_remainTime, _vegetable, MAX_POINT, digit, suffix
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitInGameUI(), ResetGamePoint(), AddGamePoint(_point), CheckHighScore(), GetGamePoint(), UpdateGamePointUI(_value), UpdateGameTimerUI(_value), UpdateComboPointUI(_combo), SetTimerDigit(_suffix, _digit), CoReadyCountDown(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame()
+
+[class] CnS.UI_MiniGame_07_herbroom : .UI_MiniGameUIBase
+  Fields: m_ExtraCamBackgroundColor, m_sprReadyState, m_sprCountdownNumber, m_sprStartState, tr_ScoreRoot, txt_score, tr_TimerRoot, txt_remainTime, virtualButtons, btn_red, spr_btn_red, btn_blue, spr_btn_blue, _herbroom, MAX_POINT, digit, suffix
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitInGameUI(), ResetGamePoint(), AddGamePoint(_point), CheckHighScore(), CheckTotalScore(), GetGamePoint(), UpdateGamePointUI(_value), UpdateGameTimerUI(_value), SetTimerDigit(_suffix, _digit), CoReadyCountDown(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame(), OnClick_Red_Button(), OnClick_Blue_Button()
+
+[class] CnS.UI_MiniGame_08_forest : .UI_MiniGameUIBase
+  Fields: m_ExtraCamBackgroundColor, m_sprReadyState, m_sprCountdownNumber, m_sprStartState, tr_ScoreRoot, txt_score, tr_HeartCountRoot, m_sprHeartCounts, _forest, MAX_POINT, digit, suffix
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitInGameUI(), ResetGamePoint(), AddGamePoint(_point), CheckHighScore(), CheckTotalScore(), GetGamePoint(), UpdateGamePointUI(_value), SetRemainHeartCountUI(_curRemainCount), CoReadyCountDown(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame()
+
+[class] CnS.UI_MiniGame_09_fishing : .UI_MiniGameUIBase
+  Fields: m_ExtraCamBackgroundColor, m_sprReadyState, m_sprCountdownNumber, m_sprStartState, tr_ScoreRoot, txt_score, tr_HeartCountRoot, m_sprHeartCounts, pt_finger, spr_range, set_hud, _fishing, MAX_POINT, digit, suffix
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitInGameUI(), ResetGamePoint(), AddGamePoint(_point), CheckHighScore(), CheckTotalScore(), GetGamePoint(), UpdateGamePointUI(_value), SetPointDigit(_suffix, _digit), SetRemainHeartCountUI(_curRemainCount), CoReadyCountDown(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame()
+
+[class] CnS.UI_ShowRoomDaily_Slot : UnityEngine.MonoBehaviour
+  Fields: slotNumber, room_slot, empty_slot, empty_slot_plus, empty_slot_deco, currentPresetData, callbackAction
+  Methods: SetCallback(callback), SetRoomSlotPresetData(presetData), Load_PresetRoom_Thumbnail(), SetFill(), OnClick_RoomSlot(), OnClick_EmptySlot()
+
+[class] CnS.pt_AquaChristmas_Frost : UnityEngine.MonoBehaviour
+  Fields: cam, edge, referenceOrthoSize, referenceScale, distanceZ
+  Methods: InitEffect(_cam), LateUpdate(), GetViewportForEdge(e)
+
+[class] Engine.AquariumManager : 
+  Methods: OnInit(), OnDispose(), OnInitAquarium(msgJson), OnUpdateAquarium(msgJson), UpdateAquarium(msgJson), UpdateTheme(msgJson, isUpdate), UpdateCat(msgJson), UpdateFishBook(msgJson, isUpdate), OnMoveToAquaSync(responseJson, requesJson), CheckMoveToAqua(fishIndex), SendMoveToAqua(fishIndex, count), SortByHeartValue(), SendMoveOutAquaSync(fishId, count), OnMoveOutAquaSync(responseJson, requesJson), SendMoveAllOutAquaSync(), OnMoveAllOutAquaSync(responseJson, requesJson), SendAquaBuyTheme(themeId), OnAquaBuyTheme(responseJson, requesJson), SendAquaSetCat(catId), OnAquaSetCat(responseJson, requesJson), SendAquaCancelCat(catId), OnAquaCancelCat(responseJson, requesJson), SendAquaChangeTheme(themeId), OnAquaChangeTheme(responseJson, requesJson)
+
+[class] Engine.CraneManager : 
+  Fields: craneTask, addAutoCraningTimesTask, rightNowCheckTimes
+  Methods: OnInit(), OnDispose(), OnInitCrane(responseJson), OnUpdateCrane(responseJson), OnNormalCraneResultSync(responseJson, requesJson), OnAddExtraCapsuleCountSync(responseJson, requesJson), UpdateEventCrane(responseJson, bUpdate), OnEventCraneResultSync(responseJson, requesJson), OnAddEventCraneCountSync(responseJson, requesJson), SendNormalCraneResult(removeIndex, isAuto), SendAddExtraCapsuleCount(_work, call, extData), IsValidExtraCapsuleCount(_work), SendEventCraneResult(removeIndex), SendAddEventCraneCount(call, extData), IsValidEventCraneAdsTicket(), IsValidEventCraneCount(), IsValidEventCraneAdsCD(), GetBallRandIndex(), CheckAddExtraCapsuleCount(checkTimesRightNow), CheckAutoCraningTimes(), OnReconnect()
+
+[class] Engine.EventObservatoryData : System.Object
+  Fields: score, rewarded
+  Methods: UpdateData(data)
+
+[class] Engine.EventObservatoryManager : 
+  Fields: dicReceiveResult
+  Methods: OnInit(), OnDispose(), UpdateEventObservatory(responseData, bUpdate), OnReceiveRewardResponse(responseData, reqData), EventObservatoryActivityIsOpen(), CheckRedDotIsOpen(), UpdateEventObservatoryData(observatoryJsonData), IsHaveReceived(index), getSeasonId()
+
+[class] Engine.EventWishPoolManager : 
+  Methods: OnInit(), OnDispose(), OnReceiveEventWishPool(responseData, requestData), UpdateEventWishPoolData(responseData, bUpdate), CheckEventWishPoolActive(), GetEventWishPoolData(), GetTaskDatas(), IsDailyTaskGetReward(), IsDailyTaskCanGet(), IsNormalTaskCanGet(), GetPayRewardCount(), CheckRewardIsReceived(assetIndex), SendEventWishPoolReward(), OnReceiveEventWishPoolReward(responseData, reqJson), SendDailyTaskGetReward(), OnReceiveEventWishDailyTaskCount(responseData, reqJson), SendPayTaskGetReward(), OnReceiveEventWishPayCount(responseData, reqJson), RewardPoolIsAllReceived(), CheckWishMaxCount()
+
+[class] Engine.FirstPayGiftData : System.Object
+  Fields: day, expired, flag
+  Methods: UpdateData(data)
+
+[class] Engine.FishBaitData : System.Object
+  Fields: type, num, isNew
+
+[class] Engine.FishPictureData : System.Object
+  Fields: id, num, rewardState
+  Methods: update(msgJson)
+
+[class] Engine.FishStageRewardData : System.Object
+  Fields: level, ltReward
+  Methods: update(msgJson), GetRewardState(index)
+
+[class] Engine.FishingManager : 
+  Fields: fishingTask, preFishingTask, addFishingTimesTask, bRequestAppReviewPopup, rightNowCheckTimes, fishWorkAsset
+  Methods: OnInit(), OnDispose(), OnInitFishing(msgJson), OnFishHandle(fishId, num, isUpdate), OnUpdateFishing(msgJson), OnFishingResultSync(responseJson, requestJson), OnAddExtraFishingCountSync(responseJson, requestJson), OnSellFishSync(responseJson, requestJson), OnPreFishingSync(responseJson, requestJson), SendFishingResult(success, preFishIndex, isAuto, isFull), AddExtraFishingCount(_work, call, extData), IsValidAddExtraFishing(_work), GetFishIndex(_index), SendSellFish(fishIndex, count), IsFullFishing(fishIndex), SortByHeartValue(), SendPreFishing(), CacheRequestAppReviewPopup(popup), CheckAddExtraFishingCount(checkTimesRightNow), CheckAutoFishingTimes(), UpdateFishPond(msgJson, isUpdate), GetBaitDataById(id), GetFishpondStageReward(level), SendFishAuto(value), GetFishPictureData(fishId), GetAllFishPicture(), CheckFishpondPictureAllReward(), SendFishpictureGetReward(fishIndex), ReceiveFishpictureGetReward(jsonMsg, reqJson), GetFishCoin(), GetFishLevel(), GetFishExp(), GetAutoFish(), GetAllFishBaitData(), SendFishShopExchange(index, count), ReceiveFishShopExchange(jsonMsg, reqJson), SendStageReward(stage), ReceiveFishStageReward(jsonMsg, reqJson), SendFishpondUpgrade(), ReceiveFishpondUpgrade(jsonMsg, reqJson), SendSelectBait(bait), ReceiveSelectBait(jsonMsg, reqJson), GetBaitId(), CheckBaitTakeEffect(), GetBaitIconName(rewardType), RefreshFishBaitShow(), CheckFishShopExchange(), CheckAllStageRewardComplete(), CheckAllStageRewardNeedGet(), GetFishHookTotal(), FindFish(fishIndex), GetFishCfgByIndex(fishIndex), OnReconnect()
+
+[class] Engine.GameStationQuestData : System.Object
+  Fields: _id, _value, _flag
+
+[class] Engine.GiftIntimacies : System.Object
+  Fields: data [prop], num [prop]
+  Methods: Reset()
+
+[class] Engine.GiftIntimaciesComparer : System.Object
+  Methods: Compare(a, b)
+
+[class] Engine.MiniGameManager : 
+  Fields: isEnterGame, isNewRecord
+  Methods: OnInit(), OnDispose(), SendMiniGameStart(), OnMiniGameStart(responseJson, requestJson), SendMiniGameEnd(miniGameType, _resultType, score), OnMiniGameEnd(responseJson, requestJson), OnLocalMiniGameExit(miniGameType, _resultType), GetGuiID(eMiniGameType), SendMiniGameQuery(), OnMiniGameQuery(responseJson, requestJson), OnMsgMiniGameUpdate(msgData), UpdateData(msgData, isUpdate), SendMiniGameSeasonReward(index), OnMiniGameSeasonReward(responseJson, requestJson), OnReconnect()
+
+[class] Engine.MinigameShare : Engine.BaseShare
+  Fields: imageUrlId [prop]
+  Methods: SendShare()
+
+[class] Engine.MinigameShare_Douyin : Engine.MinigameShare
+  Fields: texture [prop]
+  Methods: SendShare()
+
+[class] Engine.MinigameTouchEndBindingSet : System.Object
+  Fields: _bindings
+  Methods: Register(buttonId, hitCollider, callback), Unregister(buttonId), Clear(), GetAll(), TryGetValue(buttonId, binding)
+
+[class] Engine.MissionManager : 
+  Fields: _checkMission, _dictCheckStatus
+  Methods: OnInit(), OnDispose(), OnReceiveMissionDataUpdate(msgData), OnReceiveMissionDataQuery(responseData, requestData), UpdateMissionData(responseData, update), UpdateFinalRewards(flag), OnMissionGetRewardSync(responseData, requestData), OnMissionGetFinalRewardSync(responseData, requestData), SendGetReward(id), SendGetFinalReward(id), MissionLevelUp(assetIndex), IsCanRewardSeasonMission(realIndex), IsAlreadyGet(realIndex), CheckRewardStatus(realIndex), CheckMissionLevelUpPushService(), AddMissionValue(_assetIndex, _value)
+
+[class] Engine.MissionYearData : System.Object
+  Fields: score, ltTasks, ltShopRecords, ltScoreRecords
+  Methods: UpdateData(msgData), GetTaskDataById(index), GetShopDataById(index), IsScoreRecords(index)
+
+[class] Engine.MissionYearManager : 
+  Methods: OnInit(), OnDispose(), IsOpen(), OnReceiveMissionYear(responseData, reqData), UpdateMissionYear(repJson, bUpdate), SendAnniveCateScoreGetReward(index), ReceiveAnnivCateScoreGetReward(jsonMsg, reqJson), SendAnnivCateTaskReward(index), ReceiveAnnivCateTaskReward(jsonMsg, reqJson), SendAnnivCateShopGetReward(index), SendAnnivCateShopGetReward(jsonMsg, reqJson), IsTaskComplete(index), IsTaskGetReward(index), GetTask(taskId), GetScore(), GetScoreReward(index), GetScoreRewardCanIndex(count), GetScoreUnlockMinIndex(), GetShopNum(index), IsRedDot(), IsMissionShopRedDot(), IsShopBuy(), IsScoreBuy(), IsTaskReward(), GetTaskState(taskIndex), OnReconnect(), SendSkipPass(score), ReceiveBuyAnnivCateScore(jsonMsg, parama)
+
+[class] Engine.MissionYearShopData : System.Object
+  Fields: id, value
+  Methods: UpdateData(jsonArr)
+
+[class] Engine.MissionYearTaskData : System.Object
+  Fields: id, value, status
+  Methods: UpdateData(jsonArr)
+
+[class] Engine.NewChapterMissionManager : 
+  Methods: OnInit(), OnDispose(), UpdateChapterMission(data, seasonData, bUpdate), SendRewardChapterTask(season, eventN, id), OnReceiveRewardChapterTask(responseData, requestData), SendRewardChapterMission(season, eventN, chapter), OnReceiveRewardChapterMission(responseData, requestData), SendUnlockChapterMission(season, eventN, chapter), OnReceiveUnlockChapterMission(responseData, requestData), GetCheckRewardIndex(seasonId, eventIndex, chapter), CheckRedDotNewChapter(seasonId, eventId)
+
+[class] Engine.NewDailySeasonData : System.Object
+  Fields: round, loginDays, dicDayReward
+  Methods: InitData(data), OnUpdate(data), GetDay(), GetDayStatus(id)
+
+[class] Engine.NewDailySeasonManager : 
+  Methods: OnInit(), OnDispose(), OnReceiveDailySeasonDataQuery(jsonMsg, reqJson), OnReceiveDailySeasonDataUpdate(msgJsObj), SendGetReward(id, extData), ReceiveGetDailyReward(jsonMsg, reqJson), GetNewDailySeasonIsOpen(), CheckNewDailySeasonIsRed(), CheckNewDailySeasonSuccess(), ClearZeroData()
+
+[class] Engine.NewEventPassMissionData : System.Object
+  Fields: _index, _flag, _curValue, _maxValue, _cfgParam
+  Methods: ReSetFlagNum(), IsGetReward()
+
+[class] Engine.NewEventQuestData : System.Object
+  Fields: _eventId, _dicQuest
+  Methods: UpdateData(data), InitData(data), GetNewSeasonQuestData(questId), CheckQuestComplete(qType)
+
+[class] Engine.NewPalaceDailyManager : 
+  Methods: OnInit(), OnDispose(), OnUpdateData(seasonData, seasonJsObj, isUpdate), SendGetReward(seasonId, eventId, id, ads, extData), ReceiveGetDailyReward(jsonMsg, reqJson), GetDay(seasonId, eventId), GetRewardState(seasonId, eventId, id), CheckGetReward(seasonId, eventId), GetSignedDay(seasonId, eventId)
+
+[class] Engine.NewSeasonQuestManager : 
+  Methods: OnInit(), OnDispose(), OnUpdateData(seasonData, seasonJsonObj, bUpdate), SendNewSeasonQuestGetReward(newSeasonId, questId), ReceiveNewSeasonQuestGetReward(resJson, reqJson), CheckNewSeasonQuest(newSeasonId, eventId), GetCheckRewardIndex(seasonId, eventIndex)
+
+[class] Engine.NewStampCollectManager : 
+  Methods: OnInit(), OnDispose(), OnUpdateData(seasonData, seasonJson, bUpdate), SendGetStampCollectReward(seasonId, eventId, stampId), ReceiveSeasonAwardStamp(resJson, reqJson), SendGetStampCollectTotalReward(seasonId, eventId), ReceiveSeasonAwardStampTask(resJson, reqJson), SendStampShowCode(seasonId, eventId), ReceiveSeasonStampShowCode(resJson, reqJson), OnRefreshUI(), SendStampLotteryResult(seasonId, page, pageSize), ReceiveStampLotteryResult(resJson, reqJson), SendStampShare(seasonId, eventId), ReceiveStampShare(resJson, reqJson), SendShipaddrUpdate(name, phone, city, province, addr), ReceiveShipaddrUpdate(resJson, reqJson), SendShipaddr(), ReceiveShipaddr(resJson, reqJson)
+
+[class] Engine.NewStampData : System.Object
+  Fields: id, ltStamps, code, flag, share
+  Methods: UpdateData(data), IsComplete(stampIndex), IsCode()
+
+[class] Engine.OrderedDictionary`2 : System.Object
+  Fields: _keys, _dictionary
+  Methods: Add(key, value), AddFirst(key, value), AddLast(key, value), Insert(index, key, value), ContainsKey(key), Contains(key), TryGetValue(key, value), IndexOf(key), GetKeyAt(index), GetValueAt(index), Clear(), Remove(key), RemoveAt(index), GetEnumerator(), System.Collections.IEnumerable.GetEnumerator()
+
+[class] Engine.QuestManager : 
+  Methods: OnInit(), OnDispose(), OnMsgQuestUpdate(resMsg), OnGetAchieveAndMission(resMsg, reqJson), SendGetAchieveAndMission(), CheckQuestLevelUpPushService(), IsSupportedGoto(type)
+
+[class] Engine.QuestionnaireManager : 
+  Methods: OnInit(), OnDispose(), InitQuestionnaire(msg), UpdateQuestionnaire(msg), ReqQuestionnaire(), ReqQuestionnaireRsp(), CheckQuestionnaire(), GetActivateQuestionnire()
+
+[class] Engine.RedDotNode_CatGift : Engine.RedDotNode
+  Fields: InitRedDotAct [prop], SaveRedDotAct [prop], CheckRedDotAct [prop], UpdateRedDotAct [prop], hasCatGift, hasCatGiftNew
+  Methods: OnLoadLocalData(), OnUpdateUIRedDot(), OnSaveLocalData(), OnCheckRedCount()
+
+[class] Engine.RedDotNode_FishShop : Engine.RedDotNode
+  Fields: InitRedDotAct [prop], SaveRedDotAct [prop], CheckRedDotAct [prop], UpdateRedDotAct [prop], todayOpenValue
+  Methods: OnLoadLocalData(), SetRedDotTodayOpen(value), OnSaveLocalData(), OnCheckRedCount(), OnUpdateRedDotUI()
+
+[class] Engine.RedDotNode_Fishpond : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop]
+
+[class] Engine.RedDotNode_FishpondBait : Engine.RedDotNode
+  Fields: SaveRedDotAct [prop], CheckRedDotAct [prop]
+  Methods: OnCheckRedCount(), OnUpdateRedDotUI(), OnSaveLocalData()
+
+[class] Engine.RedDotNode_FishpondPicture : Engine.RedDotNode
+  Fields: CheckRedDotAct [prop], UpdateRedDotAct [prop]
+  Methods: OnCheckRedCount(), OnUpdateRedDotUI()
+
+[class] Engine.RedDotNode_FishpondStageReward : Engine.RedDotNode
+  Fields: CheckRedDotAct [prop], UpdateRedDotAct [prop]
+  Methods: OnCheckRedCount(), OnUpdateRedDotUI()
+
+[class] Engine.RedDotNode_FishpondUpgrade : Engine.RedDotNode
+  Fields: CheckRedDotAct [prop]
+  Methods: OnCheckRedCount()
+
+[class] Engine.RedDotNode_GetGiftFriend : Engine.RedDotNode
+  Fields: CheckRedDotAct [prop]
+  Methods: OnCheckRedDot()
+
+[class] Engine.RedDotNode_MissionYear : Engine.RedDotNode
+  Fields: InitRedDotAct [prop], SaveRedDotAct [prop], CheckRedDotAct [prop], UpdateRedDotAct [prop]
+  Methods: OnUpdateUIRedDot(), OnCheckRedCount()
+
+[class] Engine.RedDotNode_MissionYearBlindBox : Engine.RedDotNode
+  Fields: InitRedDotAct [prop], SaveRedDotAct [prop], CheckRedDotAct [prop], UpdateRedDotAct [prop], todayOpenValue
+  Methods: OnSaveLocalData(), SetMissionYearBlindBoxRedDotTodayOpen(value), CheckMissionYearBlindBoxRedDotTodayOpen(), OnUpdateMissionYearBlindBoxRedDot(), OnCheckMissionYearBlindBoxRedDot()
+
+[class] Engine.RedDotNode_MissionYearShop : Engine.RedDotNode
+  Fields: InitRedDotAct [prop], SaveRedDotAct [prop], CheckRedDotAct [prop], UpdateRedDotAct [prop], todayOpenValue
+  Methods: OnSaveLocalData(), SetMissionYearShopRedDotTodayOpen(value), CheckMissionYearShopRedDotTodayOpen(), OnUpdateMissionYearShopRedDot(), OnCheckMissionYearShopRedDot()
+
+[class] Engine.RedDotNode_QuickMenuCrane : Engine.RedDotNode
+  Fields: CheckRedDotAct [prop]
+  Methods: OnCheckQuickMenuCraneRedCount()
+
+[class] Engine.RedDotNode_QuickMenuFish : Engine.RedDotNode
+  Fields: CheckRedDotAct [prop]
+  Methods: OnCheckQuickMenuFishRedCount()
+
+[class] Engine.RedDotNode_QuickMenuObservatory : Engine.RedDotNode
+  Fields: InitRedDotAct [prop], SaveRedDotAct [prop], CheckRedDotAct [prop], isOpenObservatory, lastObservatory
+  Methods: OnLoadLocalData(), OnSaveLocalData(), OnCheckQuickMenuObservatoryRedCount()
+
+[class] Engine.RedDotNode_QuickMenuTreasure : Engine.RedDotNode
+  Fields: SaveRedDotAct [prop], CheckRedDotAct [prop], treasureOnQuickMenuOpen
+  Methods: OnSaveLocalData(), OnCheckTreasureOnQuickMenuOpen(), SetTreasureOnQuickMenuOpen(value), GetTreasureRedDot()
+
+[class] Engine.RedDotNode_SeasonEventDailyAds : Engine.RedDotNode
+  Fields: todayOpenValue, SaveRedDotAct [prop], CheckRedDotAct [prop], UpdateRedDotAct [prop]
+  Methods: OnCheckAdsRedDot(), OnUpdateUIRedDot(), OnSaveLocalData(), SetTodayOpenValue(value)
+
+[class] Engine.RedDotNode_SeasonEventDailyFree : Engine.RedDotNode
+  Fields: SaveRedDotAct [prop], CheckRedDotAct [prop], UpdateRedDotAct [prop]
+  Methods: OnCheckFreeRedDot(), OnUpdateUIRedDot()
+
+[class] Engine.RedDotNode_TTEventsFollowGifts : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop], CheckRedDotAct [prop]
+  Methods: OnCheckRedDot()
+
+[class] Engine.SeasonEventBingoManager : 
+  Fields: lstBingoBoardParams, rollBingoTask
+  Methods: OnInit(), OnDispose(), UpdateEventBingoBoard(repJson, bUpdate), UpdateBingoBoardData(bingoData, bUpdate), OnReceiveBingo(responseData, requestData), SendBingo(type, extData)
+
+[class] Engine.SeasonEventCatGiftManager : 
+  Methods: OnInit(), OnDispose(), UpdateEventCatGifts(repJson, bUpdate), OnReceiveEventCatGiftsData(repJson), OnUpdateEventCatGifts(repJson)
+
+[class] Engine.SeasonEventChapterMissionManager : 
+  Methods: OnInit(), OnDispose(), UpdateChapterMission(msgData, bUpdate), UpdateChapterMissionData(responseData, bUpdate), OnRewardChapterMission(responseData, requestData), SendRewardTaskChapterMission(index), OnReceiveRewardTaskChapterMission(responseData, requestData), SendRewardChapterMission(chapterIndex), OnReceiveRewardChapterMission(responseData, requestData), SendUnlockChapterMission(chapterIndex), OnReceiveUnlockChapterMission(responseData, requestData), GetCheckRewardIndex(eventIndex, chapter)
+
+[class] Engine.SeasonEventDiceManager : 
+  Methods: OnInit(), OnDispose(), UpdateEventDiceBoard(repJson, bUpdate), OnReceiveDiceBoardData(repJson), OnUpdateDiceBoardData(repJson), SendFreeDiceBoard(), SendAdsDiceBoard(extData), OnReceiveDiceBoard(repJson, reqJson)
+
+[class] Engine.SeasonEventGiftManager : 
+  Methods: OnInit(), OnDispose(), UpdateEventGift(repJson, bUpdate), OnReceiveEventGiftData(repJson), UpdateSeasonEventGift(repJson), SendGetSeasonEventGift(seasonId, assetIndex), ReceiveSeasonGetSeasonEventGift(repJson, reqJson)
+
+[class] Engine.SeasonEventQuestManager : 
+  Fields: isRedDot
+  Methods: OnInit(), OnDispose(), UpdateSeasonMission(eventData, bUpdate), SendSeasonEventTaskReward(_assetIndex), OnReceiveTaskReward(repJson, reqJson), RefreshMissionUI(isCheckSeasonEvent), SetRedDot(value), GetCheckRewardIndex(eventIndex)
+
+[class] Engine.SeasonEventSpecialDailyManager : 
+  Fields: curSeasonId
+  Methods: OnInit(), OnDispose(), UpdateEventSpecialDaily(msgJsObj, bUpdate), OnReceiveRewardTimedDaily(jsonMsg, reqJson), RewardTimedDaily(index, type, extData), CheckAllRewardComplete()
+
+[class] Engine.SeasonEventTimedDailyManager : 
+  Methods: OnInit(), OnDispose(), UpdateEventTimedDaily(msgJsObj, bUpdate), OnReceiveRewardTimedDaily(jsonMsg, reqJson), RewardTimedDaily(day, type, extData), CheckAllRewardComplete()
+
+[class] Engine.SpecialOrderManager : 
+  Fields: _coroutine
+  Methods: OnInit(), OnDispose(), OnInitSpecial(msgJson), OnUpdateSpecial(msgJson), ShowSpecialOrderCoroutine(bNew, data, dataNew), OnGetAveragePriceSync(responseJson, requesJson), SendGetAveragePrice(), RefreshSpecialOrders(assetIndex), OnSceneUnloaded(sceneName), StopSpecialOrderCoroutine()
+
+[class] Engine.StampLotteryResultData : System.Object
+  Fields: _roleId, _stampCode, _platform
+
+[class] Engine.SubGameManager : 
+  Fields: curGameCollects
+  Methods: OnInit(), OnDispose(), OnEnterGame(), SendQuerySubGame(), OnMsgSubGameUpdate(msgData), AddGameCollect(index), OnSubGameUpdate(msgData), OnReceiveSubGameQuery(responseData, reqData), SendStartGame(isShowAds, extData), OnReceiveStartGame(responseData, reqData), SendEndGame(score, _guiSetId), OnReceiveEndGame(responseData, reqData), SendSubGameGetReward(index), OnReceiveGetReward(responseData, reqData), SendGetCollectReward(), OnReceiveGetCollectReward(responseData, reqData), OnReconnect()
+
+[class] Engine.WxGameCenterQuestData : System.Object
+  Fields: _id, _progress, _rewardTimes, _realDay

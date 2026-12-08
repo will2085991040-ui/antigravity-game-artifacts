@@ -1,0 +1,1511 @@
+{
+  "studio": [
+    {
+      "index": 0,
+      "name": "Assembly-CSharp.dll",
+      "typeStart": 0,
+      "typeCount": 2948,
+      "realTypes": 1974,
+      "methods": 20906,
+      "fields": 14978
+    },
+    {
+      "index": 12,
+      "name": "Armoury.dll",
+      "typeStart": 12309,
+      "typeCount": 573,
+      "realTypes": 457,
+      "methods": 3256,
+      "fields": 1823
+    },
+    {
+      "index": 37,
+      "name": "Armoury.Storyboard.dll",
+      "typeStart": 17035,
+      "typeCount": 82,
+      "realTypes": 49,
+      "methods": 453,
+      "fields": 458
+    },
+    {
+      "index": 40,
+      "name": "Armoury.Cloud.dll",
+      "typeStart": 17319,
+      "typeCount": 98,
+      "realTypes": 35,
+      "methods": 525,
+      "fields": 286
+    },
+    {
+      "index": 41,
+      "name": "Armoury.Economy.UnityIAP.dll",
+      "typeStart": 17417,
+      "typeCount": 55,
+      "realTypes": 42,
+      "methods": 452,
+      "fields": 218
+    },
+    {
+      "index": 44,
+      "name": "Armoury.Goals.dll",
+      "typeStart": 17616,
+      "typeCount": 53,
+      "realTypes": 34,
+      "methods": 502,
+      "fields": 181
+    },
+    {
+      "index": 45,
+      "name": "Armoury.Offers.dll",
+      "typeStart": 17669,
+      "typeCount": 81,
+      "realTypes": 69,
+      "methods": 361,
+      "fields": 257
+    },
+    {
+      "index": 48,
+      "name": "Armoury.RogueOps.dll",
+      "typeStart": 17910,
+      "typeCount": 56,
+      "realTypes": 41,
+      "methods": 268,
+      "fields": 193
+    },
+    {
+      "index": 49,
+      "name": "Armoury.FacebookAudienceNetwork.dll",
+      "typeStart": 17966,
+      "typeCount": 63,
+      "realTypes": 54,
+      "methods": 556,
+      "fields": 201
+    },
+    {
+      "index": 51,
+      "name": "Armoury.UIEntities.dll",
+      "typeStart": 18040,
+      "typeCount": 50,
+      "realTypes": 34,
+      "methods": 304,
+      "fields": 181
+    },
+    {
+      "index": 53,
+      "name": "Armoury.Guidance.dll",
+      "typeStart": 18126,
+      "typeCount": 31,
+      "realTypes": 18,
+      "methods": 178,
+      "fields": 158
+    },
+    {
+      "index": 58,
+      "name": "Armoury.Sideloading.dll",
+      "typeStart": 18383,
+      "typeCount": 41,
+      "realTypes": 21,
+      "methods": 210,
+      "fields": 143
+    },
+    {
+      "index": 61,
+      "name": "Armoury.RogueHarbourPublisherAnalytics.dll",
+      "typeStart": 18497,
+      "typeCount": 14,
+      "realTypes": 7,
+      "methods": 97,
+      "fields": 165
+    },
+    {
+      "index": 68,
+      "name": "Armoury.UserPrivilege.dll",
+      "typeStart": 18729,
+      "typeCount": 47,
+      "realTypes": 21,
+      "methods": 218,
+      "fields": 126
+    },
+    {
+      "index": 71,
+      "name": "Armoury.Gachapon.dll",
+      "typeStart": 18847,
+      "typeCount": 29,
+      "realTypes": 22,
+      "methods": 207,
+      "fields": 91
+    },
+    {
+      "index": 83,
+      "name": "Armoury.UITools.dll",
+      "typeStart": 19136,
+      "typeCount": 29,
+      "realTypes": 22,
+      "methods": 145,
+      "fields": 92
+    },
+    {
+      "index": 85,
+      "name": "Armoury.ShopUI.dll",
+      "typeStart": 19178,
+      "typeCount": 16,
+      "realTypes": 10,
+      "methods": 121,
+      "fields": 66
+    },
+    {
+      "index": 87,
+      "name": "Armoury.DebuggerUI.dll",
+      "typeStart": 19203,
+      "typeCount": 27,
+      "realTypes": 17,
+      "methods": 108,
+      "fields": 76
+    },
+    {
+      "index": 95,
+      "name": "Armoury.RemoteSaveSnapshots.dll",
+      "typeStart": 19363,
+      "typeCount": 13,
+      "realTypes": 5,
+      "methods": 67,
+      "fields": 43
+    },
+    {
+      "index": 96,
+      "name": "Armoury.CrontabParser.dll",
+      "typeStart": 19376,
+      "typeCount": 21,
+      "realTypes": 11,
+      "methods": 72,
+      "fields": 53
+    },
+    {
+      "index": 97,
+      "name": "Armoury.TextMeshPro.dll",
+      "typeStart": 19397,
+      "typeCount": 14,
+      "realTypes": 10,
+      "methods": 86,
+      "fields": 45
+    },
+    {
+      "index": 98,
+      "name": "Armoury.Tooltip.dll",
+      "typeStart": 19411,
+      "typeCount": 11,
+      "realTypes": 8,
+      "methods": 66,
+      "fields": 70
+    },
+    {
+      "index": 105,
+      "name": "Armoury.PlayerSupport.dll",
+      "typeStart": 19469,
+      "typeCount": 7,
+      "realTypes": 6,
+      "methods": 64,
+      "fields": 31
+    },
+    {
+      "index": 106,
+      "name": "Game.CaravanShopRotation.dll",
+      "typeStart": 19476,
+      "typeCount": 20,
+      "realTypes": 11,
+      "methods": 61,
+      "fields": 84
+    },
+    {
+      "index": 115,
+      "name": "Armoury.Aws.dll",
+      "typeStart": 19584,
+      "typeCount": 9,
+      "realTypes": 7,
+      "methods": 52,
+      "fields": 36
+    },
+    {
+      "index": 116,
+      "name": "Armoury.Singular.dll",
+      "typeStart": 19593,
+      "typeCount": 8,
+      "realTypes": 6,
+      "methods": 32,
+      "fields": 24
+    },
+    {
+      "index": 122,
+      "name": "Armoury.DataValidation.dll",
+      "typeStart": 19642,
+      "typeCount": 20,
+      "realTypes": 19,
+      "methods": 74,
+      "fields": 29
+    },
+    {
+      "index": 124,
+      "name": "Armoury.BackendSupport.dll",
+      "typeStart": 19677,
+      "typeCount": 12,
+      "realTypes": 10,
+      "methods": 97,
+      "fields": 64
+    },
+    {
+      "index": 125,
+      "name": "Armoury.Paperdoll.dll",
+      "typeStart": 19689,
+      "typeCount": 8,
+      "realTypes": 4,
+      "methods": 29,
+      "fields": 29
+    },
+    {
+      "index": 127,
+      "name": "Armoury.Experiments.Curves.dll",
+      "typeStart": 19700,
+      "typeCount": 9,
+      "realTypes": 8,
+      "methods": 70,
+      "fields": 13
+    },
+    {
+      "index": 129,
+      "name": "Armoury.Economy.PlayFab.dll",
+      "typeStart": 19723,
+      "typeCount": 6,
+      "realTypes": 1,
+      "methods": 26,
+      "fields": 15
+    },
+    {
+      "index": 130,
+      "name": "Armoury.GameClock.dll",
+      "typeStart": 19729,
+      "typeCount": 10,
+      "realTypes": 9,
+      "methods": 41,
+      "fields": 29
+    },
+    {
+      "index": 133,
+      "name": "Armoury.RogueHarbourPublisherAnalytics.Cloud.dll",
+      "typeStart": 19771,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 14,
+      "fields": 21
+    },
+    {
+      "index": 134,
+      "name": "Armoury.UnityAnalytics.dll",
+      "typeStart": 19773,
+      "typeCount": 4,
+      "realTypes": 2,
+      "methods": 14,
+      "fields": 15
+    },
+    {
+      "index": 135,
+      "name": "Armoury.Notification.dll",
+      "typeStart": 19777,
+      "typeCount": 5,
+      "realTypes": 4,
+      "methods": 28,
+      "fields": 10
+    },
+    {
+      "index": 139,
+      "name": "Armoury.Cloud.GooglePlay.dll",
+      "typeStart": 19815,
+      "typeCount": 6,
+      "realTypes": 1,
+      "methods": 24,
+      "fields": 7
+    },
+    {
+      "index": 141,
+      "name": "Armoury.BackendSupport.PlayFabSupport.dll",
+      "typeStart": 19829,
+      "typeCount": 4,
+      "realTypes": 2,
+      "methods": 16,
+      "fields": 7
+    },
+    {
+      "index": 142,
+      "name": "Armoury.RogueHarbourPublisherAnalytics.Storyboard.dll",
+      "typeStart": 19833,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 4,
+      "fields": 7
+    },
+    {
+      "index": 143,
+      "name": "Armoury.RogueHarbourPublisherAnalytics.UIEntities.dll",
+      "typeStart": 19835,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 8,
+      "fields": 7
+    },
+    {
+      "index": 144,
+      "name": "Armoury.SaveQueue.dll",
+      "typeStart": 19837,
+      "typeCount": 3,
+      "realTypes": 1,
+      "methods": 14,
+      "fields": 11
+    },
+    {
+      "index": 154,
+      "name": "Armoury.RogueHarbourPublisherAnalytics.ShopUI.dll",
+      "typeStart": 19882,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 3,
+      "fields": 1
+    },
+    {
+      "index": 157,
+      "name": "Armoury.iOSAppTT.dll",
+      "typeStart": 19894,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 4,
+      "fields": 3
+    },
+    {
+      "index": 158,
+      "name": "Armoury.RogueHarbourPublisherAnalytics.Soda.dll",
+      "typeStart": 19896,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 6,
+      "fields": 1
+    }
+  ],
+  "third_party": [
+    {
+      "index": 9,
+      "name": "PlayFab.dll",
+      "typeStart": 10702,
+      "typeCount": 870,
+      "realTypes": 849,
+      "methods": 3267,
+      "fields": 4741
+    },
+    {
+      "index": 10,
+      "name": "Newtonsoft.Json.dll",
+      "typeStart": 11572,
+      "typeCount": 496,
+      "realTypes": 306,
+      "methods": 4181,
+      "fields": 2195
+    },
+    {
+      "index": 20,
+      "name": "spine-csharp.dll",
+      "typeStart": 14733,
+      "typeCount": 135,
+      "realTypes": 132,
+      "methods": 1347,
+      "fields": 765
+    },
+    {
+      "index": 22,
+      "name": "spine-unity.dll",
+      "typeStart": 15295,
+      "typeCount": 130,
+      "realTypes": 124,
+      "methods": 955,
+      "fields": 576
+    },
+    {
+      "index": 23,
+      "name": "DOTween.dll",
+      "typeStart": 15425,
+      "typeCount": 201,
+      "realTypes": 110,
+      "methods": 1180,
+      "fields": 687
+    },
+    {
+      "index": 24,
+      "name": "Facebook.Unity.dll",
+      "typeStart": 15626,
+      "typeCount": 225,
+      "realTypes": 213,
+      "methods": 1806,
+      "fields": 421
+    },
+    {
+      "index": 28,
+      "name": "spine-unity-examples.dll",
+      "typeStart": 16190,
+      "typeCount": 135,
+      "realTypes": 104,
+      "methods": 634,
+      "fields": 794
+    },
+    {
+      "index": 30,
+      "name": "GoogleMobileAds.Android.dll",
+      "typeStart": 16453,
+      "typeCount": 47,
+      "realTypes": 46,
+      "methods": 756,
+      "fields": 293
+    },
+    {
+      "index": 31,
+      "name": "Google.Play.Games.dll",
+      "typeStart": 16500,
+      "typeCount": 163,
+      "realTypes": 84,
+      "methods": 822,
+      "fields": 473
+    },
+    {
+      "index": 36,
+      "name": "Firebase.App.dll",
+      "typeStart": 16974,
+      "typeCount": 61,
+      "realTypes": 52,
+      "methods": 796,
+      "fields": 181
+    },
+    {
+      "index": 42,
+      "name": "MaxSdk.Scripts.dll",
+      "typeStart": 17472,
+      "typeCount": 66,
+      "realTypes": 52,
+      "methods": 493,
+      "fields": 262
+    },
+    {
+      "index": 55,
+      "name": "GoogleMobileAds.dll",
+      "typeStart": 18202,
+      "typeCount": 70,
+      "realTypes": 22,
+      "methods": 441,
+      "fields": 172
+    },
+    {
+      "index": 56,
+      "name": "DOTween.Modules.dll",
+      "typeStart": 18272,
+      "typeCount": 92,
+      "realTypes": 16,
+      "methods": 334,
+      "fields": 135
+    },
+    {
+      "index": 67,
+      "name": "GoogleMobileAds.Common.dll",
+      "typeStart": 18672,
+      "typeCount": 57,
+      "realTypes": 54,
+      "methods": 356,
+      "fields": 136
+    },
+    {
+      "index": 69,
+      "name": "Firebase.Crashlytics.dll",
+      "typeStart": 18776,
+      "typeCount": 29,
+      "realTypes": 22,
+      "methods": 245,
+      "fields": 88
+    },
+    {
+      "index": 72,
+      "name": "SingularSDK.dll",
+      "typeStart": 18876,
+      "typeCount": 22,
+      "realTypes": 21,
+      "methods": 152,
+      "fields": 164
+    },
+    {
+      "index": 74,
+      "name": "Firebase.Analytics.dll",
+      "typeStart": 18923,
+      "typeCount": 21,
+      "realTypes": 19,
+      "methods": 211,
+      "fields": 162
+    },
+    {
+      "index": 77,
+      "name": "Firebase.Platform.dll",
+      "typeStart": 18988,
+      "typeCount": 42,
+      "realTypes": 28,
+      "methods": 209,
+      "fields": 89
+    },
+    {
+      "index": 88,
+      "name": "RTLTMPro.dll",
+      "typeStart": 19230,
+      "typeCount": 20,
+      "realTypes": 19,
+      "methods": 91,
+      "fields": 179
+    },
+    {
+      "index": 92,
+      "name": "DOTweenPro.Scripts.dll",
+      "typeStart": 19330,
+      "typeCount": 8,
+      "realTypes": 5,
+      "methods": 54,
+      "fields": 83
+    },
+    {
+      "index": 102,
+      "name": "DOTweenPro.dll",
+      "typeStart": 19444,
+      "typeCount": 14,
+      "realTypes": 13,
+      "methods": 55,
+      "fields": 101
+    },
+    {
+      "index": 107,
+      "name": "Lofelt.NiceVibrations.dll",
+      "typeStart": 19496,
+      "typeCount": 19,
+      "realTypes": 14,
+      "methods": 112,
+      "fields": 82
+    },
+    {
+      "index": 108,
+      "name": "spine-timeline.dll",
+      "typeStart": 19515,
+      "typeCount": 14,
+      "realTypes": 13,
+      "methods": 54,
+      "fields": 48
+    },
+    {
+      "index": 114,
+      "name": "GoogleMobileAds.Ump.Android.dll",
+      "typeStart": 19573,
+      "typeCount": 11,
+      "realTypes": 9,
+      "methods": 38,
+      "fields": 32
+    },
+    {
+      "index": 119,
+      "name": "GoogleMobileAds.Core.dll",
+      "typeStart": 19607,
+      "typeCount": 31,
+      "realTypes": 30,
+      "methods": 79,
+      "fields": 125
+    },
+    {
+      "index": 126,
+      "name": "FacebookAnalytics.dll",
+      "typeStart": 19697,
+      "typeCount": 3,
+      "realTypes": 2,
+      "methods": 19,
+      "fields": 22
+    },
+    {
+      "index": 132,
+      "name": "GoogleMobileAds.Ump.dll",
+      "typeStart": 19748,
+      "typeCount": 23,
+      "realTypes": 12,
+      "methods": 59,
+      "fields": 40
+    },
+    {
+      "index": 136,
+      "name": "Facebook.Unity.Settings.dll",
+      "typeStart": 19782,
+      "typeCount": 6,
+      "realTypes": 4,
+      "methods": 53,
+      "fields": 41
+    },
+    {
+      "index": 164,
+      "name": "Facebook.Unity.Android.dll",
+      "typeStart": 19909,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 3,
+      "fields": 2
+    }
+  ],
+  "engine": [
+    {
+      "index": 1,
+      "name": "mscorlib.dll",
+      "typeStart": 2948,
+      "typeCount": 1788,
+      "realTypes": 1723,
+      "methods": 13956,
+      "fields": 7340
+    },
+    {
+      "index": 2,
+      "name": "UnityEngine.UIElementsModule.dll",
+      "typeStart": 4736,
+      "typeCount": 1672,
+      "realTypes": 1503,
+      "methods": 12149,
+      "fields": 6419
+    },
+    {
+      "index": 3,
+      "name": "System.dll",
+      "typeStart": 6408,
+      "typeCount": 1179,
+      "realTypes": 1092,
+      "methods": 8333,
+      "fields": 5119
+    },
+    {
+      "index": 4,
+      "name": "Unity.RenderPipelines.Core.Runtime.dll",
+      "typeStart": 7587,
+      "typeCount": 770,
+      "realTypes": 697,
+      "methods": 5414,
+      "fields": 3532
+    },
+    {
+      "index": 5,
+      "name": "System.Xml.dll",
+      "typeStart": 8357,
+      "typeCount": 671,
+      "realTypes": 665,
+      "methods": 6682,
+      "fields": 3756
+    },
+    {
+      "index": 6,
+      "name": "UnityEngine.CoreModule.dll",
+      "typeStart": 9028,
+      "typeCount": 988,
+      "realTypes": 963,
+      "methods": 6054,
+      "fields": 3530
+    },
+    {
+      "index": 7,
+      "name": "Unity.RenderPipelines.Universal.Runtime.dll",
+      "typeStart": 10016,
+      "typeCount": 587,
+      "realTypes": 486,
+      "methods": 3345,
+      "fields": 3851
+    },
+    {
+      "index": 8,
+      "name": "Unity.Mathematics.dll",
+      "typeStart": 10603,
+      "typeCount": 99,
+      "realTypes": 98,
+      "methods": 9425,
+      "fields": 376
+    },
+    {
+      "index": 11,
+      "name": "System.Data.dll",
+      "typeStart": 12068,
+      "typeCount": 241,
+      "realTypes": 233,
+      "methods": 3458,
+      "fields": 1202
+    },
+    {
+      "index": 13,
+      "name": "Unity.TextMeshPro.dll",
+      "typeStart": 12882,
+      "typeCount": 193,
+      "realTypes": 169,
+      "methods": 1822,
+      "fields": 1713
+    },
+    {
+      "index": 14,
+      "name": "Unity.Collections.dll",
+      "typeStart": 13075,
+      "typeCount": 338,
+      "realTypes": 331,
+      "methods": 3549,
+      "fields": 1369
+    },
+    {
+      "index": 15,
+      "name": "System.Core.dll",
+      "typeStart": 13413,
+      "typeCount": 663,
+      "realTypes": 624,
+      "methods": 3421,
+      "fields": 1264
+    },
+    {
+      "index": 16,
+      "name": "Unity.Burst.dll",
+      "typeStart": 14076,
+      "typeCount": 96,
+      "realTypes": 90,
+      "methods": 3665,
+      "fields": 727
+    },
+    {
+      "index": 17,
+      "name": "UnityEngine.TextCoreTextEngineModule.dll",
+      "typeStart": 14172,
+      "typeCount": 117,
+      "realTypes": 108,
+      "methods": 858,
+      "fields": 1258
+    },
+    {
+      "index": 18,
+      "name": "UnityEngine.UI.dll",
+      "typeStart": 14289,
+      "typeCount": 205,
+      "realTypes": 190,
+      "methods": 1964,
+      "fields": 896
+    },
+    {
+      "index": 19,
+      "name": "Unity.RenderPipelines.GPUDriven.Runtime.dll",
+      "typeStart": 14494,
+      "typeCount": 239,
+      "realTypes": 213,
+      "methods": 983,
+      "fields": 1114
+    },
+    {
+      "index": 21,
+      "name": "Unity.Purchasing.dll",
+      "typeStart": 14868,
+      "typeCount": 427,
+      "realTypes": 350,
+      "methods": 1704,
+      "fields": 865
+    },
+    {
+      "index": 25,
+      "name": "Mono.Security.dll",
+      "typeStart": 15851,
+      "typeCount": 117,
+      "realTypes": 115,
+      "methods": 765,
+      "fields": 705
+    },
+    {
+      "index": 26,
+      "name": "Unity.Purchasing.Stores.dll",
+      "typeStart": 15968,
+      "typeCount": 169,
+      "realTypes": 97,
+      "methods": 770,
+      "fields": 449
+    },
+    {
+      "index": 27,
+      "name": "UnityEngine.IMGUIModule.dll",
+      "typeStart": 16137,
+      "typeCount": 53,
+      "realTypes": 52,
+      "methods": 804,
+      "fields": 395
+    },
+    {
+      "index": 29,
+      "name": "Unity.Timeline.dll",
+      "typeStart": 16325,
+      "typeCount": 128,
+      "realTypes": 113,
+      "methods": 916,
+      "fields": 405
+    },
+    {
+      "index": 32,
+      "name": "UnityEngine.AndroidJNIModule.dll",
+      "typeStart": 16663,
+      "typeCount": 50,
+      "realTypes": 48,
+      "methods": 618,
+      "fields": 190
+    },
+    {
+      "index": 33,
+      "name": "UnityEngine.dll",
+      "typeStart": 16713,
+      "typeCount": 1,
+      "realTypes": 0,
+      "methods": 0,
+      "fields": 0
+    },
+    {
+      "index": 34,
+      "name": "UnityEngine.PropertiesModule.dll",
+      "typeStart": 16714,
+      "typeCount": 167,
+      "realTypes": 156,
+      "methods": 659,
+      "fields": 182
+    },
+    {
+      "index": 35,
+      "name": "Unity.UnifiedRayTracing.Runtime.dll",
+      "typeStart": 16881,
+      "typeCount": 93,
+      "realTypes": 90,
+      "methods": 441,
+      "fields": 504
+    },
+    {
+      "index": 38,
+      "name": "UnityEngine.Physics2DModule.dll",
+      "typeStart": 17117,
+      "typeCount": 110,
+      "realTypes": 108,
+      "methods": 507,
+      "fields": 539
+    },
+    {
+      "index": 39,
+      "name": "Unity.2D.Animation.Runtime.dll",
+      "typeStart": 17227,
+      "typeCount": 92,
+      "realTypes": 71,
+      "methods": 487,
+      "fields": 278
+    },
+    {
+      "index": 43,
+      "name": "Unity.Services.Analytics.dll",
+      "typeStart": 17538,
+      "typeCount": 78,
+      "realTypes": 73,
+      "methods": 484,
+      "fields": 246
+    },
+    {
+      "index": 46,
+      "name": "Unity.Services.Core.Internal.dll",
+      "typeStart": 17750,
+      "typeCount": 117,
+      "realTypes": 93,
+      "methods": 475,
+      "fields": 193
+    },
+    {
+      "index": 47,
+      "name": "Unity.2D.Common.Runtime.dll",
+      "typeStart": 17867,
+      "typeCount": 43,
+      "realTypes": 40,
+      "methods": 176,
+      "fields": 89
+    },
+    {
+      "index": 50,
+      "name": "System.Drawing.dll",
+      "typeStart": 18029,
+      "typeCount": 11,
+      "realTypes": 10,
+      "methods": 67,
+      "fields": 198
+    },
+    {
+      "index": 52,
+      "name": "Unity.Purchasing.Security.dll",
+      "typeStart": 18090,
+      "typeCount": 36,
+      "realTypes": 33,
+      "methods": 281,
+      "fields": 110
+    },
+    {
+      "index": 54,
+      "name": "UnityEngine.AnimationModule.dll",
+      "typeStart": 18157,
+      "typeCount": 45,
+      "realTypes": 44,
+      "methods": 245,
+      "fields": 123
+    },
+    {
+      "index": 57,
+      "name": "UnityEngine.UnityWebRequestModule.dll",
+      "typeStart": 18364,
+      "typeCount": 19,
+      "realTypes": 18,
+      "methods": 173,
+      "fields": 98
+    },
+    {
+      "index": 59,
+      "name": "Unity.Notifications.Android.dll",
+      "typeStart": 18424,
+      "typeCount": 25,
+      "realTypes": 22,
+      "methods": 232,
+      "fields": 153
+    },
+    {
+      "index": 60,
+      "name": "UnityEngine.InputForUIModule.dll",
+      "typeStart": 18449,
+      "typeCount": 48,
+      "realTypes": 42,
+      "methods": 239,
+      "fields": 226
+    },
+    {
+      "index": 62,
+      "name": "System.Numerics.dll",
+      "typeStart": 18511,
+      "typeCount": 13,
+      "realTypes": 12,
+      "methods": 155,
+      "fields": 34
+    },
+    {
+      "index": 63,
+      "name": "UnityEngine.HierarchyCoreModule.dll",
+      "typeStart": 18524,
+      "typeCount": 47,
+      "realTypes": 44,
+      "methods": 294,
+      "fields": 135
+    },
+    {
+      "index": 64,
+      "name": "Unity.2D.Tilemap.Extras.dll",
+      "typeStart": 18571,
+      "typeCount": 36,
+      "realTypes": 26,
+      "methods": 144,
+      "fields": 115
+    },
+    {
+      "index": 65,
+      "name": "UnityEngine.PhysicsModule.dll",
+      "typeStart": 18607,
+      "typeCount": 27,
+      "realTypes": 26,
+      "methods": 175,
+      "fields": 121
+    },
+    {
+      "index": 66,
+      "name": "System.Xml.Linq.dll",
+      "typeStart": 18634,
+      "typeCount": 38,
+      "realTypes": 35,
+      "methods": 236,
+      "fields": 94
+    },
+    {
+      "index": 70,
+      "name": "UnityEngine.AudioModule.dll",
+      "typeStart": 18805,
+      "typeCount": 42,
+      "realTypes": 41,
+      "methods": 137,
+      "fields": 80
+    },
+    {
+      "index": 73,
+      "name": "UnityEngine.TextCoreFontEngineModule.dll",
+      "typeStart": 18898,
+      "typeCount": 25,
+      "realTypes": 24,
+      "methods": 191,
+      "fields": 157
+    },
+    {
+      "index": 75,
+      "name": "UnityEngine.UIModule.dll",
+      "typeStart": 18944,
+      "typeCount": 12,
+      "realTypes": 11,
+      "methods": 169,
+      "fields": 21
+    },
+    {
+      "index": 76,
+      "name": "UnityEngine.XRModule.dll",
+      "typeStart": 18956,
+      "typeCount": 32,
+      "realTypes": 31,
+      "methods": 115,
+      "fields": 132
+    },
+    {
+      "index": 78,
+      "name": "UnityEngine.ParticleSystemModule.dll",
+      "typeStart": 19030,
+      "typeCount": 19,
+      "realTypes": 18,
+      "methods": 118,
+      "fields": 83
+    },
+    {
+      "index": 79,
+      "name": "UnityEngine.TerrainModule.dll",
+      "typeStart": 19049,
+      "typeCount": 19,
+      "realTypes": 14,
+      "methods": 71,
+      "fields": 51
+    },
+    {
+      "index": 80,
+      "name": "Unity.Purchasing.Utilities.dll",
+      "typeStart": 19068,
+      "typeCount": 31,
+      "realTypes": 24,
+      "methods": 174,
+      "fields": 64
+    },
+    {
+      "index": 81,
+      "name": "UnityEngine.TilemapModule.dll",
+      "typeStart": 19099,
+      "typeCount": 15,
+      "realTypes": 14,
+      "methods": 94,
+      "fields": 60
+    },
+    {
+      "index": 82,
+      "name": "UnityEngine.GameCenterModule.dll",
+      "typeStart": 19114,
+      "typeCount": 22,
+      "realTypes": 20,
+      "methods": 74,
+      "fields": 57
+    },
+    {
+      "index": 84,
+      "name": "UnityEngine.InputLegacyModule.dll",
+      "typeStart": 19165,
+      "typeCount": 13,
+      "realTypes": 12,
+      "methods": 88,
+      "fields": 57
+    },
+    {
+      "index": 86,
+      "name": "UnityEngine.DirectorModule.dll",
+      "typeStart": 19194,
+      "typeCount": 9,
+      "realTypes": 8,
+      "methods": 66,
+      "fields": 19
+    },
+    {
+      "index": 89,
+      "name": "UnityEngine.UnityAnalyticsCommonModule.dll",
+      "typeStart": 19250,
+      "typeCount": 35,
+      "realTypes": 34,
+      "methods": 65,
+      "fields": 95
+    },
+    {
+      "index": 90,
+      "name": "UnityEngine.VFXModule.dll",
+      "typeStart": 19285,
+      "typeCount": 16,
+      "realTypes": 15,
+      "methods": 42,
+      "fields": 33
+    },
+    {
+      "index": 91,
+      "name": "UnityEngine.SharedInternalsModule.dll",
+      "typeStart": 19301,
+      "typeCount": 29,
+      "realTypes": 28,
+      "methods": 65,
+      "fields": 42
+    },
+    {
+      "index": 93,
+      "name": "UnityEngine.AssetBundleModule.dll",
+      "typeStart": 19338,
+      "typeCount": 9,
+      "realTypes": 8,
+      "methods": 39,
+      "fields": 0
+    },
+    {
+      "index": 94,
+      "name": "UnityEngine.SubsystemsModule.dll",
+      "typeStart": 19347,
+      "typeCount": 16,
+      "realTypes": 15,
+      "methods": 38,
+      "fields": 15
+    },
+    {
+      "index": 99,
+      "name": "Unity.Services.Core.Registration.dll",
+      "typeStart": 19422,
+      "typeCount": 9,
+      "realTypes": 1,
+      "methods": 56,
+      "fields": 43
+    },
+    {
+      "index": 100,
+      "name": "UnityEngine.UnityAnalyticsModule.dll",
+      "typeStart": 19431,
+      "typeCount": 11,
+      "realTypes": 10,
+      "methods": 14,
+      "fields": 24
+    },
+    {
+      "index": 101,
+      "name": "UnityEngine.JSONSerializeModule.dll",
+      "typeStart": 19442,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 9,
+      "fields": 0
+    },
+    {
+      "index": 103,
+      "name": "UnityEngine.GridModule.dll",
+      "typeStart": 19458,
+      "typeCount": 5,
+      "realTypes": 4,
+      "methods": 14,
+      "fields": 12
+    },
+    {
+      "index": 104,
+      "name": "UnityEngine.UnityWebRequestTextureModule.dll",
+      "typeStart": 19463,
+      "typeCount": 6,
+      "realTypes": 5,
+      "methods": 17,
+      "fields": 8
+    },
+    {
+      "index": 109,
+      "name": "Unity.Services.Core.dll",
+      "typeStart": 19529,
+      "typeCount": 19,
+      "realTypes": 17,
+      "methods": 89,
+      "fields": 41
+    },
+    {
+      "index": 110,
+      "name": "UnityEngine.ImageConversionModule.dll",
+      "typeStart": 19548,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 8,
+      "fields": 0
+    },
+    {
+      "index": 111,
+      "name": "UnityEngine.InputModule.dll",
+      "typeStart": 19550,
+      "typeCount": 5,
+      "realTypes": 4,
+      "methods": 8,
+      "fields": 14
+    },
+    {
+      "index": 112,
+      "name": "UnityEngine.TextRenderingModule.dll",
+      "typeStart": 19555,
+      "typeCount": 15,
+      "realTypes": 14,
+      "methods": 64,
+      "fields": 77
+    },
+    {
+      "index": 113,
+      "name": "UnityEngine.VRModule.dll",
+      "typeStart": 19570,
+      "typeCount": 3,
+      "realTypes": 2,
+      "methods": 10,
+      "fields": 1
+    },
+    {
+      "index": 117,
+      "name": "UnityEngine.AIModule.dll",
+      "typeStart": 19601,
+      "typeCount": 3,
+      "realTypes": 2,
+      "methods": 3,
+      "fields": 1
+    },
+    {
+      "index": 118,
+      "name": "UnityEngine.ScreenCaptureModule.dll",
+      "typeStart": 19604,
+      "typeCount": 3,
+      "realTypes": 2,
+      "methods": 3,
+      "fields": 5
+    },
+    {
+      "index": 120,
+      "name": "UnityEngine.SpriteMaskModule.dll",
+      "typeStart": 19638,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 0,
+      "fields": 0
+    },
+    {
+      "index": 121,
+      "name": "UnityEngine.SpriteShapeModule.dll",
+      "typeStart": 19640,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 0,
+      "fields": 0
+    },
+    {
+      "index": 123,
+      "name": "Unity.Notifications.Unified.dll",
+      "typeStart": 19662,
+      "typeCount": 15,
+      "realTypes": 14,
+      "methods": 69,
+      "fields": 37
+    },
+    {
+      "index": 128,
+      "name": "Unity.Services.Core.Configuration.dll",
+      "typeStart": 19709,
+      "typeCount": 14,
+      "realTypes": 11,
+      "methods": 39,
+      "fields": 16
+    },
+    {
+      "index": 131,
+      "name": "Unity.Services.Core.Scheduler.dll",
+      "typeStart": 19739,
+      "typeCount": 9,
+      "realTypes": 7,
+      "methods": 32,
+      "fields": 18
+    },
+    {
+      "index": 137,
+      "name": "Unity.Purchasing.SecurityCore.dll",
+      "typeStart": 19788,
+      "typeCount": 8,
+      "realTypes": 7,
+      "methods": 58,
+      "fields": 30
+    },
+    {
+      "index": 138,
+      "name": "Unity.RenderPipeline.Universal.ShaderLibrary.dll",
+      "typeStart": 19796,
+      "typeCount": 19,
+      "realTypes": 18,
+      "methods": 0,
+      "fields": 111
+    },
+    {
+      "index": 140,
+      "name": "Unity.Services.Core.Device.dll",
+      "typeStart": 19821,
+      "typeCount": 8,
+      "realTypes": 7,
+      "methods": 28,
+      "fields": 5
+    },
+    {
+      "index": 145,
+      "name": "System.Configuration.dll",
+      "typeStart": 19840,
+      "typeCount": 15,
+      "realTypes": 14,
+      "methods": 35,
+      "fields": 9
+    },
+    {
+      "index": 146,
+      "name": "System.Runtime.Serialization.dll",
+      "typeStart": 19855,
+      "typeCount": 5,
+      "realTypes": 4,
+      "methods": 6,
+      "fields": 6
+    },
+    {
+      "index": 147,
+      "name": "Unity.Burst.Unsafe.dll",
+      "typeStart": 19860,
+      "typeCount": 4,
+      "realTypes": 3,
+      "methods": 37,
+      "fields": 0
+    },
+    {
+      "index": 148,
+      "name": "Unity.InternalAPIEngineBridge.001.dll",
+      "typeStart": 19864,
+      "typeCount": 3,
+      "realTypes": 2,
+      "methods": 16,
+      "fields": 0
+    },
+    {
+      "index": 149,
+      "name": "Unity.Services.Core.Threading.dll",
+      "typeStart": 19867,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 18,
+      "fields": 0
+    },
+    {
+      "index": 150,
+      "name": "Unity.Purchasing.AppleMacosStub.dll",
+      "typeStart": 19869,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 27,
+      "fields": 0
+    },
+    {
+      "index": 151,
+      "name": "Unity.Purchasing.AppleStub.dll",
+      "typeStart": 19871,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 27,
+      "fields": 0
+    },
+    {
+      "index": 152,
+      "name": "Unity.Services.Core.Telemetry.dll",
+      "typeStart": 19873,
+      "typeCount": 5,
+      "realTypes": 4,
+      "methods": 12,
+      "fields": 4
+    },
+    {
+      "index": 153,
+      "name": "UnityEngine.UnityConsentModule.dll",
+      "typeStart": 19878,
+      "typeCount": 4,
+      "realTypes": 3,
+      "methods": 7,
+      "fields": 7
+    },
+    {
+      "index": 155,
+      "name": "Unity.Collections.LowLevel.ILSupport.dll",
+      "typeStart": 19884,
+      "typeCount": 7,
+      "realTypes": 5,
+      "methods": 4,
+      "fields": 7
+    },
+    {
+      "index": 156,
+      "name": "UnityEngine.MultiplayerModule.dll",
+      "typeStart": 19891,
+      "typeCount": 3,
+      "realTypes": 2,
+      "methods": 1,
+      "fields": 1
+    },
+    {
+      "index": 159,
+      "name": "Unity.InternalAPIEngineBridge.004.dll",
+      "typeStart": 19898,
+      "typeCount": 3,
+      "realTypes": 2,
+      "methods": 2,
+      "fields": 0
+    },
+    {
+      "index": 160,
+      "name": "Unity.RenderPipelines.Core.Runtime.Shared.dll",
+      "typeStart": 19901,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 1,
+      "fields": 0
+    },
+    {
+      "index": 161,
+      "name": "Unity.Services.Core.Analytics.dll",
+      "typeStart": 19903,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 1,
+      "fields": 1
+    },
+    {
+      "index": 162,
+      "name": "Unity.Services.Core.Environments.dll",
+      "typeStart": 19905,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 1,
+      "fields": 2
+    },
+    {
+      "index": 163,
+      "name": "UnityEngine.IdentifiersModule.dll",
+      "typeStart": 19907,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 3,
+      "fields": 0
+    },
+    {
+      "index": 165,
+      "name": "Unity.Services.Core.Environments.Internal.dll",
+      "typeStart": 19911,
+      "typeCount": 2,
+      "realTypes": 1,
+      "methods": 3,
+      "fields": 1
+    },
+    {
+      "index": 166,
+      "name": "__Generated",
+      "typeStart": 19913,
+      "typeCount": 5,
+      "realTypes": 5,
+      "methods": 3,
+      "fields": 0
+    }
+  ]
+}

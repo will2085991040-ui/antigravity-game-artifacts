@@ -1,0 +1,344 @@
+=== 01_core_cooking_places (94 types) ===
+
+[class] BuildInfoData : System.Object
+  Fields: lastLoginVersion, systemLanguage, model, os
+
+[class] CookMotion : UnityEngine.MonoBehaviour
+  Fields: myBody, eyeIndex
+  Methods: SetSampleBody(_sampleBody), Flap(_index), Salt(_index), Sweat(_index), Recipe(_index), Bulb(_index), PlaySFX(clipName), PlayCat(clipName), Question(_index), EyeControl(_index)
+
+[class] CookMotionSet : UnityEngine.MonoBehaviour
+  Fields: motionSet, backGround, cookIdleMotion, cookStartMotion, cookFinishMotion, sprTools, delay_cookStart, delay_cookFinish, d_flyingTarget
+
+[class] Entity_CookBook : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_CookMenu : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_CookRandom : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_CookSpice : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_CookType : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_EventPlace : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_EventWork : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindAll(seasonIndex)
+
+[class] Entity_Food : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(type, grade), FindAllByType(type), Find(index)
+
+[class] Entity_MagicWork : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindDefault(), FindAllBySeason(season), Find(index)
+
+[class] Entity_PlaceId : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_SoupPassInit : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_SoupPassMinigame : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_SoupPassReward : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_Work : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindAllByEventType(), Find(index)
+
+[class] Entity_WorkSkin : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] FoodData : System.Object
+  Fields: _assetIndex, _price, _creatTimeTick, _critical, _workIndex, _completeTime, _rnd, _createTime
+
+[class] FoodHelper : UnityEngine.MonoBehaviour
+  Fields: data
+
+[class] InGame_MiniGame_05_Cookinglab : .InGame_MiniGameBase
+  Fields: item_og, slot_og, table, sloth, pt_pot, pt_success, pt_fail, Adv_05_Putitem, Adv_05_Complete, Adv_05_Fail, MAX_ITEM_SLOT_BG_COUNT, ITEM_SLOT_BG_PADDING, CAT_SCALE, MiniGameUI [prop], characterDefaultPosition, remainTime, slots, sprIndexPool, quizItems, answer, gameOver, table_original_scale, selectItem, gameOverTypeIsSuccess
+  Methods: Awake(), OnDisable(), SetBindUI(_ui), ResetCatBody(), InitGame(), ReadyGame(), CoReadyGame(), StartGame(), PauseGame(), ContinueGame(), EndGame(isForceExit), ExitGame(), CleanUp(), UpdateGame(), OnDragStart(dragItem, itemIndex), OnDragEnd(dragItem, itemIndex, isSuccess, slotIndex, otherItemIndex, otherSlotIndex), GameOver(countStrike), ResetSlotIndex(itemIndex, newSlotIndex)
+
+[class] KittyRestAnimationListener : .AnimationListener
+  Fields: txtParticle, audioSource
+  Methods: Awake(), OnEvent(unit, value), OnPlaySound()
+
+[class] LocalNavMeshBuilder : UnityEngine.MonoBehaviour
+  Fields: m_Size, m_NavMesh, m_Operation, m_Instance, m_Sources, newMesh
+  Methods: OnEnable(), OnDisable(), UpdateNavMesh(asyncUpdate, isStage), Quantize(v, quant), QuantizedBounds(), GetMesh()
+
+[class] MagicWorkSeasonVo : System.Object
+  Fields: asset, state
+
+[class] MoveModeCMD_KeepAllWork : System.Object
+  Fields: m_TargetList
+  Methods: Execute(_callback), Undo(_callback)
+
+[class] MoveModeCMD_KeepWork : System.Object
+  Fields: m_TargetWork, m_TargetWorkPos
+  Methods: Execute(_callback), Undo(_callback), IsTargetPositionOccupied()
+
+[class] MoveModeCMD_MoveWork : System.Object
+  Fields: m_TargetWork, m_TargetWorkPos
+  Methods: Execute(_callback), Undo(_callback), IsTargetPositionOccupied()
+
+[class] MoveModeCMD_SwapWork : System.Object
+  Fields: m_TargetWork_A, m_TargetWorkPos_A, m_TargetWork_B, m_TargetWorkPos_B
+  Methods: Execute(_callback), Undo(_callback)
+
+[class] MyCook : System.Object
+  Fields: id, feedType, heartValue, count, type, specialUnlock
+
+[class] OnState_EventPlace35 : UnityEngine.StateMachineBehaviour
+  Fields: loopCnt
+  Methods: OnStateEnter(animator, stateInfo, layerIndex), OnStateUpdate(animator, stateInfo, layerIndex)
+
+[class] OnState_EventPlace35Listner : UnityEngine.MonoBehaviour
+  Fields: targetObj, animator
+  Methods: Awake(), EventPlace35Finish(), EventPlace35Start(), EventPlace35ResetLoop()
+
+[class] RecipeData : System.Object
+  Fields: _assetIndex, _level
+  Methods: UpdateData(recipeJsonObj)
+
+[struct] SampleBodyCook : System.ValueType
+  Fields: _body, _anim, _motionScript, _headBone, _bodyMat, _earL, _earR, _handR, _handL, _eyeMat, _targetObj, _eyeTex, _twinkleOn, _isOddEye
+
+[class] SoupPassGameData : System.Object
+  Fields: characterIndex, targetList, selectList, optionList, playCount
+
+[class] SoupPassInit : System.Object
+  Fields: MiniGameWaitingTime [prop], MiniGameActiveDuration [prop], MiniGamePoint2 [prop], MiniGamePoint1 [prop], MiniGamePoint0 [prop], MiniGameMaxCount [prop], SkipRewardValue [prop]
+  Methods: FixWaitingTime(value), FixActiveDuration(value)
+
+[class] UI_Build : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, slotIndex, dicAssetWork, dynamic_dicAssetWork, _lastSelectWork, _lastTargetWork, _locateToTargetWorkID, forceLocateToTargetAsset, maxMaterialBuild, slotMaxIndex, nextEnableBuildAsset, tabs, _forceIdx
+  Methods: Awake(), OnStartUI(), CheckTabDot(), OnTab(), ShowUI(_isContinue, forceWork), OnCloseUI(), Sort_Work(a, b), Sort_SpecialWork(a, b), SetItemData(go, wrapIndex, realIndex), GetViewEvent(asset), BuildNow(), GoToWork(), SetForceIdx(workIdx), FilterAssetWork(_slotIndex), SetForceLocateTargetWorkIndex(workID), ReadyForForceLocate()
+
+[class] UI_BuildConfirm : UnityEngine.MonoBehaviour
+  Fields: icon, lb_title, lb_info, lb_cost, bt_confirm, bt_cancel, lb_gem_Guide, confirmAction
+  Methods: Awake(), SetData(workAssetIndex, confirmAction)
+
+[class] UI_ChangeForestSize : UnityEngine.MonoBehaviour
+  Fields: prefab_WrapContentChild, scrollView, wrapContent, wrapContentChild_ButtonCount, changeMapSize
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetItemData(obj, wrapIndex, realIndex), ChangeForest(), Select_WrapContent(changeMapSize, isCanChange)
+
+[class] UI_CookBook : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, slotCount, colume, bookData, maxCookBookCount
+  Methods: Awake(), OnStartUI(), JudgeMaxCount(), JumpToRewardItems(), SetItemData(go, wrapIndex, realIndex), UIOn_PopupDetail(), GetResName(cookBookindex), GetTitle(cookBookindex), GetInfo(cookBookindex), OnCookedRewardGetFinished()
+
+[class] UI_CookChoice : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, root, cookType1, cookType2, lbTitle, slotCount, colume, selectType, recipeData, onCloseAction
+  Methods: Awake(), OnStartUI(), OnCloseUI(), FindRecipeData(), UpdateShowUI(), SetItemData(go, wrapIndex, realIndex), UpdateFishData(trans, data), UpdateSpiceData(trans, data), GetFishName(fishAsset), GetSpiceName(spiceAsset), IsSelectItem(buttonIndex), OnClickSelect(), UIOn_PopupDetail(), UIOn_PopupFishing(), UIOn_PopupTour(), SetSelectType(type, action), OnSpicesDataUpdate(), ShowGuideOn()
+
+[class] UI_CookDetail : UnityEngine.MonoBehaviour
+  Fields: lb_title, spr_icon, lb_description
+  Methods: SetDetailInfo(atlas, sprName, title, desc, bgShow)
+
+[class] UI_Cooking : UnityEngine.MonoBehaviour
+  Fields: btn_book, btn_startCook, btn_help, btn_chooseFood, btn_chooseSpice, set_choose, set_cookTips, ui_progressBar, bClickChooseFood, bClickChooseSpice, _simpleBodyCook, cookRoomObject, cMotionSet, coCookingMotions, ltCookHint, ltInput, maxMotionCount, coFinishCoroutine, _coroutineIdle
+  Methods: Awake(), OnStartUI(), OnCloseUI(), OnDestroy(), OnClickHelp(), OnClickCookBook(), OnClickChooseFood(), UpdateChooseFood(), UpdateChooseFood(bUpdateNext), OnClickChooseSpice(), UpdateChooseSpice(), UpdateChooseSpice(bUpdateNext), UpdateStartCookBtn(), OnClickStartCook(), StartCook(fishId, spiceId, count), GetCookCostInfo(count), UpdateCookedRewardRedDot(), OnCookingFinished(bSuccess, count, ltRewardData), OnCookedRewardGetFinished(), ShowCookingGuideOn(), UpdateCookingGuideOn(), LoadCookRoom(onDone), InitCookRoom(), LoadCookObject(), AddMotionTool(motionSet), RemoveMotionTool(motionSet), StopCookingMotions(bReset), CookingMotionsCoroutine(success, onComplete), StartFinishMotion(success, onComplete), StopFinishMotion(bReset), CookFinishCoroutine(success, onComplete), StartIdleMotion(), StopIdleMotion(), StartIdleMotionCoroutine(motionSet, romdom), StartMotionTest(index), StartMotionTestCoroutine(motionSet)
+
+[class] UI_EventCherryBlossomMake : UnityEngine.MonoBehaviour
+  Fields: item, scrollView, remainTimeLabel, cherryblossomCount, icon_guide, filterOn, filterOff, emptyList, seasonEventAssetList, seasonTimeAsset, curEventData, timeFlowCoroutine, eventIndex, maxItemCount, slotCount, colume, wrapContent, onlyUseShop, FilterList, keepFilterList, _lastPlayIndex
+  Methods: Awake(), UIOn_PopupDetail(), OnStartUI(), PrevCloseUI(), GetEventData(), SetEventAssetList(), CompareFilter(asset), SetFilterList(), GetReward(), SetItemData(go, wrapIndex, realIndex), SoldOut(eventAsset), TimeFlow(), ShowUI(), JudgeMaxCount(), RefreshUI(), OnCloseUI(), UIOn_Guide(), UIOn_PlayBGM(), UIOn_MiniPopup(), GetRewardSuccess(index), OnReconnect(), OnClick_Filter()
+
+[class] UI_EventPlace : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, slotCount, msg_noItem, myWork, otherWorks
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetTitle(start), ShowUI(start), SetItemData(go, wrapIndex, realIndex), SetWork(_work), SelectPlace(), OnEventPlace(), CheckEventPlaceTutorial()
+
+[class] UI_EventWork : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, eventItemCount, eventIcon, remainTimeLabel, remainTimeLabelTotal, fontEffectColor, deactiveFontColor, activeButtonSpriteName, activeButtonColor, deactiveButtonColor, eventWorkList, seasonTimeAsset, timeFlowCoroutine, curEventData, eventIndex, maxWorkCount, isCreateDone, targetWork
+  Methods: Awake(), OnStartUI(), Initialize(), AddEventWorkItem(), GetReward(), SetEventWorkData(go, wrapIndex, realIndex), OnCloseUI(), ShowUI(), RefreshScroll(), RefreshPointCount(), RefreshUI(), UIOn_Guide(), TimeFlow(), OnReconnect()
+
+[class] UI_Facility : UnityEngine.MonoBehaviour
+  Fields: TabSize, icon_skill_og, item_deco_og, _upgradeRate1BtnBg, _upgradeRate1Text, _upgradeRate10BtnBg, _upgradeRate10Text, _upgradeRateMaxBtnBg, _upgradeRateMaxText, _upgradeWorkButton, _upgradeBtnBg, _upgradePriceText, _targetWork, _menuType, _decoType, _workNameText, _workInfoText, _set_catInfo, _placeTex, _workCatIcon, _changeCatButton, _set_Skill, _mainTabs, _mainPanels, _changeInfo, _menuChanged, _refreshImage, levelChange, _skinGuideView, _skinGuideId, _workEffectText, _currentLevel, _currentValue, _nextLevel, _nextValue, _viewEffectButton, _nextLevelTrans, _nextArrow, _maxLevelTrans, Scroll_DecoItem_Count, _subViewCount, _workSkinGuideIndex, _subTabs, _wrapContent_deco, _soundButtonBg, _soundButtonIcon, _workSkinDatas, _timerSkinDatas, _signSkinDatas, _isEventWork_Season, _eventWorkDatas, _lamp, isShowChangeTimerSkinG, _upgradeType, _firstWorkSkinGuideIndex, upgradeWaitCoroutine
+  Methods: Awake(), OnUpgradeWorkPressBegin(), OnUpgradeWorkPressEnd(), InitUI(), RefreshData(), SetWorkData(targetWork), SetWork(targetWork, skinGuidId, targetMenuType, targetDecoType), OnStartUI(), SetViewEffectBtn(), OnTab(), SetMenuType(type, isNoExcute), OnTabSub(), SetDecoType(type, isNoExcute), FindWorkUnit(), SelectTargetLevel(), ShowUI(_isContinue), SetUpgradeRateButton(), Sort_EventWorkData(), CheckSkinData(), SetMainTabs(), SetSubTabs(), SetSizeTabs(tabs, viewCount), ShowSkill(), UIOn_SkillInfo(), UIOn_Units(), Predicate(work), ChangeWork(dirRight), MovePrevWork(), MoveNextWork(), ConvertUpgradeTypeToValue(), UpgradeWork(), RefreshUpgradeUI(tempWork, oldLv), ShowAdditionalAbilityForWork(), WorkEffectText(workAssetIndex, value, percent), WorkEffectText(title, value, percent), UIOn_MiniPopup(), OnCloseUI(), SelectDeco(), ReqChangeWorkSkin(type, skinId), SetItemData(go, wrapIndex, realIndex), ChangeSound(), SetSoundButton(), CheckTutorialWorkSkinShowGuideOn(), CheckTutorialFirstWorkSkinGuideIndex(), CheckTutorialFirstWorkSkinTab(), CheckTutorialFirstWorkSkinShowGuideOn(), CheckTutorialFirstWorkSkinItem(realIndex, btnTrans), CheckTutorialFirstWorkSkinComplete(), CheckTutorialFirstHideGuide(type), OnBuyWorkSkin(), ResetUpgradeWait(), OpenUpgradeWorkWait(), StopUpgradeWaitCoroutine(), StartUpgradeWorkWait(), ShowFacilityTimerSkinGuideOn()
+
+[class] UI_Food : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, set_recommend, _recommendBuyButton, selectRecipeUpgradeButtonTrans, recommendAsset, tabs, foodList, set_currentPrice, currentPrice, tutorialStep, tutorialCoroutine, isTutorialMode, cookWorkCount, catPos, slotIndex, roundPos
+  Methods: Awake(), OnRecommendBuyPressBegin(), OnRecommendBuyPressEnd(), ShowRecommend(_asset, _data, _cost), SetTab(_index), OnStartUI(), CheckTutorial(), TutorialFlow(), StopTutorialFlow(), ShowTutorialMessageStep1(), ShowTutorialMessageStep2(), ShowUI(_sampleAnim, _isContinue), CheckEnableUpgrade(), OnTab(), OnCloseUI(), SetPos(_pos), ShowCurrentPrice(), SetItemData(go, wrapIndex, realIndex), RecommendBuy(), BuyNow(), UpgradeComplete(assetIndex, newLevel, isSuccess)
+
+[class] UI_ForestExpansion : UnityEngine.MonoBehaviour
+  Fields: catBody, catRenderer, catAnimation, lb_title, obj_reward1, btn_reward1, spr_reward1, lb_reward1, obj_reward2, btn_reward2, spr_reward2, lb_reward2, inputLockTime, sampleBody, coroPlaySampleCatAnimation, coroInputLock, mapSizeAsset, rewardGold, closeOtherUI, sequence
+  Methods: Awake(), OnStartUI(), SetRewardSlot(icon, count, rewardType, rewardValue), OnCloseUI(), ForceCloseUI(), PrevCloseUI(), SetData(index, rewardGold, sequence), PlaySampleCatAnimation(), InputLock(), OnClickReward1(), OnClickReward2(), UIOn_MiniPopUP(isGoldReward), CreateSampleBody(body, renderer), ResetSampleBody(catTypeIndex)
+
+[class] UI_FurnitureShopSell : UnityEngine.MonoBehaviour
+  Fields: wrapContent, selectWrapContent, itemPrefab, selectList, heightMax, column, slotIndex, ltFurnitureData
+  Methods: Awake(), OnTabSub(), OnStartUI(), ShowUI(), PutFurniture(), ReturnFurniture(), OnClickSell(), JudgeMaxCountFurniture(), JudgeMaxCountSelect(), SetFurnitureData(go, wrapIndex, realIndex), SetSelectData(go, wrapIndex, realIndex), RefreshUI(), OnCloseUI()
+
+[class] UI_GameStation : UnityEngine.MonoBehaviour
+  Fields: signItem, wrapContentSign, taskItem, wrapContentQuest, signTitle, signDay, imgBanner, gameClub, color_activeLine, color_lockLine, color_activeBigBg, color_lockBigBg, color_activeBg, color_lockBg, isLightPtShow, TASK_SHOW_MAX, SIGN_SHOW_MAX, lstSignData
+  Methods: Awake(), OnStartUI(), OnCloseUI(), OnChangeTab(tab), ShowUI(bStart), SetSignItemData(go, wrapIndex, realIndex), SetIconSize(iconTrans, rewardType), SetQuestItemData(go, wrapIndex, realIndex), GetSignReward(), GetSignData(index), UIOn_MiniPopUP(eventAsset), GetTaskReward(), TestSign(), OnNavigateToMiniProgramStarted(), OnReceiveDataUpdated(), OnReceiveStationSign(), OnReceiveReward(), OnShowResultWithMinigame(), OnHideResultWithMinigame(), RefreshSignAsset()
+
+[class] UI_KeepBuild : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, msg, tabs, span_x, span_y, rowCount, columeCount, selectedTabIndex, _keepCookWorks, _keepFunctionWorks, _keepEnergyWorks, _keepSpecialWorks, PrevScrollPosition [prop]
+  Methods: Awake(), OnShow(), JudgeMaxCount(), ShowUI(_isFirst), OnHide(), SetItemData(go, wrapIndex, realIndex), KeepOut(), CloseUI(), OnTab(), GetTabIndex(_assetType), SetAndRefreshStoredWorkList(), GetStoredWorkList(_tabIndex), Sort_Work(a, b)
+
+[class] UI_MagicWork : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, eventItemCount, remainTimeLabelTotal, magicWorkList, timeFlowCoroutine, targetWork, eventIndex, maxWorkCount
+  Methods: Awake(), OnStartUI(), Initialize(), GetMagicWorkAssetByIndex(index), GetReward(), SetEventWorkData(go, wrapIndex, realIndex), OnCloseUI(), RefreshScroll(), RefreshPointCount(), RefreshUI(), TimeFlow(), OnReconnect()
+
+[class] UI_MagicWorkLevel : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, slotCount, ltMagicWork, curMagicWorkAsset, targetWork
+  Methods: Awake(), SetData(index), OnStartUI(), CheckAddMagicWork(assetMagicWork), SetItemData(go, wrapIndex, realIndex), OnClickSelectSkin(), OnClickBuySelectSkin(), OnRefreshMagicWork(), RefreshMagicWork(), OnCloseUI()
+
+[class] UI_MagicWorkPlace : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, msg_noItem, ltMagicWork, myWork, slotCount
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetTitle(start), ShowUI(start), SetItemData(go, wrapIndex, realIndex), SelectPlace()
+
+[class] UI_MedalDisplayPlace : UnityEngine.MonoBehaviour
+  Fields: slotIcon, interactiveItem [prop], SlotIndex [prop]
+  Methods: InitSlot(index), SetItem(uiItem), SetCenter(), OnItemLeaveFromPlace()
+
+[class] UI_MiniGame_05_Cookinglab : .UI_MiniGameUIBase
+  Fields: m_ExtraCamBackgroundColor, m_sprReadyState, m_sprCountdownNumber, m_sprStartState, m_trSpeech, txt_remainTime, txt_hint, itemContainer, itemBgRoot, itemSlotBGArray, slotContainer, anim_speech, pointAnim, _cookinglab, MAX_POINT, digit, suffix
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitInGameUI(), ResetGamePoint(), AddGamePoint(_point), CheckHighScore(), GetGamePoint(), UpdateGamePointUI(_value), CoReadyCountDown(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame()
+
+[class] UI_ShopPackSell : UnityEngine.MonoBehaviour
+  Fields: ITEMS_PER_COL, ITEMS_PER_ROW, itemReward, titleParentTr, wrapContent, assetShopParam, ltRewardList, maxItemCount, coTimeFlow
+  Methods: Awake(), InitScrollItemsUI(), OnStartUI(), UpdatePurchase(), OnCloseUI(), RefreshUI(), JudgeMaxCount(), SetItemData(go, wrapIndex, realIndex), UIOn_MiniPopUP(), TimeFlow(), BuyNow()
+
+[class] UI_ShowCooking : UnityEngine.MonoBehaviour
+  Fields: spr_icon, pt, txtTrans1, txtTrans2, txtTrans3, txtTrans4, ef, tip, star1, star2, coShow
+  Methods: Awake(), OnEnable(), Show()
+
+[class] UI_SoupPass : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, bt_passBuy, particles, lb_level, lb_point, pb_point, MaxLevel, slotCount, INTERVAL_UNTIL_KEY, passPurchase, ltSoupPassRewardAsset, prefixSumCache, endDay, closeOtherUI, eventCount, eventIndex, color_lock, purchaseCancelAction, coTimeFlow, lb_remainTime, color_activeLine, color_lockLine
+  Methods: Awake(), OnStartUI(), TimeFlow(), OnCloseUI(), PrevCloseUI(), ShowUI(_reset, _continue), Skip(), OnSkipSoupPassSync(), RefreshPointUI(), BuildPrefixSumCache(), GetCurIndex(value), SetItemData(go, wrapIndex, realIndex), UIOn_MiniPopUP(), GetReward(), OnRewardSoupPassSync(assetIndex, type), CanNotRewardPopup(), PurchasePass(), RefreshUI(), UIOn_Guide()
+
+[class] UI_SoupPassGame : UnityEngine.MonoBehaviour
+  Fields: obj_success, tex_success_container, tex_success, obj_target_ingredients, tex_character, ltCharacterData, lb_remain_count, ltSlots, ltTargetSilhouettes, ltTargetCompleted, silhouetteColor, circleCollider_soup, obj_block, obj_touchGuide, pt_drop, pt_mix, obj_Info, finishParticles, perfectParticle, goodParticle, soupPassGameData, dragEndCoroutine, finishGameCoroutine
+  Methods: OnStartUI(), OnCloseUI(), OnDragEnd(slotIndex, position), OnDragEndCoroutine(slotIndex, position), OnFinishGame(), IsPositionInSoup(worldPos)
+
+[class] UI_SoupPassGameSlot : UnityEngine.MonoBehaviour
+  Fields: spr_icon, slotIndex, onDragEnd, bActive
+  Methods: SetData(slotIndex, spriteName, onDragEnd), OnDrag(delta), OnDragEnd(), Hide(), EnableDrag(bEnable)
+
+[class] Work : System.Object
+  Fields: _data, _asset, _info, _etc1, _workCount, _unit, _place, _sign, _targetObj, _carrier, _particle, _extra_Particle, _extra_Particle2, _all_Particles, _trail, _torch, _audio, _action, _coroutine, Worker, _w_Skin_Asset, _timeCheckCoroutine, _etcWorkCoroutine
+  Methods: SetAllParticles(), PlayAllParticles(), MakeAction(_work, workLastTargetTime, workCompleteTime)
+
+[class] WorkAssignment : System.Object
+  Fields: Work, Data, Unit
+
+[class] WorkData : System.Object
+  Fields: _id, _assetIndex, _assetType, _targetWorkIndex, _level, _pos, _totalCost, _currentValue, _lastTargetTime, _isStored, EquipedWorkSkin, EquipedLamp, EquipedSignSkin, EquipedTimerSkin
+  Methods: GetWorkAbility(), IsNeedUnit(), UpdateData(jsonObj, bInit)
+
+[class] WorkPlaceInfo : UnityEngine.MonoBehaviour
+  Fields: bodyPoint [prop], tool, tool_LeftHand, tool_SubObject, toolPos [prop], toolRot [prop], toolParent [prop], toolPos_LeftHand [prop], toolRot_LeftHand [prop], toolParent_LeftHand [prop], toolPos_SubObject [prop], toolRot_SubObject [prop], toolParent_SubObject [prop], d_move, d_ride, d_carrierPoint, spotObj, _workSkinObjs, _timerSkinObjs, loopAnim, additional_loopAnim, workStartAction, workExtraAction, workFinishAction, action_ing, useLoopCoroutine, amounts, spriteAnims, textSFX, amountParticleSystem, prev_AcceParent, lt_textSFX, isRunCatWheel, workIndex, unhiddenParticles, hiddenParticles, hiddenObject
+  Methods: Awake(), OnDestroy(), SetWorkAction(_workIndex), SwapTool(tool), WorkExtra(_unit), WorkStart(_unit), WorkFinish(_unit), WorkFinish_Inner(_unit, direct), LoopAniStart(_unit), LoopAniFinish(_unit), TimpaniStart(_unit), TimpaniFinish(_unit), RockingHorseStart(_unit), RockingHorseFinish(_unit), DiscJockeyStart(_unit), DiscJockeyFinish(_unit), NeolttwigiStart(_unit), NeolttwigiFinish(_unit), PaintStart(_unit), PaintFinish(_unit), PictureStart(_unit), TradeShopOpen(unit), TradeShopOpen_Cor(), TradeShopClose(unit), TradeShopClose_Cor(), LoopAnim_Material_TextureOffset(), Material_TextureOffset(mat, x, y), LoopAnim_GameObjectActive(active), SwingStart(_unit), SwingFinish(_unit), SwingFinish_Coroutine(_unit), CampFireStart(_unit), PinataStart(_unit), UseToolFinish(_unit), MoveToolParent_Coroutine(_unit), SpringStart(_unit), SpringStart_Coroutine(_unit), SpringFinish(_unit), SpringFinish_Coroutine(_unit), PicnicStart(_unit), PicnicStartCoroutine(_unit), PicnicFinish(_unit), PicnicFinishCoroutine(_unit), BasketMotion(speed, start), BasketMotion(start), GradeStart(_unit), GrapeFinish(_unit), SetUp_CatWheelIdle(), SetUp_CatWheelRun(), CatWheelStart(_unit), CatWheelFinish(_unit), CatballStart(_unit), CatballFinish(_unit), KaraokeStart(_unit), KaraokeFinish(_unit), ToyCarFinish(_unit), IceSleddingStart(_unit), IceSleddingFinish(_unit), BubbleMachineStart(_unit), BubbleMachineFinish(_unit), SurfingStart(_unit), SurfingEnd(_unit), CakeEatingStart(_unit), CakeEatingFinish(_unit), GardeningStart(_unit), GardeningFinish(_unit), KnittingStart(_unit), KnittingFinish(_unit), PotteryStart(_unit), PotteryFinish(_unit), PenpalStart(_unit), PenpalFinish(_unit), FishMobileStart(_unit), FishMobileFinish(_unit), MagicShowStart(_unit), MagicShowFinish(_unit), CloudSwingStart(_unit), CloudSwingFinish(_unit), WaterSlideStart(_unit), WaterSlideFinish(_unit) ...(+20)
+
+[class] WorkSkinDisplayInfo : .ISkinDisplayInfo
+  Fields: Entity_WorkSkin
+
+[struct] WorkSkinsResult : System.ValueType
+  Fields: SkinDisplayInfos
+
+[struct] WorkUpdateResult : System.ValueType
+  Fields: AquireMoneyType, CurLevel, CurAquirePrice, NextLevel, NextAquirePrice, WorkUpgradePrice
+
+[class] WorkWorker : System.Object
+  Fields: _work, _data, _asset, _workSkinRelateGameObject, _signSkinRelateGameObject, _timerSkinRelateGameObject, _ui_workSkinRelateGameObject, _ui_signSkinRelateGameObject, _ui_timerSkinRelateGameObject, handLightOnCoroutine
+  Methods: DisplayEquipedSkin(skinObjs, equipSkinIndex, trans, matchIndex), Reset(work), Check_D_Bird_Pos(), Check_ChangeSprite(curThemeType), IsSettingUIPlace(), SetUIPlace(trans), SetSFXOn(isOn), ShowUmbrella(curThemeType, on), Upgrade(isOnlyQuery), CanDisplay(displayInfo, isOwn), DisplayEquipedWorkSkin(matchIndex), DisplayEquipedSignSkin(), DisplayEquipedTimerSkin(), Display_UI_EquipedWorkSkin(skins, trans, matchIndex), Display_UI_EquipedSignSkin(skins, trans), Display_UI_EquipedTimerSkin(skins, trans), DisplayEquipedLampSkin(lampOg), HandLightOn(work), LampPositionAdjustment(_lampTrans, _workIndex, _lampIndex), GetSignSkins(), EquipSignSkin(equipSignSkinKind), GetWorkSkins(), EquipWorkSkin(equipWorkSkinKind), EquipEventWorkSkin(level), GetTimerSkins(), EquipTimerSkin(equipTimerSkinKind), GetLampSkins(), EquipLampSkin(equipLamp, isSave, lampOg)
+
+[class] WorksWorker : System.Object
+  Fields: _works
+  Methods: Reset(works), IsOwn(skinKind), IsOwn(skinKind), IsOwn(skinKind), IsOwnLamp(index), AddSkin(skinKind), AddSkin(skinKind), AddSkin(skinKind), AddSkinLamp(index), EquipSkinLamp(_index)
+
+[class] WrapContent_ChangeForestSize : UnityEngine.MonoBehaviour
+  Fields: button, button_Sprite, image_Slot, label_Count, parent, curStartMapSize, isCanChanges
+  Methods: Awake(), OnClick_0(), OnClick_1(), OnClick_2(), OnClick(index), SetUp(parent), SetUpData(startMapSize)
+
+[class] defFoodType : System.Object
+  Fields: None, Soup, Juice, Fry
+
+[class] defWorkIndex : System.Object
+  Fields: None, Soup, Juice, Fry, Carrot, Cabbage, Corn, Acorn, Broccoli, Lemon, Honey, Wheat, Daikon, Pumpkin, Mushroom, Celery, Walnut, Lotus, Grape, Cucumber, SugarCane, Strawberry, Oats, Garlic, Pineapple, Papaya, Sesame, Cheese, Apple, Redbean, Mangosteen, Asparagus, Potato, Avocado, Onion, Peanut, Tomato, Olive, Beet, Orange, SunflowerSeeds, StarFruit, BambooShoots, Basil, WaterMelon, Eggplant, Tabasco, Pomegranate, SweetPotato, GinsengCut, GrindCoffeeBeans, Memile, FigCut, PitchCut, BananaPeel, DragonFruit, WalnutCrack, CucumberPeeling, Chickpeas, Kakao, SlicePear, Vanilla, Violet, Melon, LeekCut, SliceSkyApple, KiwiCut, Treasure, Jar, Board, Fishing, Balloon, Crane, Aquarium, ElephantTrader, MusicPlayer, BasketBall, Tree, Trampolin, Flower ...(+80)
+
+[class] defWorkType : System.Object
+  Fields: None, Cook, Material, Energy, Function, Premium, EventWork_Season, EventWork_Standard, Kitty_House, Kitty_Rest
+
+[class] CnS.AdventureGameData_05_Cookinglab : UnityEngine.ScriptableObject
+  Fields: m_MaxItem, m_MaxAnswer, m_AnswerTime, m_Reward_1Correct, m_Reward_2Correct, m_Reward_3Correct
+
+[class] CnS.AdventureGameData_08_forest : UnityEngine.ScriptableObject
+  Fields: m_GameLimitTime, m_MaxBullet, m_BubbleSpawnDelayMin, m_BubbleSpawnDelayMax, m_BubbleProbability_Type0, m_BubbleProbability_Type1, m_BubbleProbability_Type2, m_BubbleProbability_Type3, m_BubbleScore_Type0, m_BubbleScore_Type1, m_BubbleScore_Type2, m_BubbleScore_Type3, m_BulletSpeed, m_BulletGravity, m_DotSpacing, m_DotCount, m_DotGravityMultiplier, m_DotMinYDirection, m_CatRotationLerpSpeed
+
+[class] CnS.BuildExtensions : System.Object
+  Methods: GetBuildTabIndex(_assetType)
+
+[class] CnS.InGame_MiniGame_08_forest : .InGame_MiniGameBase
+  Fields: bubble_og, containerBubble, pt_bubblePopTrans, tool_og, bullet_og, containerBullets, bullets, containerDots, dot_og, Adv_08_Bird, Adv_03_Jump, CAT_SCALE, MiniGameUI [prop], _curBulletCount, layer_object, characterDefaultPosition, tool_gun, dic_bubble, pt_bubblePop, delay, dots, lastShootDir, minX, maxX, maxY, d, probablityDatas, valueDatas, keyDown
+  Methods: Awake(), OnEnable(), OnDisable(), SetBindUI(_ui), ResetCatBody(), SetCatTools(handIndex, scaleFactor), CreateCatTools(_prefab, _handIndex), RemoveCatTools(_catTool), InitGame(), ReadyGame(), CoReadyGame(), StartGame(), PauseGame(), ContinueGame(), EndGame(isForceExit), ExitGame(), CleanUp(), UpdateGame(), LineDraw(inputPos), GetBubble(_type), NewBubble(_type), BubbleHit(bullet, hitTrans, type), Shoot(), GetRandomIndexByProbablity(probablity)
+
+[class] CnS.SimpleFPSCounter : UnityEngine.MonoBehaviour
+  Fields: updateInterval, elapsedTime, frameCount, currentFPS
+
+[class] CnS.UI_MiniGame_08_forest : .UI_MiniGameUIBase
+  Fields: m_ExtraCamBackgroundColor, m_sprReadyState, m_sprCountdownNumber, m_sprStartState, tr_ScoreRoot, txt_score, tr_HeartCountRoot, m_sprHeartCounts, _forest, MAX_POINT, digit, suffix
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitInGameUI(), ResetGamePoint(), AddGamePoint(_point), CheckHighScore(), CheckTotalScore(), GetGamePoint(), UpdateGamePointUI(_value), SetRemainHeartCountUI(_curRemainCount), CoReadyCountDown(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame()
+
+[class] CnS.UnitPlacementData : System.Object
+  Fields: assignments
+  Methods: CheckUnitReplacementRedDot(), Check_RedDot_All_Unit_In_Storage(), Check_RedDot_Match_Done_UnitSkill(unit), Check_RedDot_Match_Done_WorkSkill(unit), StartAllBatchCats(onEndBatch), Swap_All_Cat(onEndBatch), Swap_All_Cat_LastSave(onEndBatch), GetTargetWorks(), GetSortedUnitDatas(), AssignBestFitUnits(works, sortedDatas, usedUnits, usedDatas, noAssignedWorks, assignments), AssignFallbackUnits(noAssignedWorks, remainingDatas, usedUnits, usedDatas, assignments), AssignStorageUnits(units, storageWork, remainingDatas, assignments), CommitAssignments(), Check_Match_Done_WorkSkill(unitData), Check_Match_Done_UnitSkill(unitData)
+
+[class] Engine.CookData : System.Object
+  Fields: ltCuisines, ltCooked, ltSpice, ltCookedReward, ltDelCuisines
+  Methods: UpdateData(cookJsonObject, action)
+
+[class] Engine.CookManager : 
+  Fields: fishIdTempCache, spiceIdTempCache
+  Methods: OnInit(), OnDispose(), OnReceiveCookQuery(responseData, requestData), OnReceiveCookUpdate(msgData), UpdateCookData(responseData, update), OnCookingFinished(responseJson, requestJson), OnCookedReward(responseJson, requestJson), SendCooking(fishId, spiceId, count), GetCookableCount(fishId, spiceId), SendCookedReward(cuisinesId), ClearCache(), IsActiveCookBook(cookBookId), IsActiveCookBook(asset), IsAlreadyGetCookReward(cookBookId), IsAlreadyGetCookReward(asset), HasCookReward(), IsAlreadyCooked(), GetCookMenuByFishAndSpice(fishIndex, spiceIndex), GetCookRandomByGroup(group), GetCookBookByIndex(index), GetCookBooksByType(type), GetCookTypesByIndex(index), IsHighGradeIngredientsByMateIndex(fishIndex, spiceIndex), GetCookBookResNameByMateIndex(fishIndex, spiceIndex)
+
+[class] Engine.CookedItem : System.Object
+  Fields: cuisineId, num
+
+[class] Engine.FoodManager : 
+  Fields: _ltFoodData, _dicUpgradeRecipe, _bEnableUpgradeEnergyPressLong, _upgradeFoodPressLongEnergyDup
+  Methods: OnInit(), OnDispose(), OnInitFood(roleJsonObj), OnUpdateFood(roleUpdateJsonObj), AddEnergyByWork(workId, value, add), SendWorkRemoteRewardEnergy(workId), SendGhostRewardEnergy(), SendUmbrellaEnergy(workId, completeTime), SendAdsFoodSpeedUp(extData), ReceiveAdsFoodSpeedUp(jsonMsg, reqJson), RecipePreviewUpgrade(asset, targetType), RefreshRecipeUI(assetIndex, lev, isSuccess), SendRecipeUpgrade(id, addLev, targetType), GetUpgradeRecipeFirst(), SendRecipeUpgradeCacheAll(), ReceiveRecipeUpgrade(jsonMsg, reqJson), AddFoodData(data), RemoveFoodData(data), RemoveRangeData(startIndex, removeNum), SendWorkRemoteRewardFood(foodData, manualSell), UpgradeRecipeUpgradeComplete(existData, addLv), CalculateRecipeUpgradeLevel(asset), SendHerbAds(extData), ReceiveHerbAds(jsonMsg, reqJson), SendMagicLibraryAds(extData), ReceiveMagicLibraryAds(jsonMsg, reqJson), RewardAds_DoubleSpeed(extData, isFree), RewardAdsHerb(extData), RewardAdsMagicLibrary(extData), BeginUpgradeEnergyPressLong(), EndUpgradeEnergyPressLong(), GetUpgradeRecipeEnergy(), AddEnergyByUpgradeWork(value), CalculateFoodPrice()
+
+[class] Engine.GameStationData : System.Object
+  Fields: quest, lastSign, sign, rewardSign
+  Methods: GetQuest(index)
+
+[class] Engine.GameStationQuestData : System.Object
+  Fields: _id, _value, _flag
+
+[class] Engine.MagicWorkManager : 
+  Methods: OnInit(), OnDispose(), CheckMagicWorkActive(), CheckRedDot(), SendMagicWorkSkinDefault(), OnMagicWorkGetDefaultSkin(jsonMsg, reqJson), SendMagicWorkBuy(index, costType), OnMagicWorkBuy(jsonMsg, reqJson), CheckMagicWorkSkin(index), GetMagicWorkSeasonMaxLev(), GetMagicWorkSkinSeason(), CheckMagicWorkUseByIndex(index), CheckMagicWorkSkinUseBySeason(index), CheckMagicWorkGetBuild()
+
+[class] Engine.RedDotNode_MagicWork : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop], CheckRedDotAct [prop]
+  Methods: OnUpdateUIRedDotMagicWork(), OnCheckRedDotMagicWork()
+
+[class] Engine.RedDotNode_QuickMenuCooking : Engine.RedDotNode
+  Fields: InitRedDotAct [prop], SaveRedDotAct [prop], CheckRedDotAct [prop]
+  Methods: OnCheckCookedReward()
+
+[class] Engine.RedDotNode_TTEventsGameStation : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop], CheckRedDotAct [prop]
+  Methods: OnCheckRedDot()
+
+[class] Engine.StringBuilderCache : System.Object
+  Fields: MAX_BUILDER_SIZE, CachedInstance
+  Methods: Acquire(capacity), Release(sb), GetStringAndRelease(sb)
+
+[class] Engine.WorkManager : 
+  Fields: _cacheWorks, buildWorkTask, increaseMapTask, workID, _dictTempUpgradeWrapper, _objectFactory, bEnableUpgradeWorkPressLong, upgradeWorkPressLongGoldDup, RestrictUpgradeWork [prop]
+  Methods: OnInit(), OnDispose(), OnInitWork(msgJsonObj), OnUpdateWork(msgJsonObj), OnWorkBuild(jsonMsg, reqJson), OnWorkUpgrade(jsonMsg, reqJson), OnWorkMove(jsonMsg, reqJson), OnChangeEventPlace(jsonMsg, reqJson), OnRetrieveWork(jsonMsg, reqJson), OnStoreWork(jsonMsg, reqJson), SendWorkRemoteBuild(_workAsset, tempRoundPos, isPM, workUid), CheckViableWork(_asset), SendWorkRemoteUpgrade(stage), BeginUpgradeWorkPressLong(), EndUpgradeWorkPressLong(), GetUpgradeWorkGold(), CanUpgradeLevel(_work, addLevel), CanUpgradeLevel(_work), AddGoldByUpgradeWork(_value), UpgradeWork(_work, recommend, addLevel), AddUpgrades(id, addLv, price, type), ClearUpgrades(), GetPendingUpgradeCount(), RefreshUpgradeUI(tempWork, oldLv, type), SetWorkPosition(_work, _pos, _log), SendSaveWorkRemoteMove(), SendIncreaseMapSize(), SendIncreaseMapSize(rewardGold), OnWorkSetMapSize(jsonMsg, reqJson), SendChangeEventPlaces(index, workIndex), WorkBuildTask(asset, pos), IncreaseMapSizeTask(), ClearTaskStatus(), SendRetrieveWork(id, pos, isPopView), SendStoreWork(id), SendStoreAllWork(), SendUpgradeEventWork(id, lv, costType), OnUpgradeEventWork(jsonMsg, reqJson), SendUnlockEventWork(workIndex), OnUnlockSeasideCastle(jsonMsg, reqJson), IsMapUpgrade(isPrompt), SendRetrieveByWorkId(ltWorks), OnRetrieveByWorkIds(jsonMsg, reqJson)
+
+[class] WindowBuild.Control_WindowBuild : 

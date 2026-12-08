@@ -1,0 +1,13 @@
+.godot/
+*.tmp
+__pycache__/
+*.pyc
+*.apk
+*.xapk
+*.bin
+*.dll
+*.so
+*.unity3d
+unpacked/
+extracted/
+xapk/

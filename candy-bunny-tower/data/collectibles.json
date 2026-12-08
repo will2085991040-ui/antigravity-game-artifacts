@@ -1,0 +1,218 @@
+{
+  "series": [
+    {
+      "id": "cinnamoroll_cafe",
+      "name": "玉桂咖啡馆午后系列",
+      "color_hex": "#DCECE5"
+    },
+    {
+      "id": "macaron_garden",
+      "name": "草莓马卡龙花园系列",
+      "color_hex": "#F9B8CE"
+    },
+    {
+      "id": "caramel_bakery",
+      "name": "焦糖烘焙工坊系列",
+      "color_hex": "#D6A577"
+    },
+    {
+      "id": "starry_dream",
+      "name": "星空梦境珍藏系列",
+      "color_hex": "#D8C8F2"
+    }
+  ],
+  "items": [
+    {
+      "id": "standee_cinnamoroll_barista",
+      "name": "玉桂兔手冲咖啡立牌",
+      "kind": "standee",
+      "rarity": "epic",
+      "series": "cinnamoroll_cafe",
+      "bonus_mult": 1.15,
+      "color_hex": "#FFFDF9",
+      "accent_hex": "#A8DEC9",
+      "icon_key": "collectible_standee_cinnamoroll_barista",
+      "desc": "戴着薄荷绿围裙认真手冲咖啡的垂耳玉桂兔亚克力立牌，带闪粉波浪底座。"
+    },
+    {
+      "id": "standee_cream_parfait",
+      "name": "奶油芭菲圣代立牌",
+      "kind": "standee",
+      "rarity": "rare",
+      "series": "cinnamoroll_cafe",
+      "bonus_mult": 1.08,
+      "color_hex": "#FFF5E4",
+      "accent_hex": "#F9B8CE",
+      "icon_key": "collectible_standee_cream_parfait",
+      "desc": "坐在高脚玻璃芭菲杯里偷尝奶油的小兔立牌，阳光下会折射柔和暖光。"
+    },
+    {
+      "id": "badge_mint_latte",
+      "name": "薄荷拿铁拉花吧唧",
+      "kind": "badge",
+      "rarity": "common",
+      "series": "cinnamoroll_cafe",
+      "bonus_mult": 1.04,
+      "color_hex": "#DCECE5",
+      "accent_hex": "#6D4C3D",
+      "icon_key": "collectible_badge_mint_latte",
+      "desc": "印着兔耳拿铁拉花图案的马口铁细闪吧唧，摸起来有温柔的磨砂质感。"
+    },
+    {
+      "id": "badge_cinnamon_roll",
+      "name": "肉桂糖霜卷吧唧",
+      "kind": "badge",
+      "rarity": "common",
+      "series": "cinnamoroll_cafe",
+      "bonus_mult": 1.04,
+      "color_hex": "#F4DFC0",
+      "accent_hex": "#D6A577",
+      "icon_key": "collectible_badge_cinnamon_roll",
+      "desc": "刚出炉的肉桂卷淋满白色糖霜，旁边缩着一只打哈欠的迷你垂耳兔。"
+    },
+    {
+      "id": "standee_strawberry_princess",
+      "name": "草莓奶霜公主立牌",
+      "kind": "standee",
+      "rarity": "epic",
+      "series": "macaron_garden",
+      "bonus_mult": 1.15,
+      "color_hex": "#FFEAF0",
+      "accent_hex": "#F28FB0",
+      "icon_key": "collectible_standee_strawberry_princess",
+      "desc": "身穿蕾丝草莓蛋糕裙的奶霜兔双层景深立牌，底座嵌有粉色爱心亮片。"
+    },
+    {
+      "id": "standee_peach_picnic",
+      "name": "蜜桃野餐篮兔立牌",
+      "kind": "standee",
+      "rarity": "rare",
+      "series": "macaron_garden",
+      "bonus_mult": 1.08,
+      "color_hex": "#FFD8CC",
+      "accent_hex": "#FFAD99",
+      "icon_key": "collectible_standee_peach_picnic",
+      "desc": "钻进藤编野餐篮与水蜜桃合影的元气兔兔立牌，洋溢着初夏果园气息。"
+    },
+    {
+      "id": "badge_macaron_tower",
+      "name": "三层马卡龙塔吧唧",
+      "kind": "badge",
+      "rarity": "common",
+      "series": "macaron_garden",
+      "bonus_mult": 1.04,
+      "color_hex": "#F9B8CE",
+      "accent_hex": "#FFE28A",
+      "icon_key": "collectible_badge_macaron_tower",
+      "desc": "粉、黄、薄荷三色马卡龙叠成的小甜品塔徽章，贴纸白边格外俏皮。"
+    },
+    {
+      "id": "badge_cherry_soda",
+      "name": "樱桃气泡水吧唧",
+      "kind": "badge",
+      "rarity": "rare",
+      "series": "macaron_garden",
+      "bonus_mult": 1.07,
+      "color_hex": "#F5A6BA",
+      "accent_hex": "#EB7A92",
+      "icon_key": "collectible_badge_cherry_soda",
+      "desc": "双层滴胶材质的樱桃气泡水吧唧，轻轻晃动还能看到晶莹水滴高光。"
+    },
+    {
+      "id": "standee_caramel_chef",
+      "name": "焦糖布丁主厨立牌",
+      "kind": "standee",
+      "rarity": "epic",
+      "series": "caramel_bakery",
+      "bonus_mult": 1.15,
+      "color_hex": "#F4DFC0",
+      "accent_hex": "#B88456",
+      "icon_key": "collectible_standee_caramel_chef",
+      "desc": "顶着高高厨师帽端着焦糖布丁的木质底座立牌，散发温暖绘本烘焙风。"
+    },
+    {
+      "id": "standee_matcha_teapot",
+      "name": "抹茶茶壶兔立牌",
+      "kind": "standee",
+      "rarity": "rare",
+      "series": "caramel_bakery",
+      "bonus_mult": 1.08,
+      "color_hex": "#E3F2DB",
+      "accent_hex": "#8CB87B",
+      "icon_key": "collectible_standee_matcha_teapot",
+      "desc": "从胖嘟嘟陶瓷茶壶里探出两只长耳朵的抹茶糯米兔立牌，疗愈力满分。"
+    },
+    {
+      "id": "badge_honey_waffle",
+      "name": "蜂蜜华夫饼吧唧",
+      "kind": "badge",
+      "rarity": "common",
+      "series": "caramel_bakery",
+      "bonus_mult": 1.04,
+      "color_hex": "#FFE9A8",
+      "accent_hex": "#D6A577",
+      "icon_key": "collectible_badge_honey_waffle",
+      "desc": "酥脆格子华夫饼浇上亮晶晶琥珀蜂蜜，中心压着一块融化的小黄油。"
+    },
+    {
+      "id": "badge_truffle_box",
+      "name": "黑巧松露礼盒吧唧",
+      "kind": "badge",
+      "rarity": "rare",
+      "series": "caramel_bakery",
+      "bonus_mult": 1.07,
+      "color_hex": "#9E7663",
+      "accent_hex": "#FFE28A",
+      "icon_key": "collectible_badge_truffle_box",
+      "desc": "烫金丝带丝绒质感的生巧礼盒吧唧，是甜品收藏家最爱的复古单品。"
+    },
+    {
+      "id": "standee_starry_observatory",
+      "name": "星夜观星兔幻彩立牌",
+      "kind": "standee",
+      "rarity": "legendary",
+      "series": "starry_dream",
+      "bonus_mult": 1.25,
+      "color_hex": "#D8C8F2",
+      "accent_hex": "#FFE28A",
+      "icon_key": "collectible_standee_starry_observatory",
+      "desc": "星夜紫罗兰兔透过黄铜望远镜仰望银河的流麻幻彩立牌，摇晃时星粉漫天飞舞！"
+    },
+    {
+      "id": "standee_goldleaf_crown",
+      "name": "金箔星糖皇冠立牌",
+      "kind": "standee",
+      "rarity": "legendary",
+      "series": "starry_dream",
+      "bonus_mult": 1.25,
+      "color_hex": "#FFF2C2",
+      "accent_hex": "#F8C95A",
+      "icon_key": "collectible_standee_goldleaf_crown",
+      "desc": "戴着砂糖皇冠的皇家金箔星糖兔典藏立牌，烫金边框尽显糖果塔镇馆之宝风采。"
+    },
+    {
+      "id": "badge_sakura_moon",
+      "name": "樱花新月流沙吧唧",
+      "kind": "badge",
+      "rarity": "epic",
+      "series": "starry_dream",
+      "bonus_mult": 1.12,
+      "color_hex": "#FFD6E5",
+      "accent_hex": "#F8C95A",
+      "icon_key": "collectible_badge_sakura_moon",
+      "desc": "内置粉色流沙亮片的新月樱花吧唧，兔兔正坐在弯月秋千上赏樱。"
+    },
+    {
+      "id": "badge_lavender_prism",
+      "name": "薰衣草星尘镭射吧唧",
+      "kind": "badge",
+      "rarity": "epic",
+      "series": "starry_dream",
+      "bonus_mult": 1.12,
+      "color_hex": "#DDD0F6",
+      "accent_hex": "#A78BD9",
+      "icon_key": "collectible_badge_lavender_prism",
+      "desc": "采用碎玻璃镭射覆膜的梦幻薰衣草吧唧，随角度流转柔紫与浅金虹彩。"
+    }
+  ]
+}

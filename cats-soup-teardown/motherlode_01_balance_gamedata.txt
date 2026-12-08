@@ -1,0 +1,842 @@
+
+======================================================================
+CLASS defWorkType
+======================================================================
+--- Fields (10) ---
+  None = 0
+  Cook = 1
+  Material = 2
+  Energy = 3
+  Function = 4
+  Premium = 8
+  EventWork_Season = 11
+  EventWork_Standard = 12
+  Kitty_House = 13
+  Kitty_Rest = 14
+
+======================================================================
+CLASS defWorkIndex
+======================================================================
+--- Fields (160) ---
+  None = -1
+  Soup = 0
+  Juice = 7
+  Fry = 17
+  Carrot = 1
+  Cabbage = 4
+  Corn = 9
+  Acorn = 13
+  Broccoli = 16
+  Lemon = 19
+  Honey = 21
+  Wheat = 23
+  Daikon = 25
+  Pumpkin = 27
+  Mushroom = 29
+  Celery = 31
+  Walnut = 33
+  Lotus = 35
+  Grape = 37
+  Cucumber = 39
+  SugarCane = 40
+  Strawberry = 42
+  Oats = 45
+  Garlic = 47
+  Pineapple = 49
+  Papaya = 51
+  Sesame = 53
+  Cheese = 55
+  Apple = 57
+  Redbean = 59
+  Mangosteen = 61
+  Asparagus = 63
+  Potato = 65
+  Avocado = 67
+  Onion = 69
+  Peanut = 71
+  Tomato = 73
+  Olive = 75
+  Beet = 77
+  Orange = 79
+  SunflowerSeeds = 81
+  StarFruit = 83
+  BambooShoots = 85
+  Basil = 88
+  WaterMelon = 91
+  Eggplant = 93
+  Tabasco = 95
+  Pomegranate = 98
+  SweetPotato = 600
+  GinsengCut = 602
+  GrindCoffeeBeans = 604
+  Memile = 606
+  FigCut = 608
+  PitchCut = 610
+  BananaPeel = 612
+  DragonFruit = 614
+  WalnutCrack = 616
+  CucumberPeeling = 618
+  Chickpeas = 620
+  Kakao = 622
+  SlicePear = 624
+  Vanilla = 626
+  Violet = 628
+  Melon = 630
+  LeekCut = 632
+  SliceSkyApple = 634
+  KiwiCut = 636
+  Treasure = 3
+  Jar = 5
+  Board = 8
+  Fishing = 10
+  Balloon = 12
+  Crane = 14
+  Aquarium = 33
+  ElephantTrader = 87
+  MusicPlayer = 90
+  BasketBall = 97
+  Tree = 2
+  Trampolin = 6
+  Flower = 11
+  Chair = 15
+  FireWork = 18
+  Hammock = 20
+  Tent = 22
+  Spring = 24
+  Paint = 26
+  Guitar = 28
+  Horse = 30
+  Bar = 32
+  Swing = 34
+  Picnic = 36
+  CatWheel = 41
+  ToyCar = 43
+  WatchTV = 44
+  Watermill = 46
+  CampFire = 48
+  Telescope = 50
+  HomeGym = 52
+  TeaTime = 54
+  Karaoke = 56
+  Pinata = 58
+  RockingHorse = 60
+  DiscJockey = 62
+  Knitting = 64
+  Timpani = 66
+  Gardening = 70
+  IceCream = 72
+  Catball = 74
+  CatTower = 76
+  Block = 78
+  BalloonDart = 84
+  Nest = 86
+  Soccer = 89
+  Piano = 92
+  Neolttwigi = 94
+  MarryGoRound = 96
+  JumpingBall = 99
+  IceSledding = 601
+  Slingshot = 603
+  WhackAMole = 605
+  Arcadegame = 607
+  FlowerArrange = 609
+  Bubble = 611
+  Golf = 613
+  Surfing = 615
+  CakeEating = 617
+  Yoga = 619
+  CrossStitch = 621
+  CocoaDrink = 623
+  Pottery = 625
+  Penpal = 627
+  CoffeeTime = 629
+  FishMobile = 631
+  MagicShow = 633
+  CloudSwing = 635
+  WaterSlide = 637
+  FairyTree = 101
+  Turtle = 102
+  Ghost = 103
+  Herb = 104
+  IceCave = 105
+  Sauce = 106
+  Sloth = 107
+  EventPlace = 108
+  MagicLibrary = 109
+  Observatory = 110
+  FurnitureShop = 111
+  UnitStorage = 112
+  EventPlace2 = 116
+  PictureStudio = 117
+  EventPlace3 = 118
+  Kitty_TripShop = 401
+  Kitty_House_Standard = 402
+  Kitty_House_Standard2 = 403
+  Kitty_House_Standard3 = 404
+  Kitty_Rest_SpringBall = 405
+  EventWork = 501
+  TourTask = 1000
+  Cooking = 1001
+  MagicWork = 1002
+
+======================================================================
+CLASS GameData
+======================================================================
+--- Fields (346) ---
+  userID
+  memberID
+  sentInitGem
+  mapSize
+  maxMapSize
+  createTime
+  themeType
+  nextCheckTime
+  timeCount
+  timeOffset
+  weatherType
+  gold
+  energy
+  gem
+  freeGem
+  coin
+  vouchers
+  voucherDaily
+  offlineGold
+  offlineEnergy
+  offlineTime
+  equipBalloonSkin
+  autoBalloon
+  ltWorkData
+  ltFoodData
+  ltUnitData
+  ltEquipData
+  ltRecipeData
+  ltMailData
+  ltGoodsFurniture
+  ltPremiumBuild
+  ltEventPlace
+  ltGuest
+  fishInvenDataList
+  fishBookDataList
+  fishAquariumData
+  ltBall
+  ltFurniture
+  ltPurchase
+  achieveData
+  missionData
+  seasonMissionData
+  mainEvent
+  mainEventStart
+  mainEventExpired
+  seasonEvent
+  montlyEvent
+  soupPassEvent
+  welcomeEvent
+  miniGameEvent
+  subGameEvent
+  dailyEvent_Season
+  dailyEvent_Day
+  passEvent_Season
+  newPassEvent
+  dailyReward
+  specialOrder
+  ticket_gold
+  ticket_energy
+  ticket_treasure
+  ticket_change
+  ticket_select
+  ticket_select_random
+  ticket_limitedChange
+  ticket_change_kitty
+  collections
+  fakeAdsCount
+  ltPushEvent
+  vipPoint
+  ltAbusing
+  adsExp
+  adsWatchNTimes
+  ltPlayList
+  ltThemeList
+  ltLampList
+  tutorialFinish
+  lampType
+  doubleSpeedEndTime
+  extraFishingCount
+  extraCapsuleCount
+  extraBasketBallCount
+  socialPageOn
+  linkOn
+  specialItem
+  offerWallCredit
+  instanceEventComplete
+  consumableItem
+  ItCatalog
+  ownWorkSkins
+  ownSignSkins
+  ownTimerSkins
+  ownBalloonSkins
+  playPoint
+  accessPoint
+  accessComplete
+  ltLayerData
+  ltPropData
+  ltArrageFloorData
+  ltArrageCarpetData
+  ltArrageLeftWallData
+  ltArrageRightWallData
+  ltArrageDotFData
+  ltArrageDotLwData
+  ltArrageDotRwData
+  showLayer
+  pointLevel
+  attendanceIndex
+  attendanceMonth
+  ltEventBall
+  eventCraneCount
+  eventCraneAdd
+  nextEventCraneTime
+  ltCatgiftData
+  pictureBookData
+  ltKittyData
+  travelPoint
+  ltPhotoData
+  ltWaitTravelData
+  ltvTime01
+  ltvTimes
+  lowPriceTime01
+  lowPriceTime02
+  adsViewCount
+  adsViewRecord
+  isMemoryHackV4
+  isMemoryHackSendToServerV4
+  isSkipMemoryHackV4
+  goldCheckV4
+  energyCheckV4
+  gemCheckV4
+  freeGemCheckV4
+  slothReward
+  surpriseRefreshTime
+  surpriseStore
+  surprisePurchase
+  addSurpriseSlot
+  surpriseStoreRefreshCount
+  surpriseImmediateEndTime
+  surpriseImmediateOpenCount
+  ltShopAdsItemPurchase
+  welcomeCoin
+  welcomeEventTime
+  welcomeVersion
+  ltEventDestination
+  lastPlayBgm
+  isBgmshuffle
+  isBgmPlayOne
+  bgmPlayOrder
+  basketball_highscore
+  souvenirToken
+  telescopeData
+  collaboBannerReward
+  collaboBannerRewards
+  snailRewardData
+  autoFunctionPlay
+  specialFishingCount
+  specialThemeMoneyDatas
+  specialThemeShopBuyCountDatas
+  optionData
+  ltMapData
+  cloudLastSaveTime
+  magnetBoardData
+  ltMagnetInven
+  myRoomPresetDatas
+  showRoomPresetDatas
+  buildInfoData
+  recommendRewardData
+  showAdsDailyCountData
+  systemSaveData
+  userProfileData
+  loginLinkReward
+  wishlistDatas
+  dailyGoldEventData
+  paymentInfo
+  returnMissionStartDate
+  returnVersion
+  returnMissionCats
+  returnMissionSelectedCat
+  returnMissionData
+  returnMissionRelayData
+  recovery_finish
+  ingameNoticeRewardData
+  soupPassGameData
+  totalObservatoryPlayCount
+  photoOutline
+  photoSticker
+  mapExpansionRewardIndex
+  renameTime
+  lastloginTime
+  doubleSpeedAdd
+  frogTimes
+  snailTimes
+  photoTimes
+  catGiftTimes
+  platform [prop]
+  paymentTotal
+  paymentDaily
+  ltAnnouncement
+  ltBroadcast
+  flags
+  survey
+  adsTotal
+  adsReal
+  seservation
+  freeDelivery
+  freeAdsTime
+  freeDeliveryTicket
+  freeAdsTimeTicket
+  freeTravelCat
+  ltNewSeasonEventData
+  newDailySeasonData
+  adsShopData
+  eventPassMissionData
+  newEventPassMissionData
+  travelKittens
+  ltEndPhotoData
+  screenShotShareCount
+  playPointDailyGetMax
+  dicsFunSwitch
+  newSnailTimes
+  collect
+  stampLotteryResultS
+  stampLotteryMineRoleId
+  stampLotteryMineLevel
+  findSkill
+  sideBarRewards
+  firstSideBarRewards
+  shortcutRewards
+  firstShortcutRewards
+  feedSubscribeRewards
+  migration
+  migrated
+  followGifts
+  questWx
+  lastSignWx
+  signWx
+  likeWx
+  lastAcrossDateWx
+  omniChecked
+  stampLotteryName
+  stampLotteryPhone
+  stampLotteryCity
+  stampLotteryProvince
+  stampLotteryAddr
+  ltSocialMediaReward
+  comment
+  post
+  questShowWx
+  ltMailLogData
+  community
+  snailFreeTimes
+  lastFrogSnail
+  lastNewSnail
+  ltInviteeLf
+  ltInviteReward
+  appReview
+  mainTaskData
+  fishLevel
+  fishExp
+  autoFish
+  fishCoin
+  ltFishBait
+  ltFishStageRewardData
+  ltFishPicture
+  useBait
+  fishHook
+  likeCount
+  beLikedCount
+  productIndex
+  weekLikeCount
+  ltWeekLikeRewards
+  ltMyProductId
+  ltRandomProductId
+  ltRandomProductIdLike
+  dicMagazineEditorRecommend
+  ltMyMagazine
+  ltMagazineDaily
+  eventObservatoryData
+  returnEventData
+  ltIllustrated
+  ltFirstPayGiftData
+  cardGameEventData
+  tourTaskData
+  cookData
+  ltSouvenirs
+  tourPassData
+  newEventDailyLoginData
+  eventChristmasData
+  eventNewYearData
+  ltDesignDraw
+  ltPresetRoom
+  surpriseShopRefreshNum
+  surpriseShopReward
+  playerInfo
+  ltAvatars [prop]
+  ltAvatarFrames [prop]
+  ltFriendData [prop]
+  ltAddFriendData [prop]
+  ltReqFriendData [prop]
+  ltVisitRecordData [prop]
+  ltLikeMonthRankData [prop]
+  ltLikeTotalRankData [prop]
+  ltCleanUserData [prop]
+  arrayGiftData [prop]
+  likeData [prop]
+  likeState [prop]
+  acceptGift [prop]
+  disturb [prop]
+  eventWishPoolData
+  towerMagazineData
+  crystal [prop]
+  ltMagicWork
+  magicWorkSkin
+  magicWorkCoin
+  likeDataEx [prop]
+  ltUnitDataEx [prop]
+  ltLayerDataEx [prop]
+  ltPropDataEx [prop]
+  ltArrageFloorDataEx [prop]
+  ltArrageCarpetDataEx [prop]
+  ltArrageLeftWallDataEx [prop]
+  ltArrageRightWallDataEx [prop]
+  ltArrageDotFDataEx [prop]
+  ltArrageDotLwDataEx [prop]
+  ltArrageDotRwDataEx [prop]
+  showLayerEx [prop]
+  ltInteractionData [prop]
+  ltMedalData [prop]
+  medalProgressData [prop]
+  annivCoin [prop]
+  todayAnnivCoin [prop]
+  ltChapterInfoYearDatas [prop]
+  adsRestitution [prop]
+  missionYearData [prop]
+  blindBoxShopData [prop]
+  accumulateGem [prop]
+  gameStationData [prop]
+  pirateMonkeyEndTime [prop]
+  autoFishPenguinEndTime [prop]
+  pirateMonkeyExperience [prop]
+  autoFishPenguinExperience [prop]
+  dicExperienceData [prop]
+  inviteBind [prop]
+  ltRecharges [prop]
+  playCatCount [prop]
+  playCatTime [prop]
+--- Methods (1) ---
+  InitData()
+
+======================================================================
+CLASS InitKind
+======================================================================
+--- Fields (36) ---
+  value__
+  InitOfflineTime = 0
+  InitGold = 1
+  InitEnergy = 2
+  InitGem = 3
+  InitCoin = 4
+  MINGACHACOUNT = 5
+  MAXGACHACOUNT = 6
+  BALLOONTOUCH = 7
+  Income_Jini = 8
+  Income_Balloon = 9
+  Income_SpecialOrder = 10
+  Income_Frog = 11
+  Income_ScreenShot = 12
+  CheckTimeSize = 13
+  DayTimeLength = 14
+  CriticalCookFactor = 15
+  OfflineAdsFactor = 16
+  DoubleSpeedFactor = 17
+  CriticalCookRate = 18
+  NightEnergyFactor = 19
+  SwanDiscountFactor = 20
+  ExpandFactor = 21
+  SaleFactor = 22
+  TreasureOpen_Ads = 23
+  TreasureOpen_Gem = 24
+  FIXGACHACOUNT = 25
+  DailyFakeAdsLimit = 26
+  Sloth0 = 27
+  Sloth1 = 28
+  Sloth2 = 29
+  Sloth3 = 30
+  Income_Snail = 31
+  CatGift_Chance = 32
+  CatGift_Amount = 33
+  SkillOptionPrice = 34
+
+======================================================================
+CLASS BALANCE
+======================================================================
+--- Fields (257) ---
+  InitOfflineTime [prop]
+  InitGold [prop]
+  InitEnergy [prop]
+  InitGem [prop]
+  InitCoin [prop]
+  MINGACHACOUNT [prop]
+  MAXGACHACOUNT [prop]
+  BALLOONTOUCH [prop]
+  Income_Jini [prop]
+  Income_Balloon [prop]
+  Income_SpecialOrder [prop]
+  Income_Frog [prop]
+  Income_ScreenShot [prop]
+  CheckTimeSize [prop]
+  DayTimeLength [prop]
+  CriticalCookFactor [prop]
+  OfflineAdsFactor [prop]
+  DoubleSpeedFactor [prop]
+  CriticalCookRate [prop]
+  NightEnergyFactor [prop]
+  SwanDiscountFactor [prop]
+  ExpandFactor [prop]
+  SaleFactor [prop]
+  TreasureOpen_Ads [prop]
+  TreasureOpen_Gem [prop]
+  FIXGACHACOUNT [prop]
+  DailyFakeAdsLimit [prop]
+  Sloth0 [prop]
+  Sloth1 [prop]
+  Sloth2 [prop]
+  Sloth3 [prop]
+  Income_Snail [prop]
+  CatGift_Chance [prop]
+  CatGift_Amount [prop]
+  SkillOptionPrice [prop]
+  PerMinute_PlayPoint [prop]
+  Max_AccessPoint [prop]
+  UseAds_PlayPoint [prop]
+  UseMontlyPass_PlayPoint [prop]
+  PerView_AdsStamp [prop]
+  MaxStamp_PerDay [prop]
+  Editor_TimeDelay [prop]
+  Rating_MapSize [prop]
+  Daily_Furniture_Normal_CostRate [prop]
+  Daily_Furniture_Limit_Have_CostRate [prop]
+  Daily_Furniture_Limit_NoHave_CostRate [prop]
+  Active_WelcomeEvent_Term [prop]
+  Duration_WelcomeEvent [prop]
+  BasketBall_ReadyTime [prop]
+  BasketBall_PlayTime [prop]
+  BasketBall_Score [prop]
+  KittyTravel_DefaultToken [prop]
+  KittyTravel_HeartLevelAddToken [prop]
+  Use_iMessage_Collabo [prop]
+  Duration_WelcomeEventBooster [prop]
+  ReturnUserCooldown [prop]
+  TelescopeSeasonEndRemainDay [prop]
+  TravelMagnetProbability [prop]
+  TravelTokenMinCount [prop]
+  TravelTokenMaxCount [prop]
+  GuestMaxCount [prop]
+  MiniGame_TopScore_1 [prop]
+  MiniGame_TopScore_2 [prop]
+  MiniGame_TopScore_3 [prop]
+  MiniGame_TopScore_4 [prop]
+  MiniGame_TopScore_5 [prop]
+  Min_Nickname_ByteLength [prop]
+  Max_Nickname_ByteLength [prop]
+  Max_Introduction_ByteLength [prop]
+  Nickname_Change_Time [prop]
+  Special_ScreenShot_MapSize [prop]
+  Special_ScreenShot_Count [prop]
+  Special_ScreenShot_Rate [prop]
+  Special_Balloon_MapSize [prop]
+  Special_Balloon_Count [prop]
+  Special_Balloon_Rate [prop]
+  Special_Balloon_TOUCH [prop]
+  Special_Balloon_Income [prop]
+  Special_GoldBox_MapSize [prop]
+  Special_GoldBox_Count [prop]
+  Special_GoldBox_Rate [prop]
+  Special_GoldBox_Income [prop]
+  Special_Balloon_2Set_Rate [prop]
+  Special_Balloon_3Set_Rate [prop]
+  Special_Balloon_5Set_Rate [prop]
+  Speical_ScreenShot_Income [prop]
+  BlessCookRate [prop]
+  Special_Balloon_Show_Delay [prop]
+  Furniture_Arrange_Filter_Limit_Count [prop]
+  MapReward_Income [prop]
+  Miniroom_Max_Deploy_Sticker_Count [prop]
+  MailExpire_Time [prop]
+  MagicLibraryAddTime [prop]
+  HerbAddTime [prop]
+  FoodMonthlyPassRate [prop]
+  AdsTimeCD [prop]
+  DayLength [prop]
+  SEASON_EVENT_CREATE_FOOD_ID [prop]
+  SeasonEventFoodRate [prop]
+  FreeEquipId [prop]
+  broadCastSpeed [prop]
+  snailList [prop]
+  adLookTime [prop]
+  pirateMonkey [prop]
+  ads_package_135 [prop]
+  ads_package_136 [prop]
+  ads_package_137 [prop]
+  ads_package_138 [prop]
+  Cat_Skill_TaskId [prop]
+  DoubleSpeedAddLimit [prop]
+  DoubleSpeedTime [prop]
+  FurnitureRefreshTime [prop]
+  Travel_Point
+  FrogTimes [prop]
+  SnailTimes [prop]
+  PHOTO_MAX [prop]
+  CATGIFT_MAX [prop]
+  BUTTERFLY_MAX [prop]
+  BUFF_SPEED_UP_WORK_1271 [prop]
+  DAILY_SHARE_COUNT [prop]
+  SHARE_REWARD [prop]
+  SHARE_REWARD_EVENT_CHRISTMAS [prop]
+  FULL_SCREEN_SIZE [prop]
+  FULL_SCREEN_RATIO [prop]
+  NEW_SEASON_PALACE_STAMP_REWARD [prop]
+  Asset_GugongSwitch [prop]
+  GUGONG_SHARE [prop]
+  Asset_AccountMigrationTime [prop]
+  SOCIAL_MEDIA_REWARD [prop]
+  WEIXIN_SHARE_REWARD [prop]
+  FROG_LIMIT_BUILD_ID [prop]
+  APP_REVIEW_POPUP_CAT_COUNT [prop]
+  APP_REVIEW_POPUP_ONLINE_TOTAL [prop]
+  APP_REVIEW_POPUP_PAY_TOTAL [prop]
+  DIVIDE_VALUE [prop]
+  BUILDVIEW_LOCK_MAXCOUNT [prop]
+  WEATHER_RANDOM_WEIGHTS [prop]
+  Shop_Asset_Monthly_AdFree [prop]
+  First_Special_Order_TaskID [prop]
+  Asset_CatGiftDoubleTime [prop]
+  Asset_EventObservatoryRebateTimeOne [prop]
+  Asset_EventObservatoryRebateTimeTwo [prop]
+  Fish_Rate_Up_Time [prop]
+  KittyFriend_Rate_Up_Time [prop]
+  Cat_Rate_Up_Time [prop]
+  Fish_Rate_Up_ShopIndex [prop]
+  KittyCatFriend_Rate_Up_ShopIndex [prop]
+  TourSouvenir_Rate_Up_ShopIndex [prop]
+  Cat_Rate_Up_ShopIndex [prop]
+  Cat_Rate_Up_Type [prop]
+  Magazine_Upload_num
+  Magazine_Unlock_Furniture_num
+  Magazine_Period_num
+  Magazine_EveryDay_Top_num
+  SHOP_OPTIONAL_ID [prop]
+  EventReturnTimes [prop]
+  EventReturnDuringDay [prop]
+  First_Shop_Pack1 [prop]
+  First_Shop_Pack2 [prop]
+  First_Shop_Pack3 [prop]
+  TOUR_TASK_SKILL_VALUE
+  TOUR_TASK_ADS_COUNT
+  TOUR_TASK_REFRESH_ADS_COUNT
+  TOUR_TASK_REFRESH_ADS_COUNT_ADD
+  TOUR_TASK_BUY_SPIRIT [prop]
+  TOUR_TASK_FREE_REFRESH_COUNT
+  TOUR_TASK_COMPLETE [prop]
+  TOUR_TASK_COMPLETE_TIME
+  TOUR_TASK_REFRESH_GEM
+  TOUR_TASK_MAX_LEVEL
+  TOUR_TASK_REDUCE_TIME
+  NEW_EVENT_PASS_TIME [prop]
+  TOUR_PASS_BUY_POINT [prop]
+  TOUR_PASS_EXTRA_ADD [prop]
+  COOK_TASTE_EXTRA_POINTS
+  EventCardGameTime [prop]
+  EventWishPoolTime [prop]
+  Asset_HolidayShopTime [prop]
+  THEME_MONEY [prop]
+  THEME_NPC_INTEVAL_TIME [prop]
+  THEME_NPC_HIDDEN_GUEST_BALLOONTOUCH [prop]
+  THEME_NPC_HIDDEN_GUEST_SCREENSHOPREWARD [prop]
+  THEME_NPC_HIDDEN_GUEST_SELLFOOD [prop]
+  THEME_NPC_HIDDEN_GUEST_INTEVAL_TIME [prop]
+  ShopPackSell [prop]
+  DESIGN_DRAW_MAX_SLOt_COUNT [prop]
+  DESIGN_DRAW_COLLECT_PROGRESS [prop]
+  DESIGN_DRAW_UNLOCK_SLOt_GEM [prop]
+  PRESET_ROOM_SAVE_COUNT [prop]
+  PRESET_ROOM_SAVE_FURNCTION_COUNT [prop]
+  EVENT_NEW_YEAR_TIME [prop]
+  EVENT_CHRISTMAS_TIME [prop]
+  Asset_PaidSevenDailyEventTime [prop]
+  lstEventConfigItems [prop]
+  SURPRISE_STORE_POOL [prop]
+  SURPRISE_STORE_REFRESH_GEM [prop]
+  SURPRISE_STORE_REFRESH_COUNT [prop]
+  SURPRISE_STORE_GOLD_SECOND [prop]
+  SURPRISE_STORE_TIME [prop]
+  SURPRISE_STORE_SLOT_NUM [prop]
+  FRIEND_SYSTEM_UNLOCK_CONDITION [prop]
+  MAX_FRIEND_COUNT [prop]
+  FRIEND_REQUEST_LIMIT [prop]
+  NICKNAME_LENGTH_LIMIT [prop]
+  FIND_NAME_LENGTH_LIMIT [prop]
+  CAN_RENAME_COOLDOWN [prop]
+  LIKE_COUNT_LIMIT [prop]
+  GIFT_DAILY_SEND_LIMIT [prop]
+  GIFT_DAILY_RECEIVE_LIMIT [prop]
+  RECEIVE_FURNITURE_COIN [prop]
+  RECEIVE_LOVE_POINT [prop]
+  SEND_GIFT_LOVE_POINT [prop]
+  DAILY_PETTING_CAT_LIMIT [prop]
+  EVERY_FRIEND_PETTING_LIMIT [prop]
+  RATE_TRIGGER_PETTING_CAT [prop]
+  CHAPTER_INFO_YEAR_TIME [prop]
+  MISSION_YEAR_TIME [prop]
+  ANNIV_COIN_SNAIL [prop]
+  ANNIV_COIN_BUTTERFLY [prop]
+  ANNIV_COIN_DAILY_LIMIT [prop]
+  SlothOffersDateTime [prop]
+  SlothOffersCost [prop]
+  SlothOffersBannerRes [prop]
+  SlothOffersProductId [prop]
+  SlothOffersRestitution [prop]
+  GUEST_EFFECT_MAX_COUNT [prop]
+  GUEST_EFFECT_VALUE [prop]
+  MIN_DIAMOND_REQUIREMENT [prop]
+  MAX_CUMULATIVE_DIAMOND [prop]
+  GemBoxDateTime [prop]
+  SIDE_BAR_REWARDS [prop]
+  FIRST_SIDE_BAR_REWARDS [prop]
+  ADD_SHORTCUT_REWARDS [prop]
+  FIRST_ADD_SHORTCUT_REWARDS [prop]
+  FOLLOW_FOR_GIFTS [prop]
+  FEED_SUBSCRIBE_REWARDS [prop]
+  TT_SHARE_TEMPLATEID [prop]
+  TOWER_MAGAZINE_PROP_MAX_NUM [prop]
+  TOWER_MAGAZINE_LIKE_MAX_NUM [prop]
+  TOWER_MAGAZINE_SIFT_VALUE [prop]
+  MOLE_EXPERIENCE [prop]
+  PIRATE_MONKEY_EXPERIENCE [prop]
+  PENGUIN_EXPERIENCE [prop]
+  MAGIC_WORK_SEASON [prop]
+  InvitationDateTime [prop]
+  INVITATION_REWARDS [prop]
+  CUSTOMER_TYPE [prop]
+  MAX_OBSERV_COUNT [prop]
+  TOTAL_RECHARGE_NUMBER [prop]
+  MISSION_YEAR_GEM [prop]
+  KITTY_CHANGE_COST [prop]
+  COLLABO_BANNER_REWARDS [prop]
+  MAX_CAT_PLAY_COUNT [prop]
+  CAT_PLAY_INTERVAL_SECONDS [prop]
+  SoupPassInit [prop]
+  dicValue
+  dicValue2
+--- Methods (5) ---
+  GetValue(key)
+  GetValueByFloat(key)
+  GetValue2(key)
+  LoadEventConfigItem(baseStr)
+  InitConfigParam()

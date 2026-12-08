@@ -1,0 +1,400 @@
+﻿=== 1. UNITY RUNTIME CONFIG FILES ===
+
+--- assets/bin/Data/boot.config ---
+gfx-threading-mode=4
+wait-for-native-debugger=0
+hdr-display-enabled=0
+gc-max-time-slice=3
+androidStartInFullscreen=1
+android-preferred-data-location=1
+build-guid=0dc5554000d34889ae580a6bf53519a7
+
+--- assets/bin/Data/unity_app_guid ---
+8cf4f54d-858d-48be-8c9a-ab01cdf30aa8
+
+--- assets/UnityServicesProjectConfiguration.json ---
+{"Keys":["com.unity.services.core.environment-name","com.unity.services.core.version","com.unity.services.core.initializer-assembly-qualified-names","com.unity.services.analytics.version","com.unity.services.analytics.initializer-assembly-qualified-names","com.unity.purchasing.version","com.unity.purchasing.initializer-assembly-qualified-names","com.unity.services.core.all-package-names"],"Values":[{"m_Value":"develop","m_IsReadOnly":false},{"m_Value":"1.18.0","m_IsReadOnly":true},{"m_Value":"Unity.Services.Core.Registration.CorePackageInitializer, Unity.Services.Core.Registration, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null;Unity.Services.Core.Internal.IInitializablePackageV2, Unity.Services.Core.Internal, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null;Unity.Services.Core.Editor.StatusInitializer, Unity.Services.Core.Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","m_IsReadOnly":true},{"m_Value":"6.3.0","m_IsReadOnly":true},{"m_Value":"Ua2CoreInitializeCallback, Unity.Services.Analytics, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","m_IsReadOnly":true},{"m_Value":"5.1.2","m_IsReadOnly":true},{"m_Value":"UnityEngine.Purchasing.Registration.IapCoreInitializeCallback, Unity.Purchasing.Stores, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null","m_IsReadOnly":true},{"m_Value":"com.unity.services.core;com.unity.services.analytics;com.unity.purchasing","m_IsReadOnly":false}]}
+
+--- assets/google-services-desktop.json ---
+{
+  "project_info": {
+    "project_number": "863483125923",
+    "project_id": "potions-and-spells-475314",
+    "storage_bucket": "potions-and-spells-475314.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:863483125923:ios:d66952d5f8aa5c24975f16",
+        "android_client_info": {
+          "package_name": "com.rogueharbour.potionsandspells"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyAa***REDACTED***JcAU"
+        }
+      ],
+      "services": {
+        "analytics_service": {
+          "status": 0
+        },
+        "appinvite_service": {
+          "status": 1
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
+
+--- assets/info.txt ---
+name: Singular-v12.11.0-03ae108.master
+env: release
+git_commit: 03ae108
+git_branch: master
+version_name: 12.11.0
+version_code:1
+build_date: Mon, 26 Jan 2026 14:28:26 +0000
+
+--- info.txt ---
+name: Singular-v12.11.0-03ae108.master
+env: release
+git_commit: 03ae108
+git_branch: master
+version_name: 12.11.0
+version_code:1
+build_date: Mon, 26 Jan 2026 14:28:26 +0000
+
+--- assets/bm_networks/gam.bmnetwork ---
+{"classpath":"io.bidmachine.ads.networks.gam.GAMConfig","name":"gam","sdk_version":"","version":"3.8.0.3"}
+
+--- assets/bm_networks/gam_dynamic.bmnetwork ---
+{"classpath":"io.bidmachine.ads.networks.gam_dynamic.GAMConfig","name":"gam_dynamic","sdk_version":"","version":"3.8.0.0"}
+
+--- assets/template/metadata.json ---
+{
+  "https://local.com/sct/and/17.1.1/a260317_video904.zip": {
+    "name": "Root",
+    "path": "video904"
+  },
+  "https://local.com/sct/and/17.1.1/a260421_video202.zip": {
+    "name": "Root",
+    "path": "video202"
+  },
+  "https://local.com/sct/and/17.1.1/a260317_ec404.zip": {
+    "name": "Root",
+    "path": "ec404"
+  },
+  "https://local.com/sct/and/17.0.4/a1215_ecPlayable.zip": {
+    "name": "Root",
+    "path": "ecPlayable"
+  },
+  "https://local.com/sct/and/17.0.5/a260430_customWebview.zip": {
+    "name": "Root",
+    "path": "customWebview"
+  },
+  "https://local.com/sct/and/17.1.1/260511/big201.zip": {
+    "name": "Root",
+    "path": "big201"
+  }
+}
+
+--- assets/iads/controllerVersion ---
+3114
+
+=== 2. SCRIPTING ASSEMBLIES (213 assemblies) ===
+  [type=2] (77): UnityEngine.dll, UnityEngine.AIModule.dll, UnityEngine.ARModule.dll, UnityEngine.AccessibilityModule.dll, UnityEngine.AdaptivePerformanceModule.dll, UnityEngine.AndroidJNIModule.dll, UnityEngine.AnimationModule.dll, UnityEngine.AssetBundleModule.dll, UnityEngine.AudioModule.dll, UnityEngine.ClothModule.dll, UnityEngine.ContentLoadModule.dll, UnityEngine.CoreModule.dll, UnityEngine.CrashReportingModule.dll, UnityEngine.DSPGraphModule.dll, UnityEngine.DirectorModule.dll, UnityEngine.GIModule.dll, UnityEngine.GameCenterModule.dll, UnityEngine.GraphicsStateCollectionSerializerModule.dll, UnityEngine.GridModule.dll, UnityEngine.HierarchyModule.dll, UnityEngine.HierarchyCoreModule.dll, UnityEngine.HotReloadModule.dll, UnityEngine.IMGUIModule.dll, UnityEngine.IdentifiersModule.dll, UnityEngine.ImageConversionModule.dll, UnityEngine.InputModule.dll, UnityEngine.InputForUIModule.dll, UnityEngine.InputLegacyModule.dll, UnityEngine.InsightsModule.dll, UnityEngine.JSONSerializeModule.dll, UnityEngine.LocalizationModule.dll, UnityEngine.MarshallingModule.dll, UnityEngine.MultiplayerModule.dll, UnityEngine.ParticleSystemModule.dll, UnityEngine.PerformanceReportingModule.dll, UnityEngine.PhysicsModule.dll, UnityEngine.Physics2DModule.dll, UnityEngine.PhysicsBackendPhysXModule.dll, UnityEngine.PropertiesModule.dll, UnityEngine.RenderAs2DModule.dll, UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll, UnityEngine.ScreenCaptureModule.dll, UnityEngine.ShaderRuntimeModule.dll, UnityEngine.ShaderVariantAnalyticsModule.dll, UnityEngine.SharedInternalsModule.dll, UnityEngine.SpriteMaskModule.dll, UnityEngine.SpriteShapeModule.dll, UnityEngine.StreamingModule.dll, UnityEngine.SubstanceModule.dll, UnityEngine.SubsystemsModule.dll, UnityEngine.TLSModule.dll, UnityEngine.TerrainModule.dll, UnityEngine.TerrainPhysicsModule.dll, UnityEngine.TextCoreFontEngineModule.dll, UnityEngine.TextCoreTextEngineModule.dll, UnityEngine.TextRenderingModule.dll, UnityEngine.TilemapModule.dll, UnityEngine.UIModule.dll, UnityEngine.UIElementsModule.dll, UnityEngine.UmbraModule.dll, UnityEngine.UnityAnalyticsModule.dll, UnityEngine.UnityAnalyticsCommonModule.dll, UnityEngine.UnityConnectModule.dll, UnityEngine.UnityConsentModule.dll, UnityEngine.UnityCurlModule.dll, UnityEngine.UnityWebRequestModule.dll, UnityEngine.UnityWebRequestAssetBundleModule.dll, UnityEngine.UnityWebRequestAudioModule.dll, UnityEngine.UnityWebRequestTextureModule.dll, UnityEngine.UnityWebRequestWWWModule.dll, UnityEngine.VFXModule.dll, UnityEngine.VRModule.dll, UnityEngine.VectorGraphicsModule.dll, UnityEngine.VehiclesModule.dll, UnityEngine.VideoModule.dll, UnityEngine.WindModule.dll, UnityEngine.XRModule.dll
+  [type=16] (136): AmplitudeSDKCore.dll, Armoury.Aws.dll, Armoury.BackendSupport.dll, Armoury.BackendSupport.PlayFabSupport.dll, Armoury.Cloud.dll, Armoury.Cloud.GooglePlay.dll, Armoury.CrontabParser.dll, Armoury.DataValidation.dll, Armoury.DebuggerUI.dll, Armoury.dll, Armoury.Economy.PlayFab.dll, Armoury.Economy.UnityIAP.dll, Armoury.Experiments.Curves.dll, Armoury.FacebookAudienceNetwork.dll, Armoury.Gachapon.dll, Armoury.GameClock.dll, Armoury.Goals.dll, Armoury.Guidance.dll, Armoury.iOSAppTT.dll, Armoury.Notification.dll, Armoury.Offers.dll, Armoury.Paperdoll.dll, Armoury.PlayerSupport.dll, Armoury.RemoteSaveSnapshots.dll, Armoury.RogueHarbourPublisherAnalytics.Cloud.dll, Armoury.RogueHarbourPublisherAnalytics.dll, Armoury.RogueHarbourPublisherAnalytics.ShopUI.dll, Armoury.RogueHarbourPublisherAnalytics.Soda.dll, Armoury.RogueHarbourPublisherAnalytics.Storyboard.dll, Armoury.RogueHarbourPublisherAnalytics.UIEntities.dll, Armoury.RogueOps.dll, Armoury.SaveQueue.dll, Armoury.ShopUI.dll, Armoury.Sideloading.dll, Armoury.Singular.dll, Armoury.Storyboard.dll, Armoury.TextMeshPro.dll, Armoury.Tooltip.dll, Armoury.UIEntities.dll, Armoury.UITools.dll, Armoury.UnityAnalytics.dll, Armoury.UserPrivilege.dll, Assembly-CSharp.dll, DOTween.Modules.dll, DOTweenPro.Scripts.dll, FacebookAnalytics.dll, Game.CaravanShopRotation.dll, Google.Play.Games.dll, Lofelt.NiceVibrations.dll, MaxSdk.Scripts.dll, MCPForUnity.Runtime.dll, PlayFab.dll, RTLTMPro.dll, SingularSDK.dll, spine-csharp.dll, spine-timeline.dll, spine-unity-examples.dll, spine-unity.dll, Unity.2D.Animation.Runtime.dll, Unity.2D.Common.Runtime.dll, Unity.2D.IK.Runtime.dll, Unity.2D.PixelPerfect.dll, Unity.2D.SpriteShape.Runtime.dll, Unity.2D.Tilemap.Extras.dll, Unity.Burst.dll, Unity.Collections.dll, Unity.InternalAPIEngineBridge.001.dll, Unity.InternalAPIEngineBridge.004.dll, Unity.Mathematics.dll, Unity.Multiplayer.Center.Common.dll, Unity.Notifications.Android.dll, Unity.Notifications.Unified.dll, Unity.Purchasing.AppleMacosStub.dll, Unity.Purchasing.AppleStub.dll, Unity.Purchasing.Codeless.dll, Unity.Purchasing.dll, Unity.Purchasing.Security.dll, Unity.Purchasing.SecurityCore.dll, Unity.Purchasing.Stores.dll, Unity.Purchasing.Utilities.dll, Unity.Recorder.Base.dll, Unity.Recorder.dll, Unity.RenderPipeline.Universal.ShaderLibrary.dll, Unity.RenderPipelines.Core.Runtime.dll, Unity.RenderPipelines.Core.Runtime.Shared.dll, Unity.RenderPipelines.Core.ShaderLibrary.dll, Unity.RenderPipelines.GPUDriven.Runtime.dll, Unity.RenderPipelines.ShaderGraph.ShaderGraphLibrary.dll, Unity.RenderPipelines.Universal.2D.Runtime.dll, Unity.RenderPipelines.Universal.Config.Runtime.dll, Unity.RenderPipelines.Universal.Runtime.dll, Unity.RenderPipelines.Universal.Shaders.dll, Unity.Services.Analytics.dll, Unity.Services.Core.Analytics.dll, Unity.Services.Core.Components.dll, Unity.Services.Core.Configuration.dll, Unity.Services.Core.Device.dll, Unity.Services.Core.dll, Unity.Services.Core.Environments.dll, Unity.Services.Core.Environments.Internal.dll, Unity.Services.Core.Internal.dll, Unity.Services.Core.Networking.dll, Unity.Services.Core.Registration.dll, Unity.Services.Core.Scheduler.dll, Unity.Services.Core.Telemetry.dll, Unity.Services.Core.Threading.dll, Unity.TextMeshPro.dll, Unity.Timeline.dll, Unity.UnifiedRayTracing.Runtime.dll, Unity.VisualScripting.Core.dll, Unity.VisualScripting.DocCodeExamples.dll, Unity.VisualScripting.Flow.dll, Unity.VisualScripting.State.dll, UnityEngine.UI.dll, Firebase.Analytics.dll, GoogleMobileAds.Common.dll, Unity.Collections.LowLevel.ILSupport.dll, GoogleMobileAds.dll, Firebase.App.dll, DemiLib.dll, Facebook.Unity.Settings.dll, Firebase.TaskExtension.dll, GoogleMobileAds.Core.dll, Facebook.Unity.dll, DOTween.dll, GoogleMobileAds.Ump.dll, Unity.VisualScripting.Antlr3.Runtime.dll, Firebase.Crashlytics.dll, Unity.Burst.Unsafe.dll, DOTweenPro.dll, Facebook.Unity.Android.dll, Newtonsoft.Json.dll, Firebase.Platform.dll, GoogleMobileAds.Android.dll, Google.MiniJson.dll, GoogleMobileAds.Ump.Android.dll
+
+=== 3. RUNTIME INITIALIZE ON LOADS (36 hooks) ===
+  [None] GoogleMobileAds.Common :: GoogleMobileAds.Common.Insight.CacheBaseProperties (unity=False)
+  [None] spine-unity :: Spine.Unity.AttachmentTools.AtlasUtilities.Init (unity=False)
+  [None] Unity.2D.Animation.Runtime :: UnityEngine.U2D.Animation.GpuDeformationSystem.CreateFallbackBuffer (unity=True)
+  [None] Unity.2D.Animation.Runtime :: .__JobReflectionRegistrationOutput__12640072059193112690.EarlyInit (unity=True)
+  [None] Unity.2D.Animation.Runtime :: .$BurstDirectCallInitializer.Initialize (unity=True)
+  [None] Unity.2D.IK.Runtime :: .$BurstDirectCallInitializer.Initialize (unity=True)
+  [None] Unity.2D.SpriteShape.Runtime :: .$BurstDirectCallInitializer.Initialize (unity=True)
+  [None] Unity.Burst :: .$BurstDirectCallInitializer.Initialize (unity=True)
+  [None] Unity.Collections :: .__JobReflectionRegistrationOutput__1652832624114795843.EarlyInit (unity=True)
+  [None] Unity.Collections :: .$BurstDirectCallInitializer.Initialize (unity=True)
+  [None] Unity.Purchasing.Codeless :: UnityEngine.Purchasing.CodelessIAPStoreListener.InitializeCodelessPurchasingOnLoad (unity=True)
+  [None] Unity.Purchasing.Stores :: UnityEngine.Purchasing.ProductServiceDependencyFactoryInjector.SetStoreManagerFactory (unity=True)
+  [None] Unity.Purchasing.Stores :: UnityEngine.Purchasing.PurchaseServiceDependencyFactoryInjector.SetStoreManagerFactory (unity=True)
+  [None] Unity.Purchasing.Stores :: UnityEngine.Purchasing.StoreManagerFactoryInjector.SetStoreManagerFactory (unity=True)
+  [None] Unity.Purchasing.Stores :: UnityEngine.Purchasing.StoreServiceDependencyFactoryInjector.SetStoreManagerFactory (unity=True)
+  [None] Unity.Purchasing.Stores :: UnityEngine.Purchasing.Registration.IapCoreInitializeCallback.Register (unity=True)
+  [None] Unity.Purchasing.Utilities :: Uniject.UnityThreadUtils.CaptureUnityThreadInfo (unity=True)
+  [None] Unity.RenderPipelines.Core.Runtime :: UnityEngine.Experimental.Rendering.XRSystem.XRSystemInit (unity=True)
+  [None] Unity.RenderPipelines.Core.Runtime :: UnityEngine.Rendering.DebugUpdater.RuntimeInit (unity=True)
+  [None] Unity.RenderPipelines.GPUDriven.Runtime :: .__JobReflectionRegistrationOutput__15867191014387474753.EarlyInit (unity=True)
+  [None] Unity.RenderPipelines.GPUDriven.Runtime :: .$BurstDirectCallInitializer.Initialize (unity=True)
+  [None] Unity.RenderPipelines.Universal.2D.Runtime :: .$BurstDirectCallInitializer.Initialize (unity=True)
+  [None] Unity.Services.Analytics :: .Ua2CoreInitializeCallback.Register (unity=True)
+  [None] Unity.Services.Core.Configuration :: Unity.Services.Core.Configuration.ConfigurationResetter.RegisterCallbacks (unity=True)
+  [None] Unity.Services.Core :: Unity.Services.Core.CoreResetter.RegisterCoreCallbacks (unity=True)
+  [None] Unity.Services.Core.Internal :: Unity.Services.Core.Internal.TaskAsyncOperation.SetScheduler (unity=True)
+  [None] Unity.Services.Core.Internal :: Unity.Services.Core.Internal.CoreInternalResetter.RegisterCallbacks (unity=True)
+  [None] Unity.Services.Core.Internal :: Unity.Services.Core.Internal.UnityServicesInitializer.CreateStaticInstance (unity=True)
+  [None] Unity.Services.Core.Internal :: Unity.Services.Core.Internal.UnityServicesInitializer.EnableServicesInitializationAsync (unity=True)
+  [None] Unity.Services.Core.Registration :: Unity.Services.Core.Registration.CorePackageInitializer.InitializeOnLoad (unity=True)
+  [None] Unity.UnifiedRayTracing.Runtime :: .__JobReflectionRegistrationOutput__1874814860780562806.EarlyInit (unity=True)
+  [None] Unity.VisualScripting.Core :: Unity.VisualScripting.Ensure.ResetStaticsOnLoad (unity=True)
+  [None] Unity.VisualScripting.Core :: Unity.VisualScripting.OptimizedReflection.ResetStaticsOnLoad (unity=True)
+  [None] Unity.VisualScripting.Core :: Unity.VisualScripting.UnityThread.ResetStaticsOnLoad (unity=True)
+  [None] Unity.VisualScripting.Core :: Unity.VisualScripting.Recursion.ResetStaticsOnLoad (unity=True)
+  [None] Unity.VisualScripting.Core :: Unity.VisualScripting.RuntimeVSUsageUtility.RuntimeInitializeOnLoadBeforeSceneLoad (unity=True)
+
+=== 4. data.unity3d HEADER & INTERNAL FILES ===
+  data.unity3d first 128 bytes ascii: UnityFS.....5.x.x.6000.3.23f1........x..L........C....................W......M~....4.....$....$.O..$....%.Q..........%.[......%.
+  UnityFS v8, player=5.x.x, revision=6000.3.23f1, totalSize=143,757,688, cblk=19687, ublk=52655, flags=0x243
+
+=== 5. UNITY ASSETBUNDLES & MANIFESTS ===
+Total AssetBundle manifests: 49
+Total AssetBundle bytes: 84,711,689 (80.79 MB), Total manifest asset entries: 3222
+
+Bundle                                   MB Assets       UnityRev   Flags  Sample
+  furniture                           23.81   1386    6000.3.23f1   0x243  Assets/#Bundles/furniture/Prefabs/bug_de_bush_03.prefab
+  main                                23.30    535    6000.3.23f1   0x243  Assets/#Bundles/main/Costume Pieces/Outfits/044_ou.png
+  guidance                             3.49     85    6000.3.23f1   0x243  Assets/#Bundles/guidance/CH01_END of Chapter 1.asset
+  tarot                                3.26     45    6000.3.23f1   0x243  Assets/#Bundles/tarot/Cards/tarot_10.png
+  events/lte_winter                    2.55     69    6000.3.23f1   0x243  Assets/#Bundles/events/lte_winter/event_currency_icon.png
+  events/lte_samhain                   2.13     61    6000.3.23f1   0x243  Assets/#Bundles/events/lte_samhain/memory_tutorial_02a.png
+  bakery                               1.80     87    6000.3.23f1   0x243  Assets/#Bundles/bakery/Pastries/1107.png
+  events/lte_halloween                 1.72     53    6000.3.23f1   0x243  Assets/#Bundles/events/lte_halloween/quest_tab_event.png
+  events/lte_summer                    1.54     56    6000.3.23f1   0x243  Assets/#Bundles/events/lte_summer/Tiles/tree_01.png
+  storyboard                           0.99    191    6000.3.23f1   0x243  Assets/#Bundles/storyboard/Sequences/EVENT_01_Welcome Halloween.asset
+  seasons/sea_scorpio                  0.91     12    6000.3.23f1   0x243  Assets/#Bundles/seasons/sea_scorpio/background_supplemental.png
+  seasons/sea_virgo                    0.80     12    6000.3.23f1   0x243  Assets/#Bundles/seasons/sea_virgo/badge_icon.png
+  seasons/sea_cancer                   0.75     12    6000.3.23f1   0x243  Assets/#Bundles/seasons/sea_cancer/popup_background_supplemental.png
+  seasons/sea_sagittarius              0.75     12    6000.3.23f1   0x243  Assets/#Bundles/seasons/sea_sagittarius/Shop/SeasonOffers.asset
+  seasons/sea_libra                    0.74     12    6000.3.23f1   0x243  Assets/#Bundles/seasons/sea_libra/background_supplemental.png
+  seasons/sea_leo                      0.61     12    6000.3.23f1   0x243  Assets/#Bundles/seasons/sea_leo/Shop/Furniture.asset
+  seasons/sea_gemini                   0.59     12    6000.3.23f1   0x243  Assets/#Bundles/seasons/sea_gemini/geminibackground.png
+  seasons/sea_capricorn                0.58     10    6000.3.23f1   0x243  Assets/#Bundles/seasons/sea_capricorn/Shop/Furniture.asset
+  masquerade                           0.55     40    6000.3.23f1   0x243  Assets/#Bundles/masquerade/Costume Pieces/006_ou.png
+  seasons/sea_taurus                   0.54     10    6000.3.23f1   0x243  Assets/#Bundles/seasons/sea_taurus/Shop/Outfit.asset
+  vip                                  0.54     41    6000.3.23f1   0x243  Assets/#Bundles/vip/Costume Pieces/006_ou.png
+  events/lte_pagan                     0.53     13    6000.3.23f1   0x243  Assets/#Bundles/events/lte_pagan/Shop/Pastries.asset
+  seasons/sea_aries                    0.52     10    6000.3.23f1   0x243  Assets/#Bundles/seasons/sea_aries/popup_aries.png
+  samhain                              0.49      1    6000.3.23f1   0x243  Assets/#Bundles/samhain/CostumePieces.spriteatlas
+  holiday                              0.49     37    6000.3.23f1   0x243  Assets/#Bundles/holiday/Costume Pieces/002_wa.png
+  seasons/sea_aquarius                 0.47     10    6000.3.23f1   0x243  Assets/#Bundles/seasons/sea_aquarius/badge_icon.png
+  wildthings                           0.47      1    6000.3.23f1   0x243  Assets/#Bundles/wildthings/CostumePieces.spriteatlas
+  events/lte_bug                       0.47     12    6000.3.23f1   0x243  Assets/#Bundles/events/lte_bug/background_image.png
+  zodiac                               0.46     38    6000.3.23f1   0x243  Assets/#Bundles/zodiac/Costume Pieces/000_ou.png
+  seasons/sea_pisces                   0.46     10    6000.3.23f1   0x243  Assets/#Bundles/seasons/sea_pisces/popup_pisces.png
+  highseas                             0.45      1    6000.3.23f1   0x243  Assets/#Bundles/highseas/CostumePieces.spriteatlas
+  events/lte_picnic                    0.45     12    6000.3.23f1   0x243  Assets/#Bundles/events/lte_picnic/Shop/Furniture.asset
+  summer                               0.43     35    6000.3.23f1   0x243  Assets/#Bundles/summer/Costume Pieces/002_wa.png
+  crafting                             0.39      1    6000.3.23f1   0x243  Assets/#Bundles/crafting/CostumePieces.spriteatlas
+  halloween                            0.39     34    6000.3.23f1   0x243  Assets/#Bundles/halloween/Costume Pieces/012_ou.png
+  goth                                 0.39     40    6000.3.23f1   0x243  Assets/#Bundles/goth/Costume Pieces/000_wa.png
+  lunar                                0.36     19    6000.3.23f1   0x243  Assets/#Bundles/lunar/Costume Pieces/003_wa.png
+  hatchery                             0.35     18    6000.3.23f1   0x243  Assets/#Bundles/hatchery/hachery_sprites/egg_summer.png
+  events/lte_bakery                    0.35     12    6000.3.23f1   0x243  Assets/#Bundles/events/lte_bakery/Shop/Currencies.asset
+  elemental                            0.33     25    6000.3.23f1   0x243  Assets/#Bundles/elemental/Costume Pieces/000_rh.png
+  rerolltickets                        0.24     82    6000.3.23f1   0x243  Assets/#Bundles/rerolltickets/tickets/rrticket_winter_06.png
+  events/lte_newmoon                   0.11     13    6000.3.23f1   0x243  Assets/#Bundles/events/lte_newmoon/Shop/Pastries.asset
+  events/lte_fullmoon                  0.11     13    6000.3.23f1   0x243  Assets/#Bundles/events/lte_fullmoon/lunar_currency_0.png
+  picnic                               0.04      5    6000.3.23f1   0x243  Assets/#Bundles/picnic/Costume Pieces/000_rh.png
+  bug                                  0.04      5    6000.3.23f1   0x243  Assets/#Bundles/bug/Costume Pieces/000_rh.png
+  events/lte_lunar                     0.03      2    6000.3.23f1   0x243  Assets/#Bundles/events/lte_lunar/event_currency_icon_dropshadow.png
+  shop                                 0.02     20    6000.3.23f1   0x243  Assets/#Bundles/shop/Diamonds.asset
+  Android                              0.00      0    6000.3.23f1   0x243  (manifest bundle)
+  iOS                                  0.00      0    6000.3.23f1   0x243  (manifest bundle)
+
+=== ASSET EXTENSIONS ACROSS ALL BUNDLES ===
+   1526  .png
+   1233  .prefab
+    430  .asset
+     32  .spriteatlas
+      1  (noext)
+
+=== TOP 50 ASSET PATH PREFIXES ===
+   1386  Assets/#Bundles/furniture
+    534  Assets/#Bundles/main
+    316  Assets/#Bundles/events
+    191  Assets/#Bundles/storyboard
+    134  Assets/#Bundles/seasons
+     87  Assets/#Bundles/bakery
+     85  Assets/#Bundles/guidance
+     82  Assets/#Bundles/rerolltickets
+     45  Assets/#Bundles/tarot
+     41  Assets/#Bundles/vip
+     40  Assets/#Bundles/goth
+     40  Assets/#Bundles/masquerade
+     38  Assets/#Bundles/zodiac
+     37  Assets/#Bundles/holiday
+     35  Assets/#Bundles/summer
+     34  Assets/#Bundles/halloween
+     25  Assets/#Bundles/elemental
+     20  Assets/#Bundles/shop
+     19  Assets/#Bundles/lunar
+     18  Assets/#Bundles/hatchery
+      5  Assets/#Bundles/bug
+      5  Assets/#Bundles/picnic
+      1  Assets/#Bundles/crafting
+      1  Assets/#Bundles/highseas
+      1  Assets/#CONTENT/Art
+      1  Assets/#Bundles/samhain
+      1  Assets/#Bundles/wildthings
+
+=== assets/Android.manifest ===
+ManifestFileVersion: 0
+UnityVersion: 6000.3.23f1
+CRC: 2132205808
+HashAppended: 0
+AssetBundleManifest:
+  AssetBundleInfos:
+    Info_0:
+      Name: furniture
+      Dependencies: {}
+    Info_1:
+      Name: main
+      Dependencies: {}
+    Info_2:
+      Name: events/lte_bakery
+      Dependencies:
+        Dependency_0: events/lte_summer
+        Dependency_1: shop
+        Dependency_2: events/lte_halloween
+        Dependency_3: events/lte_picnic
+        Dependency_4: events/lte_fullmoon
+        Dependency_5: events/lte_samhain
+    Info_3:
+      Name: guidance
+      Dependencies: {}
+    Info_4:
+      Name: masquerade
+      Dependencies: {}
+    Info_5:
+      Name: seasons/sea_scorpio
+      Dependencies: {}
+    Info_6:
+      Name: events/lte_summer
+      Dependencies: {}
+    Info_7:
+      Name: events/lte_winter
+      Dependencies: {}
+    Info_8:
+      Name: seasons/sea_pisces
+      Dependencies: {}
+    Info_9:
+      Name: seasons/sea_leo
+      Dependencies: {}
+    Info_10:
+      Name: tarot
+      Dependencies: {}
+    Info_11:
+      Name: shop
+      Dependencies: {}
+    Info_12:
+      Name: rerolltickets
+      Dependencies: {}
+    Info_13:
+      Name: seasons/sea_aquarius
+      Dependencies: {}
+    Info_14:
+      Name: holiday
+      Dependencies: {}
+    Info_15:
+      Name: vip
+      Dependencies: {}
+    Info_16:
+      Name: events/lte_bug
+      Dependencies: {}
+    Info_17:
+      Name: seasons/sea_sagittarius
+      Dependencies: {}
+    Info_18:
+      Name: bakery
+      Dependencies: {}
+    Info_19:
+      Name: goth
+      Dependencies: {}
+    Info_20:
+      Name: seasons/sea_aries
+      Dependencies: {}
+    Info_21:
+      Name: seasons/sea_virgo
+      Dependencies: {}
+    Info_22:
+      Name: seasons/sea_cancer
+      Dependencies: {}
+    Info_23:
+      Name: halloween
+      Dependencies: {}
+    Info_24:
+      Name: seasons/sea_taurus
+      Dependencies: {}
+    Info_25:
+      Name: hatchery
+      Dependencies: {}
+    Info_26:
+      Name: picnic
+      Dependencies: {}
+    Info_27:
+      Name: storyboard
+      Dependencies: {}
+    Info_28:
+      Name: events/lte_halloween
+      Dependencies: {}
+    Info_29:
+      Name: seasons/sea_capricorn
+      Dependencies: {}
+    Info_30:
+      Name: zodiac
+      Dependencies: {}
+    Info_31:
+      Name: seasons/sea_gemini
+      Dependencies: {}
+    Info_32:
+      Name: events/lte_pagan
+      Dependencies: {}
+    Info_33:
+      Name: events/lte_picnic
+      Dependencies: {}
+    Info_34:
+      Name: bug
+      Dependencies: {}
+    Info_35:
+      Name: summer
+      Dependencies: {}
+    Info_36:
+      Name: seasons/sea_libra
+      Dependencies: {}
+    Info_37:
+      Name: lunar
+      Dependencies: {}
+    Info_38:
+      Name: events/lte_fullmoon
+      Dependencies: {}
+    Info_39:
+      Name: events/lte_lunar
+      Dependencies: {}
+    Info_40:
+      Name: events/lte_samhain
+      Dependencies:
+        Dependency_0: events/lte_halloween
+    Info_41:
+      Name: samhain
+      Dependencies: {}
+    Info_42:
+      Name: highseas
+      Dependencies: {}
+    Info_43:
+      Name: events/lte_newmoon
+      Dependencies: {}
+    Info_44:
+      Name: elemental
+      Dependencies: {}
+    Info_45:
+      Name: wildthings
+      Dependencies: {}
+    Info_46:
+      Name: crafting
+      Dependencies: {}
+
+
+Saved unity_bundles.json

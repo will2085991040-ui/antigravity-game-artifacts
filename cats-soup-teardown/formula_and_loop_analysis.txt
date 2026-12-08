@@ -1,0 +1,275 @@
+
+=== .DataManager ===
+
+  METHOD FuctionMaxValue (code=76B):
+    Consts: [10, 14, 2, 2]
+    Fields: Field:_asset, Field:maxValue, Field:index
+    Calls:  MethodDef:IsAlreadyPurchase_MonthlyPass
+
+  METHOD CalculateSpecialOrderReward (code=132B):
+    Consts: [1004, 1.0, 0.01]
+    Fields: Field:asset_ability, Field:dic_ability_final, Field:index
+    Calls:  MethodDef:get_Instance, MethodDef:FindAll, .get_Count, .get_Item, .ContainsKey, MethodDef:GetAverageGoldIncome, .get_Instance, MethodDef:get_Income_SpecialOrder, MethodDef:op_Multiply
+
+  METHOD GetEnergyAmount (code=134B):
+    Consts: [1.0, 1.0, 101]
+    Fields: Field:_asset, Field:maxValue
+    Calls:  MethodDef:IsNight, .get_Instance, MethodDef:get_NightEnergyFactor, MethodDef:get_Instance, MethodDef:GetWork, MethodDef:GetWorkGradeValue, MethodDef:get_DataManager, MethodDef:get_FishAquaData, MethodDef:get_AquaEnergyAmountBonusFactor, MethodDef:GetLibraryBonus, MethodDef:op_Multiply
+
+  METHOD GetMaterialAmount (code=31B):
+    Fields: Field:_asset, Field:_data, Field:_level, Field:_unit
+    Calls:  MethodDef:GetMaterialAmount
+
+  METHOD GetMaterialAmount (code=192B):
+    Consts: [0.0, 1.0, 1.0, 0.01, 'tok(0x70004f85)', 5, 2, 3, 4]
+    Fields: Field:asset_unitHeart, Field:_heartLevel, Field:materialUp, Field:_skillFactor_normal, Field:index
+    Calls:  MethodDef:.ctor, MethodDef:get_Instance, MethodDef:Find, MethodDef:GetWorkGradeValue, MethodDef:op_Multiply, Object.ToString, String.Format, MethodDef:LogLocal
+
+  METHOD GetWorkGradeValue (code=587B):
+    Consts: [0.0, 11, 10, 101, 2, 100, 1001, 3, 1000, 10001, 4, 10000, 5, 10, -2.7269, 0.12965, 100, -1.9729, 0.05425, 1000, -0.7989, 0.04251, 0.2461, 0.04146, -1.30103, 0.04139, 3.0, 4.0, 10.0, 1.0, 0.01, 400.0, 4, 'tok(0x7000500e)', 7, 2, 3, 4, 5, 6]
+    Fields: Field:_asset, Field:cost, Field:costDigit, Field:asset_ability, Field:list, Field:dic_ability_final, Field:index, Field:_e
+    Calls:  MethodDef:.ctor, Mathf.Pow, MethodDef:get_Instance, ..ctor, .Find, .ContainsKey, .get_Item, MethodDef:op_Multiply, MethodDef:op_Addition, Object.ToString, String.Format, MethodDef:LogLocal
+
+  METHOD UpdateAbilityAll (code=1596B):
+    Consts: [2, 0.0, 0.0, 1005, 1.0, 0.01, 102]
+    Fields: Field:dic_ability_final, Field:dic_ability_equip, Field:dic_ability_skill, Field:dic_ability_collection, Field:dic_ability_tourTask, Field:mGameData, Field:ltEquipData, Field:_level, Field:_assetIndex, Field:asset_equip, Field:asset_ability, Field:ability, Field:index, Field:ltUnitData, Field:_skill, Field:collections, Field:asset_collection, Field:abilityLv, Field:ltSouvenirs, Field:asset_tourSouvenir, Field:id, Field:level, Field:ability_keys, Field:_asset, Field:maxValue
+    Calls:  .Clear, .get_Count, .get_Item, MethodDef:get_Instance, MethodDef:Find, MethodDef:GetAbilityValue, .ContainsKey, .set_Item, .Add, tok(0x2b0000ac), .get_Key, .get_Value, .GetEnumerator, .get_Current, .MoveNext, IDisposable.Dispose, MethodDef:IsActive, .get_Keys, MethodDef:Add_Ability_Keys, MethodDef:FindAll, Object.op_Inequality, MethodDef:GetWork, .get_Instance, MethodDef:get_InitOfflineTime, MethodDef:set_LimitOfflineRewardTime
+
+  METHOD GetWorkBuildCost (code=242B):
+    Consts: [2, 2]
+    Fields: Field:index, Field:_level, Field:cost, Field:costDigit
+    Calls:  MethodDef:FindAllWorkData, .get_Count, .get_Item, MethodDef:.ctor, ..ctor, MethodDef:GetJuiceAsset, MethodDef:GetFryAsset
+
+  METHOD GetWorkUpgradeCost (code=111B):
+    Consts: [1.0, 4, 2.5, 10.0]
+    Fields: Field:_e, Field:_f
+    Calls:  MethodDef:GetWorkGradeValue, MethodDef:IsAlreadyPurchase, .get_Instance, MethodDef:get_SwanDiscountFactor, MethodDef:GuestDiscount, Decimal.op_Explicit, Math.Log10, MethodDef:op_Multiply
+
+  METHOD GetWorkUpgradeCost (code=26B):
+    Calls:  MethodDef:GetWorkUpgradeCumulativeCost, MethodDef:op_Subtraction
+
+  METHOD GetWorkUpgradeCorrectionCost (code=174B):
+    Consts: [2.5, 0.0, 2.87459, -1.44402, 7.51583, -3.4722, 9.72445, -4.43334, 9.98172, -4.54524, 10.0, -4.55319, 10.0]
+    Fields: Field:_e, Field:_f
+    Calls:  MethodDef:GetWorkGradeValue, Decimal.op_Explicit, Math.Log10, MethodDef:op_Multiply
+
+  METHOD GetAbilityValue (code=42B):
+    Consts: [0.0]
+    Fields: Field:initValue
+    Calls:  .get_Instance, MethodDef:get_ability, .get_Item
+
+  METHOD RefreshAverageFoodPrice (code=29B):
+    Calls:  MethodDef:FoodToWork, MethodDef:GetMaterialAmountAll, MethodDef:RefreshAverageFoodPrice
+
+  METHOD RefreshAverageFoodPrice (code=150B):
+    Fields: Field:dicRecipeType, Field:_level, Field:_assetIndex, Field:averageFoodPrice
+    Calls:  .ContainsKey, .get_Item, .get_Count, MethodDef:FoodToWork, MethodDef:GetFoodPrice, MethodDef:op_Addition, MethodDef:op_Division
+
+  METHOD GetOfflineTime (code=12B):
+    Fields: Field:mGameData, Field:offlineTime
+
+  METHOD GetOfflineGold (code=65B):
+    Consts: [60]
+    Fields: Field:mGameData, Field:offlineTime, Field:offlineGold
+    Calls:  MethodDef:GetAverageGoldIncome, MethodDef:op_Multiply, .get_Instance, MethodDef:get_SaleFactor
+
+  METHOD GetOfflineEnergy (code=65B):
+    Consts: [60]
+    Fields: Field:mGameData, Field:offlineTime, Field:offlineEnergy
+    Calls:  MethodDef:GetAverageEnergyIncome, MethodDef:op_Multiply, .get_Instance, MethodDef:get_SaleFactor
+
+  METHOD GetMaxRecipe (code=18B):
+    Fields: Field:dicRecipeType
+    Calls:  .get_Item, .get_Count
+
+  METHOD GetUnitHeartInfo (code=15B):
+    Fields: Field:_heart
+    Calls:  MethodDef:GetUnitHeartInfo
+
+  METHOD GetUnitHeartInfo (code=112B):
+    Fields: Field:asset_unitHeart, Field:list, Field:exp
+    Calls:  MethodDef:get_Instance, .get_Count, .get_Item, ..ctor
+
+  METHOD CalculateUnitSkill (code=160B):
+    Consts: [1.0, 0.01]
+    Fields: Field:_skillFactor_normal, Field:_work, Field:_data, Field:_skill, Field:asset_ability, Field:subIndex, Field:_asset, Field:index
+    Calls:  .get_Count, MethodDef:get_Instance, tok(0x2b0000b3), .get_Key, MethodDef:Find, .get_Value, MethodDef:GetAbilityValue
+
+  METHOD AddNewFood (code=668B):
+    Consts: [100, 10000.0, 0.0, 0.0, 5, 100.0]
+    Fields: Field:_assetIndex, Field:_workIndex, Field:_completeTime, Field:_creatTimeTick, Field:_price, Field:_critical, Field:dicRecipeType, Field:asset_food, Field:type, Field:index, Field:_level, Field:_createTime, Field:_rnd, Field:mGameData, Field:ltFoodData, Field:_work
+    Calls:  MethodDef:get_Instance, MethodDef:NowTimeStamp, Random.Range, .get_Instance, MethodDef:IsSeasonCreateFood, MethodDef:get_SeasonEventFoodRate, MethodDef:GetNewFood, MethodDef:get_SEASON_EVENT_CREATE_FOOD_ID, MethodDef:.ctor, .ContainsKey, .get_Item, MethodDef:get_First_Special_Order, MethodDef:IsInProgress, MethodDef:GetSpecialOrders, MethodDef:GetRecipe, MethodDef:Find, .get_Count, MethodDef:RandomValue, MethodDef:GetFoodPrice, MethodDef:GetRemainCriticalTime, MethodDef:get_BlessCookRate, MethodDef:IsAlreadyPurchase, MethodDef:get_CriticalCookRate, MethodDef:IsAlreadyPurchase_MonthlyPass, MethodDef:get_FoodMonthlyPassRate, MethodDef:get_CriticalCookFactor, MethodDef:op_Multiply, .Add, MethodDef:AddFoodData, MethodDef:SendRecipeUpgradeCacheAll, MethodDef:AddFoodIcon
+
+  METHOD GetRecipeNeedEnergy (code=53B):
+    Consts: [10.0]
+    Fields: Field:cost, Field:costDigit
+    Calls:  MethodDef:.ctor, Mathf.Pow, MethodDef:op_Multiply
+
+  METHOD GetFoodPriceFactor (code=244B):
+    Consts: [1.0, 10, 3, 0.01, 'tok(0x70005401)', 4, 2, 3]
+    Fields: Field:price, Field:asset_ability, Field:index, Field:dic_ability_final
+    Calls:  MethodDef:get_Instance, MethodDef:FindAll, .get_Count, .get_Item, .ContainsKey, MethodDef:get_DataManager, MethodDef:get_FishAquaData, MethodDef:get_AquaSellFoodBonusFactor, String.Format, MethodDef:LogLocal
+
+  METHOD AddUnitFactor (code=6B):
+    Consts: [0.0]
+
+  METHOD GetFoodPrice (code=29B):
+    Fields: Field:asset_food
+    Calls:  MethodDef:get_Instance, MethodDef:Find, MethodDef:GetFoodPrice
+
+  METHOD GetFoodPrice (code=326B):
+    Consts: [0.0, 1.0, 104, 1.0, 0.01, 105, 1.0, 0.01, 106, 1.0, 0.01, 1.0, 0.01, 'tok(0x700054ba)', 5, 2, 3, 4]
+    Fields: Field:type, Field:_asset, Field:maxValue, Field:index
+    Calls:  MethodDef:get_Instance, Object.op_Equality, MethodDef:.ctor, MethodDef:GetWork, MethodDef:GetFoodPriceFactor, MethodDef:op_Multiply, Object.ToString, String.Format, MethodDef:LogLocal
+
+  METHOD SellFood (code=228B):
+    Consts: [0.0, 2]
+    Fields: Field:mGameData, Field:ltFoodData, Field:_assetIndex, Field:seasonEvent, Field:_isActive, .Item2, Field:_price
+    Calls:  .get_Count, .get_Item, .get_Instance, MethodDef:get_SEASON_EVENT_CREATE_FOOD_ID, MethodDef:AddSeasonEventValue, MethodDef:get_Instance, MethodDef:Upgrade, MethodDef:RefreshSpecialOrders, MethodDef:SendWorkRemoteRewardFood, MethodDef:get_ThemeManager, MethodDef:AddCondition, MethodDef:AddMissionValue, MethodDef:AddAchieveValue, MethodDef:AddGold, MethodDef:RemoveFood, MethodDef:PushTrifleServiceMsg
+
+  METHOD SellFood (code=27B):
+    Fields: Field:mGameData, Field:ltFoodData
+    Calls:  .IndexOf, MethodDef:SellFood
+
+  METHOD GetAverageGoldIncome (code=198B):
+    Consts: [3]
+    Fields: Field:_asset, Field:index, Field:foodCompleteTime, Field:completeTime, Field:averageFoodPrice
+    Calls:  MethodDef:get_Instance, MethodDef:FindWorks, .get_Item, MethodDef:WorkToFood, MethodDef:RefreshAverageFoodPrice, .get_Count, MethodDef:IsZero, MethodDef:op_Division, MethodDef:op_Addition
+
+  METHOD GetFrogEnergy (code=132B):
+    Consts: [1006, 1.0, 0.01]
+    Fields: Field:asset_ability, Field:dic_ability_final, Field:index
+    Calls:  MethodDef:get_Instance, MethodDef:FindAll, .get_Count, .get_Item, .ContainsKey, MethodDef:GetAverageEnergyIncome, .get_Instance, MethodDef:get_Income_Frog, MethodDef:op_Multiply
+
+  METHOD GetScreenShotGold (code=214B):
+    Consts: [1001, 1.0, 0.01, 1.0, 117]
+    Fields: Field:asset_ability, Field:dic_ability_final, Field:index, Field:_asset, Field:maxValue
+    Calls:  MethodDef:get_Instance, MethodDef:FindAll, .get_Count, .get_Item, .ContainsKey, MethodDef:GetWork, MethodDef:GetAverageGoldIncome, .get_Instance, MethodDef:get_Speical_ScreenShot_Income, MethodDef:op_Multiply, MethodDef:get_Income_ScreenShot
+
+  METHOD GetAverageEnergyIncome (code=110B):
+    Consts: [3]
+    Fields: Field:_asset, Field:_data, Field:_level, Field:completeTime
+    Calls:  MethodDef:get_Instance, MethodDef:FindWorks, .get_Count, .get_Item, MethodDef:GetEnergyAmount, MethodDef:op_Division, MethodDef:op_Addition
+
+  METHOD GetJiniIncome (code=87B):
+    Consts: [5]
+    Fields: Field:_currentValue, Field:_lastTargetTime, .Item1
+    Calls:  MethodDef:FindWorkData, MethodDef:get_Instance, MethodDef:Now, MethodDef:CheckJiniIncome, MethodDef:op_Division, MethodDef:AddGold
+
+  METHOD GetBalloonIncome (code=19B):
+    Calls:  MethodDef:CheckBalloonIncome, MethodDef:AddGold
+
+  METHOD FuctionMaxValue (code=56B):
+    Consts: [10, 14, 2, 2]
+    Fields: Field:maxValue, Field:index
+    Calls:  MethodDef:IsAlreadyPurchase_MonthlyPass
+
+=== Engine.WorkManager ===
+
+  METHOD BeginUpgradeWorkPressLong (code=71B):
+    Consts: ['tok(0x70024688)', 'tok(0x7002bd96)']
+    Fields: Field:bEnableUpgradeWorkPressLong, Field:upgradeWorkPressLongGoldDup
+    Calls:  .get_Instance, MethodDef:CheckOptTimeRestrict, MethodDef:set_RestrictUpgradeWork, MethodDef:get_Instance, MethodDef:ToastByKey, MethodDef:GetGold
+
+  METHOD CanUpgradeLevel (code=277B):
+    Consts: [2]
+    Fields: Field:_data, Field:_level, Field:BUILDLV, Field:_asset
+    Calls:  ..ctor, MethodDef:GetUpgradeWorkGold, .get_Instance, MethodDef:GetWorkUpgradeCost, MethodDef:op_GreaterThanOrEqual
+
+  METHOD CanUpgradeLevel (code=428B):
+    Consts: [10000, 10000, 10000, 1000, 1000, 1000, 100, 100, 100, 10, 10, 10]
+    Fields: Field:_data, Field:_level, Field:BUILDLV, Field:_asset
+    Calls:  ..ctor, MethodDef:GetUpgradeWorkGold, .get_Instance, MethodDef:GetWorkUpgradeCost, MethodDef:op_GreaterThanOrEqual
+
+  METHOD UpgradeWork (code=215B):
+    Consts: [-1.0, 0.0, 2]
+    Fields: Field:_data, Field:_level, Field:BUILDLV, .Item1, .Item2, Field:_totalCost, Field:_id
+    Calls:  MethodDef:CanUpgradeLevel, MethodDef:op_Multiply, MethodDef:AddGoldByUpgradeWork, MethodDef:op_Addition, MethodDef:get_Instance, MethodDef:Upgrade, MethodDef:AddUpgrades, .get_Instance, MethodDef:AddAchieveValue
+
+=== Engine.FoodManager ===
+
+  METHOD AddFoodData (code=37B):
+    Consts: [-1]
+    Fields: Field:_ltFoodData
+    Calls:  .IndexOf, .Add
+
+  METHOD CalculateRecipeUpgradeLevel (code=268B):
+    Consts: [99, 50.0, 20.0, 100, 9, 5.0, 20.0, 10]
+    Fields: Field:asset, Field:mGameData, Field:ltRecipeData, Field:_level, Field:RECIPELV
+    Calls:  MethodDef:.ctor, .get_Instance, ..ctor, .Find, MethodDef:GetRecipeNeedEnergy, MethodDef:GetEnergy, MethodDef:op_LessThan, MethodDef:op_Addition, MethodDef:op_Multiply, MethodDef:op_GreaterThan
+
+  METHOD CalculateFoodPrice (code=192B):
+    Fields: Field:_ltFoodData, Field:_workIndex, Field:_assetIndex, Field:asset_food, Field:index, Field:_level, Field:_price
+    Calls:  .GetEnumerator, .get_Current, .get_Instance, MethodDef:FindWorkDataById, MethodDef:GetMaterialAmountAll, MethodDef:get_Instance, MethodDef:Find, MethodDef:GetRecipe, MethodDef:GetFoodPrice, .MoveNext, IDisposable.Dispose, MethodDef:IsStageScene, MethodDef:RefreshFoodIcon
+
+=== .GameManager ===
+
+  METHOD PressLongButton_Coroutine (code=35B):
+    Fields: Field:<>4__this, Field:_curButton, Field:actionBegin, Field:actionEnd
+    Calls:  MethodDef:.ctor
+
+=== .UI_Stage ===
+
+  METHOD CheckMoleSell (code=46B):
+    Consts: [27]
+    Fields: Field:moleSell
+    Calls:  .get_Instance, MethodDef:IsAlreadyPurchase, MethodDef:CheckExperienceTickFreeDelivery
+
+  METHOD AddFoodIcon (code=1405B):
+    Consts: [3, 2, 'tok(0x70000141)', 'tok(0x70000141)', 'tok(0x70000141)', 'tok(0x7000d839)', 'tok(0x7001c1a5)', 'tok(0x7001c1b1)', 'tok(0x700007ad)', 'tok(0x70010ebe)', 128.0, 128.0, 4, 8, 2, 4, 'tok(0x7000d839)', 'tok(0x7001c1bd)', 'tok(0x7001c1c9)', 'tok(0x7001c1db)', 3]
+    Fields: Field:<>4__this, Field:asset_food, Field:_assetIndex, Field:pool_foodIcon, UIButton.onClick, Field:index, Field:resName, Field:type, Field:_price, Field:trans_active, Field:_critical, Field:mGameData, Field:optionData, Field:option_Particles, Field:ltFoodData, Field:saleIndex, Field:buttonTrans, Field:saleFoodData, Field:moleSell, Field:CS$<>8__locals1, Field:pool_mole, Field:mole, Field:waitSec1
+    Calls:  MethodDef:.ctor, MethodDef:get_Instance, MethodDef:Find, MethodDef:GetTransFromCache, Transform.GetChild, Component.get_gameObject, GameObject.SetActive, tok(0x2b000028), Callback..ctor, EventDelegate.Set, tok(0x2b0001cc), Object.op_Equality, tok(0x2b0001cd), MethodDef:set_FoodData, .get_Instance, MethodDef:get_SEASON_EVENT_CREATE_FOOD_ID, MethodDef:IsSeasonCreateFood, MethodDef:get_seasonEventName, String.Format, MethodDef:GetStringNumber, tok(0x2b000017), UISprite.set_spriteName, tok(0x2b00002a), UILabel.set_text, .IndexOf, MethodDef:SetIconArrayPosX2, Transform.set_localPosition, tok(0x2b0001ce), MethodDef:SetTargetPos, UISprite.Bright, Vector3.get_zero, Transform.set_localScale, MethodDef:ShowFoodDeliverParticle, MonoBehaviour.StartCoroutine, Vector3.get_one, .get_Count, .get_Item, MethodDef:get_FoodData, MethodDef:CheckExperienceTickFreeDelivery, MethodDef:CheckMoleSell
+
+  METHOD OnClickFoodIcon (code=80B):
+    Fields: UIButton.current, Field:pool_foodIcon, Field:trans_active, Field:saleIndex
+    Calls:  Component.get_transform, .IndexOf, tok(0x2b0001cc), MethodDef:get_FoodData, .get_Instance, MethodDef:SellFood, MethodDef:RemoveFoodIcon, MethodDef:CheckDoubleSpeedUI
+
+  METHOD CheckRecommendUpgrade (code=405B):
+    Consts: [6, 3, 12, 'tok(0x70000141)', 'tok(0x70000141)', 2]
+    Fields: Field:mainUIOff, Field:recommendWork, Field:_asset, Field:type, Field:_data, Field:_level, Field:BUILDLV, Field:set_recommend, Field:index
+    Calls:  MethodDef:ShowRecommendUpgradeIcon, MethodDef:get_Instance, MethodDef:GetWorkAll, .get_Count, .get_Instance, MethodDef:GetUpgradeWorkGold, .get_Item, MethodDef:GetWorkUpgradeCost, MethodDef:op_GreaterThanOrEqual, MethodDef:op_LessThan, MethodDef:IsZero, Transform.GetChild, tok(0x2b000017), MethodDef:SetRewardIcon, tok(0x2b00002a), MethodDef:LevelText, UILabel.set_text, MethodDef:GetStringNumber
+
+  METHOD UpgradeNow (code=354B):
+    Consts: [3, 'tok(0x7001c4df)', 140, 4, 'tok(0x7001c4df)', 3]
+    Fields: Field:set_recommend, Field:recommendWork, Field:guide_longButton, Field:upgradeClickCount, Field:waitSec3, Field:_data, Field:_level, Field:mGameData, Field:optionData, Field:option_Particles
+    Calls:  .get_Instance, MethodDef:get_RestrictUpgradeWork, Component.get_gameObject, tok(0x2b0001d3), MethodDef:Stop, MethodDef:ShowRecommendUpgradeIcon, MethodDef:ShowUpgradeGuide, MethodDef:get_Instance, Action..ctor, MethodDef:DoDelayAction, MethodDef:IsInProgress, MethodDef:CloseJini, MethodDef:UpgradeWork, Transform.GetChild, tok(0x2b000013), ParticleSystem.Play, MethodDef:RefreshUpgradeUI, MethodDef:CheckRecommendUpgrade
+
+=== .Spawn ===
+
+  METHOD JudgeWeather (code=1749B):
+    Consts: [3, 100, 44, 2, 2, 2, 10, 10, 15, 17, 1005, 1500.0, 4, 3, 5, 11, 10, 10, 15, 17, 1005, 4, 3, 5, 11]
+    Fields: Field:mGameData, Field:timeCount, Field:asset_seasonTime, Field:_index, Field:_isExtendEvent, Field:_type, DateTime.MinValue, Field:lastFrogSnail, Field:m_WeatherMode, Field:pt_snow, Field:pt_heavySnow, Field:pt_skyIslandStar, Field:optionData, Field:option_Particles, Field:pt_rain, Field:coRain, Field:pt_seaShine, Field:pt_dandelionseeds, Field:pt_jellyFish, Field:pt_tropicalFish, Field:pt_seaBubbleNormal, Field:pt_seaBubbleRain, Field:pt_jazzFirework1, Field:pt_jazzFirework2, Field:pt_jazzConfetti, Field:bird, Field:curFootStepTrans, Field:curFootStepTransNormal, Field:curFootStepTransRain, Field:pt_footStep
+    Calls:  .get_Instance, MethodDef:get_DayTimeLength, MethodDef:DeactiveFrogOrSnail, MethodDef:get_WEATHER_RANDOM_WEIGHTS, MethodDef:RandomValue, MethodDef:IsSeasonEventActive, MethodDef:GetSeasonEvent, MethodDef:get_Instance, MethodDef:Find, MethodDef:Now, MethodDef:IsEventGameDate, MethodDef:get_snailList, String.IsNullOrEmpty, String.Split, MethodDef:GetInt, MethodDef:ServerDateWithUnixSecond, DateTime.get_Year, DateTime.get_Month, DateTime.get_Day, DateTime.get_Hour, DateTime.get_Minute, MethodDef:ActiveFrogOrSnail, MethodDef:GetActiveNPCType, MethodDef:SaveWeatherType, MethodDef:SyncWeather, MethodDef:IsRainy, MethodDef:GetThemeType, MethodDef:UsesPtRainForWeather, MethodDef:StopRainEffectAndSound, ParticleSystem.Stop, ParticleSystem.Play, MethodDef:ShouldPlayLightRain, ParticleSystem.get_emission, MinMaxCurve.op_Implicit, EmissionModule.set_rateOverTime, MethodDef:PlayEnvironmentSoundIfNeeded, MonoBehaviour.StopCoroutine, MethodDef:ShowRainStart, MonoBehaviour.StartCoroutine, Object.op_Inequality
+
+  METHOD TimeFlow (code=21B):
+    Fields: Field:<>4__this, Field:isFirstLoop
+    Calls:  MethodDef:.ctor
+
+  METHOD ShowBalloon (code=64B):
+    Consts: [2023]
+    Fields: Field:balloonContainer
+    Calls:  Object.op_Equality, MethodDef:get_IsActive, MethodDef:ShowBalloon, MethodDef:get_Instance, MethodDef:CheckTutorialIfActive, MethodDef:Start_Auto_Balloon
+
+  METHOD Impact_Rest (code=3944B):
+    Consts: [70, 56, 6, 43, 56, 62, 66, 70, 89, 78, 84, 89, 94, 92, 94, 603, 633, -9, 9, -9, 9, 2, 2, 'tok(0x700042ce)', 0.3, -9, 9, 2, -9, 9, 6, 2, 5, 3, 2, 4, 4, -9, -1, 9]
+    Fields: Field:_restWork, Field:_asset, Field:index, Field:_info, Field:_rightHand, Field:spotObj, Field:mGameData, Field:optionData, Field:option_Particles, Field:_workSkinObjs, Field:Actives, Field:<>9__271_0, Field:<>9, Field:<>9__271_1, Field:_audio, Field:_particle, Field:d_carrierPoint, Field:temp_impact_rest_target_index, Field:_leftHand
+    Calls:  MethodDef:InitTool, MethodDef:Position_Trans, MethodDef:InitTool_Coroutine, MonoBehaviour.StartCoroutine, MethodDef:Position_Trans_Coroutine, Component.get_transform, Transform.GetChild, tok(0x2b00001c), Object.op_Inequality, Animation.get_isPlaying, Animation.Stop, Animation.Play, Animation.CrossFade, .get_Instance, ..ctor, tok(0x2b000054), tok(0x2b000055), .ForEach, Behaviour.get_enabled, AudioSource.get_loop, AudioSource.Play, tok(0x2b000030), Component.get_gameObject, GameObject.get_activeInHierarchy, ParticleSystem.Play, MethodDef:LoopAni_CrossFade, Transform.get_childCount, tok(0x2b000013), MethodDef:RandomValue, MethodDef:LoopAni_CrossFadeAndFinish, MethodDef:LoopAnim_Play, GameObject.SetActive
+
+  METHOD Impact_Cook (code=83B):
+    Consts: [2]
+    Fields: Field:_work, Field:_targetObj
+    Calls:  Transform.GetChild, tok(0x2b000013), ParticleSystem.Play, MethodDef:ShowFoodParticle, MethodDef:Impact_Cook_Coroutine, MonoBehaviour.StartCoroutine
+
+  METHOD DeliverCoroutine (code=69B):
+    Consts: ['tok(0x7000431e)']
+    Fields: Field:_moveCoroutine
+    Calls:  MethodDef:Stop, MethodDef:get_Instance, MethodDef:get_IsLoadingScene, MethodDef:IsUserLoginedServer, MethodDef:Deliver, MethodDef:Start
+
+  METHOD Deliver (code=21B):
+    Fields: Field:<>4__this, Field:_unit
+    Calls:  MethodDef:.ctor
+
+  METHOD CheckCatGiftOrPhoto (code=284B):
+    Consts: [4, 'tok(0x700044c4)', 30.0, 60.0, 30.0, 60.0, 3, 2, 3]
+    Fields: Field:mGameData, Field:ltUnitData, Field:_index, Field:asset_seasonEvent, Field:catGiftTimes, Field:photoTimes
+    Calls:  .get_Instance, MethodDef:get_screenShotMissionOn, MethodDef:GetIntWithAccount, .get_Count, MethodDef:SetScreenShotMissionOn, MethodDef:IsSeasonEventActive, MethodDef:GetSeasonEvent, MethodDef:get_Instance, MethodDef:IsCatGiftEvent, MethodDef:CheckSpecialCatGift, MethodDef:JudgeRate, MethodDef:get_CATGIFT_MAX, MethodDef:get_PHOTO_MAX, Object.op_Inequality, MethodDef:ShowScreenShotMission

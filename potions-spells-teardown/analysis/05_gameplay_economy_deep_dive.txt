@@ -1,0 +1,1171 @@
+﻿=== 1. UNITY GLOBALGAMEMANAGERS (SCENES & BUILD METADATA) ===
+  Build Scenes (3):
+    Assets/#CONTENT/Scenes/Bootstrap.unity
+    Assets/#CONTENT/Scenes/Main.unity
+    Assets/#CONTENT/Scenes/Reset.unity
+  URLs in globalgamemanagers (7):
+    https://api.uca.cloud.unity3d.com/v1/events
+    https://cdp.cloud.unity3d.com/v1/events
+    https://config.uca.cloud.unity3d.com
+    https://dashboard.unity3d.com
+    https://engine-data.services.api.unity.com/v1/stack-traces
+    https://engine-data.unity3d.com
+    https://perf-events.cloud.unity3d.com
+  Studio/SDK markers in globalgamemanagers (6):
+    Potions 
+    Rogue Harbour
+    applovinsettings
+    armouryinfo
+    playfabsettings/playfabsharedsettings
+    settings/loginrogueshare_settings1
+
+=== 2. ASSETBUNDLE CONTENT CATALOG BREAKDOWN ===
+
+--- guidance (85 assets) ---
+  Backup/08 Flower Reminder.asset
+  Backup/08 Mushroom Ingredient.asset
+  Backup/08 Mushroom Reminder.asset
+  Backup/09 Coven Button.asset
+  Backup/10 Build Farm Building.asset
+  Backup/Auto Level Go To Hint.asset
+  Backup/Build Light Distillery.asset
+  Backup/Build Pot of Gold.asset
+  Backup/Build Potion Minigame.asset
+  Backup/Build Tranquil Pool.asset
+  Backup/Buy Auto Level.asset
+  Backup/Buy Auto Level2.asset
+  Backup/Buy Auto Level3.asset
+  Backup/Buy Auto Level4.asset
+  Backup/Daily Goals.asset
+  Backup/Level Up Recipe.asset
+  Backup/Level Upgrade Guidance.asset
+  Backup/Sell Product Five or More.asset
+  Backup/Sell Product.asset
+  Backup/Shop Fallback.asset
+  Backup/Timewarp Guidance.asset
+  Backup/Witch List.asset
+  Backup/~00 Build Flower Garden.asset
+  Backup/~01a Objective Bar.asset
+  Backup/~02 Build Mushroom Patch_old.asset
+  Backup/~03 Build Herb Garden.asset
+  Backup/~04 PIR.asset
+  Backup/~04 Special Order.asset
+  Backup/~05 Build Enchantment Table.asset
+  Backup/~Upgrade Costume.asset
+  CH01 Equip Gear1.asset
+  CH01_01 Use Ingredient.asset
+  CH01_01a Sell Potions.asset
+  CH01_02 Upgrade Cauldron.asset
+  CH01_02a Place Decor.asset
+  CH01_03 Swap Witches.asset
+  CH01_04 Build Altar.asset
+  CH01_05 Change Witch Talent.asset
+  CH01_END of Chapter 1.asset
+  CH02_01 Build Mushroom Patch.asset
+  CH02_02 Use Ingredient.asset
+  CH02_02b Place Furniture1.asset
+  CH02_03 Upgrade 3 Stations.asset
+  CH02_04 Build Shop.asset
+  CH02_05 Open Free Chest.asset
+  CH02_06 Equip Gear.asset
+  CH02_07 Purchase Furniture.asset
+  CH02_08 Place Furniture.asset
+  CH02_09 Claim Pot of Gold.asset
+  CH02_END of Chapter 2.asset
+  CH03_01 Build Herb Garden.asset
+  CH03_01 Open Kingdom Chest.asset
+  CH03_01 Swap Witches 2.asset
+  CH03_02 Upgrade Gear.asset
+  CH03_03 Build Furniture Shop.asset
+  CH03_04 Build Love Distillery.asset
+  CH03_04 Build Offline Chest.asset
+  CH03_04 Offline Chest.asset
+  CH03_05 Build Bulletin Board.asset
+  CH03_05 Bulletin Board.asset
+  CH04_03 Build Tranquil Pool.asset
+  CH05_01 Quests Claim.asset
+  CH05_04 Upgrade Love Distillery.asset
+  CH06_02 Generator Upgrade.asset
+  CH06_04 Build Bakery.asset
+  CH06_04 Tap Bakery.asset
+  CH07_00 Event Sidequests.asset
+  CH07_01 Build Caravan Plot.asset
+  CH07_01 Build Event Portal.asset
+  CH07_01 Event Explore.asset
+  CH07_02 Gift Treats.asset
+  CH07_04 Build Caravan.asset
+  CH07_04 Tap Caravan.asset
+  CH08_01 Crystal Planting.asset
+  CH14_00 Sidequests.asset
+  CH_04_01 Recipe Book.asset
+  CH_04_02 Farm Building.asset
+  CH_0X Equip Familiar.asset
+  FTUE.asset
+  Guidance Settings.asset
+  IAP Build Tarot Building.asset
+  Quests Claim.asset
+  Quests New.asset
+  Summon Witch.asset
+  lte_halloween.asset
+
+--- storyboard (191 total: 162 sequences/assets, 29 sprites/other) ---
+  FTUE 0.6.0.asset
+  FTUE.asset
+  OLD FTUE.asset
+  Sequences/Backup/00 Welcome Tutorial.asset
+  Sequences/Backup/01 Build Altar.asset
+  Sequences/Backup/01 Build Potion Flowers.asset
+  Sequences/Backup/01 Witch Summon Tutorial.asset
+  Sequences/Backup/02 Manual Product Control1.asset
+  Sequences/Backup/02 Manual Product Control_backup.asset
+  Sequences/Backup/02a Objective Bar Tutorial.asset
+  Sequences/Backup/03 Special Order Tutorial.asset
+  Sequences/Backup/04 Special Order Follow Up.asset
+  Sequences/Backup/05 Rest Generator Tutorial.asset
+  Sequences/Backup/06 Shop Gachapon Tutorial.asset
+  Sequences/Backup/07 Equipment Tutorial.asset
+  Sequences/Backup/08 Manual Product Control Two Ingredients.asset
+  Sequences/Backup/09 Build Enchantment Table.asset
+  Sequences/Backup/Auto Level Tutorial_backup.asset
+  Sequences/Backup/CH01_01 Introduction Backup Aug 8.asset
+  Sequences/Backup/CH01_01 Introduction.asset
+  Sequences/Backup/CH01_01 IntroductionBackup June 8.asset
+  Sequences/Backup/CH01_03 Production Tutorial backup
+  Sequences/Backup/CH01_03 Production Tutorial1.asset
+  Sequences/Backup/CH03_05 Build Bulletin Board.asset
+  Sequences/Backup/CH05_02 Gardening Tutorial.asset
+  Sequences/Backup/CH05_03 Crafting Intro1.asset
+  Sequences/Backup/CH05_03 Crafting Tutorial.asset
+  Sequences/Backup/CH05_03 Crafting Tutorial1.asset
+  Sequences/Backup/CH06_04 Crystals Tutorial.asset
+  Sequences/Backup/Contextual Equipment Tutorial.asset
+  Sequences/Backup/Coven Button.asset
+  Sequences/Backup/Crafting Tutorial.asset
+  Sequences/Backup/Daily Goals Tutorial.asset
+  Sequences/Backup/Decor Tutorial Early.asset
+  Sequences/Backup/Decor Tutorial.asset
+  Sequences/Backup/Farming Intro.asset
+  Sequences/Backup/Furniture Shop.asset
+  Sequences/Backup/Gardening Tutorial.asset
+  Sequences/Backup/Ingredient and Special Order Tutorial.asset
+  Sequences/Backup/Level Upgrade Tutorial.asset
+  Sequences/Backup/Recipe Points Tutorial.asset
+  Sequences/Backup/Timewarp Tutorial.asset
+  Sequences/Backup/Witch Select Tutorial.asset
+  Sequences/Backup/~00 Welcome Tutorial1.asset
+  Sequences/Backup/~00 Welcome Tutorial2.asset
+  Sequences/Backup/~02 Manual Product Control Backup.asset
+  Sequences/Backup/~06 Shop Gachapon Tutorial_backup.asset
+  Sequences/Backup/~07 Equipment Tutorial backup.asset
+  Sequences/Backup/~Build Enchantment Table.asset
+  Sequences/Backup/~Costume Tutorial.asset
+  Sequences/Backup/~Costume Tutorial1.asset
+  Sequences/Backup/~Furniture Shop.asset
+  Sequences/Backup/~Gachapon Tutorial.asset
+  Sequences/Backup/~Goal Progress Tutorial.asset
+  Sequences/Backup/~Ingredient Reminder.asset
+  Sequences/Backup/~Sell Potion.asset
+  Sequences/Backup/~Test Message.asset
+  Sequences/Backup/~Test Storyboard.asset
+  Sequences/CH01_01 Introduction.asset
+  Sequences/CH01_01a Equip Robes.asset
+  ... (+102 more sequences)
+
+--- shop (20 assets) ---
+  Bundles.asset
+  CashTimewarps.asset
+  ChainedOffers.asset
+  CurrencyBundles.asset
+  Diamonds.asset
+  Familiars.asset
+  Farm.asset
+  FarmBundles.asset
+  FurnitureTokens.asset
+  Gachapon.asset
+  GachaponSpecial.asset
+  HighPriorityBundles.asset
+  LimitedTimeGachapon.asset
+  RecipeTimewarps.asset
+  ShopSettings.asset
+  TailoringGachapon.asset
+  Timewarps.asset
+  Timewarps_backup.asset
+  WoodworkingGachapon.asset
+  currency_crystalFarm.asset
+
+--- tarot (45 assets) ---
+  Cards/tarot_00.png
+  Cards/tarot_01.png
+  Cards/tarot_02.png
+  Cards/tarot_03.png
+  Cards/tarot_04.png
+  Cards/tarot_05.png
+  Cards/tarot_06.png
+  Cards/tarot_07.png
+  Cards/tarot_08.png
+  Cards/tarot_09.png
+  Cards/tarot_10.png
+  Cards/tarot_11.png
+  Cards/tarot_12.png
+  Cards/tarot_13.png
+  Cards/tarot_14.png
+  Cards/tarot_15.png
+  Cards/tarot_16.png
+  Cards/tarot_17.png
+  Cards/tarot_18.png
+  Cards/tarot_19.png
+  Cards/tarot_20.png
+  Cards/tarot_21.png
+  Icons/TarotIcons.spriteatlas
+  Icons/tarot_icon_00.png
+  Icons/tarot_icon_01.png
+  Icons/tarot_icon_02.png
+  Icons/tarot_icon_03.png
+  Icons/tarot_icon_04.png
+  Icons/tarot_icon_05.png
+  Icons/tarot_icon_06.png
+  Icons/tarot_icon_07.png
+  Icons/tarot_icon_08.png
+  Icons/tarot_icon_09.png
+  Icons/tarot_icon_10.png
+  Icons/tarot_icon_11.png
+  ... (+10 more)
+
+--- hatchery (18 assets) ---
+  HatcherySprites.spriteatlas
+  hachery_sprites/egg_gloomy.png
+  hachery_sprites/egg_gooey.png
+  hachery_sprites/egg_halloween.png
+  hachery_sprites/egg_halloween1.png
+  hachery_sprites/egg_lunar.png
+  hachery_sprites/egg_magic.png
+  hachery_sprites/egg_pawprint.png
+  hachery_sprites/egg_samhain.png
+  hachery_sprites/egg_summer.png
+  hachery_sprites/egg_winter.png
+  hachery_sprites/egg_woodland.png
+  hachery_sprites/eggcover_grass.png
+  hachery_sprites/eggcover_snow.png
+  hachery_sprites/grass_halloween.png
+  hachery_sprites/hatchery.png
+  hachery_sprites/nest_back.png
+  hachery_sprites/nest_front.png
+
+--- bakery (87 assets) ---
+  Costume Pieces/000_ou.png
+  Costume Pieces/000_rh.png
+  Costume Pieces/000_wa.png
+  CostumePieces.spriteatlas
+  Pastries.spriteatlas
+  Pastries/0000.png
+  Pastries/0001.png
+  Pastries/0002.png
+  Pastries/0003.png
+  Pastries/0004.png
+  Pastries/0005.png
+  Pastries/0006.png
+  Pastries/0007.png
+  Pastries/0008.png
+  Pastries/0100.png
+  Pastries/0101.png
+  Pastries/0102.png
+  Pastries/0103.png
+  Pastries/0104.png
+  Pastries/0105.png
+  Pastries/0106.png
+  Pastries/0107.png
+  Pastries/0200.png
+  Pastries/0201.png
+  Pastries/0202.png
+  Pastries/0203.png
+  Pastries/0204.png
+  Pastries/0205.png
+  Pastries/0300.png
+  Pastries/0301.png
+  Pastries/0302.png
+  Pastries/0303.png
+  Pastries/0304.png
+  Pastries/0305.png
+  Pastries/0400.png
+  ... (+52 more)
+
+--- rerolltickets (82 assets) ---
+  tickets.spriteatlas
+  tickets/lunar_ticket_01.png
+  tickets/lunar_ticket_02.png
+  tickets/lunar_ticket_03.png
+  tickets/lunar_ticket_04.png
+  tickets/lunar_ticket_05.png
+  tickets/lunar_ticket_06.png
+  tickets/rrticket_crafting_000.png
+  tickets/rrticket_crafting_001.png
+  tickets/rrticket_crafting_002.png
+  tickets/rrticket_crafting_003.png
+  tickets/rrticket_crafting_004.png
+  tickets/rrticket_crafting_005.png
+  tickets/rrticket_crafting_006.png
+  tickets/rrticket_crafting_007.png
+  tickets/rrticket_crafting_008.png
+  tickets/rrticket_crafting_009.png
+  tickets/rrticket_crafting_010.png
+  tickets/rrticket_crafting_011.png
+  tickets/rrticket_elemental_000.png
+  tickets/rrticket_elemental_001.png
+  tickets/rrticket_elemental_002.png
+  tickets/rrticket_elemental_003.png
+  tickets/rrticket_elemental_004.png
+  tickets/rrticket_elemental_005.png
+  tickets/rrticket_halloween_01.png
+  tickets/rrticket_halloween_02.png
+  tickets/rrticket_halloween_03.png
+  tickets/rrticket_halloween_05.png
+  tickets/rrticket_halloween_06.png
+  tickets/rrticket_halloween_07.png
+  tickets/rrticket_halloween_09.png
+  tickets/rrticket_halloween_10.png
+  tickets/rrticket_halloween_11.png
+  tickets/rrticket_halloween_12.png
+  ... (+47 more)
+
+--- furniture (1386 assets) ---
+  Subfolders: {'Prefabs': 1175, 'Textures': 210, 'Icons.spriteatlas': 1}
+  Top 30 theme prefixes: {'vampirecrypt': 58, 'starhaven': 52, 'observatory': 52, 'cottage': 52, 'murder': 50, 'circus': 50, 'halloween': 44, 'leo': 41, 'midcentury': 35, 'tarot': 35, 'capricorn': 34, 'aquarius': 33, 'beach': 32, 'gemini': 32, 'sewingroom': 32, 'aries': 31, 'taurus': 30, 'summer': 30, 'cancer': 29, 'pisces': 28, 'arcade': 28, 'virgo': 27, 'spookybedroom': 27, 'artstudio': 27, 'libra': 27, 'xmas': 26, 'abandonedmansion': 24, 'scorpio': 24, 'spellcasting': 23, 'witchystudy': 22}
+
+--- main (535 assets) ---
+   100  Costume Pieces/Outfits
+    62  Costume Pieces/Hats
+    35  Costume Pieces/Wands
+    11  Familiars/shop_images
+     1  QuestObjectives/Furniture Shop.png
+     1  QuestWitches/questgiver_19_small.png
+     1  QuestWitches/questgiver_crafting_010.png
+     1  QuestObjectives/pumpkin.png
+     1  QuestObjectives/fairy.png
+     1  QuestObjectives/light_02.png
+     1  QuestWitches/questgiver_crafting_009.png
+     1  QuestWitches/questgiver_10.png
+     1  QuestWitches/questgiver_winter_008.png
+     1  QuestObjectives/magictree5.png
+     1  Familiars/rat_b.prefab
+     1  QuestWitches/questgiver_16.png
+     1  QuestWitches/questgiver_lunar_small_03.png
+     1  QuestWitches/storywitch_01.png
+     1  QuestObjectives/restcircle.png
+     1  QuestWitches/questgiver_halloween_03.png
+     1  QuestObjectives/cauldron.png
+     1  QuestObjectives/herb.png
+     1  QuestObjectives/herbs1.png
+     1  QuestWitches/questgiver_samhain_011.png
+     1  QuestWitches/questgiver_crafting_002.png
+     1  QuestWitches/questgiver_elemental_001.png
+     1  QuestWitches/questgiver_wildthings_008.png
+     1  QuestObjectives/crystal_tower.png
+     1  QuestWitches/questgiver_wildthings_small_008.png
+     1  Familiars/raccoon.prefab
+     1  QuestWitches/questgiver_crafting_small_004.png
+     1  QuestObjectives/wisps.png
+     1  Familiars/night-fox.prefab
+     1  QuestObjectives/greenhouse.png
+     1  Familiars/owl.prefab
+
+--- EVENTS (11 LTE bundles) ---
+  events/lte_bakery      (0.35MB, 12 assets) Shop=['Shop/Currencies.asset', 'Shop/EventBuildings.asset', 'Shop/EventOffers.asset', 'Shop/EventShop.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset'] Sample=['background_image.png', 'event_currency_icon.png', 'header_image.png', 'main_screen_widget.png', 'shop_button_image.png', 'shop_character_box.png']
+  events/lte_bug         (0.47MB, 12 assets) Shop=['Shop/Currencies.asset', 'Shop/EventBuildings.asset', 'Shop/EventOffers.asset', 'Shop/EventShop.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset'] Sample=['background_image.png', 'event_currency_icon.png', 'header_image.png', 'main_screen_widget.png', 'shop_button_image.png', 'shop_character_box.png']
+  events/lte_fullmoon    (0.11MB, 13 assets) Shop=['Shop/Currencies.asset', 'Shop/EventCurrency.asset', 'Shop/EventShop.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/Pastries.asset'] Sample=['egg_lunar_icon.png', 'event_currency_icon.png', 'event_currency_icon_dropshadow.png', 'lunar_currency_0.png', 'lunar_currency_1.png', 'lunar_currency_2.png']
+  events/lte_halloween   (1.72MB, 53 assets) Shop=['Shop/BundleCostume.asset', 'Shop/BundleCurrency.asset', 'Shop/BundleFurniture.asset', 'Shop/Currencies.asset', 'Shop/EventBuildings.asset', 'Shop/EventCurrency.asset', 'Shop/EventOffers.asset', 'Shop/EventShop.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/Pastries.asset'] Sample=['7days_login_icon.png', 'Tiles/tile_inbounds.png', 'Tiles/tile_inbounds_01.png', 'Tiles/tile_inbounds_02.png', 'Tiles/tile_inbounds_03.png', 'Tiles/tile_outbounds.png']
+  events/lte_lunar       (0.03MB, 2 assets) Shop=[] Sample=['event_currency_icon.png', 'event_currency_icon_dropshadow.png']
+  events/lte_newmoon     (0.11MB, 13 assets) Shop=['Shop/Currencies.asset', 'Shop/EventCurrency.asset', 'Shop/EventShop.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/Pastries.asset'] Sample=['egg_lunar_icon.png', 'event_currency_icon.png', 'event_currency_icon_dropshadow.png', 'lunar_currency_0.png', 'lunar_currency_1.png', 'lunar_currency_2.png']
+  events/lte_pagan       (0.53MB, 13 assets) Shop=['Shop/Currencies.asset', 'Shop/EventBuildings.asset', 'Shop/EventOffers.asset', 'Shop/EventShop.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/Pastries.asset'] Sample=['background_image.png', 'event_currency_icon.png', 'header_image.png', 'main_screen_widget.png', 'shop_button_image.png', 'shop_character_box.png']
+  events/lte_picnic      (0.45MB, 12 assets) Shop=['Shop/Currencies.asset', 'Shop/EventBuildings.asset', 'Shop/EventOffers.asset', 'Shop/EventShop.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset'] Sample=['background_image.png', 'event_currency_icon.png', 'header_image.png', 'main_screen_widget.png', 'shop_button_image.png', 'shop_character_box.png']
+  events/lte_samhain     (2.13MB, 61 assets) Shop=['Shop/BundleCostume.asset', 'Shop/BundleCurrency.asset', 'Shop/BundleFurniture.asset', 'Shop/Currencies.asset', 'Shop/EventBuildings.asset', 'Shop/EventCurrency.asset', 'Shop/EventOffers.asset', 'Shop/EventShop.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/Pastries.asset'] Sample=['7days_login_icon.png', 'Tiles/tile_inbounds.png', 'Tiles/tile_inbounds_01.png', 'Tiles/tile_inbounds_02.png', 'Tiles/tile_inbounds_03.png', 'Tiles/tile_outbounds.png']
+  events/lte_summer      (1.54MB, 56 assets) Shop=['Shop/BundleCostume.asset', 'Shop/BundleCurrency.asset', 'Shop/BundleFurniture.asset', 'Shop/Currencies.asset', 'Shop/EventBuildings.asset', 'Shop/EventCurrency.asset', 'Shop/EventOffers.asset', 'Shop/EventShop.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/Pastries.asset'] Sample=['Tiles/tile_inbounds.png', 'Tiles/tile_inbounds_01.png', 'Tiles/tile_inbounds_02.png', 'Tiles/tile_inbounds_03.png', 'Tiles/tile_outbounds.png', 'Tiles/tree_01.png']
+  events/lte_winter      (2.55MB, 69 assets) Shop=['Shop/BundleCostume.asset', 'Shop/BundleCurrency.asset', 'Shop/BundleFurniture.asset', 'Shop/Currencies.asset', 'Shop/EventBuildings.asset', 'Shop/EventCurrency.asset', 'Shop/EventOffers.asset', 'Shop/EventShop.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/Pastries.asset'] Sample=['7days_login_icon.png', 'Tiles/xmas_tile_edge_01.png', 'Tiles/xmas_tile_edge_02.png', 'Tiles/xmas_tile_edge_03.png', 'Tiles/xmas_tile_edge_04.png', 'Tiles/xmas_tile_edge_05.png']
+
+--- SEASONS (12 Zodiac bundles) ---
+  seasons/sea_aquarius     (0.47MB, 10 assets) -> ['Shop/Bundles.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/SeasonOffers.asset', 'Shop/SeasonShop.asset', 'aquariusbackground.png', 'badge_icon.png', 'iap_icon.png', 'popup_aquarius.png', 'season_contents_icon.png']
+  seasons/sea_aries        (0.52MB, 10 assets) -> ['Shop/Bundles.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/SeasonOffers.asset', 'Shop/SeasonShop.asset', 'ariesbackground.png', 'badge_icon.png', 'iap_icon.png', 'popup_aries.png', 'season_contents_icon.png']
+  seasons/sea_cancer       (0.75MB, 12 assets) -> ['Shop/Bundles.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/SeasonOffers.asset', 'Shop/SeasonShop.asset', 'background_supplemental.png', 'badge_icon.png', 'cancerbackground.png', 'iap_icon.png', 'popup_background_supplemental.png', 'popup_cancer.png', 'season_contents_icon.png']
+  seasons/sea_capricorn    (0.58MB, 10 assets) -> ['Shop/Bundles.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/SeasonOffers.asset', 'Shop/SeasonShop.asset', 'badge_icon.png', 'capricornbackground.png', 'iap_icon.png', 'popup_capricorn.png', 'season_contents_icon.png']
+  seasons/sea_gemini       (0.59MB, 12 assets) -> ['Shop/Bundles.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/SeasonOffers.asset', 'Shop/SeasonShop.asset', 'background_supplemental.png', 'badge_icon.png', 'geminibackground.png', 'iap_icon.png', 'popup_background_supplemental.png', 'popup_gemini.png', 'season_contents_icon.png']
+  seasons/sea_leo          (0.61MB, 12 assets) -> ['Shop/Bundles.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/SeasonOffers.asset', 'Shop/SeasonShop.asset', 'background_supplemental.png', 'badge_icon.png', 'iap_icon.png', 'leobackground.png', 'popup_background_supplemental.png', 'popup_leo.png', 'season_contents_icon.png']
+  seasons/sea_libra        (0.74MB, 12 assets) -> ['Shop/Bundles.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/SeasonOffers.asset', 'Shop/SeasonShop.asset', 'background_supplemental.png', 'badge_icon.png', 'iap_icon.png', 'librabackground.png', 'popup_background_supplemental.png', 'popup_libra.png', 'season_contents_icon.png']
+  seasons/sea_pisces       (0.46MB, 10 assets) -> ['Shop/Bundles.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/SeasonOffers.asset', 'Shop/SeasonShop.asset', 'badge_icon.png', 'iap_icon.png', 'piscesbackground.png', 'popup_pisces.png', 'season_contents_icon.png']
+  seasons/sea_sagittarius  (0.75MB, 12 assets) -> ['Shop/Bundles.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/SeasonOffers.asset', 'Shop/SeasonShop.asset', 'background_supplemental.png', 'badge_icon.png', 'iap_icon.png', 'popup_background_supplemental.png', 'popup_sagittarius.png', 'sagittariusbackground.png', 'season_contents_icon.png']
+  seasons/sea_scorpio      (0.91MB, 12 assets) -> ['Shop/Bundles.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/SeasonOffers.asset', 'Shop/SeasonShop.asset', 'background_supplemental.png', 'badge_icon.png', 'iap_icon.png', 'popup_background_supplemental.png', 'popup_scorpio.png', 'scorpiobackground.png', 'season_contents_icon.png']
+  seasons/sea_taurus       (0.54MB, 10 assets) -> ['Shop/Bundles.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/SeasonOffers.asset', 'Shop/SeasonShop.asset', 'badge_icon.png', 'iap_icon.png', 'popup_taurus.png', 'season_contents_icon.png', 'taurusbackground.png']
+  seasons/sea_virgo        (0.80MB, 12 assets) -> ['Shop/Bundles.asset', 'Shop/Furniture.asset', 'Shop/Outfit.asset', 'Shop/SeasonOffers.asset', 'Shop/SeasonShop.asset', 'background_supplemental.png', 'badge_icon.png', 'iap_icon.png', 'popup_background_supplemental.png', 'popup_virgo.png', 'season_contents_icon.png', 'virgobackground.png']
+
+=== 3. KEY SUBSYSTEM CLASS DOSSIERS ===
+Parsed 3024 studio classes from outline.
+
+>>> SUBSYSTEM: Core Gameplay / Potions / Spells / Brewing / Witches / Cauldron (244 classes) <<<
+  [Assembly-CSharp:(global)] EconomyContextRecipe :: P(3): EqualityContract, Recipe, Level | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:(global)] Ingredients :: F(4): INGREDIENT_DRAG_STARTED, INGREDIENT_DRAG_ENDED, INGREDIENT_UNLOCKED, RESTRICT_DRAG_TO_ID
+  [Assembly-CSharp:(global)] PastryPersistentData :: F(2): ID, PastryStaticID
+  [Assembly-CSharp:(global)] ProductGenerators :: F(5): INGREDIENT_ADDED, INGREDIENT_REMOVED, PRODUCT_PRODUCED, CLEAR_PRODUCT_SHELF, PRODUCE_PRODUCT
+  [Assembly-CSharp:(global)] RecipeRecommendation :: P(5): EqualityContract, Model, Cost, InitialLevel, FinalLevel | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:(global)] Recipes :: F(8): RECIPE_LEVEL_INCREASED, RECIPE_UNLOCKED, RECIPE_AVAILABILITY_CHANGED, RECIPE_AFFORDABLE, HAS_VIEWED_RECIPE_TOOLTIP, SHOW_RECIPE_TOOLTIP, SCROLL_TO_RECIPE, RECIPE_REWARD_CLAIMED
+  [Assembly-CSharp:(global)] ReorderableListEventStruct :: F(7): DroppedObject, FromIndex, FromList, IsAClone, SourceObject, ToIndex, ToList | M(1): Cancel
+  [Assembly-CSharp:(global)] ReorderableListHandler :: 
+  [Assembly-CSharp:(global)] SpecialOrder :: P(4): EqualityContract, RecipeID, TargetCount, ActualCount | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:(global)] SpecialOrderThreshold :: P(5): EqualityContract, MinimumWitches, MinimumProducts, MaximumProducts, RewardCashTime | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:(global)] WitchSpineSlotGroup :: F(12): value__, SkinTone, Blush, EyeShadowFar, EyeShadowNear, EyeColorFar, EyeColorNear, HairColor, HairHighlightColor, FacialMarking1, FacialMarking2, Max
+  [Assembly-CSharp:(global)] Witches :: F(19): WITCH_ADDED, WITCH_ASSIGNMENT_CHANGED, WITCHES_SWAPPED, WITCH_VISUAL_BUILDING_CHANGED, WITCH_COSTUME_CHANGED, WITCH_TALENTS_CHANGED, WITCH_TYPE_VISUAL_CHANGED, WITCH_REROLLED, WITCH_VISUAL_REROLLED, WITCH_TYPE_REW
+  [Assembly-CSharp:Game] AddFurnitureToWitchRoomCommand :: F(2): _furnitureService, _witchRoomService | M(2): Execute, IsFurnitureAmountExceed
+  [Assembly-CSharp:Game] ApplyHeartAccumulatorToWitchCommand :: F(2): _witchService, _bakeryService | M(2): Execute, Execute
+  [Assembly-CSharp:Game] ApplyStarToWitchCommand :: F(2): _witchService, _bakeryService | M(2): Execute, Execute
+  [Assembly-CSharp:Game] AssignWitchCommand :: F(3): _buildingService, _witchService, _mapService | M(1): Execute
+  [Assembly-CSharp:Game] BakeryAwardableHandler :: F(1): _bakeryService | M(6): Award, GetAmountOwned, GetPastryIDForItem, GetStaticDataForItem, GetRarity, GetIcon
+  [Assembly-CSharp:Game] BakeryMiniGamePopup :: F(5): _scrubbingArea, _isFreePlay, _isAdPlay, _awarder, _miniGameService | P(1): MiniGameModel | M(8): Awake, Start, OnLevelCompleted, OnLevelCompletedWithDelay, OnRewardPopupDestroyed, CompleteLevel, CloseMiniGamePopup,
+  [Assembly-CSharp:Game] BakeryResultPopup :: F(8): Bake, _rewardWidgetSpawner, _rewardWidgetParent, _nameLabel, _animator, _rewards, _awarder, _localizer | M(4): Start, StartAnimation, InitlizeRewardWidget, OnInitializationSuccessful
+  [Assembly-CSharp:Game] BakeryService :: F(8): PASTRIES_SAVE_KEY, TOTAL_PASTRIES_GIVEN_SAVE_KEY, PASTRY_CONSUME_MESSAGE, PASTRY_ADDED_MESSAGE, PASTRY_BAKED_MESSAGE, PASTRY_GIVEN_TO_WITCH_MESSAGE, _pastryDictionary, Config | P(6): PastryDictionary, PageCount, To
+  [Assembly-CSharp:Game] BakeryServiceBootstrap :: M(2): InitializeSystem, CreateConfigurationObject
+  [Assembly-CSharp:Game] BakeryShelfPopup :: F(13): PAGE_NUMBER_LOC_KEY, _shortNumberReplacer, _bakeryService, MAX_ITEMS_ON_SHELF, _currentPage, _currentItemsOnShelf, _miniGameModel, _miniGameService, _shelfContainers, _leftPageButton, _rightPageButton, _pageNumber
+  [Assembly-CSharp:Game] BakeryStartGamePopup :: F(3): _displayConterLabel, _tooltipSpawner, _bakeryService | M(5): OpenDisplayShelf, Start, InitilizeButtons, UpdateLocalization, ShouldShowResetTimer
+  [Assembly-CSharp:Game] CurrencyGeneratorGroupModelBase`1 :: F(3): VaultService, WalletInventory, _outputModifiersByGeneratorID | M(7): CalculateAveragePassiveIncomePerSecond, CalculateAveragePassiveIncomePerSecond, Update, UpdateGenerator, EstimateOutput, HandleOfflineEarning, Ha
+  [Assembly-CSharp:Game] CurrencyGeneratorModel :: P(6): StaticData, AutoClaimsCurrency, CurrencyType, Output, PersistentData, BaseCycleDuration
+  [Assembly-CSharp:Game] CurrencyGeneratorPersistentData :: P(1): UnclaimedCurrency
+  [Assembly-CSharp:Game] CurrencyGeneratorStaticData :: P(5): EqualityContract, CurrencyType, OnCycleDuration, OffCycleDuration, Output | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:Game] DragAndDropIngredient :: F(5): rectTransform, canvasGroup, canvas, originalPosition, designatedArea | M(4): Awake, OnBeginDrag, OnDrag, OnEndDrag
+  [Assembly-CSharp:Game] DraggableShelfIngredientView :: F(3): OnDragEnded, Amount, _ingredientIcon | P(1): IngredientStaticData | M(5): Initialize, OnBeginDrag, OnDrag, OnEndDrag, OnEnterPool
+  [Assembly-CSharp:Game] FarmingGeneratorGroupModel :: F(7): MIGRATION_GARDEN_MANA_FLOOR, MIGRATION_CRYSTAL_MANA_FLOOR, _currencyLimits, _capacityModifierByCurrencyID, _veteranCapacityFloors, _variableProvider, _farmingService | M(6): HandleOnlineOutput, HandleOfflineEarning
+  [Assembly-CSharp:Game] GeneratorCycleView :: F(11): CYCLE_COMPLETE_ANIM_LAYER_INDEX, CYCLE_ANIM_LAYER_INDEX, _productGeneratorGroupModel, _productGeneratorModel, _buildingModel, _buildingService, _cycleTrack, _radialTimerSkeleton, _buildAnimation, _cycleAnimation, 
+  [Assembly-CSharp:Game] GeneratorGroupModel`1 :: F(1): _generators | P(1): Generators | M(5): Update, AddGenerator, CalculateAveragePassiveIncomePerSecond, Dispose, Modify
+  [Assembly-CSharp:Game] GeneratorModel :: F(4): BuildingID, PersistentData, ModifierTargets, OnGeneratorProduced | P(7): BaseCycleDuration, _cycleDurationModifiers, IsRunning, IsWaitingForViewUnlock, TimeElapsed, CycleRemaining, CycleDuration | M(4): Dispose, Mo
+  [Assembly-CSharp:Game] GeneratorPersistentData :: P(3): IsWaitingForViewUnlock, IsRunning, TimeElapsed
+  [Assembly-CSharp:Game] GeneratorService :: F(2): Config, _generatorGroups | M(10): CreateGroups, LoadInitialBuildings, ForceGenerateProduct, OnBuildingAdded, Update, GetGeneratorGroup, FindGenerator, Dispose, Modify, Armoury.Time.IGameClockUpdatable.Update
+  [Assembly-CSharp:Game] GeneratorServiceBootstrap :: M(4): InitializeSystem, OnForceProduce, OnDestroy, OnBuildingConstructed
+  [Assembly-CSharp:Game] GetIngredientDragResultCommand :: F(2): _mapService, _recipeService | M(1): Execute
+  [Assembly-CSharp:Game] IGeneratorGroup :: P(1): Generators | M(2): AddGenerator, CalculateAveragePassiveIncomePerSecond
+  [Assembly-CSharp:Game] IIngredientProvider :: P(1): IngredientsProductType | M(1): GetIngredients
+  [Assembly-CSharp:Game] IIngredientService :: M(3): GetAvailableIngredients, HasIngredients, HasAnyIngredientsUnlocked
+  [Assembly-CSharp:Game] IWitchTalentUiModel :: P(3): OneIndexedStars, IconAssetPath, DescriptionLocalizationKey
+  [Assembly-CSharp:Game] IngredientAwardableHandler :: F(1): _ingredientShelfService | P(1): IngredientService | M(3): Award, GetAmountOwned, GetIngredientIdForItem
+  [Assembly-CSharp:Game] IngredientGeneratorGroupModel :: F(2): IngredientShelfService, _witchService | M(6): OnSystemLoaderFinished, OnWitchAssignmentChanged, RefreshGeneratorWitchAssignment, Dispose, Update, UpdateGenerator
+  [Assembly-CSharp:Game] IngredientGeneratorModel :: F(1): StaticData | P(4): IngredientType, Output, BaseCycleDuration, PersistentData | M(1): RefreshWitchAssignment
+  [Assembly-CSharp:Game] IngredientGeneratorPersistentData :: 
+  [Assembly-CSharp:Game] IngredientGeneratorStaticData :: P(10): EqualityContract, IngredientType, CycleDuration, Output, SpawnedWitchTypeOverride, SpawnedWitchTalentOverride, SpawnedWitchSecondaryTalentOverride, SpawnedWitchCostumeOverride, WaitForViewUnlockBeforeGenerating, S
+  [Assembly-CSharp:Game] IngredientMenuItemDragController :: F(9): _ingredientTagPrefix, BeginDrag, _ingredientAmount, _recipeService, _currentDraggableIngredientView, _onlyAllowDragIdOverride, _previousHoverPlot, _draggableItemParent, _ingredientTag | P(1): IngredientStaticData |
+  [Assembly-CSharp:Game] IngredientProvider :: F(1): Ingredients | P(1): IngredientsProductType | M(1): GetIngredients
+  [Assembly-CSharp:Game] IngredientShelfBootstrap :: M(1): InitializeSystem
+  [Assembly-CSharp:Game] IngredientShelfService :: F(6): OnIngredientAdded, OnIngredientRemoved, Config, Capacity, _playerState, CurrentDraggingIngredientID | P(1): ShelfWallet | M(8): OnIngredientAddedToProductGenerator, GetAllIngredientsInShelf, GetIngredientAmount, Ad
+  [Assembly-CSharp:Game] IngredientShelfView :: F(6): _container, _variableProvider, _ingredientShelfService, _recipeService, _buildingService, _shelvedIngredientViews | M(8): Start, SpawnIngredientViews, OnBuildingConstructed, OnDestroy, OnIngredientAdded, OnIngredie
+  [Assembly-CSharp:Game] IngredientStaticData :: P(7): EqualityContract, ID, NameLoc, DescriptionLoc, IconPath, InitialIngredientCount, SortOrder | M(7): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals
+  [Assembly-CSharp:Game] LevellableCurrencyGeneratorGroupModel :: F(1): WitchService | M(6): UpdateGenerator, CurrencyGeneratorVisualActivenessChanged, AddWitchToGenerator, RemoveWitchFromGenerator, Modify, Update
+  [Assembly-CSharp:Game] LevellableCurrencyGeneratorModel :: F(1): Levellable | P(2): IsVisuallyActive, Output
+  [Assembly-CSharp:Game] PastryCellView :: F(20): HEARTS_NUMBER_LOC_KEY, NUMBER_LOC_KEY, _iconImage, _hearts, _amount, _baseRectTransform, _tooltipSpawnerHearts, _tooltipSpawnerStars, _effectIcon, _heartSprite, _starSprite, _rarityBackground, _raritySettings, _ra
+  [Assembly-CSharp:Game] PastryImagePoolObject :: F(1): _iconImage | M(3): OnEnterPool, CleanUp, Initialize
+  [Assembly-CSharp:Game] PastryModel :: F(1): ID | P(2): StaticData, HeartPoints
+  [Assembly-CSharp:Game] PastryRewardWidgetView :: F(3): _heartIcon, _starIcon, _pastryQuantityLabel | M(1): Initialize
+  [Assembly-CSharp:Game] PastryStaticData :: P(12): EqualityContract, ID, Rarity, AssetReference, Name, Description, EffectType, Quantity, Hearts, IconPath, ShelfIconPath, EventDataID | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, 
+  [Assembly-CSharp:Game] PastryView :: F(7): HEARTS_NUMBER_LOC_KEY, _iconImage, _hearts, _effectIcon, _heartSprite, _starSprite, _shortNumberReplacer | M(1): Initialize
+  ... (+184 more classes)
+
+>>> SUBSYSTEM: Farming / Garden / Map / Furniture / Sanctuary (90 classes) <<<
+  [Assembly-CSharp:Game.Farming] BlueprintRewardsSummaryView :: F(3): _countLabel, _numberReplacer, _shortNumberReplacer | M(1): Initialize
+  [Assembly-CSharp:Game.Farming] CraftingDetailsFurnitureDetailsPanel :: F(5): _ownedAmountLabel, _availableLabel, _furniturePieceModel, _furnitureService, _shortNumberReplacer | M(3): Initialize, ShowPanel, HidePanel
+  [Assembly-CSharp:Game.Farming] CraftingDetailsOutfitProgressBar :: F(10): _outfitLevelLabel, _greenFillBar, _blueFillBar, _progressDetailsLabel, _costumePieceModel, _costumeService, _craftingDetailsPopup, _numberReplacer, _shortNumberReplacer, _targetCraftAmount | M(8): Initialize, Show
+  [Assembly-CSharp:Game.Farming] CraftingDetailsPopup :: F(39): CRAFT_OUTFIT_COST_LABEL, CRAFT_FURNITURE_COST_LABEL, CRAFT_OUTFIT_TOP_TITLE_LABEL, CRAFT_FURNITURE_TOP_TITLE_LABEL, CRAFT_OUTFIT_MIDDLE_TITLE_LABEL, CRAFT_FURNITURE_MIDDLE_TITLE_LABEL, CRAFT_OUTFIT_MIDDLE_DESC_LAB
+  [Assembly-CSharp:Game.Farming] CraftingEntryView :: F(16): _craftingNameTitle, _rewardWidgetSpawner, _widgetParent, _lockedUI, _newIndicator, _materialCostWidgetPrefab, _costParent, _costButton, _unlockConditionParent, _blueprintModel, _awardable, _awarder, _awardableHand
+  [Assembly-CSharp:Game.Farming] CraftingFurniturePanel :: P(1): CraftType | M(1): SortAndSpawnBlueprintModelsByCategory
+  [Assembly-CSharp:Game.Farming] CraftingOutfitPanel :: P(1): CraftType | M(1): SortAndSpawnBlueprintModelsByCategory
+  [Assembly-CSharp:Game.Farming] CraftingPanelSubCategory :: F(5): _blueprintService, _craftingEntryParent, _craftingEntryPrefab, SubTabController, _spawnedEntries | P(2): SpawnedEntries, CraftType | M(7): Initialize, DisplayPanel, OnSubCategoryChanged, MarkAllItemsInSubCategoryAs
+  [Assembly-CSharp:Game.Farming] CraftingPopup :: F(24): INITIAL_TAB, OUTFIT_TAB, FURNITURE_TAB, _categoryTabController, _outfitSubCategoryTabController, _furnitureSubCategoryTabController, _craftingEntryParent, _craftingEntryPrefabOutfit, _craftingEntryPrefabFurniture,
+  [Assembly-CSharp:Game.Farming] CraftingResultPopup :: F(22): _titleLabel, _rewardWidgetSpawner, _rewardWidgetParent, _bottomDetailsLabel, _outfitProgressBar, _outfitLevelLabel, _fillBar, _progressDetailsLabel, _skillBanner, _animator, _materialImages, _shortNumberReplacer, 
+  [Assembly-CSharp:Game.Farming] CraftingSkillBonusView :: F(8): WALLET_CAPACITY_DESCRIPTION_LOC, DEFAULT_DESCRIPTION_LOC, FLAT_AMOUNT_LOC, PERCENT_AMOUNT_LOC, _label, _textReplacer, _numberReplacer, _shortNumberReplacer | M(3): Initialize, GetDescriptionLocKey, GetAmountLocKey
+  [Assembly-CSharp:Game.Farming] CraftingSkillLevelUpPopup :: F(31): _skillIconLoader, _skillNameLabel, _reachedLevelLabel, _skillBanner, _rewardWidgetSpawner, _rewardsParent, _rewardsRoot, _rewardRevealInterval, _rewardRevealDuration, _rewardRevealEase, _blueprintSummary, _bluepri
+  [Assembly-CSharp:Game.Farming] EggChoiceView :: F(8): _filledSlotContainer, _emptySlotContainer, _eggView, _eggTitle, _buttonLabel, _eggModel, _onClick, _numberReplacer | M(3): Initialize, OnNurtureEggClicked, OnInfoButtonClicked
+  [Assembly-CSharp:Game.Farming] EggInventoryPopup :: F(7): _eggContainer, _eggChoicePrefab, _pendingEggContainer, _pendingEggTitle, _entries, _pendingEntries, _farmingService | P(1): HatcheryNest | M(11): Awake, Start, OnEnable, InstantiateEntries, Refresh, RefreshPendingE
+  [Assembly-CSharp:Game.Farming] EggView :: F(12): READY_TO_HATCH_ANIM_ID, ADDED_TO_NEST_ANIM_ID, EGG_INCUBATING_ANIM_ID, EGG_IDLE_ANIM_ID, ADD_EGG_ANIMATION_ID, _nestBackImage, _nestFrontImage, _eggImage, _animator, _nestBackAssetPath, _nestFrontAssetPath, _eggSt
+  [Assembly-CSharp:Game.Farming] FarmingCosmeticBuildingModel :: F(2): StaticData, _plotGenerators | P(4): PersistentData, ConditionGroup, IsUnlocked, PlotGenerators | M(4): CreatePlotGenerators, OnConditionGroupSatisfactionChanged, Dispose, Debug_ForceCompleteConditions
+  [Assembly-CSharp:Game.Farming] FarmingCosmeticBuildingPersistentData :: F(1): PlotPersistentDatas
+  [Assembly-CSharp:Game.Farming] FarmingCosmeticBuildingStaticData :: F(3): PlotStaticDataList, UnlockConditions, IsGameLocked | P(1): EqualityContract | M(7): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals
+  [Assembly-CSharp:Game.Farming] FarmingGeneratorModel :: F(1): _plotGenerators | P(5): PersistentData, FarmingGeneratorStaticData, PlotGenerators, ConditionGroup, IsUnlocked | M(6): ForceUnlock, OnConditionGroupSatisfactionChanged, Unlock, CreatePlotGenerators, Dispose, Debug_
+  [Assembly-CSharp:Game.Farming] FarmingGeneratorPersistentData :: F(2): IsUnlocked, PlotPersistentDatas
+  [Assembly-CSharp:Game.Farming] FarmingGeneratorStaticData :: F(3): PlotStaticDataList, Conditions, PlotHarvestableNotificationLocalizationKeyPrefix | P(2): EqualityContract, StartingCurrency | M(9): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, E
+  [Assembly-CSharp:Game.Farming] FarmingMapController :: F(1): OnUpdateDirectionalMapIndicatorStates | P(1): AreDirectionalMapIndicatorsEnabled | M(6): OnDestroy, Initialize, InitializeFarmingBuildings, GetBuildingViewGeneratingCurrencyType, GetFarmingPlotMapObjectView, OnTogg
+  [Assembly-CSharp:Game.Farming] FarmingMaterialModel :: F(2): StaticData, PersistentData | P(4): ID, ConditionGroup, Cost, IsUnlocked | M(3): InitializeConditionGroup, OnConditionGroupSatisfactionChanged, Dispose
+  [Assembly-CSharp:Game.Farming] FarmingMaterialPersistentData :: F(2): ID, IsUnlocked | M(1): IsDefault
+  [Assembly-CSharp:Game.Farming] FarmingMaterialRecipeStaticData :: F(9): ManaCost, OutputAmount, HarvestDuration, UnlockConditions, PlantAnimationID, PlantIdleAnimationID, GrowAnimationID, IdleGrowAnimationID, CollectAnimationID | P(6): EqualityContract, ID, ManaType, NameLocKey, IconPa
+  [Assembly-CSharp:Game.Farming] FarmingPlotGeneratorGroupModel :: M(3): Update, UpdateGenerator, Modify
+  [Assembly-CSharp:Game.Farming] FarmingPlotGeneratorModel :: F(6): _walletInventory, _farmingService, _awarder, ManaType, StaticData, _outputModifier | P(5): ConditionGroup, PersistentData, PlotState, BaseCycleDuration, IsUnlocked | M(12): InitializeConditionGroup, OnConditionGrou
+  [Assembly-CSharp:Game.Farming] FarmingPlotPersistentData :: F(4): PlotState, PlotID, IsUnlocked, TargetMaterialID
+  [Assembly-CSharp:Game.Farming] FarmingPlotState :: F(7): value__, Uninitialized, Locked, Unlockable, Empty, Seeded, ReadyToHarvest
+  [Assembly-CSharp:Game.Farming] FarmingPlotStaticData :: F(1): Conditions | P(4): EqualityContract, PlotID, UnlockCost, UnlockCurrencyType | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:Game.Farming] FarmingService :: F(12): MAX_EGGS, HATCHERY_EGG_INVENTORY_CHANGED_MESSAGE, SAVE_KEY_MATERIAL_STATIC_DATA, SAVE_KEY_COLLECTED_HATCHERY_EGGS, SAVE_KEY_NESTED_HATCHERY_EGGS, SAVE_KEY_PENDING_HATCHERY_EGGS, SAVE_KEY_HAS_VETERAN_MANA_CAP_FLOOR
+  [Assembly-CSharp:Game.Farming] FarmingServiceBootstrap :: M(2): CreateConfigurationObject, InitializeSystem
+  [Assembly-CSharp:Game.Farming] HatcheryEggOddsPopup :: F(7): TITLE_EGG_TITLE, TITLE_PROPERTY_NAME_LOC, TOP_TEXT_KEY, _eggView, _gachaponOddsTextLabel, _eggModel, _numberReplacer | M(3): Start, InitializeTextLabels, GetListFromGacha
+  [Assembly-CSharp:Game.Farming] HatcheryEggRewardPopup :: F(2): _rewardShowDelay, _awarder | M(1): Start
+  [Assembly-CSharp:Game.Farming] HatcheryEggStaticData :: F(1): Rewards | P(5): EqualityContract, ID, NameLocKey, IconPath, HarvestTime | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:Game.Farming] HatcheryHatchNowPopup :: F(22): _eggNameLabel, _eggView, _progressFillImage, _timeRemainingLabel, _hatchNowCostButton, _diamondPurchaseCostButton, _adWatchButton, _diamondPurchaseDurationLabel, _adWatchDurationLabel, _farmingService, _hatcheryNe
+  [Assembly-CSharp:Game.Farming] HatcheryInventoryPopup :: F(3): _eggContainer, _eggChoicePrefab, _farmingService | P(1): HatcheryNest | M(5): Start, InstantiateEntries, GetCollectedEggInventory, OnEggClicked, SaveIfShould
+  [Assembly-CSharp:Game.Farming] HatcheryNestGeneratorModel :: F(1): HATCHERY_BUILDING_ID | P(2): PersistentData, BaseCycleDuration | M(9): InitializeConditionGroup, OnConditionGroupSatisfactionChanged, ChangePlotState, NurtureEgg, NurtureEgg, Harvest, GetCycleDuration, SpeedUpIncub
+  [Assembly-CSharp:Game.Farming] HatcheryNestPersistentData :: F(2): TargetEggStaticID, TargetEggUniqueID
+  [Assembly-CSharp:Game.Farming] SkillBannerView :: F(21): _skillIconLoader, _skillNameLabel, _skillLevelLabel, _expFillBar, _expProgressLabel, _fullBarFillDuration, _minFillDuration, _levelUpPause, _fillEase, _levelPunchStrength, _levelPunchDuration, OnProgressionComplet
+  [Assembly-CSharp:Game.Furniture] FurnitureCategory :: F(7): value__, Wallpaper, Floor, WallObject, FloorObject, Decoration, Any
+  [Assembly-CSharp:Game.Furniture] FurniturePieceModel :: F(3): StaticData, PersistentData, Cost | P(4): ID, IsUnlocked, AmountOwned, HasClaimableReward | M(9): AddToAmountOwned, SetRewardClaimed, SetViewed, SetNew, UnsetNew, SetFlag, UnsetState, HasFlag, CreatePurchasable
+  [Assembly-CSharp:Game.Furniture] FurniturePiecePersistentData :: F(4): FurniturePieceID, AmountOwned, State, LastTimePurchasedDeviceUtc | M(1): IsDefault
+  [Assembly-CSharp:Game.Furniture] FurniturePieceStaticData :: P(11): EqualityContract, ID, NameLocalizationKey, Category, PlacementRestriction, LayerPriority, FurnitureSetID, IconPath, AssetPath, Rarity, Cost | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, 
+  [Assembly-CSharp:Game.Furniture] FurniturePieceView :: F(17): _furniturePieceIcon, _fadeImageIfLoadingAtLeastSeconds, _fadeDurationSeconds, _isNewPip, _ownedCountLabel, _onLockedActions, _onOwnedActions, _rarityBackground, _raritySettings, _rarityShine, ClickAction, _furnitu
+  [Assembly-CSharp:Game.Furniture] FurnitureService :: F(11): FURNITURE_SAVE_KEY, FURNITURE_SET_SAVE_KEY, FURNITURE_CATEGORY_SAVE_KEY, SAVE_REASON_FURNITURE_PLACED, SAVE_REASON_FURNITURE_REMOVED, Config, _furniturePieces, _furnitureSets, _furniturePiecesPlacedCounts, _furnit
+  [Assembly-CSharp:Game.Furniture] FurnitureServiceBootstrap :: M(2): InitializeSystem, CreateConfigurationObject
+  [Assembly-CSharp:Game.Furniture] FurnitureSetModel :: F(3): StaticData, PersistentData, _setPieces | P(9): NameLocalizationKey, DescriptionLocalizationKey, HasClaimableReward, Modifier, PieceModels, SetPieces, Flags, ID, IsHidden | M(6): SetFlag, UnsetState, SetRewardClaime
+  [Assembly-CSharp:Game.Furniture] FurnitureSetPersistentData :: F(2): FurnitureSetID, State | M(1): IsDefault
+  [Assembly-CSharp:Game.Furniture] FurnitureSetStaticData :: P(9): EqualityContract, ID, NameLocalizationKey, DescriptionLocalizationKey, Hidden, SourceType, SourceTarget, CategoryID, SetModifier | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equa
+  [Assembly-CSharp:Game.Furniture] FurnitureShowroomPersistentData :: F(6): ActiveWitchGuid, ShowOwnedItems, ShowForSaleItems, ShowWitchInPreview, _previewFurniture, _selectedCollectionIDs | P(2): PreviewFurniture, SelectedCollectionIDs | M(13): AddPreviewFurniture, RemovePreviewFurniture,
+  [Assembly-CSharp:Game.Furniture] FurnitureShowroomService :: F(5): SAVE_REASON_SHOWROOM_CHANGED, _config, _persistentData, _pendingPurchaseWitchGuid, _pendingPurchaseID | P(8): ShouldRunStepOnFailure, IsShowroomActive, ActiveWitchGuid, ShowOwnedItems, ShowForSaleItems, ShowWitchIn
+  [Assembly-CSharp:Game.Furniture] FurnitureShowroomServiceBootstrap :: M(1): InitializeSystem
+  [Assembly-CSharp:Game.Furniture] FurnitureSpecialShopOfferPersistentData :: F(4): FurnitureID, Cost, MaxPurchases, Purchases
+  [Assembly-CSharp:Game.Furniture] FurnitureSpecialShopOfferStaticData :: P(4): EqualityContract, FurnitureID, Cost, MaxPurchases | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  ... (+35 more classes)
+
+>>> SUBSYSTEM: Familiars / Hatchery / Eggs / Tarot / Paperdoll (53 classes) <<<
+  [Assembly-CSharp:(global)] HatcheryEggPersistentData :: F(2): ID, HatcheryEggStaticID
+  [Assembly-CSharp:Game] HatcheryEggAwardableHandler :: F(1): _farmingService | M(5): Award, GetAmountOwned, GetEggStaticDataIDFromAwardable, GetIcon, GetEggStaticDataForAwardable
+  [Assembly-CSharp:Game.Economy] HatcheryEggMapPIRController :: F(1): _pirTypeID | P(3): _pirAssetPath, PIRTypeID, _pirUIName
+  [Assembly-CSharp:Game.Economy] HatcheryEggPIRController :: F(3): _eggView, _overrideCollectParticleImageScale, _tooltipSpawner | M(6): Start, OnPIRSpawned, ResolvePIR, OnClick, OnEggCollected, RefreshTooltip
+  [Assembly-CSharp:Game.Farming] HatcheryEggOddsPopup :: F(7): TITLE_EGG_TITLE, TITLE_PROPERTY_NAME_LOC, TOP_TEXT_KEY, _eggView, _gachaponOddsTextLabel, _eggModel, _numberReplacer | M(3): Start, InitializeTextLabels, GetListFromGacha
+  [Assembly-CSharp:Game.Farming] HatcheryEggRewardPopup :: F(2): _rewardShowDelay, _awarder | M(1): Start
+  [Assembly-CSharp:Game.Farming] HatcheryEggStaticData :: F(1): Rewards | P(5): EqualityContract, ID, NameLocKey, IconPath, HarvestTime | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:Game.Farming] HatcheryHatchNowPopup :: F(22): _eggNameLabel, _eggView, _progressFillImage, _timeRemainingLabel, _hatchNowCostButton, _diamondPurchaseCostButton, _adWatchButton, _diamondPurchaseDurationLabel, _adWatchDurationLabel, _farmingService, _hatcheryNe
+  [Assembly-CSharp:Game.Farming] HatcheryInventoryPopup :: F(3): _eggContainer, _eggChoicePrefab, _farmingService | P(1): HatcheryNest | M(5): Start, InstantiateEntries, GetCollectedEggInventory, OnEggClicked, SaveIfShould
+  [Assembly-CSharp:Game.Farming] HatcheryNestGeneratorModel :: F(1): HATCHERY_BUILDING_ID | P(2): PersistentData, BaseCycleDuration | M(9): InitializeConditionGroup, OnConditionGroupSatisfactionChanged, ChangePlotState, NurtureEgg, NurtureEgg, Harvest, GetCycleDuration, SpeedUpIncub
+  [Assembly-CSharp:Game.Farming] HatcheryNestPersistentData :: F(2): TargetEggStaticID, TargetEggUniqueID
+  [Assembly-CSharp:Game.FirstEgg] FamiliarNameRules :: F(1): MaximumLength | M(1): TryValidate
+  [Assembly-CSharp:Game.FirstEgg] FamiliarNameService :: F(8): MAX_FAMILIAR_NAME_LENGTH, FAMILIAR_NAMES_DATA_PATH, FAMILIAR_NAMES_SAVE_KEY, MESSAGE_FAMILIAR_RENAMED, PARAM_FAMILIAR_ID, SAVE_DATA_KEY, _names, _nameLists | P(1): ShouldRunStepOnFailure | M(14): OnGameLoaded, Disp
+  [Assembly-CSharp:Game.FirstEgg] FamiliarNameServiceBootstrap :: F(1): _isGameLoaded | M(3): InitializeSystem, OnGameLoaded, OnDestroy
+  [Assembly-CSharp:Game.FirstEgg] FirstEggMapView :: F(13): _grassRoot, _nestBackRoot, _nestFrontRoot, _eggTimerLabel, _eggTimerRoot, _eggReadyToHatchButton, _peekInteraction, _eggState, _secondsUntilRefresh, _timerUpdateCoroutine, _tutorialTarget, _discoveryVisibility, _n
+  [Assembly-CSharp:Game.FirstEgg] FirstEggService :: F(4): FALLBACK_HATCH_HOURS, _config, _saveData, _isHatching | P(7): State, EggID, FamiliarID, WitchName, IsEggOnMap, IsFocusingFirstFamiliar, ShouldRunStepOnFailure | M(27): OnGameLoaded, SetEggID, RefreshTimer, GetEggSt
+  [Assembly-CSharp:Game.FirstEgg] FirstEggServiceBootstrap :: F(4): TICK_INTERVAL_SECONDS, DEBUG_CATEGORY, _lastTimeUpdated, _isGameLoaded | M(8): InitializeSystem, OpenWitchSelect, OnEggPlaced, OnEquippedFamiliarChanged, OnGameLoaded, OnPIRReady, Update, OnDestroy
+  [Assembly-CSharp:Game.FirstEgg] FirstEggStateDynamicNumber :: F(2): DYNAMIC_NUMBER_ID, UNINITIALIZED_VALUE | P(2): TargetState, DynamicNumberID | M(3): Initialize, Dispose, RefreshValue
+  [Assembly-CSharp:Game.FirstEgg] FirstEggTextFormatter :: F(5): FamiliarToken, WitchToken, _familiarName, _witchName, _formatting | M(1): FormatText
+  [Assembly-CSharp:Game.Frontend] FamiliarCategoryGridView :: F(1): CostumeSubCategory | M(6): SetupCellTemplate, Start, RefreshProgress, InitializeScrollView, GridCellClickedHandler, OnDestroy
+  [Assembly-CSharp:Game.Frontend] HatcheryEggCountUIView :: F(5): _eggAmount, _showOnlyWhenEggsMaxed, _showOnlyWhenEggsNotMaxed, _farmingService, _numberReplacer | M(3): Awake, OnEnable, Refresh
+  [Assembly-CSharp:Game.Frontend] HatcheryFarmBuildingMapObjectView :: F(2): _hatcheryNests, _showWhenRepaired | P(1): PlotMapObjectViews | M(5): Initialize, InitializeMapObjects, ShowFarmBuildingPopup, PlayBuildAnimation, Refresh
+  [Assembly-CSharp:Game.Frontend] HatcheryNestUIView :: F(25): WATERING_PROGRESS_BAR_ANIMATE_DELAY, SHOW_BUTTON_ANIM_DURATION, UNLOCK_ANIM_DURATION, DEFAULT_BUTTON_STATE_ID, SHOW_BUTTON_ANIM_ID, HIDE_BUTTON_ANIM_ID, READY_TO_UNLOCK_ANIM_ID, ATTRACT_PULSE_ANIM_ID, _gameObjectT
+  [Assembly-CSharp:Game.Frontend.Familiars] FamiliarInterstitialView :: M(1): OnClick
+  [Assembly-CSharp:Game.Frontend.Familiars] FamiliarNameWidget :: F(7): _nameLabel, _renameButton, _familiarIcon, _renameIcon, _showFamiliarIcon, _familiar, _showPlaceholder | M(4): Start, Initialize, Refresh, Rename
+  [Assembly-CSharp:Game.Frontend.Familiars] FirstEggDragView :: F(7): _dropTarget, _snapDistance, _rect, _start, _pointerOffset, TryPlace, CanDrag | P(1): IsDragging | M(6): OnBeginDrag, OnDrag, OnEndDrag, GetNestPosition, ShowNested, OnDisable
+  [Assembly-CSharp:Game.Frontend.Familiars] FirstEggEquipGuidance :: F(3): _arrow, _offset, _target | M(2): PointAt, LateUpdate
+  [Assembly-CSharp:Game.Frontend.Familiars] FirstEggFamiliarPresentation :: F(7): _familiarID, _visibility, _familiar, _owner, _parkingParent, _onFailed, _showWhenReady | P(1): IsFinishedLoading | M(7): Prepare, OnPrefabLoaded, InitializePose, RefreshMesh, Attach, FitToAnchor, Park
+  [Assembly-CSharp:Game.Frontend.Familiars] FirstEggPopupAnimation :: F(37): _egg, _cracks, _flash, _lightRays, _hatchGlow, _raySweepDegrees, _glowMaxAlpha, _nameCard, _familiarGlows, _familiarReveal, _familiarGlowDuration, _tapDuration, _hatchDuration, _cardDuration, _cardAngle, _dragHand
+  [Assembly-CSharp:Game.Frontend.Familiars] FirstEggPopupContext :: F(19): FamiliarPresentation, IsPreview, EggIconPath, FamiliarIconPath, FamiliarTypeID, FamiliarTypeName, Hint, SuggestedNames, RandomName, IncubationDuration, UtcNow, CommitPlacement, CommitHatch, CommitName, ReminderReq
+  [Assembly-CSharp:Game.Frontend.Familiars] FirstEggPopupFlow :: F(3): ContextArgument, _current, _currentContext | P(2): Preview, CurrentView | M(8): Close, RequestScreen, Open, OnPopupDestroyed, ReleaseFamiliar, StartPreview, ReopenPreview, FinishPreviewIncubation
+  [Assembly-CSharp:Game.Frontend.Familiars] FirstEggPopupScreen :: F(7): value__, Nest, Reminder, Reveal, Naming, Reward, Mystery
+  [Assembly-CSharp:Game.Frontend.Familiars] FirstEggPopupSnapshot :: F(5): IsPlaced, IsHatched, IsNameConfirmed, EndsAtUtc, FamiliarName
+  [Assembly-CSharp:Game.Frontend.Familiars] FirstEggPresentationSettings :: F(10): DiscoveryIntro, DiscoveryEgg, NestIntro, EggPlaced, BeforeHatch, BeforeNaming, BeforeEquip, AfterEquip, HintKeyPrefix, DefaultHintKey
+  [Assembly-CSharp:Game.Frontend.Familiars] FirstEggPresentationSystem :: F(17): OpenMessage, DiscoveryMessage, FocusEggMessage, ScreenParameter, RevealAcknowledgedMessage, _settings, _names, _costumes, _time, _service, _context, _formatter, _transition, _stageSucceeded, _discovering, _pending
+  [Assembly-CSharp:Game.Frontend.Familiars] FirstEggRewardShowcase :: F(10): _eggRoot, _egg, _whiteEgg, _glow, _title, _description, _descriptionVisibility, _revealDuration, _initialScale, _reveal | M(3): CanShowcase, ShowcaseCoroutine, OnDisable
+  [Assembly-CSharp:Game.Frontend.Familiars] FirstEggTutorialPopup :: F(32): MESSAGE_ENABLE_EGG_HAND, _screen, _title, _body, _timer, _feedback, _hatchPrompt, _revealShade, _rewardNameCard, _illustration, _familiarRoot, _primary, _close, _nameInput, _randomName, _suggestions, _eggDrag, _ne
+  [Assembly-CSharp:Game.Frontend.Tarot] TarotCardPopup :: F(5): TAROT_CARD, _cardImage, _cardTitle, _findCardCallout, _tarotCard | M(5): Start, InitializeView, InitializeImage, InitializeTitle, InitializeFindCallout
+  [Assembly-CSharp:Game.Frontend.Tarot] TarotCardView :: F(8): _icon, _useSmallIcon, _isNewPip, _onLockedActions, _onOwnedActions, ClickAction, _tarotService, _cardModel | M(14): Initialize, Initialize, InitializeDependencies, InitializeIcon, LoadIcon, InitializeNewIndicator, 
+  [Assembly-CSharp:Game.Frontend.Tarot] TarotRevealPopup :: F(18): SHOW_CARDS_ANIM_ID, REVEAL_CARD_ANIM_ID, DISMISS_POPUP_ANIM_ID, FORCE_TAROT_CARD, REWARD_REASON, TAROT_GACHAPON_ID, SUBSEQUENT_REWARD_GACHAPON_ID, _acquiredCardTitle, _animator, _revealCardView, _newIndicator, _ta
+  [Assembly-CSharp:Game.Gameplay.Familiars] FamiliarLoader :: F(4): _costumeService, _spawnedFamiliar, _spawnedFamiliarModel, FamiliarViewChanged | M(4): OnDestroy, FreeFamiliar, SetFamiliar, SetFamiliar
+  [Assembly-CSharp:Game.Gameplay.Familiars] FamiliarView :: F(10): ANIMATION_LOOP_COUNT_KEY, FAMILIAR_SPAWN_ANIMATION, _loopingAnimations, _oneShotAnimations, _vfxEquip, _spineAnimationController, _variableProvider, _animationMaxLoopCount, _animationCurrentLoopCount, _random | M(
+  [Assembly-CSharp:Game.Gameplay.Farming] HatcheryEggModel :: F(1): ID | P(1): StaticData
+  [Assembly-CSharp:Game.Tarot] TarotCardModel :: F(2): StaticData, PersistentData | P(7): ID, IsUnlocked, AmountAcquired, IsNew, HasViewed, NewAndNotViewed, HasClaimableReward | M(8): IncrementAcquireCount, SetRewardClaimed, SetViewed, SetNew, UnsetNew, SetFlag, UnsetS
+  [Assembly-CSharp:Game.Tarot] TarotCardPersistentData :: F(3): TarotCardID, AmountAcquired, State
+  ... (+8 more classes)
+
+>>> SUBSYSTEM: Embedded Mini-Games (WaterSort / MergeDice / Connect / Memory / Spin / etc.) (76 classes) <<<
+  [Assembly-CSharp:(global)] ConnectCrystalLevelBehaviour :: F(2): currentLevel, crystalLevels | P(5): MaxLevel, OnLevelChanged, CurrentLevel, Color, Overlay | M(2): Start, LevelUp
+  [Assembly-CSharp:(global)] ConnectCrystalRenderer :: F(6): spriteRenderer, particleEffectGO, particleEffectClearGO, connectCrystalTile, connectCrystalLevelBehaviour, canvas | M(4): Awake, ReorderCrystal, OnLevelChanged, OnTileDestroyed
+  [Assembly-CSharp:(global)] ConnectMergeSelection :: F(4): gameBoard, selection, selectionValidator, OnTurnEnded | M(4): Execute, ClearSelectionLine, IncreaseScore, PopSelected
+  [Assembly-CSharp:(global)] ConnectMinigameSettings :: F(3): PrimaryRewardScoreThreshold, SecondaryRewardScoreThreshold, Turns
+  [Assembly-CSharp:(global)] DiceGameTile :: F(2): levelUpBehaviour, moveToBehaviour | P(5): CurrentLevel, MaxLevel, OnLevelChanged, IsMoving, HasMaxLevel | M(4): LevelUp, MoveTo, MoveTo, Reset
+  [Assembly-CSharp:(global)] DiceLevel :: F(2): Color, overlay
+  [Assembly-CSharp:(global)] DiceLevelBehaviour :: F(2): currentLevel, diceLevels | P(5): MaxLevel, OnLevelChanged, CurrentLevel, Color, Overlay | M(2): Start, LevelUp
+  [Assembly-CSharp:(global)] DiceMinigameSettings :: F(2): PrimaryRewardScoreThreshold, SecondaryRewardScoreThreshold
+  [Assembly-CSharp:(global)] DiceMoveToBehaviour :: F(1): velocity | P(1): IsMoving | M(5): Awake, MoveTo, MoveTo, MoveCoroutineInDuration, MoveCoroutine
+  [Assembly-CSharp:(global)] DiceRenderer :: F(5): spriteRenderer, particleEffectGO, diceGameTile, diceLevelBehaviour, canvas | M(4): Awake, ReorderDice, OnLevelChanged, OnTileDestroyed
+  [Assembly-CSharp:(global)] DiceSelection :: P(3): Selected, IsEmpty, Count | M(7): Clear, GetLast, IsLast, Add, Remove, Contains, Get
+  [Assembly-CSharp:(global)] DiceStartGamePopup :: F(1): _awarder | M(1): SpawnRewards
+  [Assembly-CSharp:(global)] MemoryMinigameSettings :: F(7): NumberOfPairs, AnimationSpeed, CardCheckTime, PrimaryRewardTime, SecondaryRewardTime, Turns, RemoveTurnOnMatch
+  [Assembly-CSharp:(global)] MiniGames :: F(2): MINI_GAME_STATIC_DATA_PREFIX, MINI_GAME_REWARDS_STATIC_DATA_SUFIX | M(2): GetMiniGameStaticDataPath, GetMiniGamePoolStaticDataPath
+  [Assembly-CSharp:(global)] MiniGames :: F(6): MINI_GAME_COMPLETE, MINI_GAME_FREE_PLAYS_CHANGED, MINI_GAME_ADS_PLAYS_CHANGED, MINI_GAME_SESSION_RESULT, PARAM_MINI_GAME_SCORE, MINI_GAME_AUTOPLAY_CHANGED
+  [Assembly-CSharp:DTT.MinigameMemory] Card :: F(19): _cardContent, _cardButton, _cardCanvasGroup, _cardMaskGO, _cardImage, _cardFlipParticleFX, _cardMatchParticleFX, _onClick, _onMatch, canClick, CardRewardContainer, _isShowing, _frontSprite, _backSprite, _cardID, _
+  [Assembly-CSharp:Game] BakeryMiniGamePopup :: F(5): _scrubbingArea, _isFreePlay, _isAdPlay, _awarder, _miniGameService | P(1): MiniGameModel | M(8): Awake, Start, OnLevelCompleted, OnLevelCompletedWithDelay, OnRewardPopupDestroyed, CompleteLevel, CloseMiniGamePopup,
+  [Assembly-CSharp:Game] ConnectMiniGamePopup :: F(16): _rewardWidgetSpawner, _rewardContainer, _connectGameMode, _finishButton, _isFreePlay, _isAdPlay, _awarder, _miniGameService, _gameManager, _completeLevelCoroutine, _rewardWidgets, _completedMatch, _completionReque
+  [Assembly-CSharp:Game] DiceMiniGamePopup :: F(18): _rewardWidgetSpawner, _rewardContainer, _timerLabel, _finishButtonGO, _finishButton, _isFreePlay, _isAdPlay, _awarder, _miniGameService, _gameMode, _gameManager, _completeLevelCoroutine, _rewardWidgets, _completed
+  [Assembly-CSharp:Game] EventMiniGameRewardPoolStaticData :: F(2): MiniGameID, RewardPoolID
+  [Assembly-CSharp:Game] MemoryMiniGamePopup :: F(32): _rewardWidgetSpawner, _rewardContainer, _scrubbingArea, _cardPrefab, _cardContainer, _timerLabel, _backSprite, _allCardSprites, _isFreePlay, _isAdPlay, _awarder, _miniGameService, _cardSpritesSelection, _cardsInGa
+  [Assembly-CSharp:Game] MemoryMiniGameRewardIconOverrideStaticData :: F(4): RewardKind, RewardComponent, RewardQuantity, SpritePath
+  [Assembly-CSharp:Game] MemoryWinterEventMiniGamePopup :: F(35): _rewardWidgetSpawner, _rewardContainer, _scrubbingArea, _cardPrefab, _cardContainer, _timerLabel, _backSprite, _allCardSprites, _headerImage, _isFreePlay, _isAdPlay, _awarder, _miniGameService, _eventModel, _cardS
+  [Assembly-CSharp:Game] MiniGameAutoplayAwardableHandler :: F(3): UNLOCKED_DESCRIPTION_LOC_KEY, MINIGAME_NAME_REPLACEMENT, _miniGameService | M(5): Award, GetAmountOwned, GetIcon, GetLocalizationKeyForString, SetupReplacementsForLocalization
+  [Assembly-CSharp:Game] MiniGameAutoplayBundleCard :: F(3): _bundlePurchasableID, _shopItemView, _initializedShopItem | M(4): OnEnable, IsBundleAvailable, GetBundleShopItem, Refresh
+  [Assembly-CSharp:Game] MiniGameAutoplayOfferPanel :: F(17): ANALYTICS_PLACEMENT, _costButton, _parentHeightWhileShown, _windowsShrunkWhileShown, _bundleCard, _windowsRaiseWithBundle, _topSection, _topSectionShrinkWhileShown, _purchasingService, _miniGameModel, _isPurchasin
+  [Assembly-CSharp:Game] MiniGameAutoplayRewardMode :: F(4): value__, RewardPool, PreSelectedSecondary, PreSelectedPrimarySlot
+  [Assembly-CSharp:Game] MiniGameLevelModel :: F(1): MiniGameLevelStaticData | P(1): ConditionGroup | M(1): InitializeConditions
+  [Assembly-CSharp:Game] MiniGameLevelStaticData :: F(5): LevelIndex, LevelData, NumberRequirements, Rewards, AdBonusRewards
+  [Assembly-CSharp:Game] MiniGameModel :: F(11): PersistentData, StaticData, Levels, SecondaryRewardPool, TertiaryRewardPool, _crontabParser, _freePlaysSpanToReset, _delayPlaysSpanToReset, LevelCompleted, OnResetTriesIsReset, OnResetDelayIsReset | P(6): RewardPo
+  [Assembly-CSharp:Game] MiniGamePersistentData :: F(19): CurrentLevel, FirstTimePlaying, ResetFreePlayTimeCounter, TotalTimeToReset, ResetDelayTimeCounter, DelayTimeRemaining, FreePlaysRemaining, AdsPlaysRemaining, RewardPoolID, GivenRewardsIds, SecondaryGivenRewardsIds
+  [Assembly-CSharp:Game] MiniGamePlaysTooltip :: F(6): FREE_PLAYS_COUNTER_LOC_KEY, _countLabel, _autoplayRoot, _shortNumberReplacer, _shownFreePlays, _shownAutoplay | M(1): Refresh
+  [Assembly-CSharp:Game] MiniGamePopupSpawner :: F(8): _uiInteractionWidget, _timeProgressBar, _miniGameID, _tooltipSpawner, _playsTooltip, _miniGameService, _buildingService, _miniGameModel | M(9): Start, OnDestroy, InitializeServices, ShouldShowProgressBar, ShowAndUp
+  [Assembly-CSharp:Game] MiniGameResult :: F(7): value__, Waiting, Aborted, Failed, Skipped, Success, Autoplay
+  [Assembly-CSharp:Game] MiniGameRewardPoolItemStaticData :: F(1): Availability | P(4): EqualityContract, ID, RandomWeight, Reward | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:Game] MiniGameRewardPoolModel :: F(3): _rewardsStaticData, _givenRewards, _availabilityConditionGroups | P(1): ID | M(5): GetReward, GetRewards, GetGivenRewardsIds, IsAvailable, CleanRewardsIfAllGiven
+  [Assembly-CSharp:Game] MiniGameRewardPoolStaticData :: P(3): EqualityContract, ID, ItemRewards | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:Game] MiniGameService :: F(10): MINI_GAME_SERVICE_SAVE_KEY, MINI_GAMES_SAVE_KEY, MINIGAME_MODEL, CONSUME_FREE_PLAY, CONSUME_AD_PLAY, BAKERY_MINIGAME_ID, Config, _miniGameModels, OnStartMinigame, OnEndMinigame | P(3): MiniGameRewardPoolStatic, Cu
+  [Assembly-CSharp:Game] MiniGameServiceBootstrap :: M(3): InitializeSystem, PopulateConfigurationObject, OnDestroy
+  [Assembly-CSharp:Game] MiniGameSession :: F(2): Model, DeviceStartTime | P(2): AttemptNumber, Result
+  [Assembly-CSharp:Game] MiniGameStartPopupBase :: F(31): MINIGAME_FREE_GAMES_COUNTER_LOC_KEY, MINIGAME_ADD_ERROR_LOC_KEY, MINIGAME_NEXT_AVAILABLE_TEXT, _rewardWidgetSpawner, _rewardContainer, _playFreeGame, _playAdFreeGame, _playFreeCountsLabel, _playAdsCountsLabel, _pl
+  [Assembly-CSharp:Game] MiniGameStaticData :: F(19): IconPath, StartViewPath, ViewPath, TutorialViewPath, Levels, FreePlays, AdsPlays, ResetDiamondCost, FreePlaysRefreshCronSchedule, FreePlayRefreshTimeSpan, DelayBetweenTries, UseAbsoluteTime, LoopLevels, LoopStartL
+  [Assembly-CSharp:Game] MiniGameTimeLabel :: F(6): _progressLabel, _useDalyTimer, _numberReplacer, timer, updateInterval, _gameModel | M(3): Init, UpdateProgressFillAndLabel, Update
+  [Assembly-CSharp:Game] PlinkoMiniGamePopup :: F(20): _rewardWidgetSpawner, _rewardContainer, _dropButton, _coinPrefab, _prizeVFXPrefab, _coinContainer, _rewardSpawnPosition, _minXLimit, _maxXLimit, _coinGO, _isDrop, _moveDirection, _coinSpeedTime, _rewardIndex, _coi
+  [Assembly-CSharp:Game.DynamicNumbers] MiniGameTargetDynamicNumber :: F(6): DYNAMIC_NUMBER_ID, _targetMiniGameID, _minTarget, _maxTarget, _hasMinTarget, _hasMaxTarget | P(1): DynamicNumberID | M(4): Initialize, SetValue, Dispose, OnMiniGameSessionResult
+  [Assembly-CSharp:Game.DynamicNumbers] MiniGamesCompletedDynamicNumber :: F(7): DEFAULT_MINI_GAME_ID, DEFAULT_MINIGAME_BUILDING_ID, DYNAMIC_NUMBER_ID, UNINITIALIZED_VALUE, _targetMiniGameID, _targetMiniGameBuildingID, _targetMap | P(1): DynamicNumberID | M(5): Initialize, SetValue, Dispose, On
+  [Assembly-CSharp:Game.DynamicNumbers] StationHasMatchingTalentDynamicNumber :: F(5): DYNAMIC_NUMBER_ID, UNINITIALIZED_VALUE, TALENT_MATCHES_VALUE, TALENT_MISMATCH_VALUE, _witchService | P(2): DynamicNumberID, TargetBuildingID | M(5): Initialize, Dispose, OnGameLoaded, OnWitchAssignmentChanged, Refr
+  [Assembly-CSharp:Game.DynamicNumbers] StationsWithMatchingTalentDynamicNumber :: F(4): DYNAMIC_NUMBER_ID, UNINITIALIZED_VALUE, _witchService, _buildingService | P(1): DynamicNumberID | M(5): Initialize, Dispose, OnGameLoaded, OnWitchAssignmentChanged, RefreshValue
+  [Assembly-CSharp:Game.Frontend] MinigameBadgeButton :: F(7): _minigameID, _targetBuildingID, _buildingService, _miniGameService, _mapService, _miniGameModel, _buildingModel | M(10): Awake, GetTargetLocation, ShowMapItemUI, Refresh, ShouldShowButton, HasConstructedBuilding, I
+  [Assembly-CSharp:Game.Frontend] MinigameBoostedRewardPopup :: F(30): MINIGAME_BOOSTED_REWARDS, MINIGAME_REWARDS, _rewardAnimDelay, _tapToContinueDelay, _delayShowCase, _showcaseSingleItems, _rewardsParent, _rewardStagingParent, _closeButton, _rewardWidgetSpawner, _prefab, _showcase
+  [Assembly-CSharp:Game.Frontend.Components] ShopItemEnableIfCostTypeMatchComponent :: F(6): _costType, _satisfiedIfTrue, _satisfiedIfFalse, _isSatisfied, _satisfiedComponents, _unsatisfiedComponents | P(1): IsSatisfied | M(3): Initialize, RefreshUI, RefreshList
+  [Assembly-CSharp:Ilumisoft.MergeDice] ConnectGameMode :: F(8): gameBoard, lineRenderer, selection, gameOverCheck, gameBoardSpawner, operations, OnTurnsChanged, gameTurns | P(1): IsTurnResolving | M(8): Awake, OnDisable, SetGameTurns, StartGame, RunGame, EndGame, IsGameOver, Tu
+  [Assembly-CSharp:Ilumisoft.MergeDice] DefaultGameMode :: F(6): gameBoard, lineRenderer, selection, gameOverCheck, gameBoardSpawner, operations | P(1): IsTurnResolving | M(6): Awake, StartGame, RunGame, EndGame, IsGameOver, IsBoardReadyForChecks
+  [Assembly-CSharp:Ilumisoft.MergeDice] ListExtensions :: M(1): GetRandom
+  [Assembly-CSharp:Ilumisoft.MergeDice.Notifications] NotificationManager :: F(1): notificationPrefab | M(3): OnEnable, OnDisable, CreateNotification
+  ... (+21 more classes)
+
+>>> SUBSYSTEM: Economy / Currencies / DynamicNumbers / RFM / Offers / Gachapon / Shop / IAP / Passes (209 classes) <<<
+  [Assembly-CSharp:Game.AbundanceJar] AbundanceJarMath :: M(4): CalculateBaseCap, ClampToCap, CalculateEconomyMultiplier, CalculatePayout
+  [Assembly-CSharp:Game.AbundanceJar] AbundanceJarService :: F(19): CASH_CURRENCY_ID, BASE_EARNINGS_SAVE_KEY, BASE_CAP_SAVE_KEY, STORED_AMOUNT_SAVE_KEY, EARNINGS_BUCKETS_SAVE_KEY, NEW_JAR_UNSEEN_SAVE_KEY, CHAPTERS_SINCE_CAP_RECALCULATION_SAVE_KEY, CONTENT_LOCK_ID, Config, JAR_STAT
+  [Assembly-CSharp:Game.AbundanceJar] AbundanceJarServiceBootstrap :: M(1): InitializeSystem
+  [Assembly-CSharp:Game.ChainedOffers] ChainedPurchaseEntry :: F(16): _showIfOwned, _reversableGameObjects, _connector, _buttonContentRects, _costButton, _widgetSpawner, _widgetContainer, _rewardWidgets, _shopController, _shopItemModel, _previousPurchasable, _purchasable, _nextPurch
+  [Assembly-CSharp:Game.ChainedOffers] ChainedPurchaseLineSegment :: F(6): _lockIcon, _starImage, _segmentImage, _lockedColor, _unlockedColor, _claimedColor | M(3): SetLocked, SetUnlocked, SetClaimed
+  [Assembly-CSharp:Game.ChainedOffers] ChainedPurchasesPopup :: F(9): PROMPT_REASON_FALLBACK, CHAINED_OFFER_CATEGORY_NAME, _entryPrefab, _entryContainer, _shopController, _shopItemModel, _promptReason, _entries, _wallet | M(4): Start, InstantiateEntries, RefreshEntryStates, DispatchV
+  [Assembly-CSharp:Game.Economy] AdPlacementType :: F(6): value__, PIR, WelcomeBack, MiniGame, EconomyBooster, ShopPurchase
+  [Assembly-CSharp:Game.Economy] CostumePieceShardCost :: F(3): salt, currencyUnion, costumePieceID | P(1): currencyAmount | M(5): Clone, CanAfford, DeductCost, GetCost, IsFree
+  [Assembly-CSharp:Game.Economy] EconomyBoosterKind :: F(3): value__, Timed, UseCount
+  [Assembly-CSharp:Game.Economy] EconomyBoosterService :: F(11): ECONOMY_BOOSTERS_TIME_REMAINING_KEY, ECONOMY_BOOSTERS_USES_REMAINING_KEY, HAS_GRANTED_INITIAL_CAULDRON_BOOST_KEY, Config, _timeRemainingInEconomyBoosters, _usesRemainingInEconomyBoosters, _timedBoostersFlaggedForR
+  [Assembly-CSharp:Game.Economy] EconomyBoosterServiceBootstrap :: M(8): InitializeSystem, OnDestroy, CreateConfigurationObject, OnMapLoaded, OnEconomyBoosterUsed, OnStartEconomyBoosterRequested, OnStopEconomyBoosterRequested, OnBrokenBuildingStateChanged
+  [Assembly-CSharp:Game.Economy] EconomyBoosterStaticData :: P(5): EqualityContract, ID, Kind, IconPath, Modifier | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:Game.Economy] EventIDRequirement :: F(3): ATTRIBUTE_EVENT_ID, _dynamicNumber, _targetEventID | P(1): isSatisfied | M(1): ToXml
+  [Assembly-CSharp:Game.Economy] FirstEggMapPIRController :: P(3): _pirAssetPath, PIRTypeID, _pirUIName
+  [Assembly-CSharp:Game.Economy] GameShopController :: F(6): HatcheryEggInventoryFullErrorCode, HatcheryEggInventoryFullErrorMessage, _awarder, _isCurrentPurchaseAdSkipped, _adSkipSource, _vipService | P(2): ShowRewardPopupOnSuccess, SpawnCurrencyParticlesOnSuccess | M(21): 
+  [Assembly-CSharp:Game.Economy] GameShopSystem :: F(12): SeasonPassShopItemId, VipSeasonPassShopItemId, VipUltraPassShopItemId, TarotPassShopItemId, VipTarotPassShopItemId, AdRemoverShopItemId, AutoplayAllMiniGamesShopItemId, InsufficientDiamondsPurchasableId, TarotPass
+  [Assembly-CSharp:Game.Economy] HatcheryEggMapPIRController :: F(1): _pirTypeID | P(3): _pirAssetPath, PIRTypeID, _pirUIName
+  [Assembly-CSharp:Game.Economy] HatcheryEggPIRController :: F(3): _eggView, _overrideCollectParticleImageScale, _tooltipSpawner | M(6): Start, OnPIRSpawned, ResolvePIR, OnClick, OnEggCollected, RefreshTooltip
+  [Assembly-CSharp:Game.Economy] IPIRController :: P(2): PIRTypeID, PIRMessage | M(4): IsUsable, Initialize, ShowPIR, GetPIRLocation
+  [Assembly-CSharp:Game.Economy] MapPIRController :: F(5): _mapService, _pirTypeStaticData, _pirSystem, _assetLoader, _pirSpineController | P(4): _pirAssetPath, PIRTypeID, _pirUIName, PIRMessage | M(10): Awake, Initialize, IsUsable, ShowPIR, WaitForMainMapAndShowPIR, GetPI
+  [Assembly-CSharp:Game.Economy] MapPIRSpineController :: F(9): OnPIRClicked, _pirTypeID, _pirClaimedVFX, _pirContainer, _animationController, _claimButton, _idleAnimation, _appearAnimation, _buildingService | P(1): PirMessage | M(9): Start, PlayAppearAnimation, PlayIdleAnimati
+  [Assembly-CSharp:Game.Economy] PIRBadgeButton :: F(5): _pirIcon, _uiInteractionWidget, _gameObjectTags, _pirMessage, _pirSystem | P(2): IsActive, CurrentMessage | M(8): Awake, DestroyTags, CreateTags, Show, OnPIRClaimed, OnPIRClose, GetTargetLocation, ShowMapItemUI
+  [Assembly-CSharp:Game.Economy] PIRConstants :: F(1): PIR_SOURCE
+  [Assembly-CSharp:Game.Economy] PIRDebugger :: F(8): _pirSystem, _isDebuggerActive, _stylesInitialized, _showDropdown, _showActivePIRS, _scrollPosition, _backgroundStyle, _labelStyle | M(9): Start, SetVisibility, OnGUI, GUI_TimerForNextPIR, GUI_ActivePIR, GUI_ForceSt
+  [Assembly-CSharp:Game.Economy] PIRMapPersistentData :: F(2): PirTypeID, PlotID
+  [Assembly-CSharp:Game.Economy] PIRMessage :: F(3): PIRModel, Modifier, Rewards | P(1): EqualityContract | M(7): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals
+  [Assembly-CSharp:Game.Economy] PIRModel :: F(6): StaticData, PersistentData, PIRTypeStaticData, TypePersistentData, MapPersistentData, PIRTypeModel | P(4): ID, TypeID, UnlockConditionGroup, AreUnlockConditionsSatisfied | M(2): InitializeUnlockConditions, Dispose
+  [Assembly-CSharp:Game.Economy] PIRPersistentData :: F(3): ID, TypeID, CooldownEndDate
+  [Assembly-CSharp:Game.Economy] PIRPotOfGoldController :: F(11): _pirTypeStaticData, _isPIRActive, _plotMapObject, _mapService, _pirSystem, _claimedVFX, _idleAnimation, _fillAnimation, _fullAnimation, _claimAnimation, _buildingModel | P(3): BUILDING_LOOP_ANIMATION, PIRTypeID, P
+  [Assembly-CSharp:Game.Economy] PIRRavenController :: P(3): _pirAssetPath, PIRTypeID, _pirUIName
+  [Assembly-CSharp:Game.Economy] PIRStaticData :: F(6): AdWatchMultiplier, MinWitchCountRequirement, MaxWitchCountRequirement, Cooldown, UnlockConditions, Rewards | P(4): EqualityContract, ID, PIRTypeID, RandomWeight | M(8): ToString, PrintMembers, op_Inequality, op_Equ
+  [Assembly-CSharp:Game.Economy] PIRSystem :: F(20): _pirModelsByID, _pirControllersByTypeID, TimersUntilNextPIR, _shownPirTypes, _activePirIdsByType, _pirTypePersistentDataByID, _pirMapPersistentDataByID, _mapIsLoaded, _isPIRConfirmationShowing, _awarder, _vipServi
+  [Assembly-CSharp:Game.Economy] PIRTheWispsController :: P(3): _pirAssetPath, PIRTypeID, _pirUIName
+  [Assembly-CSharp:Game.Economy] PIRTypeModel :: F(3): _pirTypeStaticData, _pirTypeStepModels, _currentStep | P(1): PIRTypeID | M(2): InitializeStepModels, GetPirSatisfiedTypeStepModel
+  [Assembly-CSharp:Game.Economy] PIRTypePersistentData :: F(5): ID, TimesClaimed, TimesBoosted, AdRemoverClaimsToday, AdRemoverClaimsResetDateUtc
+  [Assembly-CSharp:Game.Economy] PIRTypeStaticData :: F(8): FirstBoostIsFree, InitialTimer, AdRemoverMaxClaimsPerDay, PIRSteps, ContentLock, ConfirmationPopup, HeaderLocalizationKey, HeaderImageKey | P(2): EqualityContract, TypeID | M(8): ToString, PrintMembers, op_Inequali
+  [Assembly-CSharp:Game.Economy] PIRTypeStepModel :: F(1): _staticData | P(3): ConditionGroup, MinWaitTime, MaxWaitTime | M(1): InitializeConditions
+  [Assembly-CSharp:Game.Economy] PIRTypeStepStaticData :: F(1): UnlockConditions | P(3): EqualityContract, MinWaitTime, MaxWaitTime | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:Game.Economy] PIRTypesAttribute :: 
+  [Assembly-CSharp:Game.Economy] PotOfGoldCoinShowerVFX :: F(1): _coinShowerVFX | M(2): Start, OnPIRClaimed
+  [Assembly-CSharp:Game.Economy] RavenPIRSpineController :: F(7): _appearVFX, _disappearVFX, _disappearAnimation, _claimVFXDelay, _disappearAnimationDelay, _disappearVFXDelay, _deactivationDelay | M(3): OnPIRSpawned, ResolvePIR, PlayDisappearAnimation
+  [Assembly-CSharp:Game.Economy] RequiredViewRequirement :: F(3): ATTRIBUTE_VIEW, _dynamicNumber, _targetView | P(1): isSatisfied | M(1): ToXml
+  [Assembly-CSharp:Game.Economy] RewardedAdGateService :: F(16): AD_REMOVER_OWNED_SDK_NAME, UPSELL_POPUP_SHOWN_COUNT_KEY, LAST_UPSELL_POPUP_SHOWN_UTC_KEY, SESSION_COUNT_KEY, EVENT_UPSELL_POPUP_SHOWN, EVENT_UPSELL_POPUP_CLICKED_BUY, EVENT_UPSELL_POPUP_PURCHASED, PARAM_PLACEMENT_
+  [Assembly-CSharp:Game.Economy] RewardedAdGateServiceBootstrap :: F(2): _upsellPlacementFilter, _allowedUpsellPlacementTypes | M(4): InitializeSystem, CreateConfigurationObject, OnRewardedVideoClosed, OnDestroy
+  [Assembly-CSharp:Game.Economy] ShopPurchaseRewardedVideoPurchaseProcessor :: F(1): _rewardedAdGateService | P(1): RewardedAdGateService | M(2): Start, ProcessPurchase
+  [Assembly-CSharp:Game.Economy] UpsellAnalyticsContext :: P(5): EqualityContract, PlacementType, OfferIteration, SessionNumber, LifetimeAdWatches | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:Game.Economy] UpsellPlacementFilter :: F(4): value__, None, SpecificTypes, All
+  [Assembly-CSharp:Game.Economy] VIPDailyRewardPopup :: F(4): _diamondRewardWidget, _furnitureTokenRewardWidget, _adSkipRewardWidget, _defaultRewardWidget | M(3): Start, InitializeView, GetRewardWidget
+  [Assembly-CSharp:Game.Economy] VipSaleConfirmedPopup :: F(6): VIP_EXTENDED, VIP_BADGE_SPAWN_ANIMATION, VIP_BADGE_IDLE_ANIMATION, _spineAnimationController, _activeText, _isAnimationComplete | M(3): Start, PlayBadgeSpawnAnimation, OnCustomBackAction
+  [Assembly-CSharp:Game.Economy] VipShopItemView :: F(3): _inactiveHeight, _activeHeight, _layoutElement | M(2): SetState, SetHeight
+  [Assembly-CSharp:Game.Economy] VipTimeRemainingUpdater :: F(23): _shopItemView, _shopItemID, _userStatusID, _hideForSessionOnClick, _timeRemainingLocKey, _vipTimeRemainingLabel, _timeRemainingColors, _onVIPActive, _onVIPInactive, _privilegeService, _seasonPassService, _vipServi
+  [Assembly-CSharp:Game.Economy] WispPIRSpineController :: M(1): ResolvePIR
+  [Assembly-CSharp:Game.Economy] WispsEnergyShowerVFX :: F(1): _showerVFX | M(2): Start, OnPIRClaimed
+  [Assembly-CSharp:Game.LoginRewards] LoginRewardStaticData :: F(2): DayIndex, Rewards | P(1): EqualityContract | M(7): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals
+  [Assembly-CSharp:Game.LoginRewards] LoginRewardsBootstrap :: M(5): CreateConfigurationObject, InitializeSystem, OnGameLoaded, OnApplicationFocus, OnDestroy
+  [Assembly-CSharp:Game.LoginRewards] LoginRewardsService :: F(7): SAVE_KEY, SAVE_KEY_CLAIMED_LOGIN_REWARDS, SAVE_KEY_LAST_LOGGED_IN_DATE, _config, _claimedLoginRewardDayIndexes, _claimableLoginRewardDayIndex, _lastLoggedInDate | P(1): ShouldRunStepOnFailure | M(11): RefreshClaima
+  [Assembly-CSharp:Game.PiggyBank] PiggyBankService :: F(7): PIGGY_BANK_SAVE_KEY, CASH_CURRENCY_ID, RECIPE_POINTS_CURRENCY_ID, Config, _bankedCurrencies, _currencyEarnPercentage, _initialAmountTime | P(2): BankedCurrencyTypes, ShouldRunStepOnFailure | M(11): InitializePiggyB
+  [Assembly-CSharp:Game.PiggyBank] PiggyBankServiceBootstrap :: M(1): InitializeSystem
+  [Assembly-CSharp:Game.SeasonPass] SeasonPassDaysDynamicNumber :: F(4): DYNAMIC_NUMBER_ID, _dailyGoalService, _seasonPassService, _timeService | P(1): DynamicNumberID | M(8): Initialize, InitializeDependencies, Dispose, SetValue, OnGameLoaded, DailyGoalServiceOnGoalClaimed, OnForceAdva
+  [Assembly-CSharp:Game.SeasonPass] SeasonPassGoalsController :: F(1): OnGoalStarted | M(4): ClaimGoal, ActivateNewGoals, SaveIfShould, FindGoalToStart
+  [Assembly-CSharp:Game.SeasonPass] SeasonPassModel :: F(10): SEASON_PASS_GOALS_SAVE_SUB_KEY, SHOP_SETTINGS_ASSET_NAME, SEASON_PASS_FAST_TRACK_PURCHASABLE_ID, SEASON_PASS_PURCHASABLE_ID, SeasonPassRecord, PersistentData, StaticData, SeasonPassGoalsController, ShopCategoryMod
+  [Assembly-CSharp:Game.SeasonPass] SeasonPassPersistentData :: F(8): PersistentData, StartedDateUTC, EndDateUTC, HasSeasonPassUpgrade, HasFastTrackUpgrade, HasSeenFastTrackInterstitial, HasSeenSeasonPassNotifier, IsEndDateOverridden | P(2): SeasonID, SeasonInstanceID
+  [Assembly-CSharp:Game.SeasonPass] SeasonPassRecord :: P(7): EqualityContract, SeasonDataID, SeasonTitleLocKey, SeasonFlavourLocKey, BadgeIconPath, StartDateUTC, EndDateUTC | M(9): GetStatus, ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, De
+  [Assembly-CSharp:Game.SeasonPass] SeasonPassService :: F(13): ACTIVE_SEASON_SAVE_KEY, SEASON_PASS_USER_STATUS_KEY, SEASON_PASS_REWARDS_PRIVILEGE_KEY, LAST_ENDED_SEASON_INSTANCE_SAVE_KEY, Config, _seasonPassStaticDatas, _lastEndedSeasonInstanceID, _showNotificationPopup, _sho
+  [Assembly-CSharp:Game.SeasonPass] SeasonPassServiceBootstrap :: F(2): _lastUpdateTime, _updateCadence | M(4): InitializeSystem, CreateConfigurationObject, Armoury.Time.IGameClockUpdatable.Update, OnDestroy
+  ... (+144 more classes)
+
+>>> SUBSYSTEM: LiveOps / RogueOps / Campaigns / Crontab / LTE / Seasons / Guidance / Storyboard / Chapters (210 classes) <<<
+  [Assembly-CSharp:(global)] LTE :: 
+  [Assembly-CSharp:(global)] LTE :: F(9): LTE_ADDED, LTE_REMOVED, LTE_GOALS_INITIALIZED, LTE_STATUS_CHANGED, LTE_CHAIN_PROGRESS_CHANGED, LTE_SIDE_QUEST_COMPLETED, LTE_SIDE_QUEST_CLAIMED, REFRESH_LTE_GOALS, FORCE_COMPLETE_LTE_GOAL
+  [Assembly-CSharp:(global)] LteQuestSortKey :: P(7): EqualityContract, Transform, IsClaimable, EndDateUtc, KindOrder, SortingOrder, SpawnIndex | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:(global)] LteSideQuestSource :: P(3): EqualityContract, EventModel, Controller | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Assembly-CSharp:(global)] Seasons :: F(2): SEASON_RECORDS, SEASON_PASS_STATIC_DATA_PREFIX | M(1): GetSeasonPassStaticDataPath
+  [Assembly-CSharp:(global)] Seasons :: F(5): SEASON_STARTED, SEASON_ENDED, SEASON_GOALS_INITIALIZED, ADVANCE_CURRENT_SEASON_DAYS, SEASON_PASS_SKIPPED
+  [Assembly-CSharp:Game] ActiveLTEDynamicNumber :: F(3): DYNAMIC_NUMBER_ID, _eventService, _targetEventID | P(1): DynamicNumberID | M(4): Initialize, Dispose, SetValue, OnMapReadyAfterLoad
+  [Assembly-CSharp:Game] EquipmentFilterEntryPersistentData :: F(5): DEFAULT_EQUIPPED_FILTER_ON, WitchGuid, Kind, SelectedCollectionIDs, IsEquippedFilterOn
+  [Assembly-CSharp:Game] EquipmentFilterPersistentData :: F(1): _filters | P(1): Filters | M(11): GetSelectedCollectionIDs, IsCollectionSelected, IsEquippedFilterOn, SetEquippedFilterOn, SetCollectionSelected, ReplaceSelectedCollections, ClearSelectedCollections, ClearAllFilter
+  [Assembly-CSharp:Game] EquipmentFilterService :: F(2): _config, _persistentData | P(1): ShouldRunStepOnFailure | M(14): RunLoadStep, RunSaveStep, GetCollections, GetSelectedCollectionIDs, HasCollectionFilters, IsCollectionSelected, IsEquippedFilterOn, SetEquippedFilter
+  [Assembly-CSharp:Game] EquipmentFilterServiceBootstrap :: M(1): InitializeSystem
+  [Assembly-CSharp:Game] FurnitureShowroomCollectionFilterEntryView :: F(7): _categoryNameLabel, _categoryIconImage, _greenHalo, _greenCheck, _brownCheck, _categoryModel, _clickCallback | P(1): CategoryID | M(3): Initialize, OnClickCellView, SetSelectedState
+  [Assembly-CSharp:Game] FurnitureShowroomCollectionFilterPopup :: F(8): ARG_ON_FILTERS_CHANGED, _entryPrefab, _container, _scrollViews, _entryViews, _furnitureService, _showroomService, _onFiltersChanged | M(8): Start, SelectAll, ClearAll, BuildEntries, RefreshSelectionStates, ToggleCo
+  [Assembly-CSharp:Game] GameGachaponPullTemplate :: P(2): RewardWidgetIconPath, TooltipLocKey
+  [Assembly-CSharp:Game] ISeasonExclusiveAwardableHandler :: M(2): IsSeasonalExclusive, GetContentID
+  [Assembly-CSharp:Game] LTEUIScreen :: F(2): _mapService, _eventService | M(4): Awake, OnBackButtonPressed, OnTransitionToMainMap, OnCustomBackAction
+  [Assembly-CSharp:Game] LteCaravanBuildingPersistentData :: F(1): EventInstanceId
+  [Assembly-CSharp:Game] LteChainQuestEntryView :: F(5): _eventNameLabel, _eventTimer, _eventIconLoaders, _stepEntryPrefab, _eventModel | P(3): EventModel, ProgressChangedMessage, TextEventModel | M(4): Initialize, InitializeLabels, CreateStepEntry, SetTimerVisible
+  [Assembly-CSharp:Game] LteMapController :: F(6): _buildingsMapViews, _witchNpcControllers, _lteEventService, _currentEventModel, _costumeService, _timeService | M(14): GetMapID, ShowMap, Start, Init, LoadMap, InitializeBuildings, InitializeWitchViews, DrawMapTile
+  [Assembly-CSharp:Game] LteObjectiveEntryView :: F(4): EVENT_NAME_LOC_KEY_SUFFIX, _eventTimer, _eventNameLabel, _eventIconLoaders | P(1): AllowFurnitureShopNavigation | M(2): Initialize, PrepareRewardPopup
+  [Assembly-CSharp:Game] SeasonPassAwardableHandler :: F(3): REWARD_WIDGET_DESCRIPTION, REWARD_WIDGET_NAME, _seasonPassService | P(1): CurrentSeasonPass | M(12): Award, OnAwardUserStatusResult, DelayShowSeasonPassPopup, WaitForRewardsAndSpawnSeasonPass, GetIcon, GetIconPath,
+  [Assembly-CSharp:Game] SeasonPassCatchUpAwardableHandler :: F(1): _seasonPassService | P(1): CurrentSeasonPass | M(2): Award, GetAmountOwned
+  [Assembly-CSharp:Game] SeasonPassDayCostumeRewardWidgetView :: F(2): _witchCostumePieceView, _costumePiece | M(2): Initialize, Click
+  [Assembly-CSharp:Game] SeasonPassDayFurnitureRewardWidgetView :: F(1): _furniturePiece | M(3): Initialize, SetInfoIndicatorVisibility, Click
+  [Assembly-CSharp:Game] SeasonPassDayRewardWidget :: F(1): _seasonPassDayLocKey | M(1): SetRewardDay
+  [Assembly-CSharp:Game] SeasonPassNotificationPopup :: F(16): TITLE_LOC_KEY, DESCRIPTION_HEADER_LOC_KEY, DESCRIPTION_LOC_KEY, INFO_LABEL_LOC_KEY, SEASON_CONTENTS_FORMATTED_ASSET_PATH, PREMIUM_BUTTON_LOC_KEY, _seasonTitleLabel, _seasonDescriptionTitleLabel, _seasonDescription
+  [Assembly-CSharp:Game.Chapter] ChapterQuestModel :: P(3): StaticData, SubQuestController, ChapterQuestController | M(9): Dispose, InitializeChapterQuests, InitializeSubQuests, OnSubQuestStarted, OnSubQuestStateChanged, OnSubQuestClaimed, OnChapterQuestStateChanged, AreAll
+  [Assembly-CSharp:Game.Chapter] ChapterQuestService :: F(21): SAVE_KEY, ACTIVE_CHAPTER_QUEST_SAVE_KEY, ACTIVE_CHAPTER_SUB_QUESTS_SAVE_KEY, ACTIVE_CHAPTER_SIDE_QUESTS_SAVE_KEY, ACTIVE_CHAPTER_QUEST_GOALS_SAVE_KEY, READ_SUB_QUESTS_SAVE_KEY, READ_SIDE_QUESTS_SAVE_KEY, PINNED_SU
+  [Assembly-CSharp:Game.Chapter] ChapterQuestServiceBootstrap :: M(2): InitializeSystem, CreateConfigurationObject
+  [Assembly-CSharp:Game.Chapter] ChapterQuestStaticData :: F(1): TreeLevel | P(1): EqualityContract | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Equals
+  [Assembly-CSharp:Game.Chapter] ChapterSideQuestStaticData :: F(1): AcknowledgedMessage | P(1): EqualityContract | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Equals
+  [Assembly-CSharp:Game.Chapter] ChapterSubQuestStaticData :: F(4): ChapterQuestID, AcknowledgedMessage, RelevantBuildingIDs, RelevantRecipeIDs | P(1): EqualityContract | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Equals
+  [Assembly-CSharp:Game.Chapter] QuestItemStaticData :: P(4): EqualityContract, ID, Name, IconPath | M(7): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals
+  [Assembly-CSharp:Game.DynamicNumbers] ChapterQuestCountByFilterDynamicNumber :: F(3): _chapterQuestService, _currentController, _filter | P(4): QuestReadMessage, QuestCompletedMessage, QuestClaimedMessage, ResubscribeOnChapterQuestStarted | M(14): GetController, IsQuestRead, Initialize, Dispose, OnG
+  [Assembly-CSharp:Game.DynamicNumbers] ChapterSideQuestCountByFilterDynamicNumber :: F(1): DYNAMIC_NUMBER_ID | P(4): DynamicNumberID, QuestReadMessage, QuestCompletedMessage, QuestClaimedMessage | M(2): GetController, IsQuestRead
+  [Assembly-CSharp:Game.DynamicNumbers] ChapterSubQuestCountByFilterDynamicNumber :: F(1): DYNAMIC_NUMBER_ID | P(5): DynamicNumberID, ResubscribeOnChapterQuestStarted, QuestReadMessage, QuestCompletedMessage, QuestClaimedMessage | M(2): GetController, IsQuestRead
+  [Assembly-CSharp:Game.DynamicNumbers] QuestBadgeFilter :: F(3): value__, Unseen, Claimable
+  [Assembly-CSharp:Game.Economy] UpsellPlacementFilter :: F(4): value__, None, SpecificTypes, All
+  [Assembly-CSharp:Game.Frontend] EquipmentFilterEntryView :: F(5): _nameLabel, _iconImage, _tick, _categoryModel, _clickCallback | P(1): CategoryID | M(3): Initialize, SetSelected, OnClick
+  [Assembly-CSharp:Game.Frontend] EquipmentFilterPopup :: F(13): POPUP_ID, ARG_COSTUME_PIECE_KIND, ARG_ON_FILTERS_CHANGED, OUTFITS_DESCRIPTION_LOCALIZATION_KEY, FAMILIARS_DESCRIPTION_LOCALIZATION_KEY, _entryPrefab, _entryContainer, _descriptionLabel, _entryViews, _equipmentFilt
+  [Assembly-CSharp:Game.Frontend] LteCaravanMapObjectView :: F(8): _unavailableStateData, _transitionStateData, _availableStateData, _stateMachine, _plotMapObject, _mapService, _lteService, _currentEventModel | P(9): ENTER_ANIMATION, IDLE_LOOP_ANIMATION, EXIT_ANIMATION, TAP_ANIMAT
+  [Assembly-CSharp:Game.Frontend] LteContentLock :: M(3): IsUnlocked, Start, OnDestroy
+  [Assembly-CSharp:Game.Frontend] LteMapScreen :: F(1): _controller | P(1): Controller
+  [Assembly-CSharp:Game.Frontend] SeasonBadgeWidget :: F(3): _badgeIcon, _currentSeasonModel, _seasonPassService | M(3): Start, OnSeasonStarted, InitializeViews
+  [Assembly-CSharp:Game.Frontend] SeasonPassDayEntryView :: F(18): DAY_ENTRY_LOC_KEY, _freeRewardView, _premiumRewardView, _entryUnlockedImage, _entryDayLabel, _progressFillImage, _skipButtonTransform, _audioSystem, _localizer, _objectiveUtility, _seasonPassService, _listItemInde
+  [Assembly-CSharp:Game.Frontend] SeasonPassGoalsReadyToClaimIndicator :: F(2): _seasonPassService, _cachedUserPrivilege | M(7): Awake, RegisterListeners, RefreshValue, GetActionableSeasonPassGoals, InitializeGoalStateListeners, OnProcessGoal, OnUserPrivilegeTimeAdded
+  [Assembly-CSharp:Game.Frontend] SeasonPassPopup :: F(11): SEASON_TITLE_LOC_KEY, SEASON_PASS_UPGRADE_LOC_KEY, _seasonPassTitleLabel, _seasonPassScrollView, _seasonPassUpgradeButton, _seasonPassUpgradeButtonLabel, _seasonPassUnlockedLabel, _seasonPassService, _localizer, _
+  [Assembly-CSharp:Game.Frontend] SeasonPassScrollView :: F(8): _skipDayButton, _dailyPrefab, _scroller, _seasonPassService, _localizer, LAST_UPDATED_INDEX, _nextDayToUnlock, _textReplacer | P(2): CellPrefab, CellSize | M(21): Start, OnDestroy, LateUpdate, GetTargetViewPosition
+  [Assembly-CSharp:Game.Frontend] SeasonPassTimer :: F(9): _label, _localizationKey, _textReplacer, _numberReplacer, _localizer, _timeService, _seasonPassService, _currentSeasonModel, _previousTimeRemainingSeconds | M(3): Start, Update, OnSeasonStarted
+  [Assembly-CSharp:Game.Frontend] SeasonPassTrackRewardView :: F(10): _eventLimitedTag, _rewardWidget, _disabledClaimButton, _tooltipSpawner, _hideWhenLocked, _awarder, _seasonPassService, _goalModel, _awardable, _isPremiumGoal | M(8): InitializeReward, IsRewardSeasonExclusive, Refr
+  [Assembly-CSharp:Game.Frontend] SeasonScrollContext :: F(2): CellViewMap, OnGoalStateChanged
+  [Assembly-CSharp:Game.Runtime.Frontend] LteCaravanDetailsPopup :: F(16): ARG_EVENT_RECORD, DETAILS_LOC_KEY, NO_EVENT_LOC_KEY, _titleLabel, _buildingContainer, _buildingDescriptionLabel, _buildingService, _timeService, _assetLoader, _localizer, _buildingView, _buildModel, _cachedEventRe
+  [Assembly-CSharp:Game.SeasonPass] SeasonPassDaysDynamicNumber :: F(4): DYNAMIC_NUMBER_ID, _dailyGoalService, _seasonPassService, _timeService | P(1): DynamicNumberID | M(8): Initialize, InitializeDependencies, Dispose, SetValue, OnGameLoaded, DailyGoalServiceOnGoalClaimed, OnForceAdva
+  [Assembly-CSharp:Game.SeasonPass] SeasonPassGoalsController :: F(1): OnGoalStarted | M(4): ClaimGoal, ActivateNewGoals, SaveIfShould, FindGoalToStart
+  [Assembly-CSharp:Game.SeasonPass] SeasonPassModel :: F(10): SEASON_PASS_GOALS_SAVE_SUB_KEY, SHOP_SETTINGS_ASSET_NAME, SEASON_PASS_FAST_TRACK_PURCHASABLE_ID, SEASON_PASS_PURCHASABLE_ID, SeasonPassRecord, PersistentData, StaticData, SeasonPassGoalsController, ShopCategoryMod
+  ... (+155 more classes)
+
+>>> SUBSYSTEM: Backend / Cloud Save / PlayFab / AWS / Security / Anti-Cheat / Sideloading / DebuggerUI (163 classes) <<<
+  [Assembly-CSharp:Armoury.Cloud] GameCenterAuthenticator :: F(2): acceptableIdRegex, hasAlreadyAuthenticated | P(2): playerID, IsPlatformSupported | M(9): RevokeAuthenticationData, GetAuthenticationData, Authenticate, CreateAuthenticationCallback, AccountHasMatchingLinkType, IsLi
+  [Assembly-CSharp:Armoury.RogueBackend] AddScoreRequest :: F(3): EventID, UserID, Score
+  [Assembly-CSharp:Armoury.RogueBackend] AddScoreResponse :: F(3): GroupLimit, TotalMembers, User
+  [Assembly-CSharp:Armoury.RogueBackend] AuthType :: F(4): value__, None, LoginSession, SecretKey
+  [Assembly-CSharp:Armoury.RogueBackend] AuthenticateRequest :: F(2): UserID, Name
+  [Assembly-CSharp:Armoury.RogueBackend] AuthenticateResponse :: F(3): UserID, NewUser, LastLogin
+  [Assembly-CSharp:Armoury.RogueBackend] CallRequestContainer :: F(14): HttpState, HttpRequest, ApiEndpoint, FullUrl, Payload, JsonResponse, ApiRequest, RequestHeaders, ApiResponse, Error, DeserializeResultJson, InvokeSuccessCallback, ErrorCallback, CustomData
+  [Assembly-CSharp:Armoury.RogueBackend] ErrorCallback :: M(3): Invoke, BeginInvoke, EndInvoke
+  [Assembly-CSharp:Armoury.RogueBackend] ErrorCode :: F(4): value__, Unknown, Success, ServiceUnavailable
+  [Assembly-CSharp:Armoury.RogueBackend] EventObject :: F(8): EventID, StartDate, EndDate, EventData, Data, _timeWindow, _eventStartDate, _eventEndDate | P(4): EventStartDate, EventEndDate, timeWindow, isTimeWithinWindow
+  [Assembly-CSharp:Armoury.RogueBackend] EventsRequest :: 
+  [Assembly-CSharp:Armoury.RogueBackend] EventsResponse :: F(1): EventList
+  [Assembly-CSharp:Armoury.RogueBackend] ExceptionCode :: F(3): value__, DeveloperKeyNotSet, NotLoggedIn
+  [Assembly-CSharp:Armoury.RogueBackend] GetUserByPositionResponse :: F(1): User
+  [Assembly-CSharp:Armoury.RogueBackend] GetUserLeaderboardRequest :: F(2): EventID, UserID
+  [Assembly-CSharp:Armoury.RogueBackend] GetUserLeaderboardResponse :: F(3): GroupLimit, TotalMembers, User
+  [Assembly-CSharp:Armoury.RogueBackend] GetUserScoreByPositionRequest :: F(3): EventID, UserID, Position
+  [Assembly-CSharp:Armoury.RogueBackend] HttpHelper :: F(3): COOKIE_SESSION_NAME, SessionTicket, _globalHeaderInjection | P(1): Url | M(8): GetFullUrl, PostCall, PostCall, PostCall, Post, OnResponse, GenerateError, OnError
+  [Assembly-CSharp:Armoury.RogueBackend] HttpRequestState :: F(5): value__, Sent, Received, Idle, Error
+  [Assembly-CSharp:Armoury.RogueBackend] HttpResponseObject :: F(3): code, status, data
+  [Assembly-CSharp:Armoury.RogueBackend] LeadersRequest :: F(3): EventID, UserID, Page
+  [Assembly-CSharp:Armoury.RogueBackend] LeadersResponse :: F(2): GroupLimit, Leaders
+  [Assembly-CSharp:Armoury.RogueBackend] PanorinResponse :: F(3): UserID, NewUser, LastLogin
+  [Assembly-CSharp:Armoury.RogueBackend] RequestCommon :: 
+  [Assembly-CSharp:Armoury.RogueBackend] ResponseCommon :: F(2): Request, CustomData
+  [Assembly-CSharp:Armoury.RogueBackend] RogueBackendData :: F(16): serverURL, gameID, debugging, OnLoginSuccess, OnLoginFailed, OnLinkSuccess, OnLinkFailed, OnUnLinkFailed, OnUnLinkSuccess, OnProvidersInitialized, GetEventsCallback, GetLeaderboardCallback, AddScoreCallback, GetUs
+  [Assembly-CSharp:Armoury.RogueBackend] RogueBackendError :: F(8): ApiEndpoint, HttpCode, HttpStatus, Code, Message, ErrorDetails, CustomData, _tempSb | M(2): ToString, GenerateErrorReport
+  [Assembly-CSharp:Armoury.RogueBackend] RogueBackendException :: F(2): ApiEndpoint, Code
+  [Assembly-CSharp:Armoury.RogueBackend] RogueBackendSystem :: F(5): dataSettings, CurrentEvents, MAX_LOGIN_RETRY, hearbeat, retryCount | M(18): InitializeSystem, FailsLoginHandler, SuccessLoginHandler, OnGetEventsHandler, OnSetPanorinCompleted, OnGetLeaderboardUserCompleted, OnGetL
+  [Assembly-CSharp:Armoury.RogueBackend] SetPanorinRequest :: F(2): UserID, EventID
+  [Assembly-CSharp:Armoury.RogueBackend] SingletonBehaviour`1 :: F(2): lockSync, instance | P(1): Instance | M(1): CreateInstance
+  [Assembly-CSharp:Armoury.RogueBackend] SingletonManager :: F(1): gameObjectInstance | M(1): GetSingletonContainer
+  [Assembly-CSharp:Armoury.RogueBackend] UserLeader :: F(3): UserID, Score, Position
+  [Armoury:Armoury.Saving] Base64EncodingStep :: F(1): EncodeAsBytes | P(1): ContinueOnException | M(2): RunLoadStep, RunSaveStep
+  [Armoury:Armoury.Saving] CompressionStep :: F(1): LocationID | P(2): ContinueOnException, ShouldRunStepOnFailure | M(2): RunLoadStep, RunSaveStep
+  [Armoury:Armoury.Saving] Constants :: 
+  [Armoury:Armoury.Saving] CreateSnapshotOnLoadStep :: F(1): NamePrefix | P(1): ShouldRunStepOnFailure | M(1): RunLoadStep
+  [Armoury:Armoury.Saving] CreateSnapshotOnSaveStep :: F(3): NamePrefix, ReasonRegex, MaxLifespan | P(1): ShouldRunStepOnFailure | M(1): RunSaveStep
+  [Armoury:Armoury.Saving] DefaultLocationResolvingStep :: P(1): ShouldRunStepOnFailure | M(4): RunLoadStep, OnChosenSave, GetCandidateDatas, GetSavesWithHighestFormat
+  [Armoury:Armoury.Saving] DefaultRecoveryStep :: P(1): ShouldRunStepOnFailure | M(1): RunLoadStep
+  [Armoury:Armoury.Saving] DefaultSaveMediator :: F(2): _saveSteps, _loadSteps | M(8): AddSaveStep, AddLoadStep, AddDonationStep, TryRemoveSaveStep, TryRemoveLoadStep, GetOrderedSaveSteps, GetOrderedLoadSteps, InsertStep
+  [Armoury:Armoury.Saving] DefaultSaveService :: F(6): SAVE_LOCKED_ERROR, LOAD_LOCKED_ERROR, LOCK_ADDED_MID_EXECUTION_ERROR, VerboseLogging, OnSaveFinished, OnLoadFinished | P(5): SaveMediator, SavingLock, LoadingLock, LastSuccessfulSave, LastSuccessfulLoad | M(5): Try
+  [Armoury:Armoury.Saving] EncryptionStep :: F(2): Encryptor, LocationID | P(1): ShouldRunStepOnFailure | M(2): RunLoadStep, RunSaveStep
+  [Armoury:Armoury.Saving] FileWritingStep :: F(5): LocationID, GroupFileName, Groups, _persistentPath, _temporaryPath | P(1): ShouldRunStepOnFailure | M(6): RunLoadStep, LoadGroup, RunSaveStep, SaveGroup, GetPathForGroup, DeleteAllFiles
+  [Armoury:Armoury.Saving] GroupingStep :: F(3): LocationID, DataGroups, UngroupedKeysLogLevel | P(1): ShouldRunStepOnFailure | M(4): RunLoadStep, RunSaveStep, GetDataGroupForPair, OnNoGroupForKey
+  [Armoury:Armoury.Saving] ILoadStep :: P(1): ShouldRunStepOnFailure | M(1): RunLoadStep
+  [Armoury:Armoury.Saving] ISaveMediator :: M(7): AddSaveStep, AddLoadStep, AddDonationStep, TryRemoveSaveStep, TryRemoveLoadStep, GetOrderedSaveSteps, GetOrderedLoadSteps
+  [Armoury:Armoury.Saving] ISaveService :: P(5): SaveMediator, SavingLock, LoadingLock, LastSuccessfulSave, LastSuccessfulLoad | M(2): TrySaving, TryLoading
+  [Armoury:Armoury.Saving] ISaveStep :: P(1): ShouldRunStepOnFailure | M(1): RunSaveStep
+  [Armoury:Armoury.Saving] JsonSerializationStep :: F(2): LocationID, IndentJson | P(1): ShouldRunStepOnFailure | M(2): RunLoadStep, RunSaveStep
+  [Armoury:Armoury.Saving] LoadOperation :: F(7): Request, Guid, LocationedData, Data, MetaData, NextStepPriorityOverride, ErrorMessage | P(1): IsSuccessful
+  [Armoury:Armoury.Saving] LoadRequest :: P(3): EqualityContract, Reason, Caller | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Armoury:Armoury.Saving] LocalSaveMediatorBootstrap :: F(13): LOCAL_LOCATION_ID, DEFAULT_EDITOR_SAVE_FILE_NAME_WITHOUT_EXTENSION, DEFAULT_DEVICE_SAVE_FILE_NAME_WITHOUT_EXTENSION, _reAddMissingKeys, _useDefaultLoadRecovery, _snapshotOnLoadPrefix, _snapshotsOnSaveRules, _local
+  [Armoury:Armoury.Saving] LocationedPersistentData :: F(2): CombinedData, GroupedData
+  [Armoury:Armoury.Saving] PlayerSupportLoadStepBootstrap :: F(3): LocalLocationID, CloudLocationIDs, SaveBehaviourProfileKey | M(1): InitializeSystem
+  [Armoury:Armoury.Saving] PlayerSupportStep :: F(4): LocalLocationID, CloudLocationIDs, SaveBehaviourKey, PlayerSupportProfile | P(1): ShouldRunStepOnFailure | M(2): RunLoadStep, ClearLoadData
+  [Armoury:Armoury.Saving] PrioritizedStep`1 :: P(3): EqualityContract, Step, Priority | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Armoury:Armoury.Saving] ReAddRemovedKeysStep :: P(1): ShouldRunStepOnFailure | M(1): RunSaveStep
+  [Armoury:Armoury.Saving] RegexSaveDataGroup :: F(2): RegexExpression, _regex | M(2): OnEnable, IsInGroup
+  [Armoury:Armoury.Saving] SaveDataGroup :: M(1): IsInGroup
+  [Armoury:Armoury.Saving] SaveMetaDataDonatingStep :: P(1): ShouldRunStepOnFailure | M(1): RunSaveStep
+  [Armoury:Armoury.Saving] SaveOperation :: F(8): Request, Guid, Data, LocationedData, MetaData, LastSuccessfulLoad, NextStepPriorityOverride, ErrorMessage | P(1): IsSuccessful
+  [Armoury:Armoury.Saving] SaveRequest :: P(3): EqualityContract, Reason, Caller | M(8): ToString, PrintMembers, op_Inequality, op_Equality, GetHashCode, Equals, Equals, Deconstruct
+  [Armoury:Armoury.Saving] Utf8EncodingStep :: F(1): LocationID | P(2): ContinueOnException, ShouldRunStepOnFailure | M(2): RunLoadStep, RunSaveStep
+  [Armoury.Cloud:Armoury.Cloud] AuthenticationCallback :: M(3): Invoke, BeginInvoke, EndInvoke
+  ... (+98 more classes)
+
+>>> SUBSYSTEM: Analytics / Attribution / Ads / GDPR / PlayerSupport (77 classes) <<<
+  [Assembly-CSharp:Armoury.Advertisement] AppLovinMaxApi :: F(14): defaultIosInterstitialAdUnit, defaultAndroidInterstitialAdUnit, interstitialLoadAttempt, currentInterstitialResponse, defaultIosRewardedVideoAdUnit, defaultAndroidRewardedVideoAdUnit, rewardVideoLoadAttempt, _curr
+  [Assembly-CSharp:Armoury.Analytics] CrashalyticsApi :: F(3): _userIdKey, _messageTypesToLog, _messageTypesToIncludeStackTrace | M(5): Start, OnDestroy, SetUserID, OnLogMessageReceived, CreateLog
+  [Assembly-CSharp:Armoury.Analytics] FirebaseAnalyticsConsumer :: F(5): MAX_FIREBASE_PARAMETERS, MAX_STRING_PARAM_LENGTH, userIdentityID, consumeCustomEvents, consumeRevenueEvents | M(11): Start, LogCustomEvent, LogRevenueEvent, RefreshUserID, OnIdentityChanged, BuildParametersFromEven
+  [Assembly-CSharp:Game.Analytics] GameAnalyticsObserverManager :: F(195): ATT_STATUS_NOT_IOS, ATT_STATUS_UNKNOWN, LastLoadFrameCount, LastLoadStartedTime, SecondsLoadingRequiringUserAttention, _cachedCustomEvents, COMMON_PARAMETER_ACTIVE_TEST_GROUPS, COMMON_PARAMETER_TIME_PLAYED_MINUTE
+  [Assembly-CSharp:Game.Analytics] GameCloudAnalyticsObserver :: M(5): OnCloudUserIDChanged, SendCustomCloudUserIdChangedEvent, OnCloudLoginFailResolved, OnCloudAuthenticationEvent, OnCloudConflictResolved
+  [Assembly-CSharp:Game.Analytics] GameEconomyAnalyticsObserver :: F(29): ECONOMY_PURCHASE, ECONOMY_PURCHASE_ITEM_FREE, ECONOMY_ITEM_ID_SEASON_PASS_SKIP, FIREBASE_EVENT_AD_IMPRESSION, FIREBASE_PARAM_AD_PLATFORM, FIREBASE_PARAM_AD_SOURCE, FIREBASE_PARAM_AD_UNIT_NAME, FIREBASE_PARAM_AD_FO
+  [Assembly-CSharp:Game.Analytics] GameFacebookAnalyticsConsumer :: P(3): EVENT_LEVEL_ACHIEVED_EVENT, PARAM_LEVEL_ACHIEVED, PARAM_LEVEL_CONTENT_ID
+  [Assembly-CSharp:Game.Analytics] GameFrontendAnalyticsObserver :: F(4): FamiliarEggReminderReason, FamiliarEggNotificationName, FamiliarEggNotificationPromptID, PARAM_PROMPT_ACTION | P(1): instance | M(4): TrackNotificationPrompt, OnUIInteraction, OnPromptTriggered, OnAmplitudePopup
+  [Assembly-CSharp:Game.Analytics] GameGeneralAnalyticsObserver :: F(27): EVENT_WITCH_TICKET_REROLL, EVENT_CHAPTER_STARTED, EVENT_CHAPTER_COMPLETED, EVENT_CHAPTER_CLAIMED, EVENT_CHAPTER_SUBQUEST_STARTED, EVENT_CHAPTER_SUBQUEST_COMPLETED, EVENT_CHAPTER_SUBQUEST_CLAIMED, EVENT_SIDEQUEST_C
+  [Assembly-CSharp:Game.Analytics] GameShopUiAnalyticsObserver :: F(4): UI_POPUP_LAYER, POPUP_KIND_INTERSTITIAL, POPUP_KIND_ORGANIC, POPUP_CALL_TO_ACTION | M(2): OnIapViewed, GetIapPopupType
+  [Assembly-CSharp:Game.Analytics] GameUIInteractionWidget :: F(2): MaxTriggerCount, IncludeLocationInMaxTriggerCount | M(4): SendUiInteractionWithOverrides, GetAnalyticTriggerKey, GetTimesTriggered, IncrementTimesTriggered
+  [Assembly-CSharp:Game.Analytics] RogueAnalyticsUtils :: M(6): GetOperatingSystemVersion, GetDeviceName, GetDeviceModel, Trim, GetUserCountryFromUnity, GetSDKLevel
+  [Assembly-CSharp:Helpshift] HelpshiftAndroidEventsListener :: F(1): externalHelpshiftEventsListener | M(2): onEventOccurred, onUserAuthenticationFailure
+  [Assembly-CSharp:Helpshift] HelpshiftAndroidLog :: F(1): logger | M(5): v, d, i, w, e
+  [Assembly-CSharp:Helpshift] HelpshiftAndroidProactiveCollectorListener :: F(1): externalHelpshiftEventsListener | M(1): getApiConfigString
+  [Assembly-CSharp:Helpshift] HelpshiftAuthenticationFailureReason :: F(4): value__, AUTH_TOKEN_NOT_PROVIDED, INVALID_AUTH_TOKEN, UNKNOWN
+  [Assembly-CSharp:Helpshift] HelpshiftEvent :: F(72): WIDGET_TOGGLE, DATA_SDK_VISIBLE, CONVERSATION_START, DATA_MESSAGE, MESSAGE_ADD, DATA_MESSAGE_TYPE, DATA_MESSAGE_BODY, DATA_MESSAGE_TYPE_ATTACHMENT, DATA_MESSAGE_TYPE_TEXT, CSAT_SUBMIT, DATA_CSAT_RATING, DATA_ADDIT
+  [Assembly-CSharp:Helpshift] HelpshiftInternalLogger :: F(2): TAG, hsInternalLogger | M(3): d, e, w
+  [Assembly-CSharp:Helpshift] HelpshiftLog :: M(5): v, d, i, w, e
+  [Assembly-CSharp:Helpshift] HelpshiftLoginEventProxy :: F(1): helpshiftUserLoginEventListener | M(2): onLoginSuccess, onLoginFailure
+  [Assembly-CSharp:Helpshift] HelpshiftSdk :: F(10): PLUGIN_VERSION, ENABLE_LOGGING, ENABLE_INAPP_NOTIFICATION, SCREEN_ORIENTATION, NOTIFICATION_SOUND_ID, NOTIFICATION_CHANNEL_ID, NOTIFICATION_ICON, NOTIFICATION_LARGE_ICON, instance, nativeSdk | M(27): GetInstance, 
+  [Assembly-CSharp:Helpshift] HelpshiftXAndroid :: F(4): jc, currentActivity, application, hsUnityApiClass | M(26): Install, RegisterPushToken, Login, ClearAnonymousUserOnLogin, AddUserTrail, Logout, HandleProactiveLink, SetHelpshiftProactiveConfigCollector, SerializeMap
+  [Assembly-CSharp:Helpshift] IHelpshiftEventsListener :: M(2): HandleHelpshiftEvent, AuthenticationFailedForUser
+  [Assembly-CSharp:Helpshift] IHelpshiftProactiveAPIConfigCollector :: M(1): getLocalApiConfig
+  [Assembly-CSharp:Helpshift] IHelpshiftUserLoginEventListener :: M(2): OnLoginSuccess, OnLoginFailure
+  [Armoury:Armoury.Advertisement] AdvertisementService :: F(22): MESSAGE_REWARDED_VIDEO_EVENT, MESSAGE_REWARDED_VIDEO_OPENED, MESSAGE_REWARDED_VIDEO_CLOSED, MESSAGE_REWARDED_VIDEO_AVAILABILITY_CHANGED, MESSAGE_OFFERWALL_OPENED, MESSAGE_OFFERWALL_CLOSED, MESSAGE_OFFERWALL_AVAILA
+  [Armoury:Armoury.Advertisement] EditorAdvertisementProvider :: F(4): responseDelay, startupDelay, _hasStartedUp, onOfferwallCreditsEarned | P(4): isRewardedVideoAvailable, isOfferwallAvailable, isInterstitialAvailable, sdkInfo | M(6): InitializeSystem, ShowRewardedVideo, ShowInterst
+  [Armoury:Armoury.Advertisement] IInterstitialProvider :: P(1): isInterstitialAvailable | M(1): ShowInterstitial
+  [Armoury:Armoury.Advertisement] IOfferwallProvider :: P(1): isOfferwallAvailable | M(1): ShowOfferwall
+  [Armoury:Armoury.Advertisement] IRewardedVideoProvider :: P(1): isRewardedVideoAvailable | M(1): ShowRewardedVideo
+  [Armoury:Armoury.Advertisement] InterstitialRequest :: F(4): placementID, analyticsOrigin, analyticsReason, callback
+  [Armoury:Armoury.Advertisement] InterstitialResponse :: F(5): wasSuccessful, didInteract, network, request, sdkInfo
+  [Armoury:Armoury.Advertisement] OfferwallCreditsEarned :: M(3): Invoke, BeginInvoke, EndInvoke
+  [Armoury:Armoury.Advertisement] OfferwallRequest :: F(2): placementID, analyticsContext
+  [Armoury:Armoury.Advertisement] RewardedVideoEventInfo :: P(16): EqualityContract, Request, EventType, DidUserFinish, DidUserInteract, DidUserCancel, SdkInfo, Network, AdUnitID, Revenue, RevenueCurrency, FailReason, ErrorCode, NetworkErrorCode, NetworkAdapterVersion, BonusType 
+  [Armoury:Armoury.Advertisement] RewardedVideoEventType :: F(5): value__, Requested, Show, Complete, Paid
+  [Armoury:Armoury.Advertisement] RewardedVideoRequest :: F(4): placementID, analyticsOrigin, analyticsReason, callback
+  [Armoury:Armoury.Advertisement] RewardedVideoResponse :: F(8): wasSuccessful, didInteract, network, adUnitID, revenue, revenueCurrency, request, sdkInfo
+  [Armoury:Armoury.Analytics] AnalyticsService :: F(8): customEventConsumers, revenueEventConsumers, eventRecords, canRequestAdvertisingIdentifier, maximumEventRecords, sendPreviousEventsOnNewConsumer, onCustomEventPreprocess, onGetCommonEventProperties | M(19): Registe
+  [Armoury:Armoury.Analytics] CustomEventPayloadConsumer :: F(1): _xmlSerializer | M(4): Start, OnDestroy, TryConsumePayload, ConvertXmlDictionaryToAnalyticsDictionary
+  [Armoury:Armoury.Analytics] CustomEventRecord :: F(3): eventName, originalEventBody, consumerRecords | M(2): AddRecord, Dispose
+  [Armoury:Armoury.Analytics] CustomEventXmlPayload :: F(3): XML_TAG, EventName, EventBody
+  [Armoury:Armoury.Analytics] CustomEventsTriggerConsumer :: F(2): TriggerEventNames, OnEventTriggered | M(2): LogCustomEvent, Dispose
+  [Armoury:Armoury.Analytics] EventRecord :: F(2): allowReplayForNewConsumers, timestamp | M(1): Dispose
+  [Armoury:Armoury.Analytics] ICustomEventConsumer :: M(1): LogCustomEvent
+  [Armoury:Armoury.Analytics] IRevenueEventConsumer :: M(1): LogRevenueEvent
+  [Armoury:Armoury.Analytics] RevenueEventRecord :: F(2): revenueEvent, originalEventBody | M(1): Dispose
+  [Armoury:Armoury.GDPR] GDPREventArgs :: 
+  [Armoury:Armoury.GDPR] GDPRService :: F(8): ASKED_TO_FORGET_KEY, CONSENT_KEY, checkGDPRAtStart, urlToPrivacyPolicy, urlToTermOfService, _isAskedToForget, _isConsentAccepted, OnAskToForgetValueChanged | P(2): IsAskedToForget, IsConsentAccepted | M(6): OpenTer
+  [Armoury:Armoury.GDPR] GDPRSystem :: F(1): gdprService | M(9): InitializeSystem, OnForgetValueChangedHandler, CheckGDPR, AcceptConsent, RevokeConsent, AskToBeForgoten, IsTheGameBlocked, ShowConsentPopUp, ShowBlockerPopUp
+  ... (+27 more classes)
+
+=== 4. STRING LITERAL MINING (BACKEND, ANALYTICS, CURRENCIES, CONFIG KEYS) ===
+
+--- Backend/PlayFab/AWS literals (201) ---
+   [PlayFabAnalyticsConsumer] write event error : 
+  .s3.amazonaws.com/?list-type=2&encoding-type=url
+  /Client/AcceptTrade
+  /Client/AddFriend
+  /Client/AddGenericID
+  /Client/AddOrUpdateContactEmail
+  /Client/AddSharedGroupMembers
+  /Client/AddUserVirtualCurrency
+  /Client/AddUsernamePassword
+  /Client/AndroidDevicePushNotificationRegistration
+  /Client/AttributeInstall
+  /Client/CancelTrade
+  /Client/ConfirmPurchase
+  /Client/ConsumeItem
+  /Client/ConsumePSNEntitlements
+  /Client/ConsumeXboxEntitlements
+  /Client/CreateSharedGroup
+  /Client/ExecuteCloudScript
+  /Client/GetAccountInfo
+  /Client/GetAdPlacements
+  /Client/GetAllUsersCharacters
+  /Client/GetCatalogItems
+  /Client/GetCharacterData
+  /Client/GetCharacterInventory
+  /Client/GetCharacterLeaderboard
+  /Client/GetCharacterReadOnlyData
+  /Client/GetCharacterStatistics
+  /Client/GetContentDownloadUrl
+  /Client/GetCurrentGames
+  /Client/GetFriendLeaderboard
+  /Client/GetFriendLeaderboardAroundPlayer
+  /Client/GetFriendsList
+  /Client/GetGameServerRegions
+  /Client/GetLeaderboard
+  /Client/GetLeaderboardAroundCharacter
+  /Client/GetLeaderboardAroundPlayer
+  /Client/GetLeaderboardForUserCharacters
+  /Client/GetPaymentToken
+  /Client/GetPhotonAuthenticationToken
+  /Client/GetPlayFabIDsFromFacebookIDs
+  /Client/GetPlayFabIDsFromFacebookInstantGamesIds
+  /Client/GetPlayFabIDsFromGameCenterIDs
+  /Client/GetPlayFabIDsFromGenericIDs
+  /Client/GetPlayFabIDsFromGoogleIDs
+  /Client/GetPlayFabIDsFromKongregateIDs
+  /Client/GetPlayFabIDsFromNintendoSwitchDeviceIds
+  /Client/GetPlayFabIDsFromPSNAccountIDs
+  /Client/GetPlayFabIDsFromSteamIDs
+  /Client/GetPlayFabIDsFromTwitchIDs
+  /Client/GetPlayFabIDsFromXboxLiveIDs
+  /Client/GetPlayerCombinedInfo
+  /Client/GetPlayerProfile
+  /Client/GetPlayerSegments
+  /Client/GetPlayerStatisticVersions
+  /Client/GetPlayerStatistics
+  /Client/GetPlayerTags
+  /Client/GetPlayerTrades
+  /Client/GetPublisherData
+  /Client/GetPurchase
+  /Client/GetSharedGroupData
+  /Client/GetStoreItems
+  /Client/GetTime
+  /Client/GetTitleData
+  /Client/GetTitleNews
+  /Client/GetTitlePublicKey
+  /Client/GetTradeStatus
+  /Client/GetUserData
+  /Client/GetUserInventory
+  /Client/GetUserPublisherData
+  /Client/GetUserPublisherReadOnlyData
+
+--- Currency & Bundle ID literals (18) ---
+  Bundles.
+  Bundles.ad_remover
+  Bundles.autoplay_minigame_all
+  Bundles.building_bundle_01
+  Bundles.season_pass
+  Bundles.tarot_pass
+  Bundles.vip_basic_30d
+  Bundles.vip_season_pass
+  Bundles.vip_tarot_pass
+  Bundles.vip_ultra_pass
+  HighPriorityBundles.
+  HighPriorityBundles.vip_ultra_pass
+  currency/
+  currency/Diamonds/name
+  currency/EventCurrency/name
+  currency/{0}/limit
+  currency/{0}/name
+  currency_balance_diamonds
+
+--- Popup UI identifiers (170) ---
+  popup_ad_boost
+  popup_ad_remover_upsell
+  popup_autoplay_bundle_confirmation
+  popup_bakery_display
+  popup_bakery_minigame
+  popup_bakery_rewards
+  popup_bakery_start
+  popup_bakery_tutorial
+  popup_black_friday_interstitial
+  popup_blueprint_gachapon_odds
+  popup_blueprint_pool_rewards
+  popup_build/iap_build
+  popup_build/iap_shop
+  popup_build_screen
+  popup_building_repair
+  popup_caravan_details
+  popup_caravan_shop
+  popup_chained_offers
+  popup_collection
+  popup_consent
+  popup_costume_piece_details
+  popup_costume_piece_upgrade
+  popup_costume_set_details
+  popup_crafting
+  popup_crafting_details
+  popup_crafting_result
+  popup_crafting_skill
+  popup_crafting_skill_level_rewards
+  popup_crafting_skill_level_up
+  popup_crafting_skill_level_up/
+  popup_egg_inventory
+  popup_empty_plot
+  popup_end_of_content
+  popup_equipment_filter
+  popup_equipment_selection
+  popup_event_building_purchase
+  popup_event_chest
+  popup_event_goals
+  popup_event_goals/info_popup/body
+  popup_event_login_rewards
+  popup_event_notification
+  popup_event_shop
+  popup_familiar_interstitial
+  popup_familiar_purchase
+  popup_farm_building
+  popup_farm_planting
+  popup_farm_watering
+  popup_first_egg_
+  popup_first_egg_collection_reward
+  popup_first_egg_mystery
+  popup_first_egg_naming
+  popup_first_egg_nest
+  popup_first_egg_reminder
+  popup_first_egg_reveal
+  popup_first_egg_reward
+  popup_furniture_details
+  popup_furniture_shop
+  popup_furniture_showroom
+  popup_furniture_showroom_cart
+  popup_furniture_showroom_cart_entry
+  popup_furniture_showroom_collection_filter
+  popup_furniture_showroom_confirmation
+  popup_gacha_odds
+  popup_generator
+  popup_generator_upgrade
+  popup_hatchery_egg_odds
+  popup_hatchery_egg_reward
+  popup_hatchery_hatch_now
+  popup_hatchery_inventory
+  popup_ingredient_menu
+  popup_jar_of_abundance
+  popup_jar_of_abundance_info
+  popup_language_select
+  popup_large_currency_image_interstitial
+  popup_large_image_interstitial
+  popup_large_image_interstitial_costume
+  popup_large_image_interstitial_farm
+  popup_large_image_interstitial_fountain
+  popup_large_image_interstitial_furniture
+  popup_large_image_interstitial_no_border
+  popup_large_image_interstitial_wealthspring
+  popup_large_image_interstitial_with_info
+  popup_login_failed
+  popup_login_rewards
+  popup_lunar_lte_end
+  popup_lunar_lte_start
+  popup_magic_circle_minigame
+  popup_mail_letter
+  popup_mail_list
+  popup_minigame_autoplay_rewards
+
+--- Analytics / Game Event Identifiers (186) ---
+  ad_bonus_type
+  ad_boost_button
+  ad_boost_popup
+  ad_group_id
+  ad_group_name
+  ad_group_priority
+  ad_group_type
+  ad_impression_id
+  ad_mediation_platform
+  ad_placement_id
+  ad_placement_name
+  ad_placement_type
+  ad_remover_owned
+  ad_remover_purchase
+  ad_revenue_paid
+  ad_sdk_version
+  ad_unit_id
+  ad_unit_name
+  ad_watch_completed
+  ad_watch_reason
+  adrev_ad_size
+  adrev_ad_type
+  autoplay_minigame_all
+  chapter_stuck_recovery
+  client_event_name
+  client_session_start
+  cloud_login_fail_resolution
+  component_level_reached
+  continue_promotional_purchases
+  cost_rewarded_video
+  crafting_skill_blueprint_pool
+  daily_rewards_basic
+  dequeue_query_purchases_time
+  egg_hatch_ready
+  event_currency_icon
+  event_currency_icon_dropshadow
+  event_currency_name_fallback
+  event_name_fallback
+  fb_mobile_level_achieved
+  fb_mobile_purchase
+  fb_mobile_tutorial_completion
+  first_egg_familiar_slot
+  first_egg_hatch_ready
+  first_egg_map
+  first_egg_outfit_tab
+  furniture_cost_number
+  furniture_special_shop_refresh
+  furniture_wallet_amount
+  hatchery_egg_secondary
+  in_app_purchase
+  is_test_purchase
+  jar_of_abundance
+  level_content_id
+  lifetime_ad_watches
+  login_reward_background
+  login_reward_bottom
+  minigame_boosted_rewards
+  minigame_end_context
+  minigame_memory_winter_event
+  minigame_start_context
+  pir_ad_watch
+  popup_ad_boost
+  popup_ad_remover_upsell
+  popup_bakery_display
+  popup_bakery_minigame
+  popup_bakery_rewards
+  popup_bakery_start
+  popup_bakery_tutorial
+  popup_blueprint_gachapon_odds
+  popup_blueprint_pool_rewards
+  popup_caravan_details
+  popup_caravan_shop
+  popup_chained_offers
+  popup_crafting_details
+  popup_crafting_result
+  popup_crafting_skill
+  popup_crafting_skill_level_rewards
+  popup_crafting_skill_level_up
+  popup_egg_inventory
+  popup_event_building_purchase
+  popup_event_chest
+  popup_event_goals
+  popup_event_login_rewards
+  popup_event_notification
+  popup_event_shop
+  popup_familiar_interstitial
+  popup_familiar_purchase
+  popup_farm_building
+  popup_farm_planting
+  popup_farm_watering
+  popup_first_egg_collection_reward
+  popup_first_egg_mystery
+  popup_first_egg_naming
+  popup_first_egg_nest
+  popup_first_egg_reminder
+  popup_first_egg_reveal
+  popup_first_egg_reward
+  popup_furniture_details
+  popup_furniture_shop
+  popup_furniture_showroom
+  popup_furniture_showroom_cart
+  popup_furniture_showroom_cart_entry
+  popup_furniture_showroom_collection_filter
+  popup_furniture_showroom_confirmation
+  popup_gacha_odds
+  popup_hatchery_egg_odds
+  popup_hatchery_egg_reward
+  popup_hatchery_hatch_now
+  popup_hatchery_inventory
+  popup_jar_of_abundance

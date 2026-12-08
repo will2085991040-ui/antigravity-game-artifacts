@@ -1,0 +1,340 @@
+﻿=== 1. data.unity3d INTERNAL STRUCTURE (UnityFS TOC) ===
+UnityFS v8, rev=6000.3.23f1, blocks=5207, nodes=14
+  globalgamemanagers                            off=0x000000000 size= 13,217,828 ( 12.61 MB) flags=0x4
+  Resources/unity_builtin_extra                 off=0x000c9b024 size=    680,212 (  0.65 MB) flags=0x4
+  globalgamemanagers.assets                     off=0x000d41138 size=  2,178,768 (  2.08 MB) flags=0x4
+  sharedassets0.assets                          off=0x000f55008 size= 84,568,056 ( 80.65 MB) flags=0x4
+  globalgamemanagers.assets.resS                off=0x005ffb800 size=  3,463,344 (  3.30 MB) flags=0x0
+  sharedassets0.assets.resS                     off=0x0063490b0 size= 13,038,832 ( 12.43 MB) flags=0x0
+  level0                                        off=0x006fb85a0 size=     73,792 (  0.07 MB) flags=0x4
+  sharedassets1.assets                          off=0x006fca5e0 size=    841,888 (  0.80 MB) flags=0x4
+  sharedassets1.assets.resS                     off=0x007097e80 size=  1,165,392 (  1.11 MB) flags=0x0
+  level1                                        off=0x0071b46d0 size=      9,208 (  0.01 MB) flags=0x4
+  sharedassets2.assets                          off=0x0071b6ac8 size=        445 (  0.00 MB) flags=0x4
+  level2                                        off=0x0071b6c85 size=      3,768 (  0.00 MB) flags=0x4
+  resources.assets                              off=0x0071b7b3d size=133,852,008 (127.65 MB) flags=0x4
+  resources.assets.resS                         off=0x00f15e6a5 size=429,355,744 (409.47 MB) flags=0x0
+
+=== 2. INSPECT LIVE ASSETBUNDLE SERIALIZED DATA (shop, guidance, storyboard, seasons, events) ===
+
+--- Bundle assets/shop (decompressed node0=104,236 bytes, nodes=1) ---
+  Extracted 659 clean strings; sample 45:
+    m_ExecutionOrder
+    m_PropertiesHash
+    bytes
+    m_ClassName
+    m_Namespace
+    m_AssemblyName
+    m_FileID
+    m_PathID
+    purchasableID
+    category
+    sortingIndex
+    masterVisibility
+    TimeWindowRuleModel
+    timeWindowRules
+    NumberConditionModel
+    conditions
+    lhsType
+    lhsArguments
+    rhsType
+    rhsArguments
+    comparison
+    ExternalShopItemRequirement
+    externalShopItemRequirements
+    shopItemID
+    requiredVisibility
+    prefabID
+    UnityDictionary
+    _properties
+    Entry
+    items
+    value
+    sortingIndexOffset
+    ShopItemModel
+    EmbeddedLocKeyNumberConditionModel
+    UnlockConditions
+    conditionLocKey
+    categories
+    ShopCategoryModel
+    PurchasableIds
+    -OBIr
+    AssetBundle
+    m_PreloadTable
+    m_Container
+    AssetInfo
+    preloadIndex
+
+--- Bundle assets/seasons/sea_scorpio (decompressed node0=33,644 bytes, nodes=2) ---
+  Extracted 227 clean strings; sample 45:
+    m_ExecutionOrder
+    m_PropertiesHash
+    bytes
+    m_ClassName
+    m_Namespace
+    m_AssemblyName
+    m_IsAlphaChannelOptional
+    m_Width
+    m_Height
+    m_CompleteImageSize
+    m_MipsStripped
+    m_TextureFormat
+    m_MipCount
+    m_IsReadable
+    m_IsPreProcessed
+    m_IgnoreMipmapLimit
+    m_MipmapLimitGroupName
+    m_StreamingMipmaps
+    m_StreamingMipmapsPriority
+    m_ImageCount
+    m_TextureDimension
+    GLTextureSettings
+    m_TextureSettings
+    m_FilterMode
+    m_Aniso
+    m_MipBias
+    m_WrapU
+    m_WrapV
+    m_WrapW
+    m_LightmapFormat
+    m_ColorSpace
+    m_PlatformBlob
+    image data
+    StreamingInfo
+    m_StreamData
+    offset
+    m_FileID
+    m_PathID
+    sortingIndexOffset
+    items
+    ShopItemModel
+    Sprite
+    m_Rect
+    width
+    height
+
+--- Bundle assets/events/lte_winter (decompressed node0=152,204 bytes, nodes=2) ---
+  Extracted 542 clean strings; sample 45:
+    m_ExecutionOrder
+    m_PropertiesHash
+    bytes
+    m_ClassName
+    m_Namespace
+    m_AssemblyName
+    Sprite
+    m_Rect
+    width
+    height
+    m_Offset
+    m_Border
+    m_PixelsToUnits
+    m_Pivot
+    m_Extrude
+    m_IsPolygon
+    m_RenderDataKey
+    m_AtlasTags
+    SpriteAtlas
+    m_SpriteAtlas
+    m_FileID
+    m_PathID
+    SpriteRenderData
+    texture
+    alphaTexture
+    secondaryTextures
+    SecondarySpriteTexture
+    m_SubMeshes
+    SubMesh
+    firstByte
+    indexCount
+    topology
+    baseVertex
+    firstVertex
+    vertexCount
+    localAABB
+    m_Center
+    m_Extent
+    m_IndexBuffer
+    VertexData
+    m_VertexData
+    m_VertexCount
+    m_Channels
+    ChannelInfo
+    stream
+
+--- Bundle assets/tarot (decompressed node0=59,088 bytes, nodes=2) ---
+  Extracted 203 clean strings; sample 45:
+    Sprite
+    m_Rect
+    width
+    height
+    m_Offset
+    m_Border
+    m_PixelsToUnits
+    m_Pivot
+    m_Extrude
+    m_IsPolygon
+    m_RenderDataKey
+    m_AtlasTags
+    SpriteAtlas
+    m_SpriteAtlas
+    m_FileID
+    m_PathID
+    SpriteRenderData
+    texture
+    alphaTexture
+    secondaryTextures
+    SecondarySpriteTexture
+    m_SubMeshes
+    SubMesh
+    firstByte
+    indexCount
+    topology
+    baseVertex
+    firstVertex
+    vertexCount
+    localAABB
+    m_Center
+    m_Extent
+    m_IndexBuffer
+    VertexData
+    m_VertexData
+    m_VertexCount
+    m_Channels
+    ChannelInfo
+    stream
+    offset
+    format
+    dimension
+    m_DataSize
+    m_Bindpose
+    textureRect
+
+--- Bundle assets/hatchery (decompressed node0=41,652 bytes, nodes=2) ---
+  Extracted 150 clean strings; sample 45:
+    Sprite
+    m_Rect
+    width
+    height
+    m_Offset
+    m_Border
+    m_PixelsToUnits
+    m_Pivot
+    m_Extrude
+    m_IsPolygon
+    m_RenderDataKey
+    m_AtlasTags
+    SpriteAtlas
+    m_SpriteAtlas
+    m_FileID
+    m_PathID
+    SpriteRenderData
+    texture
+    alphaTexture
+    secondaryTextures
+    SecondarySpriteTexture
+    m_SubMeshes
+    SubMesh
+    firstByte
+    indexCount
+    topology
+    baseVertex
+    firstVertex
+    vertexCount
+    localAABB
+    m_Center
+    m_Extent
+    m_IndexBuffer
+    VertexData
+    m_VertexData
+    m_VertexCount
+    m_Channels
+    ChannelInfo
+    stream
+    offset
+    format
+    dimension
+    m_DataSize
+    m_Bindpose
+    textureRect
+
+=== 3. ARM64 NATIVE LIBRARIES ELF ANALYSIS (23 .so files) ===
+  libFirebaseCppAnalytics.so                 0.05MB stripped=True  exports=   84 needed=['liblog.so', 'libFirebaseCppApp-13_8_0.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Android (7019983 based on r365631c3) clang version 9.0.9 (https://android.googlesource.com/toolchain/llvm-project a2a1e703c0edb03ba29944e529
+  libFirebaseCppApp-13_8_0.so                3.95MB stripped=True  exports=10103 needed=['liblog.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Android (7019983 based on r365631c3) clang version 9.0.9 (https://android.googlesource.com/toolchain/llvm-project a2a1e703c0edb03ba29944e529
+  libFirebaseCppCrashlytics.so               0.03MB stripped=True  exports=   61 needed=['liblog.so', 'libFirebaseCppApp-13_8_0.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Android (7019983 based on r365631c3) clang version 9.0.9 (https://android.googlesource.com/toolchain/llvm-project a2a1e703c0edb03ba29944e529
+  lib_burst_generated.so                     0.36MB stripped=True  exports=  509 needed=['libm.so', 'libdl.so', 'libc.so']
+      compiler: Linker: LLD 18.0.3 | Android (12470979, +pgo, -bolt, +lto, -mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/
+      sample_exports: ['cf1f55f4d0e7ff667d7f2d581f72d66e', 'burst.initialize.statics.444a077de582689b80065c15567a7b1a', '89425a97f3f500fa810ad03f0c382542', 'UnityEngine.Rendering.InstanceDataSystemBurst+FreeInstances_000002A0$BurstDirectCall, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Invoke(Unity.Collections.NativeArray`1+ReadOnly[[UnityEngine.Rendering.InstanceHandle, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null instances, UnityEngine.Rendering.InstanceAllocators&, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null instanceAllocators, UnityEngine.Rendering.CPUInstanceData&, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null instanceData, UnityEngine.Rendering.CPUPerCameraInstanceData&, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null perCameraInstanceData, UnityEngine.Rendering.CPUSharedInstanceData&, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null sharedInstanceData, Unity.Collections.NativeParallelMultiHashMap`2[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Rendering.InstanceHandle, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null rendererGroupInstanceMultiHash) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_6de112328cbaa0b5be6961aae77f5ba1 from Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'burst.initialize.externals.43818c1b0c11124717e9257b630efd6f', 'UnityEngine.Rendering.CullingJob, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.CalculateLODVisibility(UnityEngine.Rendering.CullingJob*, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 instanceIndex, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 sharedInstanceIndex, UnityEngine.Rendering.InstanceFlags, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null instanceFlags) -> System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_6de112328cbaa0b5be6961aae77f5ba1 from Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'UnityEngine.Rendering.GPUResidentDrawerBurst+FindUnsupportedRenderers_000000E9$BurstDirectCall, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Invoke(Unity.Collections.NativeArray`1[[UnityEngine.EntityId, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null unsupportedMaterials, Unity.Collections.NativeArray`1+ReadOnly[[UnityEngine.Rendering.SmallEntityIdArray, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null materialIDArrays, Unity.Collections.NativeArray`1+ReadOnly[[UnityEngine.EntityId, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null rendererGroups, Unity.Collections.NativeList`1[[UnityEngine.EntityId, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null unsupportedRenderers) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_6de112328cbaa0b5be6961aae77f5ba1 from Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null', 'burst.initialize.statics.64cd2249db1cd2827e4382c5f345d9c3']
+  libapminsighta.so                          0.10MB stripped=True  exports=    1 needed=['liblog.so', 'libc.so', 'libm.so', 'libdl.so']
+      compiler: Android (11349228, +pgo, +bolt, +lto, -mlgo, based on r487747e) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-projec
+  libapminsightb.so                          0.12MB stripped=True  exports=   71 needed=['liblog.so', 'libc.so', 'libm.so', 'libdl.so']
+      compiler: Android (11349228, +pgo, +bolt, +lto, -mlgo, based on r487747e) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-projec
+  libapplovin-native-crash-reporter.so       0.80MB stripped=True  exports= 1994 needed=['libandroid.so', 'liblog.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Linker: LLD 12.0.9 (/Volumes/Android/buildbot/src/android/llvm-r416183/out/llvm-project/lld c935d99d7cf2016289302412d708641d52d2f7ee) | Andr
+      sample_exports: ['_ZTINSt6__ndk110moneypunctIcLb0EEE', '_ZTSNSt6__ndk18numpunctIcEE', '_ZTIPKDh', '_ZTSPs', '_ZNSt6__ndk117__assoc_sub_state16__on_zero_sharedEv', '_ZTVNSt6__ndk110moneypunctIwLb0EEE', '_ZTIPKDi', '_ZTSPt']
+  libbuffer_pgl.so                           0.01MB stripped=True  exports=   12 needed=['liblog.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Android (7155654, based on r399163b1) clang version 11.0.5 (https://android.googlesource.com/toolchain/llvm-project 87f1315dfbea7c137aa2e6d3
+  libc++_shared.so                           1.23MB stripped=True  exports= 2336 needed=['libc.so', 'libm.so', 'libdl.so']
+      compiler: Android (11695104, +pgo, +bolt, +lto, +mlgo, based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project
+  libcrashlytics-common.so                   0.82MB stripped=True  exports=    3 needed=['liblog.so', 'libz.so', 'libdl.so', 'libc.so', 'libm.so']
+      compiler: Linker: LLD 18.0.3 | Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/
+  libcrashlytics-handler.so                  0.21MB stripped=True  exports=    2 needed=['liblog.so', 'libz.so', 'libc.so', 'libm.so', 'libdl.so']
+      compiler: Linker: LLD 18.0.3 | Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/
+  libcrashlytics-trampoline.so               0.00MB stripped=True  exports=    0 needed=['liblog.so', 'libc.so', 'libm.so', 'libdl.so']
+      compiler: Linker: LLD 18.0.3 | Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/
+  libcrashlytics.so                          0.22MB stripped=True  exports=    8 needed=['liblog.so', 'libc.so', 'libm.so', 'libdl.so']
+      compiler: Linker: LLD 18.0.3 | Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/
+  libdatastore_shared_counter.so             0.01MB stripped=True  exports=    9 needed=['libm.so', 'libdl.so', 'libc.so']
+      compiler: Linker: LLD 14.0.7 | Android (9352603, based on r450784d1) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c6
+  libfile_lock_pgl.so                        0.01MB stripped=True  exports=    6 needed=['liblog.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Android (7155654, based on r399163b1) clang version 11.0.5 (https://android.googlesource.com/toolchain/llvm-project 87f1315dfbea7c137aa2e6d3
+  libil2cpp.so                             101.23MB stripped=True  exports= 2416 needed=['liblog.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Linker: LLD 18.0.3 | Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/
+  libmain.so                                 0.01MB stripped=True  exports=    1 needed=['liblog.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Linker: LLD 18.0.3 | Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/
+  libnms.so                                  0.30MB stripped=True  exports=    1 needed=['liblog.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Linker: LLD 14.0.7 | Android (9352603, based on r450784d1) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c6
+      sample_exports: ['JNI_OnLoad']
+  libpglarmor.so                             0.07MB stripped=True  exports=    1 needed=['liblog.so', 'libz.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Linker: LLD 14.0.7 | Android (9352603, based on r450784d1) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c6
+      sample_exports: ['Java_com_bytedance_sdk_component_pglcrypt_PglCryptUtils_bc']
+  libswappywrapper.so                        0.22MB stripped=True  exports=  497 needed=['libandroid.so', 'liblog.so', 'libc++_shared.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Linker: LLD 18.0.3 | Android (7714059, based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c93
+  libtt_ugen_layout.so                       0.42MB stripped=True  exports=  708 needed=['liblog.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Linker: LLD 17.0.2 | Android (10552028, +pgo, +bolt, +lto, -mlgo, based on r487747d) clang version 17.0.2 (https://android.googlesource.com/
+  libunity.so                               22.58MB stripped=True  exports=    7 needed=['libmain.so', 'libandroid.so', 'liblog.so', 'libz.so', 'libEGL.so', 'libmediandk.so', 'libm.so', 'libdl.so', 'libc.so']
+  libunitycoherencenative.so                 0.49MB stripped=True  exports=   13 needed=['liblog.so', 'libm.so', 'libdl.so', 'libc.so']
+      compiler: Android (8490178, based on r450784d) clang version 14.0.6 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4
+      sample_exports: ['Java_com_unity3d_coherence_CoherenceBridge_getCommonAttributes', 'Java_com_unity3d_coherence_CoherenceBridge_getVersions', 'Java_com_unity3d_coherence_CoherenceBridge_vmInvokeMain', 'Java_com_unity3d_coherence_CoherenceBridge_vmDrop', 'unity_coherence_library_init', 'Java_com_unity3d_coherence_CoherenceBridge_vmCreate', 'Java_com_unity3d_coherence_CoherenceBridge_vmLastError', 'JNI_OnLoad']
+
+=== 4. SPECIAL NATIVE INSPECTIONS ===
+  libunitycoherencenative.so strings (top 25):
+    unity_coherence_library_init
+    Java_com_unity3d_coherence_CoherenceBridge_init
+    Java_com_unity3d_coherence_CoherenceBridge_isInitialized
+    Java_com_unity3d_coherence_CoherenceBridge_setLogHandler
+    Java_com_unity3d_coherence_CoherenceBridge_setExternalUserId
+    Java_com_unity3d_coherence_CoherenceBridge_getCommonAttributes
+    Java_com_unity3d_coherence_CoherenceBridge_warmPlugins
+    Java_com_unity3d_coherence_CoherenceBridge_getVersions
+    Java_com_unity3d_coherence_CoherenceBridge_vmCreate
+    Java_com_unity3d_coherence_CoherenceBridge_vmInvokeMain
+    Java_com_unity3d_coherence_CoherenceBridge_vmDrop
+    Java_com_unity3d_coherence_CoherenceBridge_vmLastError
+    libunitycoherencenative.so
+    unity_reset_alloc
+    Lcom/unity3d/coherence/CoherenceInitConfig
+    the result conversion is failed
+    CoherenceBridge::platform_query_int: id
+    engine_version
+    CoherenceBridge::kv_set: key
+    com.unity3d.coherence.CoherenceInitConfig
+    AdsBridge::version: 
+    unity_coherence_library_init: requested_version
+    u exceeds library api version
+    unity_main
+    unknown binary version
+
+Saved native_and_unityfs.json

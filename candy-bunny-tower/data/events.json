@@ -1,0 +1,109 @@
+{
+  "events": [
+    {
+      "id": "sugar_jar_fairy",
+      "name": "糖罐仙子",
+      "icon_key": "event_sugar_jar_fairy",
+      "spawn_interval_sec": 300,
+      "stay_duration_sec": 90,
+      "reward_type": "gold_hours",
+      "reward_value": 1.0,
+      "allow_ad_double": true,
+      "cats_and_soup_origin": "Jar Fairy (罐子仙子)",
+      "color_hex": "#FFE28A",
+      "description": "提着水晶糖罐飞来的甜心仙子，轻点即可收获相当于 1 小时产量的大量糖果金币，还可双倍领取！"
+    },
+    {
+      "id": "star_sprite",
+      "name": "星星精灵",
+      "icon_key": "event_star_sprite",
+      "spawn_interval_sec": 240,
+      "stay_duration_sec": 75,
+      "reward_type": "sweetness",
+      "reward_value": 35,
+      "allow_ad_double": true,
+      "cats_and_soup_origin": "Frog Prince (青蛙王子)",
+      "color_hex": "#D8C8F2",
+      "description": "乘着微风星光落到窗台上的星星精灵，轻点即可收集满满甜度点，用来升级各种美味糖果配方！"
+    },
+    {
+      "id": "little_magpie",
+      "name": "小喜鹊",
+      "icon_key": "event_little_magpie",
+      "spawn_interval_sec": 420,
+      "stay_duration_sec": 90,
+      "reward_type": "decor_points",
+      "reward_value": 50,
+      "allow_ad_double": true,
+      "cats_and_soup_origin": "Raven / Cat's Gift (乌鸦/礼物)",
+      "color_hex": "#A9D4E8",
+      "description": "衔着丝带小礼盒飞来的报喜小喜鹊，每次造访都会送出可爱的装饰点，用来布置兔兔们的温馨房间！"
+    },
+    {
+      "id": "cloud_balloon_bunny",
+      "name": "云朵气球兔",
+      "icon_key": "event_cloud_balloon_bunny",
+      "spawn_interval_sec": 180,
+      "stay_duration_sec": 45,
+      "reward_type": "gold_hours",
+      "reward_value": 0.15,
+      "allow_ad_double": false,
+      "cats_and_soup_origin": "Hot Air Balloon (热气球)",
+      "color_hex": "#F9B8CE",
+      "description": "驾驶着蓬松棉花糖热气球飘过糖果塔的小兔，快速点击气球接住漫天撒落的金币糖雨！"
+    },
+    {
+      "id": "bunny_gift_box",
+      "name": "兔兔神秘礼盒",
+      "icon_key": "event_bunny_gift_box",
+      "spawn_interval_sec": 270,
+      "stay_duration_sec": 120,
+      "reward_type": "bunny_gift_box",
+      "reward_value": 1,
+      "allow_ad_double": true,
+      "cats_and_soup_origin": "Cat's Gift (猫咪三选一礼盒)",
+      "color_hex": "#FAD4E2",
+      "description": "小兔害羞地捧来三份丝带礼盒！任选一份拆开惊喜，还有机会偶遇稀有迷你小伙伴！"
+    },
+    {
+      "id": "rain_dew_frog",
+      "name": "雨天糖露青蛙",
+      "icon_key": "event_rain_dew_frog",
+      "spawn_interval_sec": 210,
+      "stay_duration_sec": 80,
+      "reward_type": "sweetness_hours",
+      "reward_value": 0.5,
+      "allow_ad_double": true,
+      "weather_preferred": "rainy",
+      "cats_and_soup_origin": "Frog Prince (雨天青蛙王子)",
+      "color_hex": "#A8E6CF",
+      "description": "打着薄荷叶小伞跳上窗台的糖露青蛙精灵，轻点即可收获爆发式甜蜜值，用来狂升糖果食谱！"
+    },
+    {
+      "id": "season_snail",
+      "name": "节气小蜗牛",
+      "icon_key": "event_season_snail",
+      "spawn_interval_sec": 195,
+      "stay_duration_sec": 65,
+      "reward_type": "festival_tokens",
+      "reward_value": 15,
+      "allow_ad_double": true,
+      "cats_and_soup_origin": "Event Snail (季节蜗牛)",
+      "color_hex": "#FFE28A",
+      "description": "背着花瓣糖壳慢悠悠爬过屋檐的节气蜗牛，轻点可收获限定节日代币！"
+    },
+    {
+      "id": "sugar_butterfly",
+      "name": "糖云小蝴蝶",
+      "icon_key": "event_sugar_butterfly",
+      "spawn_interval_sec": 260,
+      "stay_duration_sec": 70,
+      "reward_type": "sweetness_hours",
+      "reward_value": 0.25,
+      "allow_ad_double": true,
+      "cats_and_soup_origin": "Butterfly (糖云旅行蝴蝶)",
+      "color_hex": "#D8C8F2",
+      "description": "带着糖云岛旅途清香飞来的糖霜蝴蝶，轻点即可收获甜蜜值与旅行元气！"
+    }
+  ]
+}

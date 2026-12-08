@@ -1,0 +1,1252 @@
+
+======================================================================
+CLASS UI_MusicPlayer
+======================================================================
+--- Fields (25) ---
+  item
+  wrapContent
+  VolText
+  panel_title
+  lb_title_1
+  lb_title_2
+  slider_volume
+  slider_playtime
+  cur_playtime
+  remain_playtime
+  trans_btRandom
+  trans_btOrder
+  trans_btAll
+  trans_btOnce
+  tabs
+  curBgmIndex
+  curPlayMaxTime
+  lastCheckTime
+  haveAssetList
+  _flowCor
+  gauge_curPlayTime
+  slotCount
+  listMode
+  bgmCount
+  ScrollSpeed
+--- Methods (23) ---
+  Awake()
+  OnStartUI()
+  OnCloseUI()
+  ShowUI(continues)
+  SetScrollSize(continues)
+  OnTab()
+  CheckAndResetBGM(force)
+  SetItemData(go, wrapIndex, realIndex)
+  SetLoopModeButton()
+  SetOnceModeButton()
+  ChangeLoopMode()
+  ChangeOnceMode()
+  FlowText(panel, label1, label2)
+  PlaySound()
+  AddList()
+  RemoveList()
+  TimeFlow()
+  Slide_MusicTitle()
+  SetCurBgmInfo()
+  SetCurPlayTime()
+  SetVolume_BGM()
+  UIOn_MusicShop()
+  GetHaveBGMAssetList()
+
+======================================================================
+CLASS UI_SpecialOrder
+======================================================================
+--- Methods (1) ---
+  OnStartUI()
+
+======================================================================
+CLASS UI_Theme
+======================================================================
+--- Fields (19) ---
+  curTheme
+  curLamp
+  selectTheme
+  selectLamp
+  isReady
+  set_ready
+  set_active
+  scratchCardManager
+  set_guide
+  guestEffectLabel
+  maxSpecialGuestPage
+  ltGuests
+  _lamp
+  _curSGPage
+  SgToggleCount = 9
+  maxLamp
+  openThemeList
+  set_guide_longPress
+  guidelongPressCoroutine
+--- Methods (26) ---
+  Awake()
+  OnStartUI()
+  OnCloseUI()
+  ChangeTheme(dirRight)
+  NextTheme()
+  PrevTheme()
+  ChangeLamp(dirRight)
+  NextLamp()
+  PrevLamp()
+  SelectTheme()
+  ReqSelectTheme(curTheme)
+  SelectLamp()
+  ReqSelectLamp(selectLamp)
+  Buy()
+  ShowUI()
+  RefreshSGPage()
+  GuestOnOff()
+  SetGuestIcon(spr_icon, spr_bg, guestValue, setIcon)
+  NextSGPage()
+  PrevSPPage()
+  OnEraseProgress(progress)
+  CheckGuestEffect()
+  UIOn_Guide()
+  UpdateUI()
+  ShowLongPressGuideOn()
+  ShowMsgHud_Coroutine(_txt)
+
+======================================================================
+CLASS UI_QuickMenu
+======================================================================
+--- Fields (62) ---
+  bt_og
+  bt_og_app
+  scrollView
+  set_catEquip
+  set_equipStorage
+  set_switch
+  set_moveForest
+  set_cloudSave
+  set_treasure
+  set_ads
+  set_observatory
+  set_fishing
+  set_crane
+  set_basketball
+  set_bgm
+  set_theme
+  set_herb
+  set_library
+  set_userProfile
+  set_mail
+  set_storage
+  set_collection
+  set_furnitureShop
+  set_unitStorage
+  set_guideBook
+  set_telescope
+  set_aquarium
+  set_catTower
+  set_adsCoinShop
+  set_wishlist
+  set_butterflyShop
+  set_surpriseShop
+  set_airBalloon
+  set_themeShop
+  set_seasonEventShop
+  set_artifact
+  set_tourTask
+  set_cooking
+  set_friend
+  set_reqSubscribeSysMsgBtn
+  set_wxSubscribe
+  set_weibo
+  set_xiaohongshu
+  set_douyin
+  set_moreGame
+  set_sns
+  set_lineSticker
+  set_iMessage
+  set_collabo
+  pt_imsg02
+  bg
+  _collaboInitialPos
+  IconDiff = 180
+  Half_IconDiff = 90
+  _clipPanel
+  QuickMenuBgHeight = 1500
+  QuickMenuBgHeightMini = 1298
+  QuickMenuBgHeightDiff = 202
+  set_community
+  iconsBottom
+  Span_X = 180
+  Span_Y = 180
+--- Methods (29) ---
+  Awake()
+  DeployNewMenuIcons()
+  DeployMenuIcons(groupType, parentTrans)
+  ArrayMenuIcons(groupType, parentTrans)
+  OnDestroy()
+  ActivateButton(_trans, _on)
+  OnStartUI()
+  FindWork(assetIndex)
+  ShowUI()
+  OnCloseUI()
+  UIOn_MoreGame()
+  LinkToInstagram()
+  LinkToTikTok()
+  LinkToYoutube()
+  LinkToLineSticker()
+  UIOn_iMessage()
+  UIOn_Collabo()
+  SetDotMark()
+  ShowGuideOn()
+  ShowBottomIcons(isWeixin)
+  ShowCommunityIcon()
+  OnSubscribeMsgComplete()
+  CleanupSDKRelated()
+  GetSubscribeCollider()
+  OnUpdateSocialMediaReward(type)
+  UpdateSocialMediaRewardAll()
+  UpdateSocialMediaRewardItem(go, hasRedDot)
+  IsValidSocialMedia()
+  CheckAddTelescope(isArrayIcon)
+
+======================================================================
+CLASS UI_BuffInfo
+======================================================================
+--- Fields (1) ---
+  myTransform
+--- Methods (4) ---
+  Awake()
+  OnStartUI()
+  GetInfoTxt(_buffIndex)
+  SetBuff(_buffIndex, _sprName)
+
+======================================================================
+CLASS UI_MainRoot
+======================================================================
+--- Fields (35) ---
+  instance
+  uiRoot
+  lb_msg
+  sampleBody
+  focusUnit
+  focusOn
+  mainUIOff
+  coShowMsg
+  num_unit
+  userProfileSlot
+  num_gold
+  num_energy
+  num_coin
+  num_gem
+  num_point
+  gemInfo
+  dotMark_og
+  bt_screenShot
+  room
+  onTableObj
+  set_msg
+  set_speech
+  extraCam
+  extraCam2
+  extraCam3
+  extraCam4
+  set_title
+  set_mainUI
+  set_msgHud
+  set_guide
+  set_subMenu
+  enableMoreGameOn [prop]
+  dic_furniture
+  ActiveTutorialIndex [prop]
+  tutorialAction
+--- Methods (79) ---
+  Awake()
+  Start()
+  Update()
+  OnDestroy()
+  FocusOn_ExtraCamOn()
+  FocusOn_ExtraCamOff()
+  FocusOnCoroutine(_on, _unit)
+  FocusOnCoroutine(_on, _unit, _pos, _rot, _size, _x, _y, _width, _height, _depthOnly, isStaySquare)
+  ShowMsg_Coroutine(longMsg, _txt, _ef, _posY)
+  ShowGuideOn_Coroutine(_targetTrans, _delay, _followWorld, depthForward, _clipPanel, desc, _index)
+  SetExtraCam(_extraCam, _x, _y, _width, _height)
+  ShowRoomOff()
+  RefreshUnitCountUI()
+  RefreshGemUI()
+  RefreshCoinUI()
+  RefreshPointUI()
+  ScreenShotFinish()
+  ShakeExtraCam()
+  ExtraCamOn(_pos, _rot, _size, _x, _y, _width, _height, _depthOnly, isStaySquare, _clearFlags)
+  ExtraCamOff()
+  SetSampleCat(_body)
+  GetSampleBody()
+  GetFurnitureByNum(_index)
+  IsExistRoomPrefab(resName)
+  GetNewRoomPrefab(resName)
+  CacheRoomPrefab(resName, go)
+  HideRoomPrefab()
+  ClearRoomPrefab()
+  OnLoadRoomPrefabDone(go, actionDone)
+  ShowRoomOn()
+  OnShowRoomOn()
+  SetRoomColor(_assetIndex)
+  SetRoomColor(_asset)
+  PutFurniture(asset, actionDone, f_Index, _roomData)
+  PreveiwRoom(_asset)
+  FocusOn(_on, _unit)
+  ShowTitleOn(_main, _sub, _posY, fixedTitle)
+  SetSubTitle(_sub)
+  ShowTitleOff()
+  ShowTitleOn()
+  IsMainUIOff()
+  MainUIOff(_off, _topBarOff)
+  ShowMsg(_txt, _ef, _posY)
+  ShowLongMsg(_txt, _ef, _posY)
+  ShowMsgOff()
+  ShowGuideOn(_targetTrans, _delay, _followWorld, depthForward, _clipPanel, desc, _index)
+  ShowGuideOff()
+  IsTargetGuideUI(transTarget)
+  IsGuideFollowTarget(trans)
+  UIOn_Option()
+  ShowSubMenuOff(checkForce)
+  SubMenuOffAction()
+  IsShowSubMenu(checkForce)
+  SetTutorialIndex_Force(index)
+  AddTutorial(_index, _action)
+  MsgHudOnUIOff()
+  CheckTutorial(_index)
+  CheckTutorial_Inner(_index)
+  InitTutorial()
+  FinishTutorial(_index, ignore)
+  FinishTutorial_Inner(index)
+  CheckTutorialAll()
+  CheckTutorialAll_Coroutine()
+  InitMoneyAddIcon()
+  AdjustTutorialKeysOrder(dic, keysToMoveToFront)
+  AdjustTutorialsOrder(moveToFront)
+  AdjustTutorialsOrder(keysToMoveToFront)
+  RemoveTutorial(_index, onDone)
+  AddTempTutorial(_index)
+  RemoveTempTutorial(_index, force)
+  ShowTutorialDescribe(desc, _index)
+  FocusOn(_on, _unit, _pos, _rot, _size, _x, _y, _width, _height, _depthOnly, isStaySquare)
+  ExtraCamOn_StaySquare(_pos, _rot, _size, _x, _y, _width, _depthOnly)
+  ExtraCam_SetSquareRect(_extraCam, _x, _y, _width)
+  Calc_ExtraCamSquareRect(_x, _y, _size)
+  ExtraCamOnEx(showType, _pos, _rot, _size, _x, _y, _width, _height, _depthOnly, isStaySquare, _clearFlags)
+  ExtraCam2Off()
+  ExtraCam3Off()
+  ExtraCam4Off()
+
+======================================================================
+CLASS UI_MoveMode
+======================================================================
+--- Fields (25) ---
+  m_Keep
+  m_KeepButton
+  m_KeepFollowTarget
+  m_Storage
+  m_StorageButton
+  m_StorageCountLabel
+  m_ForestSize
+  m_ForestSizeButton
+  m_KeepAll
+  m_KeepAllButton
+  m_Undo
+  m_UndoButton
+  m_Closebutton
+  m_OKButton
+  m_CancelButton
+  closeDuration
+  mainCam
+  camTrans
+  startCamSize
+  minCamSize
+  camZoomSpeed
+  isStartZoom
+  threshold
+  prevCameraSize
+  zoomCoroutine
+--- Methods (17) ---
+  Awake()
+  OnShow()
+  OnHide()
+  StartZoom(_isZoomIn)
+  ZoomIn()
+  ZoomOut()
+  Update()
+  RefreshKeepBuildCount()
+  KeepBuild()
+  CloseUI()
+  OpenStorage()
+  ChangeForestSize()
+  KeepBuildAll()
+  UndoStep()
+  UndoAllStep()
+  AcceptAll()
+  StopZoomOut()
+
+======================================================================
+CLASS UI_Stage
+======================================================================
+--- Fields (328) ---
+  s_instance
+  magazineRoom1
+  magazineRoom2
+  magazineRoom3
+  magazineRoom4
+  bg_table
+  set_pop
+  set_mail_pop
+  set_wish_pop
+  set_ingameNotice_pop
+  spr_ingameNotice_icon
+  ui_MsgHudOnUI
+  pool_foodIcon
+  pool_foodParticle
+  pool_energy
+  pool_addCat
+  pool_addKittyCat
+  pool_hud
+  pool_dotMark
+  pool_mole
+  icon_food_og
+  pt_food_og
+  energy_og
+  addCat_og
+  addKittyCat_og
+  hud_og
+  ptMoney_og
+  icon_buff_og
+  mole_og
+  dicPtTrans
+  set_food
+  set_offlineGold
+  set_offlineGoldParticle
+  set_recommend
+  set_buff
+  pt_gold_s
+  bt_shop
+  bt_work
+  bt_recipe
+  bt_catTower
+  bt_notice
+  bt_option
+  tr_bt_option
+  obj_topRightButtons
+  bt_noticeAndOptionBG
+  bt_quest
+  bt_quickMenu
+  rightBottomSideIcons
+  bt_unitGift
+  bt_eventMain
+  bt_seasonEvent
+  bt_catGiftInfo
+  bt_montly
+  bt_eventDaily_Season
+  bt_eventPass_Season
+  bt_eventCrane
+  bt_collection
+  bt_offerWall
+  bt_playPoint
+  bt_attendance
+  bt_soupPassEvent
+  set_newbieButton
+  ui_newContent
+  bt_questionnaire
+  set_broadCast
+  bt_eventObservatory
+  bt_holidayShop
+  _skinGuideWorkId
+  _firstSkinGuideWorkId
+  _balloonSkinGuideId
+  bt_SpeedUp
+  bt_trip
+  bt_trade
+  bt_catPlay
+  bt_tourTask
+  enableRecipeOn [prop]
+  enableFishingOn [prop]
+  enableCraneOn [prop]
+  enableBasketBallOn [prop]
+  enableBuildOn [prop]
+  enableCollectionOn [prop]
+  enableSubscribe [prop]
+  enableFreeBgmOn [prop]
+  enableThemeOn [prop]
+  enableObservatoryOn [prop]
+  enableEquipStorageOn [prop]
+  active_doubleSpeed [prop]
+  skillUpgrade_og
+  skillUpgrade
+  cControl
+  set_dbSpeedBt
+  set_dbSpeedEf
+  mat_money
+  set_newbieGuide
+  set_eventBox
+  bt_Tester
+  set_ltvBox
+  bt_openLTV
+  set_LTVbundle
+  bt_removeAds
+  bt_specialShop
+  bt_hideUI
+  spr_hideUI
+  bt_enterMiniGame
+  bt_enterSubGame
+  bt_openWelcome
+  set_welcomeBox
+  bt_welcomeBooster
+  bt_eventWelcome
+  bt_returnMission
+  bt_welcomeShop
+  bt_emoticon
+  bt_soupPassGame
+  bt_soupPassGame_bottom
+  set_bottomSideIcons
+  SpeedUp_ShowDiff
+  SpeedUp_HideDiff
+  _CoroutineDoubleSpeed
+  Btn_ReturnMission_Name = 'bt_returnMission'
+  Btn_Emoticon_Name = 'bt_emoticon'
+  Btn_Recommend_Name = 'bt_recommend'
+  Btn_UnitGift_Name = 'bt_unitGift'
+  Btn_CatPlay_Name = 'bt_catPlay'
+  Btn_ScreenShot_Name = 'bt_screenShot'
+  Btn_Trip_Name = 'bt_trip'
+  Btn_Tour_Task_Name = 'bt_tourTask'
+  Btn_Trade_Name = 'bt_trade'
+  Btn_Frog_Name = 'bt_frog'
+  Btn_Snail_Name = 'bt_snail'
+  Btn_SoupPassGame_Name = 'bt_soupPassGame'
+  Btn_Butterfly_Name = 'bt_butterfly'
+  Btn_Penguin_Name = 'bt_penguin'
+  Btn_Panda_Name = 'bt_panda'
+  Btn_BasketballSeal_Name = 'bt_basketBallSeal'
+  Btn_SpecialShop_Name = 'bt_specialShop'
+  Btn_RemoveAds_Name = 'bt_removeAds'
+  Btn_WelcomeEvent_Name = 'bt_welcomeEvent'
+  Btn_WelcomeBooster_Name = 'bt_welcomeBooster'
+  Btn_ThemeCreature_Name = 'bt_themeCreature'
+  Btn_ThemeHiddenGuest_Name = 'bt_themeHiddenGuest'
+  Btn_PlayerGround_Name = 'bt_playGround'
+  Btn_SideBar_Name = 'bt_sideBar'
+  Btn_Migration_Name = 'bt_migration'
+  Btn_WeixinInvitation_Name = 'bt_weixinInvitation'
+  Btn_AddShortcut_Name = 'bt_addShortcut'
+  Btn_FollowGifts_Name = 'bt_followGifts'
+  Btn_RecordShare_Name = 'bt_recordShare'
+  Btn_NavInvitation_Name = 'bt_navInvitation'
+  sampleBody_Kitty
+  AquariumUI [prop]
+  eventButtonParticles
+  _mainUIPanel
+  defaultMarkDepth
+  bt_playGround
+  bt_frog_top
+  bt_butterfly_top
+  bt_recommand
+  bt_ttEvents
+  bt_migration
+  bt_cat
+  bt_weixinInvitation
+  bt_recordShare
+  bt_nativeInvitation
+  set_cat
+  bt_frog_bottom
+  bt_butterfly_bottom
+  bt_cat_bottom
+  bt_camera_bottom
+  _lastSideState
+  welcomeBoxOn
+  openWelcomePanel
+  LTVButtonTerm = 120
+  DefaultLTVPanelSize = 50
+  ltvBtnPanel
+  bt_hid
+  moleSell
+  mat_ptTxt
+  mat_ptTxt_Ugui
+  Default_MailPopPos
+  Default_LeftSideIconsPos
+  CheckWorkIndexArray
+  nShowFrogOrSnailIcon
+  set_topSideIcons
+  _coSpecialOrder
+  set_specialOrder
+  bgColor
+  TimerTex_Column = 8
+  TimerTex_Row = 8
+  TimerTex_Matrix = 64
+  TimerTex_Width = 0.125
+  TimerTex_Height = 0.125
+  TimerTex_HeightPos = 0.875
+  distance_foodIcon = 128
+  newbieGuideOn
+  saleIndex
+  doubleSpeed_ing
+  bt_NewDailySeasonIcon
+  dontShowTodayEvent
+  workMenuOn
+  moveModeUI
+  set_moveMode
+  set_keepBuild
+  logo
+  subMenuCallBack
+  coWorkHerbFlow
+  coWorkGaugeFlow
+  set_jar
+  set_jarParticle
+  jar_AdsBtn
+  jar_FreeBtn
+  set_trader
+  set_traderParticles
+  _hideUICor
+  MoveAmount_Relative = 0.43
+  MoveAmount_Pixel = 250.0
+  MoveTime = 0.4
+  _hideSide
+  _ui_moveTime
+  SprName_HideMenu = 'bt_menuhidden'
+  SprName_ViewMenu = 'bt_menuview'
+  m_FishingCor
+  m_CraningCor
+  waitCraneAnim
+  m_BasketballCoroutine
+  recommendWork
+  guideType
+  upgradeClickCount
+  guide_longButton
+  guide_clickUpGrade
+  recommendPressFirstAction
+  set_guideLongPress
+  lb_msgMoney
+  msgHudOnUiOwnedByGuide
+  msgHudOnUiSkipOffForSellFoodAutoSellGuideRefresh
+  msgHudOnUiSellFoodShown
+  msgHudOnUiVersion
+  msgHudOnUiOffCoroutine
+  SellFoodAutoSellGuideRefreshSkipOffCount = 2
+  targetWork
+  coSoupPassEventFlow
+  bts_instantEvent
+  bts_dailyEvent
+  set_eventBundle
+  bt_openEvent
+  lt_eventLine
+  bt_instanceEvent_og
+  bt_eventDaily_Day_og
+  mapRewardGold
+  set_master
+  deviceStatus
+  eventBoxOn
+  EventButtonTerm = 110
+  DefaultPanelSize = 40
+  DefaultEventButtonPos
+  eventBtnPanel
+  dic_LTV
+  list_RemoveLTVKey
+  LTV_Box_Name = 'set_LTVBox'
+  OpenLTV_Button_Name = 'bt_LTVOpen'
+  Default_LTV_Button_Name = 'bt_LTV_frog'
+  Default_LowPrice_Button_Name = 'bt_LowPrice'
+  Default_FirstFittingRoom_Button_Name = 'bt_FirstFittingRoom'
+  pt_aqua_intro_og
+  _aqua_intro
+  previewCanvas
+  previewRoom
+  previewTower
+  previewBalloon
+  previewWorkPlace
+  previewGuest
+  previewBG
+  previewPropRoot
+  previewBGRoot
+  DB
+  spr_foodBg
+  spr_orderBg
+  spr_offlineGold
+  spr_jar
+  spr_frogIcons
+  jiniBody
+  jiniHand
+  themeContainer
+  lastThemeType
+  whitePanel
+  coShowAdsPack
+  curtain_intro_prefab
+  _curtain_intro
+  tr_showroom_bg
+  newContentQueue
+  dicNewEventBtn
+  bt_reserveRewards
+  quicklyMoveProgress
+  progressBar
+  bg_common
+  _btnStampLottery
+  bt_deleteCompensate
+  _coDeepLink
+  _mainTaskGuideOn
+  set_mainTaskGuide
+  _mainTaskRewardItems
+  _mainTaskWrapContent
+  bt_mainTaskRewardItem
+  btn_guideJump
+  _btnMagazine
+  bt_fishRateUp
+  bt_kittyFrientRateUp
+  bt_catRateUp
+  bt_eventReturn
+  bt_evnetCardGame
+  passTime1
+  bt_eventChristmas
+  bt_eventNewYear
+  bt_TourSouvenirRateUp
+  bt_newEventDailyLogin
+  bt_chapterInfoYear
+  bt_missionYear
+  bt_slothOffers
+  bt_gemBox
+  bt_packSell
+  bt_evnetWishPool
+  bt_towerMagazine
+  bt_newEventPass
+  bt_MagicWork
+  _autoFishProgressBar
+  popInvitationSaveTime
+  _ltPopInvitation
+  _coTimeDelay
+  btn_TotalRecharge
+--- Methods (531) ---
+  Awake()
+  OnDestroy()
+  OnEnable()
+  OnDisable()
+  InitJarButtons(btn, viewAds)
+  InitSideButtons(init)
+  Check_iMessage()
+  Show_EmoticonBtn(show)
+  Create_Emoticon_SideButton(active)
+  AddSideButton(parent, original, btnAction, btnName, spriteName, atlas)
+  AddSideButton(parent, original, btnAction, btnName, spriteName, iconSize, atlas)
+  OpenWelcomeBox()
+  CloseWelcomeBox(forceClose)
+  ArrayWelcomeBoxIcon()
+  OpenLTVBox()
+  CloseLTVBox()
+  ArrayLTVIcon()
+  SetPosEventButton()
+  InitSpeedUpButton()
+  DisplayTesterBtn()
+  SetActiveHid()
+  CheckMoleSell()
+  GetUIRootChild()
+  ShowEventTutorial()
+  InitTutorial()
+  FinishTutorial_Inner(index)
+  CheckTutorial_Inner(_index)
+  Start()
+  ArrayTopSideIcons()
+  ArrayTopRightSideLayer2Icons()
+  ArrayBottomSideIcons()
+  ArrayRightBottomSideIcons()
+  ShowPlayGroundIcon(dot)
+  ShowPenguinIconOff()
+  GotoFrog()
+  ShowFrogOrSnailIcon(npcType)
+  HideFrogOrSnailIcon(npcType)
+  GotoButterfly()
+  CheckButterflyTutorial()
+  CheckButterflyIcon()
+  ShowButterflyIcon()
+  HideButterflyIcon()
+  IsActiveButterflyIcon()
+  ActiveButterflyIcon(active)
+  CheckTripBtn()
+  GotoKittyHouse()
+  CheckTradeButtonPos()
+  CheckTradeButton()
+  ShowTradeButton(viewButton)
+  UIOn_SurpriseShop()
+  CheckRecommendEvent()
+  ShowRecommendBtn(bActive)
+  CheckRemoveAdsBtn()
+  CheckWelcomeBooster()
+  CheckSpecialShopBtn()
+  Dot_Recommend()
+  ShowScreenShotMission()
+  CheckScreenShotMissionDotMark()
+  Check_ScreenShotReward()
+  Auto_ScreenShotReward()
+  UnitMission(follow, isGift)
+  GotoUnitMissionNoTracking()
+  GotoGiftMission()
+  GotoScreenshotMission()
+  UnitGiftFinish()
+  ScreenShotFinish()
+  SetBottomScreenShotButtons()
+  GotoCatPlay()
+  GotoCatPlayNoTracking()
+  CatPlay(follow)
+  ShowCatPlay()
+  CheckCatPlay()
+  SetBottomCatPlayButtons(isOn)
+  CatPlayFinish()
+  CheckCatPlayFinish(catIndex)
+  ShowSpecialOrder()
+  ViewSpecialOrder(view)
+  CheckLeftSideRoot()
+  CleanSpecialOrderRelated()
+  ShowSpecialOrder_Coroutine(_update)
+  RefreshUI()
+  CheckBuffButton()
+  Active_DoubleSpeed(active)
+  SetActiveSpeedUpButton(active)
+  ShowSpeedUpButton(show)
+  ExtraCamOn(_pos, _rot, _size, _x, _y, _width, _height, _depthOnly, isSquare, _clearFlags)
+  SetExtraCam_Color(color)
+  ResetExtraCam_Color()
+  SetWorkTimeUI(_work)
+  SetWorkTimeUI_Coroutine(_work)
+  SetFoodIcon()
+  AddFoodIcon(_work, _foodData)
+  NewbieGuideOn()
+  NewbieGuideOff()
+  ShowNewbieGuide(_nextCost, _nextAsset)
+  OnShowNewbieGuide(_nextCost, _nextAsset)
+  ResetFoodIcon()
+  RemoveFoodIcon(_trans)
+  RemoveFoodIcon(_foodDataIndex)
+  RemoveRangeInFoodIcons(_foodDataIndex, count)
+  OnClickFoodIcon()
+  RefreshRewardAdsDoubleSpeedComplete()
+  OnClickDoubleSpeed()
+  StopCoroutineDoubleSpeed()
+  TimeFlow_DoubleSpeed(_showMsg)
+  CheckDoubleSpeedUI()
+  CheckPop()
+  CheckNewbieCondition()
+  CheckMail()
+  CheckWishlist()
+  CheckIngameNotice()
+  SetSeasonEventDot(viewDot)
+  CheckSeasonEvent(bCheckMission)
+  SetDotMarkOffSeasonEvent()
+  CheckCatGiftInfo()
+  SetDotMarkOffCatGiftInfo()
+  CheckEventDaily_Season()
+  SetDotMarkOffEventDaily_Season()
+  CheckNewDailySeasonIcon()
+  CheckEventCrane()
+  CheckShop()
+  CheckMainEvent()
+  CheckWelcomeEvent()
+  CheckPlayPointEvent()
+  CheckAttendanceEvent(on, force)
+  CheckBgm(_quickMenuCheck)
+  SetBgmDotMark(_on)
+  CheckTheme(_quickMenuCheck)
+  SetThemeDotMark(_on)
+  SetEventDeny(_on)
+  OnSubMenuButton1()
+  OnSubMenuButton2()
+  OnButton_WorkUniqueActionPlus()
+  BuffOnAds(workIndex, msg, adsNum)
+  Reward_UniqueActionPlus(_work, msg, adsNum, showWorkMenu)
+  WorkUniqueActionPlus(_work)
+  OnButton_WorkUniqueAction()
+  OnButton_WorkLevelUp()
+  MoveModeOn()
+  ShowKeepButton(_trans)
+  HideKeepButton()
+  ShowMoveModeOffButton(_on)
+  MoveModeOff()
+  UIOn_KeepBuild()
+  UIOff_KeepBuild()
+  KeepBuild(_callback)
+  KeepBuildAll(_callback)
+  ShowLogo(_on)
+  UpdateSubMenuPos(_worldPos)
+  ShowWorkMenuOn(_work)
+  WorkHerbFlowCoroutine(_work, _maxValue, _gauge)
+  WorkGaugeFlowCoroutine(_work, _maxValue, _gauge)
+  ChangeWorkUnit(_work)
+  GetWorkSprName(_workIndex)
+  CheckJarAndTrader()
+  GetJiniTrans()
+  ShowJini()
+  CloseJini()
+  JarOff()
+  TraderOff()
+  RewardFree_Jini()
+  RewardAds_Jini(extData)
+  RewardAds_JiniFree()
+  DoRewardAds_Jini(extData, isFree)
+  Reward_Jini_Inner(particleCount)
+  GetJiniIncome()
+  UIOn_Reward_SurpriseStore()
+  UIIcon_TradeCheck(icon)
+  Reward_SurpriseStore(particleCount)
+  ShowSubMenuOn(_worldPos, _callBack1, _callBack2)
+  GetSubMenuBtnCollider()
+  SubMenuOffAction()
+  GetSelectWork()
+  SetMoregameOff()
+  CheckQuickMenuDotMark()
+  ShowAddUnitIcon(_work)
+  UpdateAddUnitIcon(_work)
+  RemoveAddUnitIcon(_work)
+  RefreshUnitCountUI()
+  RefreshUserProfileRedDot()
+  RefreshGoldUI()
+  CheckNearWork()
+  RefreshGoldUI(_pos, _worldPos)
+  RefreshEnergyUI()
+  RefreshEnergyUI(_pos, _worldPos)
+  ShowEnergyIcon(_pos, _event, _number)
+  DisappearEnergy(_energyTrans, _event, _action)
+  RefreshGemUI(_pos, _worldPos)
+  RefreshCoinUI(_pos, _worldPos)
+  RefreshPointUI(_pos, _worldPos)
+  ShowFullMoneyUI(_on)
+  ShowGemInfo(_on, _pos)
+  CloseLastUI()
+  HideSideButton()
+  SideUIControl(direct)
+  SetHideUISprite()
+  StartSideUI(hideSide, startTime, direct)
+  ShowMoneyParticle(_pos, _type, _worldPos, _rate)
+  ShowFoodDeliverParticle(_work, _targetIcon, _isCritical)
+  ShowFoodDeliverParticle_Coroutine(_trans, _targetIcon, _isCritical)
+  SetCollectionDotMark(_on)
+  ShowBuildDotMark()
+  CheckUserProfileDotMark()
+  SetDotMark(_parent, _on, _x, _y, _playOnAwake, _playForce, _disableParticle)
+  SetSampleCat(_catBody, _kittyBody)
+  SetSampleCat(_body)
+  GetSampleBody(isKitty)
+  GetFurnitureByNum(_index)
+  ShowRoomOn()
+  ShowRoomOnByRoomdata(roomData)
+  EfOn_SkillUpgrade(_grade)
+  FocusOnCoroutine(_on, _unit)
+  FocusOnCoroutine(_on, _unit, _pos, _rot, _size, _x, _y, _width, _height, _depthOnly, isStaySquare)
+  FocusOnCoroutineFromRoomData(_on, _unit, _roomData)
+  FocusOn(_on, _unit, _roomData)
+  FocusOn(work)
+  ChangeSampleBodyColor(_unit)
+  ChangeSampleBodyColor_Coroutine(_unit)
+  MainUIOff(_off, _topBarOff)
+  CheckReddot()
+  CheckSideButtons()
+  SetMainUIPanelDepth(depth)
+  CheckMonthlyEventDotMark()
+  Check_Collection()
+  CheckEventPassDotMark()
+  SetJarSampleCatPosition_Coroutine(_show, checkLTV)
+  SetDefaultCatPosition(_show)
+  CheckWorks(quickMenuCheck)
+  CheckWork(workIndex, quickMenuCheck)
+  IsAutoFishing()
+  ForceStopAutoFishing()
+  FinishAutoFishingAbort(_bt_penguin, _gauge, _fishWork, _fishingType)
+  AutoFishing(_fishWork, _fishingType)
+  KeepFishing(bt_penguin, _fishWork)
+  PenguinFishingFinish(bt_penguin)
+  IsAutoCraning()
+  ForceStopAutoCraning()
+  AutoCraning(_craneWork)
+  KeepCraning(bt_redpanda, _craneWork)
+  End_CraneAnim()
+  IsAutoBasketball()
+  ForceStopAutoBasketball()
+  AutoBasketball(_basketBallWork)
+  KeepBasketBall(bt_basketBallSeal, _basketBallWork)
+  CheckBoard(_on)
+  CheckBoardAll()
+  CheckRecipeUpgrade()
+  CheckRecommendUpgrade()
+  CheckCatTowerEnter()
+  ShowRecommendUpgradeIcon(_on)
+  ShowUpgradeGuide(_type)
+  ShowGuideLongPressOff(_type)
+  ShowRecommendRecipeIcon(_on)
+  OnRecommendPressBegin()
+  OnRecommendPressEnd()
+  UpgradeNowFromButton()
+  UpgradeNow(isUserTap)
+  RefreshUpgradeUI(tempWork, oldLv)
+  ShowMsgPosY(posY)
+  ShowMsg(_txt, _ef, _posY)
+  ShowLongMsg(_txt, _ef, _posY)
+  ShowMsgWithMoney(msg, moneyText, posY)
+  ShowLongMsgWithMoney(msg, moneyText, posY)
+  ShowMessageText(_txt, _ef, _posY)
+  ShowLongMessageText(_txt, _ef, _posY)
+  ShowMsgMoneyText(view, txt)
+  SetWarningSocialLogin(_on)
+  CheckRedDot_OptionButton()
+  ShowBuffIcon(_on, _buffIndex)
+  ShowMsgHud(_txt, _pos, action)
+  ShowMsgHud_Coroutine(_txt, _pos, action)
+  OffMsgHud()
+  BeginSellFoodAutoSellGuideRefresh()
+  TrySkipMsgHudOffForSellFoodAutoSellGuideRefresh()
+  ShowGuideOn(_targetTrans, _delay, _followWorld, depthForward, _clipPanel, desc, _index)
+  IsSellFoodGuideTarget(target)
+  EndSellFoodTutorialMsgHudForOtherGuide()
+  ShowSellFoodTutorialMsgHud()
+  ShowMsgHudOnUI(_txt, _target, anchor, delay, showBg, followTargetRealtime, ownedByGuide, useSortingOrder, offset)
+  OffMsgHudOnUI()
+  MsgHudOnUIOff()
+  MsgHudOnUIOff_NextFrame(versionAtSchedule)
+  ShowOfflineGold(_on)
+  RefreshOfflineGold()
+  UIOn_Cats()
+  UIOn_UnitEquips()
+  UIOn_UserProfile()
+  UIOn_FocusWork(workIndex, dataCount, action)
+  UIOn_Bgm()
+  UIOn_Theme()
+  UIOn_HotAirBalloon()
+  UIOn_Recipe()
+  UIOn_Quest()
+  UIOn_Fishing()
+  UIOn_Crane()
+  UIOn_BasketBall()
+  UIOn_Gacha()
+  UIOn_QuickMenu()
+  UIOn_OfflineGold()
+  UIOn_Option()
+  UIOn_Shop()
+  UIOn_Mail()
+  UIOn_Wishlist()
+  UIOn_IngameNotice()
+  UIOn_SpecialOrder()
+  UIOn_UnitBuff()
+  UIOn_Collection()
+  UIOn_Notice()
+  UIOn_PlayGround()
+  UIOn_EventBeginner()
+  UIOn_EventWelcome()
+  UIOn_EventWelcomeShop()
+  UIOn_EventDaily_Season()
+  UIOn_EventPass_Season()
+  UIOn_MonthlyEvent()
+  UIOn_SoupPassEvent()
+  UIOn_SeasonEvent()
+  UIOn_CatGiftInfo()
+  UIOn_CatTower()
+  OnTowerActivated()
+  CatTowerEnter(visitMode, visitId, visitName, callType, openTips)
+  ShowSeasonEventOn(_newEvent, _eventName)
+  ShowSeasonEventOff()
+  ShowSoupPassEventOn(_newEvent)
+  StartSoupPassEventFlow()
+  StopSoupPassEventFlow()
+  SoupPassEventFlow()
+  UpdateSoupPassEventTimer()
+  ShowSoupPassEventOff()
+  CheckSoupPassEvent()
+  SetDotMarkSoupPassEvent(on)
+  ShowMonthlyPassOn(_on)
+  EventIconDotMarkOff_Monthly()
+  ShowEventPassOn(_on)
+  EventIconDotMarkOff_EventPass()
+  SetInstanceEventIcon()
+  SetEventDaily_DayIcon(bOn)
+  CheckEventBundleIcon()
+  CheckOfferWall()
+  EventIconDotMarkOff_Instance(_instanceEventIndex)
+  UIOn_Build()
+  OnChangeWorkMapSize()
+  OnClick_Hidden()
+  IsOpenMaster()
+  OpenEventBox()
+  CloseEventBox()
+  ArrayEventIcon()
+  CenterX(sp, centerX)
+  CheckEventTutorial()
+  UIOn_ShowOfferWall()
+  UIOn_ActiveReward()
+  UIOn_AttendanceReward()
+  UIOn_EventCrane()
+  UIOn_MiniGameEnter()
+  CheckMiniGames()
+  ShowMiniGameEventButton(_isShow)
+  UIOn_SubGameEnter()
+  CheckSubGames()
+  ShowSubGameEventButton(_isShow)
+  OnClick_GoodsIcon()
+  UIOn_PictureBook()
+  Check_All_LTVButtons()
+  UIOn_RemoveAds()
+  UIOn_SpecialShop()
+  UIOn_WelcomeBooster()
+  ShowSoupPassGameButton(_isShow)
+  GotoSoupPassGameNPC()
+  UIOn_SoupPassGame()
+  Check_LTVButton(asset, checkArrayIcon)
+  CheckExperiencePackage(expData)
+  Check_LTVInfo()
+  UIOn_LTVPackage()
+  Open_LTVPackagePopup(asset, showGuide)
+  Open_LTVPackage_Delayed(shopIndex, showGuide)
+  Open_LTVPackage_Delayed_Coroutine(shopIndex, showGuide)
+  Add_LTVData(shopIndex, openPopup)
+  UIOn_Recommand()
+  UIOn_EmoticonReward()
+  UIOn_iMessageBanner()
+  UIOn_CollaboBanner()
+  Update()
+  UIOn_Aquarium()
+  ShowPreviewRoom()
+  ShowPreviewTower()
+  ShowPreviewBalloon()
+  ShowPreviewWorkPlace()
+  ShowPreviewGuest()
+  HidePreview()
+  OnThemeChanged()
+  OnOptionChanged()
+  GotoThemeCreature()
+  ShowThemeCreatureIcon()
+  HideThemeCreatureIcon()
+  GotoThemeHiddenGuest()
+  ShowThemeHiddenGuestIcon()
+  HideThemeHiddenGuestIcon()
+  ShowWhiteScreen()
+  TryShowAdsPackages()
+  CoroutineShowAdsPackages()
+  PlayCurtainIntro(introType, onStart, onComplete)
+  ShowCurtain(isShow)
+  UIOn_ReturnMission()
+  CheckDotMarkReturnMission(_on)
+  CheckReturnMission()
+  ShowNewContent()
+  QueueNewContent(index)
+  UIOn_PrivacyContract()
+  CheckJarSampleBody()
+  CheckSubscribe()
+  ShowQuestionnaire(ques)
+  ClickQuestionaire()
+  HideQuestionnaire()
+  ShowBroadCast(data, showCallback)
+  HideBroadCast()
+  AddSideButton(btnAction, btnName, spriteName, parentObj, prefab, atlas, index, multiIcon)
+  AddEventButton(btnAction, btnName, spriteName, parentObj, atlas, index)
+  CheckFunNewEventBtn()
+  OnClickNewEventBtn()
+  ShowReserveRewards()
+  HideReserveRewards()
+  ClickReserveRewards()
+  RestTopRight()
+  CheckNoticeDot()
+  AddQuicklyMoveProgress()
+  ShowQuicklyMovePopup(position)
+  ShowQuicklyMoveOn(on, rightNow)
+  SetQuicklyMoveProgress(value)
+  IsFirstSkinGuideWorkId(workId)
+  CheckPackageOpenUI(showIndex)
+  ShowNotice()
+  OnSwitchDataSync()
+  RefreshResolution()
+  CheckStampLotteryResult(start)
+  OnOpenStampLotteryResult()
+  RemoveLTVAdsPackage()
+  CheckTTEvents()
+  OnClaimedShortcutReward()
+  CheckAccountMigrationBtn()
+  UIOn_AccountMigration()
+  UIOn_CloseSeasonEventGuide()
+  UpgradeArchive()
+  RefreshFoodIcon()
+  CheckDeleteCompensate()
+  CheckPlayGroundRed()
+  GetFirstTargetWork()
+  UIOn_WeixinInvitation()
+  CheckWeixinInvitationReward()
+  OnUserInfo(succ, res)
+  CheckRequestAppReviewPopup()
+  OnDeepLinkActivated(url)
+  DeepLinkCoroutine(strParam)
+  MainTaskGuideOn()
+  MainTaskGuideOff()
+  InitTaskGuideUI()
+  LoadMainTaskGuideUICoroutine()
+  ShowMainTaskGuide(currAsset)
+  OnShowMainTaskGuide(currAsset)
+  CheckMainTaskRewardTutorial(checkAll)
+  SetMainTaskRewardItemData(go, wrapIndex, realIndex)
+  UnpackPackageByMainTaskParam(_asset)
+  UIOn_MainTaskGuideJump()
+  UIOn_RewardPopup()
+  CheckMainTaskAdjust(bStart)
+  AddMainTaskTutorials(lstTutorialIndex)
+  RemoveMainTaskTutorials(lstTutorialIndex)
+  AdjustMainTaskTutorialsOrderAndCheck(moveToFront, checkAll)
+  AdjustMainTaskTutorialsOrderAndCheck(keysToMoveToFront, checkAll)
+  AddTempTutorial(_index)
+  RemoveTempTutorial(_index, _force)
+  ShowTutorialDescribe(desc, _index)
+  FinishTutorialIfActive(_index)
+  RemoveTempTutorialIfActive(_index)
+  CheckTutorialIfActive(_index)
+  RefreshForceFishAuto()
+  OnReconnect()
+  FindFoodIconByData(_foodData)
+  ViewSpecialOrderTurialTip()
+  ChangeLTVFirstPayShopLimitTime(bOver, asset)
+  CheckMagazineEnter(start)
+  UIOn_OpenMainMagazine()
+  CheckAndTryOpenEventObservatory()
+  UIOn_EventObservatory()
+  UIOn_FishRateUp()
+  CheckFishRateUp()
+  CheckKittyFriendRateUp()
+  CheckCatRateUp()
+  CheckEventReturn()
+  CheckEventCardGame()
+  CheckZqLTV()
+  OnFinishIntro()
+  UIOn_Cooking()
+  UIOn_HolidayShop()
+  CheckTourTask()
+  UIOn_TourTaskMain()
+  ArrayTopGroupBtn()
+  CheckLtvTime()
+  CheckEventChristmas()
+  UIOn_EventChristmas()
+  CheckEventNewYear()
+  UIOn_EventNewYear()
+  CheckTourSouvenirRateUp()
+  UIOn_TourSouvenirRateUp()
+  CheckPayDailyEvent()
+  UIOn_NewEventDailyLogin()
+  CheckTraderGoldReward()
+  UIOn_EventChapterInfoYear()
+  CheckChapterInfoYear()
+  UIOn_MissionYear()
+  CheckMissionYear()
+  UIOn_SlothOffersRestitution()
+  CheckSlothOffersRestitution()
+  UIOn_OpenGemBox()
+  CheckGemBox()
+  CheckShopPackSell()
+  UI_OnEventWishPool()
+  CheckEventWishPool()
+  CheckRecordShare()
+  CheckTowerMagazine()
+  CheckNewEventPass()
+  UIOn_NewEventPass()
+  CheckMagicWork()
+  CheckPopExperiencePackageUI()
+  GetAutoFishProgressBarIsComplete()
+  UIOn_NativeInvitation()
+  CheckNativeInvitation()
+  InitShopPackSell()
+  PopInvitation()
+  PopInvitationIe()
+  On_PopInvitation()
+  CheckTotalRecharge()
+  IsHaveTotalRecharge()

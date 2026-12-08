@@ -1,0 +1,851 @@
+{
+  "chapters": [
+    {
+      "id": "CH01",
+      "chapter": 1,
+      "title": "第一口原味冰糖",
+      "story_line": "暖洋洋的树屋一楼刚挂上招牌，垂耳玉桂兔端来第一口铜熬糖锅，准备烤出整条街最甜的香气！",
+      "tasks": [
+        {
+          "id": "ch01_t1",
+          "desc": "累计生产 5 颗美味糖果",
+          "stat_key": "candies_produced",
+          "target": 5,
+          "nav_panel": "build",
+          "rewards": [
+            { "type": "star_candy", "amount": 15 },
+            { "type": "decor_points", "amount": 30 }
+          ]
+        },
+        {
+          "id": "ch01_t2",
+          "desc": "累计升级任意糖果工坊 3 次",
+          "stat_key": "station_upgrades",
+          "target": 3,
+          "nav_panel": "build",
+          "rewards": [
+            { "type": "gold_hours", "amount": 0.25 },
+            { "type": "sweetness", "amount": 15 }
+          ]
+        },
+        {
+          "id": "ch01_t3",
+          "desc": "建造 2 座糖果工坊",
+          "stat_key": "stations_built",
+          "target": 2,
+          "nav_panel": "build",
+          "rewards": [
+            { "type": "star_candy", "amount": 20 },
+            { "type": "sugar_crystal", "amount": 3 }
+          ]
+        }
+      ],
+      "chapter_reward": [
+        { "type": "star_candy", "amount": 40 },
+        { "type": "gacha_ticket", "amount": 1 },
+        { "type": "decor_points", "amount": 60 }
+      ]
+    },
+    {
+      "id": "CH02",
+      "chapter": 2,
+      "title": "兔兔的贴心照料",
+      "story_line": "辛勤搅拌糖浆的小兔肚子咕噜叫啦！喂它吃一颗甜蜜糖果，再为它拍下第一张拍立得吧。",
+      "tasks": [
+        {
+          "id": "ch02_t1",
+          "desc": "给可爱的兔兔喂食 1 次",
+          "stat_key": "bunnies_fed",
+          "target": 1,
+          "nav_panel": "bunny",
+          "rewards": [
+            { "type": "sweetness", "amount": 20 },
+            { "type": "decor_points", "amount": 40 }
+          ]
+        },
+        {
+          "id": "ch02_t2",
+          "desc": "完成 1 笔糖果屋特约订单",
+          "stat_key": "orders_completed",
+          "target": 1,
+          "nav_panel": "quests",
+          "rewards": [
+            { "type": "star_candy", "amount": 20 },
+            { "type": "ingredient", "id": "sugar", "amount": 4 }
+          ]
+        },
+        {
+          "id": "ch02_t3",
+          "desc": "为兔兔拍摄 1 张拍立得照片",
+          "stat_key": "photos_taken",
+          "target": 1,
+          "nav_panel": "photo",
+          "rewards": [
+            { "type": "decor_points", "amount": 60 },
+            { "type": "arcade_ticket", "amount": 2 }
+          ]
+        }
+      ],
+      "chapter_reward": [
+        { "type": "star_candy", "amount": 50 },
+        { "type": "divination_ticket", "amount": 1 },
+        { "type": "furniture", "id": "de_mint_latte_lamp", "amount": 1 }
+      ]
+    },
+    {
+      "id": "CH03",
+      "chapter": 3,
+      "title": "云端糖果园开耕",
+      "story_line": "后院的甘蔗田和可可圃终于迎来了好天气！亲手采摘新鲜原料，并研创第一颗特别糖果吧。",
+      "tasks": [
+        {
+          "id": "ch03_t1",
+          "desc": "在糖果园农场收获 2 次作物",
+          "stat_key": "farm_harvested",
+          "target": 2,
+          "nav_panel": "farm",
+          "rewards": [
+            { "type": "sugar_crystal", "amount": 4 },
+            { "type": "ingredient", "id": "fruit", "amount": 4 }
+          ]
+        },
+        {
+          "id": "ch03_t2",
+          "desc": "研发 1 款特别糖果",
+          "stat_key": "special_candies_crafted",
+          "target": 1,
+          "nav_panel": "travel",
+          "rewards": [
+            { "type": "star_candy", "amount": 25 },
+            { "type": "gold_hours", "amount": 0.5 }
+          ]
+        },
+        {
+          "id": "ch03_t3",
+          "desc": "累计升级工坊 12 次",
+          "stat_key": "station_upgrades",
+          "target": 12,
+          "nav_panel": "build",
+          "rewards": [
+            { "type": "decor_points", "amount": 70 },
+            { "type": "sweetness", "amount": 25 }
+          ]
+        }
+      ],
+      "chapter_reward": [
+        { "type": "star_candy", "amount": 60 },
+        { "type": "gacha_ticket", "amount": 1 },
+        { "type": "sugar_crystal", "amount": 6 }
+      ]
+    },
+    {
+      "id": "CH04",
+      "chapter": 4,
+      "title": "梦幻盲盒与星光占卜",
+      "story_line": "街角的粉彩盲盒机和星空塔罗桌同步亮灯！试试手气抽一张大阿卡纳，看看今天的幸运甜点是什么。",
+      "tasks": [
+        {
+          "id": "ch04_t1",
+          "desc": "抽取 1 次大阿卡纳塔罗占卜",
+          "stat_key": "tarot_drawn",
+          "target": 1,
+          "nav_panel": "arcade",
+          "rewards": [
+            { "type": "star_candy", "amount": 25 },
+            { "type": "divination_ticket", "amount": 1 }
+          ]
+        },
+        {
+          "id": "ch04_t2",
+          "desc": "参与 1 次盲盒扭蛋抽奖",
+          "stat_key": "gacha_pulls",
+          "target": 1,
+          "nav_panel": "collectibles",
+          "rewards": [
+            { "type": "decor_points", "amount": 80 },
+            { "type": "sweetness", "amount": 30 }
+          ]
+        },
+        {
+          "id": "ch04_t3",
+          "desc": "游玩 1 次糖果街机小游戏",
+          "stat_key": "minigames_played",
+          "target": 1,
+          "nav_panel": "arcade",
+          "rewards": [
+            { "type": "arcade_ticket", "amount": 2 },
+            { "type": "star_candy", "amount": 25 }
+          ]
+        }
+      ],
+      "chapter_reward": [
+        { "type": "star_candy", "amount": 70 },
+        { "type": "collectible", "id": "badge_mint_latte", "amount": 1 },
+        { "type": "gacha_ticket", "amount": 1 }
+      ]
+    },
+    {
+      "id": "CH05",
+      "chapter": 5,
+      "title": "迈向第二层糖果塔",
+      "story_line": "一楼已经热闹非凡，叮咚的门铃响个不停！准备解锁二层空间，并派兔兔前往糖云岛探险吧。",
+      "tasks": [
+        {
+          "id": "ch05_t1",
+          "desc": "解锁第 2 层糖果屋空间",
+          "stat_key": "floors_unlocked",
+          "target": 2,
+          "nav_panel": "build",
+          "rewards": [
+            { "type": "star_candy", "amount": 40 },
+            { "type": "gold_hours", "amount": 0.75 }
+          ]
+        },
+        {
+          "id": "ch05_t2",
+          "desc": "完成 1 次糖云岛外出旅行",
+          "stat_key": "travels_completed",
+          "target": 1,
+          "nav_panel": "travel",
+          "rewards": [
+            { "type": "sweetness", "amount": 35 },
+            { "type": "ingredient", "id": "cocoa", "amount": 6 }
+          ]
+        },
+        {
+          "id": "ch05_t3",
+          "desc": "累计完成 4 笔特约订单",
+          "stat_key": "orders_completed",
+          "target": 4,
+          "nav_panel": "quests",
+          "rewards": [
+            { "type": "decor_points", "amount": 90 },
+            { "type": "sugar_crystal", "amount": 6 }
+          ]
+        }
+      ],
+      "chapter_reward": [
+        { "type": "star_candy", "amount": 90 },
+        { "type": "gacha_ticket", "amount": 2 },
+        { "type": "furniture", "id": "fo_mint_espresso_cart", "amount": 1 }
+      ]
+    },
+    {
+      "id": "CH06",
+      "chapter": 6,
+      "title": "软萌衣橱与兔兔小屋",
+      "story_line": "裁缝工坊与木工工坊的剪刀锯子叮当作响！为兔兔置办新装扮和温馨家具，让小屋变成拍照圣地。",
+      "tasks": [
+        {
+          "id": "ch06_t1",
+          "desc": "收集 2 件兔兔可爱装扮",
+          "stat_key": "costumes_owned",
+          "target": 2,
+          "nav_panel": "wardrobe",
+          "rewards": [
+            { "type": "star_candy", "amount": 35 },
+            { "type": "decor_points", "amount": 90 }
+          ]
+        },
+        {
+          "id": "ch06_t2",
+          "desc": "拥有 4 件不同主题小屋家具",
+          "stat_key": "furniture_owned",
+          "target": 4,
+          "nav_panel": "room",
+          "rewards": [
+            { "type": "sweetness", "amount": 40 },
+            { "type": "sugar_crystal", "amount": 6 }
+          ]
+        },
+        {
+          "id": "ch06_t3",
+          "desc": "累计领取 3 次塔内限时彩蛋事件",
+          "stat_key": "events_claimed",
+          "target": 3,
+          "nav_panel": "build",
+          "rewards": [
+            { "type": "sweetness_buff", "mult": 2.0, "duration": 180 },
+            { "type": "star_candy", "amount": 30 }
+          ]
+        }
+      ],
+      "chapter_reward": [
+        { "type": "star_candy", "amount": 100 },
+        { "type": "divination_ticket", "amount": 2 },
+        { "type": "collectible", "id": "standee_cream_parfait", "amount": 1 }
+      ]
+    },
+    {
+      "id": "CH07",
+      "chapter": 7,
+      "title": "甜蜜丰收祭典",
+      "story_line": "春风吹过糖果农场，蜂蜜与薄荷香飘满塔楼！扩充工坊阵容，把特色糖果谱写进绘本菜单里吧。",
+      "tasks": [
+        {
+          "id": "ch07_t1",
+          "desc": "累计建造 5 座糖果工坊",
+          "stat_key": "stations_built",
+          "target": 5,
+          "nav_panel": "build",
+          "rewards": [
+            { "type": "gold_hours", "amount": 1.0 },
+            { "type": "star_candy", "amount": 40 }
+          ]
+        },
+        {
+          "id": "ch07_t2",
+          "desc": "累计在糖果园收获 8 次",
+          "stat_key": "farm_harvested",
+          "target": 8,
+          "nav_panel": "farm",
+          "rewards": [
+            { "type": "sugar_crystal", "amount": 8 },
+            { "type": "ingredient", "id": "mint_petal", "amount": 8 }
+          ]
+        },
+        {
+          "id": "ch07_t3",
+          "desc": "累计研发 4 款特别糖果",
+          "stat_key": "special_candies_crafted",
+          "target": 4,
+          "nav_panel": "travel",
+          "rewards": [
+            { "type": "star_candy", "amount": 45 },
+            { "type": "gacha_ticket", "amount": 1 }
+          ]
+        }
+      ],
+      "chapter_reward": [
+        { "type": "star_candy", "amount": 120 },
+        { "type": "gacha_ticket", "amount": 2 },
+        { "type": "macaron", "amount": 2 }
+      ]
+    },
+    {
+      "id": "CH08",
+      "chapter": 8,
+      "title": "星夜观星与游乐时光",
+      "story_line": "夜幕降临，糖果塔三楼亮起暖黄串灯。带着兔兔去街机厅刷新纪录、在观星阁楼抽取塔罗祝福吧！",
+      "tasks": [
+        {
+          "id": "ch08_t1",
+          "desc": "解锁第 3 层糖果屋空间",
+          "stat_key": "floors_unlocked",
+          "target": 3,
+          "nav_panel": "build",
+          "rewards": [
+            { "type": "star_candy", "amount": 50 },
+            { "type": "decor_points", "amount": 120 }
+          ]
+        },
+        {
+          "id": "ch08_t2",
+          "desc": "累计游玩 5 次街机小游戏",
+          "stat_key": "minigames_played",
+          "target": 5,
+          "nav_panel": "arcade",
+          "rewards": [
+            { "type": "arcade_ticket", "amount": 3 },
+            { "type": "star_candy", "amount": 45 }
+          ]
+        },
+        {
+          "id": "ch08_t3",
+          "desc": "累计抽取 5 次大阿卡纳塔罗",
+          "stat_key": "tarot_drawn",
+          "target": 5,
+          "nav_panel": "arcade",
+          "rewards": [
+            { "type": "divination_ticket", "amount": 2 },
+            { "type": "sweetness", "amount": 50 }
+          ]
+        }
+      ],
+      "chapter_reward": [
+        { "type": "star_candy", "amount": 140 },
+        { "type": "collectible", "id": "standee_strawberry_princess", "amount": 1 },
+        { "type": "sugar_crystal", "amount": 10 }
+      ]
+    },
+    {
+      "id": "CH09",
+      "chapter": 9,
+      "title": "糖云岛环球明信片",
+      "story_line": "兔兔旅行团寄回了来自火山温泉与樱花浮岛的明信片！收集更多穿搭，准备迎接糖果屋盛大嘉年华。",
+      "tasks": [
+        {
+          "id": "ch09_t1",
+          "desc": "累计完成 5 次糖云岛旅行",
+          "stat_key": "travels_completed",
+          "target": 5,
+          "nav_panel": "travel",
+          "rewards": [
+            { "type": "star_candy", "amount": 55 },
+            { "type": "sugar_crystal", "amount": 10 }
+          ]
+        },
+        {
+          "id": "ch09_t2",
+          "desc": "累计收集 6 件可爱兔兔装扮",
+          "stat_key": "costumes_owned",
+          "target": 6,
+          "nav_panel": "wardrobe",
+          "rewards": [
+            { "type": "decor_points", "amount": 150 },
+            { "type": "gacha_ticket", "amount": 2 }
+          ]
+        },
+        {
+          "id": "ch09_t3",
+          "desc": "累计完成 12 笔特约订单",
+          "stat_key": "orders_completed",
+          "target": 12,
+          "nav_panel": "quests",
+          "rewards": [
+            { "type": "gold_hours", "amount": 1.5 },
+            { "type": "sweetness", "amount": 60 }
+          ]
+        }
+      ],
+      "chapter_reward": [
+        { "type": "star_candy", "amount": 180 },
+        { "type": "gacha_ticket", "amount": 3 },
+        { "type": "furniture", "id": "arcade_candy_console", "amount": 1 }
+      ]
+    },
+    {
+      "id": "CH10",
+      "chapter": 10,
+      "title": "传说中的星光糖果屋",
+      "story_line": "整座糖果塔在星河下熠熠生辉！冲刺终章目标，加冕成为童话世界最受爱戴的甜品大店长吧！",
+      "tasks": [
+        {
+          "id": "ch10_t1",
+          "desc": "累计生产 250 颗美味糖果",
+          "stat_key": "candies_produced",
+          "target": 250,
+          "nav_panel": "build",
+          "rewards": [
+            { "type": "star_candy", "amount": 70 },
+            { "type": "gold_hours", "amount": 2.0 }
+          ]
+        },
+        {
+          "id": "ch10_t2",
+          "desc": "累计研发 8 款特别糖果",
+          "stat_key": "special_candies_crafted",
+          "target": 8,
+          "nav_panel": "travel",
+          "rewards": [
+            { "type": "sugar_crystal", "amount": 15 },
+            { "type": "divination_ticket", "amount": 3 }
+          ]
+        },
+        {
+          "id": "ch10_t3",
+          "desc": "累计参与 10 次盲盒扭蛋",
+          "stat_key": "gacha_pulls",
+          "target": 10,
+          "nav_panel": "collectibles",
+          "rewards": [
+            { "type": "star_candy", "amount": 80 },
+            { "type": "sweetness_buff", "mult": 2.5, "duration": 240 }
+          ]
+        }
+      ],
+      "chapter_reward": [
+        { "type": "star_candy", "amount": 300 },
+        { "type": "gacha_ticket", "amount": 5 },
+        { "type": "collectible", "id": "standee_goldleaf_crown", "amount": 1 }
+      ]
+    }
+  ],
+  "daily_goals": [
+    {
+      "id": "dg_produce",
+      "desc": "今日累计制作 20 颗糖果",
+      "stat_key": "candies_produced",
+      "target": 20,
+      "activity_points": 20,
+      "rewards": [
+        { "type": "star_candy", "amount": 15 },
+        { "type": "decor_points", "amount": 30 }
+      ]
+    },
+    {
+      "id": "dg_upgrade",
+      "desc": "升级任意工坊 5 次",
+      "stat_key": "station_upgrades",
+      "target": 5,
+      "activity_points": 20,
+      "rewards": [
+        { "type": "gold_hours", "amount": 0.3 },
+        { "type": "sweetness", "amount": 15 }
+      ]
+    },
+    {
+      "id": "dg_order",
+      "desc": "完成 2 笔兔兔特约订单",
+      "stat_key": "orders_completed",
+      "target": 2,
+      "activity_points": 20,
+      "rewards": [
+        { "type": "star_candy", "amount": 20 },
+        { "type": "sugar_crystal", "amount": 3 }
+      ]
+    },
+    {
+      "id": "dg_farm",
+      "desc": "在糖果园收获 2 次作物",
+      "stat_key": "farm_harvested",
+      "target": 2,
+      "activity_points": 20,
+      "rewards": [
+        { "type": "ingredient", "id": "sugar", "amount": 5 },
+        { "type": "decor_points", "amount": 40 }
+      ]
+    },
+    {
+      "id": "dg_play",
+      "desc": "游玩 1 次小游戏或抽取塔罗",
+      "stat_key": "minigames_played",
+      "target": 1,
+      "activity_points": 20,
+      "rewards": [
+        { "type": "arcade_ticket", "amount": 1 },
+        { "type": "star_candy", "amount": 15 }
+      ]
+    }
+  ],
+  "daily_milestones": [
+    {
+      "id": "dm_20",
+      "points": 20,
+      "title": "晨光糖果袋",
+      "rewards": [
+        { "type": "star_candy", "amount": 20 },
+        { "type": "decor_points", "amount": 50 }
+      ]
+    },
+    {
+      "id": "dm_50",
+      "points": 50,
+      "title": "午后茶点盒",
+      "rewards": [
+        { "type": "star_candy", "amount": 35 },
+        { "type": "sugar_crystal", "amount": 5 },
+        { "type": "divination_ticket", "amount": 1 }
+      ]
+    },
+    {
+      "id": "dm_80",
+      "points": 80,
+      "title": "星光盲盒篮",
+      "rewards": [
+        { "type": "star_candy", "amount": 50 },
+        { "type": "gacha_ticket", "amount": 1 },
+        { "type": "sweetness", "amount": 30 }
+      ]
+    },
+    {
+      "id": "dm_100",
+      "points": 100,
+      "title": "满分店长宝箱",
+      "rewards": [
+        { "type": "star_candy", "amount": 80 },
+        { "type": "gacha_ticket", "amount": 2 },
+        { "type": "gold_hours", "amount": 1.0 }
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "id": "ach_stations_1",
+      "title": "糖果工坊新星",
+      "desc": "累计建造 4 座糖果工坊",
+      "stat_key": "stations_built",
+      "target": 4,
+      "rewards": [
+        { "type": "star_candy", "amount": 50 },
+        { "type": "gacha_ticket", "amount": 1 }
+      ]
+    },
+    {
+      "id": "ach_upgrades_1",
+      "title": "精益求精甜点师",
+      "desc": "累计升级工坊 50 次",
+      "stat_key": "station_upgrades",
+      "target": 50,
+      "rewards": [
+        { "type": "star_candy", "amount": 60 },
+        { "type": "divination_ticket", "amount": 1 }
+      ]
+    },
+    {
+      "id": "ach_floors_1",
+      "title": "云端糖塔建筑师",
+      "desc": "累计解锁 4 层糖果塔",
+      "stat_key": "floors_unlocked",
+      "target": 4,
+      "rewards": [
+        { "type": "star_candy", "amount": 100 },
+        { "type": "gacha_ticket", "amount": 2 }
+      ]
+    },
+    {
+      "id": "ach_candies_1",
+      "title": "甜蜜流水线达人",
+      "desc": "累计制作 500 颗糖果",
+      "stat_key": "candies_produced",
+      "target": 500,
+      "rewards": [
+        { "type": "star_candy", "amount": 80 },
+        { "type": "gacha_ticket", "amount": 1 }
+      ]
+    },
+    {
+      "id": "ach_photos_1",
+      "title": "绘本拍立得摄影师",
+      "desc": "累计为兔兔拍摄 5 张拍立得",
+      "stat_key": "photos_taken",
+      "target": 5,
+      "rewards": [
+        { "type": "star_candy", "amount": 50 },
+        { "type": "divination_ticket", "amount": 2 }
+      ]
+    },
+    {
+      "id": "ach_events_1",
+      "title": "幸运彩蛋捕捉手",
+      "desc": "累计领取 10 次塔内限时彩蛋",
+      "stat_key": "events_claimed",
+      "target": 10,
+      "rewards": [
+        { "type": "star_candy", "amount": 65 },
+        { "type": "gacha_ticket", "amount": 1 }
+      ]
+    },
+    {
+      "id": "ach_orders_1",
+      "title": "五星好评急先锋",
+      "desc": "累计完成 15 笔特约贵宾订单",
+      "stat_key": "orders_completed",
+      "target": 15,
+      "rewards": [
+        { "type": "star_candy", "amount": 75 },
+        { "type": "divination_ticket", "amount": 2 }
+      ]
+    },
+    {
+      "id": "ach_farm_1",
+      "title": "金牌糖果园丁",
+      "desc": "累计收获 20 次糖果园作物",
+      "stat_key": "farm_harvested",
+      "target": 20,
+      "rewards": [
+        { "type": "star_candy", "amount": 70 },
+        { "type": "gacha_ticket", "amount": 1 }
+      ]
+    },
+    {
+      "id": "ach_special_1",
+      "title": "米其林糖果研发官",
+      "desc": "累计研发 10 款特别糖果",
+      "stat_key": "special_candies_crafted",
+      "target": 10,
+      "rewards": [
+        { "type": "star_candy", "amount": 110 },
+        { "type": "gacha_ticket", "amount": 2 }
+      ]
+    },
+    {
+      "id": "ach_travel_1",
+      "title": "糖云岛环球旅兔",
+      "desc": "累计完成 8 次糖云岛外出旅行",
+      "stat_key": "travels_completed",
+      "target": 8,
+      "rewards": [
+        { "type": "star_candy", "amount": 90 },
+        { "type": "divination_ticket", "amount": 2 }
+      ]
+    },
+    {
+      "id": "ach_costumes_1",
+      "title": "软萌时尚造型师",
+      "desc": "累计收集 12 件兔兔装扮单品",
+      "stat_key": "costumes_owned",
+      "target": 12,
+      "rewards": [
+        { "type": "star_candy", "amount": 120 },
+        { "type": "gacha_ticket", "amount": 3 }
+      ]
+    },
+    {
+      "id": "ach_tarot_1",
+      "title": "星夜塔罗大占卜师",
+      "desc": "累计抽取 15 次大阿卡纳塔罗",
+      "stat_key": "tarot_drawn",
+      "target": 15,
+      "rewards": [
+        { "type": "star_candy", "amount": 95 },
+        { "type": "divination_ticket", "amount": 3 }
+      ]
+    },
+    {
+      "id": "ach_minigames_1",
+      "title": "糖果街机王牌冠军",
+      "desc": "累计游玩 12 次街机小游戏",
+      "stat_key": "minigames_played",
+      "target": 12,
+      "rewards": [
+        { "type": "star_candy", "amount": 75 },
+        { "type": "gacha_ticket", "amount": 2 }
+      ]
+    },
+    {
+      "id": "ach_gacha_1",
+      "title": "盲盒手气欧皇",
+      "desc": "累计抽取 20 次盲盒扭蛋",
+      "stat_key": "gacha_pulls",
+      "target": 20,
+      "rewards": [
+        { "type": "star_candy", "amount": 130 },
+        { "type": "gacha_ticket", "amount": 3 }
+      ]
+    },
+    {
+      "id": "ach_room_care",
+      "title": "治愈兔房主理人",
+      "desc": "累计收集 10 件不同主题小屋家具",
+      "stat_key": "furniture_owned",
+      "target": 10,
+      "rewards": [
+        { "type": "star_candy", "amount": 85 },
+        { "type": "divination_ticket", "amount": 2 }
+      ]
+    }
+  ],
+  "special_order_guests": [
+    {
+      "id": "guest_cinna_barista",
+      "guest_name": "玉桂咖啡师小兔",
+      "guest_emoji": "☕",
+      "dialogue": "午后拿铁配一颗清脆硬糖最治愈了，能帮我打包几颗吗？",
+      "preferred_line": "hard_candy",
+      "reward_cash_minutes": 18,
+      "reward_decor": 40,
+      "duration_sec": 600
+    },
+    {
+      "id": "guest_apple_postman",
+      "guest_name": "苹果邮差垂耳兔",
+      "guest_emoji": "📮",
+      "dialogue": "送信路上想含一颗亮晶晶的水果硬糖，谢谢店长啦！",
+      "preferred_line": "hard_candy",
+      "reward_cash_minutes": 24,
+      "reward_decor": 50,
+      "duration_sec": 720
+    },
+    {
+      "id": "guest_honey_violinist",
+      "guest_name": "蜂蜜提琴手小兔",
+      "guest_emoji": "🎻",
+      "dialogue": "音乐会开场前需要润喉冰糖，我会付很棒的小费哦！",
+      "preferred_line": "hard_candy",
+      "reward_cash_minutes": 32,
+      "reward_decor": 65,
+      "duration_sec": 900
+    },
+    {
+      "id": "guest_star_astronomer",
+      "guest_name": "星夜观星兔学者",
+      "guest_emoji": "🔭",
+      "dialogue": "今晚观星需要闪亮的琉璃硬糖提神，请按最高标准制作！",
+      "preferred_line": "hard_candy",
+      "reward_cash_minutes": 42,
+      "reward_decor": 85,
+      "duration_sec": 1200
+    },
+    {
+      "id": "guest_berry_dancer",
+      "guest_name": "草莓芭蕾奶霜兔",
+      "guest_emoji": "🍓",
+      "dialogue": "软糯 Q 弹的水果冻最适合排练后的点心时间啦！",
+      "preferred_line": "gummy",
+      "reward_cash_minutes": 15,
+      "reward_decor": 35,
+      "duration_sec": 600
+    },
+    {
+      "id": "guest_mint_skater",
+      "guest_name": "薄荷溜冰苏打兔",
+      "guest_emoji": "⛸️",
+      "dialogue": "刚滑完冰回来，超级想吃冰凉清爽的水滴软糖！",
+      "preferred_line": "gummy",
+      "reward_cash_minutes": 25,
+      "reward_decor": 55,
+      "duration_sec": 780
+    },
+    {
+      "id": "guest_peach_painter",
+      "guest_name": "蜜桃水彩画师兔",
+      "guest_emoji": "🎨",
+      "dialogue": "你的粉彩果冻给了我好多绘本配色灵感，请给我来一盒！",
+      "preferred_line": "gummy",
+      "reward_cash_minutes": 35,
+      "reward_decor": 70,
+      "duration_sec": 960
+    },
+    {
+      "id": "guest_sakura_tea_master",
+      "guest_name": "樱花茶道云朵兔",
+      "guest_emoji": "🌸",
+      "dialogue": "春日茶会想用透明晶莹的软糖配煎茶，拜托店长精心准备。",
+      "preferred_line": "gummy",
+      "reward_cash_minutes": 45,
+      "reward_decor": 90,
+      "duration_sec": 1200
+    },
+    {
+      "id": "guest_caramel_baker",
+      "guest_name": "焦糖烘焙学徒兔",
+      "guest_emoji": "🥐",
+      "dialogue": "听说这里的生巧入口即化，我想买几块回去品鉴学习！",
+      "preferred_line": "chocolate",
+      "reward_cash_minutes": 20,
+      "reward_decor": 45,
+      "duration_sec": 660
+    },
+    {
+      "id": "guest_truffle_detective",
+      "guest_name": "黑巧侦探斗篷兔",
+      "guest_emoji": "🔍",
+      "dialogue": "思考甜品谜题时怎么能少了香醇巧克力？加急订单麻烦啦！",
+      "preferred_line": "chocolate",
+      "reward_cash_minutes": 28,
+      "reward_decor": 60,
+      "duration_sec": 840
+    },
+    {
+      "id": "guest_matcha_librarian",
+      "guest_name": "抹茶书店馆长兔",
+      "guest_emoji": "📚",
+      "dialogue": "雨天看书最配丝滑夹心巧克力，多谢店长慷慨分享美味。",
+      "preferred_line": "chocolate",
+      "reward_cash_minutes": 36,
+      "reward_decor": 75,
+      "duration_sec": 1020
+    },
+    {
+      "id": "guest_goldleaf_duchess",
+      "guest_name": "金箔皇家公爵兔",
+      "guest_emoji": "👑",
+      "dialogue": "皇家下午茶宴需要顶级手工巧克力，满意的话重重有赏！",
+      "preferred_line": "chocolate",
+      "reward_cash_minutes": 45,
+      "reward_decor": 90,
+      "duration_sec": 1200
+    }
+  ]
+}

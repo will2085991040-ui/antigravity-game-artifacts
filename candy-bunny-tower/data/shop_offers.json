@@ -1,0 +1,272 @@
+{
+  "time_warps": [
+    {
+      "id": "warp_1h",
+      "name": "1小时糖果时光沙漏",
+      "hours": 1.0,
+      "cost_star_candy": 30,
+      "tag": "轻量加速",
+      "desc": "瞬间收获相当于 1 小时全塔产量的甜蜜金币！"
+    },
+    {
+      "id": "warp_4h",
+      "name": "4小时糖果时光沙漏",
+      "hours": 4.0,
+      "cost_star_candy": 95,
+      "tag": "超值8折",
+      "desc": "瞬间收获相当于 4 小时全塔产量的甜蜜金币！"
+    },
+    {
+      "id": "warp_8h",
+      "name": "8小时糖果时光沙漏",
+      "hours": 8.0,
+      "cost_star_candy": 165,
+      "tag": "店长精选",
+      "desc": "瞬间收获相当于 8 小时全塔产量的甜蜜金币！"
+    }
+  ],
+  "abundance_jar": {
+    "fill_per_candy": 0.025,
+    "base_cap_minutes": 90.0,
+    "floor_cap_bonus_minutes": 30.0,
+    "economy_mult": 1.5,
+    "ad_bonus_mult": 2.0
+  },
+  "chained_offers": [
+    {
+      "step": 0,
+      "title": "免费见面甜心礼",
+      "subtitle": "零门槛直接领取，开启阶梯惊喜！",
+      "cost_type": "free",
+      "cost_amount": 0,
+      "rewards": [
+        { "type": "star_candy", "amount": 25 },
+        { "type": "sugar_crystal", "amount": 5 }
+      ]
+    },
+    {
+      "step": 1,
+      "title": "星星糖超值券袋",
+      "subtitle": "盲盒券 + 占卜券 + 装饰币一次带走",
+      "cost_type": "star_candy",
+      "cost_amount": 40,
+      "rewards": [
+        { "type": "gacha_ticket", "amount": 2 },
+        { "type": "divination_ticket", "amount": 2 },
+        { "type": "decor_points", "amount": 120 }
+      ]
+    },
+    {
+      "step": 2,
+      "title": "免费糖果园补给箱",
+      "subtitle": "解锁上一步后免费领全套原料与金币！",
+      "cost_type": "free",
+      "cost_amount": 0,
+      "rewards": [
+        { "type": "ingredient", "id": "sugar", "amount": 8 },
+        { "type": "ingredient", "id": "cocoa", "amount": 6 },
+        { "type": "ingredient", "id": "fruit", "amount": 6 },
+        { "type": "ingredient", "id": "mint_petal", "amount": 6 },
+        { "type": "gold_hours", "amount": 0.5 }
+      ]
+    },
+    {
+      "step": 3,
+      "title": "玉桂咖啡师典藏盒",
+      "subtitle": "含限定装扮单品 + 史诗手冲咖啡立牌",
+      "cost_type": "star_candy",
+      "cost_amount": 90,
+      "rewards": [
+        { "type": "costume", "id": "costume_cinna_outfit", "amount": 1 },
+        { "type": "collectible", "id": "standee_cinnamoroll_barista", "amount": 1 },
+        { "type": "sweetness", "amount": 50 }
+      ]
+    },
+    {
+      "step": 4,
+      "title": "免费甜蜜狂欢派对",
+      "subtitle": "全场 x2.5 甜蜜加速 + 街机欢乐券免费送！",
+      "cost_type": "free",
+      "cost_amount": 0,
+      "rewards": [
+        { "type": "sweetness_buff", "mult": 2.5, "duration": 180 },
+        { "type": "arcade_ticket", "amount": 3 },
+        { "type": "festival_tokens", "amount": 60 }
+      ]
+    },
+    {
+      "step": 5,
+      "title": "星空糖塔豪华终极礼",
+      "subtitle": "传说占星尖帽 + 传说幻彩立牌 + 海量资源",
+      "cost_type": "star_candy",
+      "cost_amount": 160,
+      "rewards": [
+        { "type": "costume", "id": "costume_star_hat", "amount": 1 },
+        { "type": "collectible", "id": "standee_starry_observatory", "amount": 1 },
+        { "type": "gacha_ticket", "amount": 3 },
+        { "type": "sugar_crystal", "amount": 20 },
+        { "type": "gold_hours", "amount": 2.0 }
+      ]
+    }
+  ],
+  "caravan_shop": {
+    "refresh_seconds": 14400,
+    "slots_count": 6,
+    "pool": [
+      {
+        "offer_id": "caravan_sugar_bag",
+        "name": "云朵白砂糖大袋 x10",
+        "weight": 28,
+        "exclude_if_seen": false,
+        "sales_cap": 3,
+        "cost_type": "decor_points",
+        "cost_amount": 35,
+        "reward": { "type": "ingredient", "id": "sugar", "amount": 10 },
+        "tag": "热卖"
+      },
+      {
+        "offer_id": "caravan_cocoa_box",
+        "name": "丝绒可可豆礼箱 x8",
+        "weight": 25,
+        "exclude_if_seen": false,
+        "sales_cap": 3,
+        "cost_type": "decor_points",
+        "cost_amount": 40,
+        "reward": { "type": "ingredient", "id": "cocoa", "amount": 8 },
+        "tag": "热卖"
+      },
+      {
+        "offer_id": "caravan_fruit_basket",
+        "name": "蜜果鲜莓采摘篮 x8",
+        "weight": 25,
+        "exclude_if_seen": false,
+        "sales_cap": 3,
+        "cost_type": "decor_points",
+        "cost_amount": 40,
+        "reward": { "type": "ingredient", "id": "fruit", "amount": 8 },
+        "tag": "热卖"
+      },
+      {
+        "offer_id": "caravan_mint_bundle",
+        "name": "清露薄荷花瓣束 x8",
+        "weight": 24,
+        "exclude_if_seen": false,
+        "sales_cap": 3,
+        "cost_type": "decor_points",
+        "cost_amount": 45,
+        "reward": { "type": "ingredient", "id": "mint_petal", "amount": 8 },
+        "tag": "新鲜"
+      },
+      {
+        "offer_id": "caravan_sugar_crystal",
+        "name": "马车特供星光糖晶 x6",
+        "weight": 22,
+        "exclude_if_seen": false,
+        "sales_cap": 3,
+        "cost_type": "star_candy",
+        "cost_amount": 25,
+        "reward": { "type": "sugar_crystal", "amount": 6 },
+        "tag": "超值"
+      },
+      {
+        "offer_id": "caravan_gacha_ticket",
+        "name": "折扣盲盒扭蛋券 x1",
+        "weight": 18,
+        "exclude_if_seen": true,
+        "sales_cap": 2,
+        "cost_type": "star_candy",
+        "cost_amount": 45,
+        "reward": { "type": "gacha_ticket", "amount": 1 },
+        "tag": "必买"
+      },
+      {
+        "offer_id": "caravan_divination_ticket",
+        "name": "折扣星光占卜券 x1",
+        "weight": 18,
+        "exclude_if_seen": true,
+        "sales_cap": 2,
+        "cost_type": "star_candy",
+        "cost_amount": 35,
+        "reward": { "type": "divination_ticket", "amount": 1 },
+        "tag": "必买"
+      },
+      {
+        "offer_id": "caravan_arcade_pack",
+        "name": "糖果街机欢乐券 x3",
+        "weight": 20,
+        "exclude_if_seen": false,
+        "sales_cap": 2,
+        "cost_type": "decor_points",
+        "cost_amount": 65,
+        "reward": { "type": "arcade_ticket", "amount": 3 },
+        "tag": "好玩"
+      },
+      {
+        "offer_id": "caravan_gold_pouch",
+        "name": "30分钟商队金币袋",
+        "weight": 22,
+        "exclude_if_seen": false,
+        "sales_cap": 3,
+        "cost_type": "sweetness",
+        "cost_amount": 20,
+        "reward": { "type": "gold_hours", "amount": 0.5 },
+        "tag": "急需"
+      },
+      {
+        "offer_id": "caravan_sweet_buff",
+        "name": "马车糖霜加速铃 (x2/3分)",
+        "weight": 16,
+        "exclude_if_seen": true,
+        "sales_cap": 2,
+        "cost_type": "star_candy",
+        "cost_amount": 20,
+        "reward": { "type": "sweetness_buff", "mult": 2.0, "duration": 180 },
+        "tag": "加速"
+      },
+      {
+        "offer_id": "caravan_macaron_box",
+        "name": "星星马卡龙礼盒 x2",
+        "weight": 16,
+        "exclude_if_seen": true,
+        "sales_cap": 2,
+        "cost_type": "star_candy",
+        "cost_amount": 30,
+        "reward": { "type": "macaron", "amount": 2 },
+        "tag": "好感"
+      },
+      {
+        "offer_id": "caravan_furn_board",
+        "name": "拍立得回忆软木板",
+        "weight": 12,
+        "exclude_if_seen": true,
+        "sales_cap": 1,
+        "cost_type": "decor_points",
+        "cost_amount": 120,
+        "reward": { "type": "furniture", "id": "wo_polaroid_memory_board", "amount": 1 },
+        "tag": "限量"
+      },
+      {
+        "offer_id": "caravan_costume_tray",
+        "name": "马卡龙下午茶托盘 (装扮)",
+        "weight": 11,
+        "exclude_if_seen": true,
+        "sales_cap": 1,
+        "cost_type": "star_candy",
+        "cost_amount": 75,
+        "reward": { "type": "costume", "id": "costume_berry_hand", "amount": 1 },
+        "tag": "稀有"
+      },
+      {
+        "offer_id": "caravan_costume_cocoa",
+        "name": "热可可棉花糖马克杯 (装扮)",
+        "weight": 11,
+        "exclude_if_seen": true,
+        "sales_cap": 1,
+        "cost_type": "star_candy",
+        "cost_amount": 80,
+        "reward": { "type": "costume", "id": "costume_winter_hand", "amount": 1 },
+        "tag": "稀有"
+      }
+    ]
+  }
+}

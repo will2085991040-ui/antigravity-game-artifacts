@@ -1,0 +1,487 @@
+{
+  "seasons": [
+    {
+      "id": "spring_sakura",
+      "name": "春樱糖果祭",
+      "theme_color_hex": "#F9B8CE",
+      "banner_subtitle": "漫天粉樱飘落糖果屋，收集落樱和服与限定樱花徽章！",
+      "premium_cost_star_candy": 300,
+      "xp_per_tier": 100,
+      "aura_bonus_mult": 0.1,
+      "tiers": [
+        {
+          "tier": 1,
+          "free_reward": { "type": "star_candy", "amount": 25 },
+          "premium_reward": { "type": "costume", "id": "costume_sakura_face", "amount": 1 }
+        },
+        {
+          "tier": 2,
+          "free_reward": { "type": "festival_tokens", "amount": 40 },
+          "premium_reward": { "type": "festival_tokens", "amount": 80 }
+        },
+        {
+          "tier": 3,
+          "free_reward": { "type": "decor_points", "amount": 80 },
+          "premium_reward": { "type": "gacha_ticket", "amount": 2 }
+        },
+        {
+          "tier": 4,
+          "free_reward": { "type": "sugar_crystal", "amount": 5 },
+          "premium_reward": { "type": "furniture", "id": "wp_sakura_wood_panel", "amount": 1 }
+        },
+        {
+          "tier": 5,
+          "free_reward": { "type": "festival_tokens", "amount": 60 },
+          "premium_reward": { "type": "costume", "id": "costume_sakura_hat", "amount": 1 }
+        },
+        {
+          "tier": 6,
+          "free_reward": { "type": "gold_hours", "amount": 0.75 },
+          "premium_reward": { "type": "divination_ticket", "amount": 2 }
+        },
+        {
+          "tier": 7,
+          "free_reward": { "type": "sweetness", "amount": 40 },
+          "premium_reward": { "type": "furniture", "id": "de_sakura_lantern", "amount": 1 }
+        },
+        {
+          "tier": 8,
+          "free_reward": { "type": "festival_tokens", "amount": 80 },
+          "premium_reward": { "type": "festival_tokens", "amount": 120 }
+        },
+        {
+          "tier": 9,
+          "free_reward": { "type": "gacha_ticket", "amount": 1 },
+          "premium_reward": { "type": "collectible", "id": "badge_sakura_moon", "amount": 1 }
+        },
+        {
+          "tier": 10,
+          "free_reward": { "type": "star_candy", "amount": 100 },
+          "premium_reward": { "type": "costume", "id": "costume_sakura_outfit", "amount": 1 }
+        }
+      ],
+      "festival_shop": [
+        {
+          "id": "fshop_spring_outfit",
+          "name": "落樱振袖茶屋和服",
+          "cost_tokens": 160,
+          "max_purchases": 1,
+          "reward": { "type": "costume", "id": "costume_sakura_outfit", "amount": 1 }
+        },
+        {
+          "id": "fshop_spring_hat",
+          "name": "樱瓣蝴蝶结流苏发饰",
+          "cost_tokens": 110,
+          "max_purchases": 1,
+          "reward": { "type": "costume", "id": "costume_sakura_hat", "amount": 1 }
+        },
+        {
+          "id": "fshop_spring_badge",
+          "name": "樱花新月流沙吧唧",
+          "cost_tokens": 140,
+          "max_purchases": 1,
+          "reward": { "type": "collectible", "id": "badge_sakura_moon", "amount": 1 }
+        },
+        {
+          "id": "fshop_spring_bonsai",
+          "name": "迷你室内樱花盆景树",
+          "cost_tokens": 90,
+          "max_purchases": 1,
+          "reward": { "type": "furniture", "id": "fo_sakura_bonsai_tree", "amount": 1 }
+        },
+        {
+          "id": "fshop_spring_gacha",
+          "name": "春樱盲盒扭蛋券 x2",
+          "cost_tokens": 60,
+          "max_purchases": 3,
+          "reward": { "type": "gacha_ticket", "amount": 2 }
+        },
+        {
+          "id": "fshop_spring_divination",
+          "name": "星光塔罗占卜券 x2",
+          "cost_tokens": 50,
+          "max_purchases": 3,
+          "reward": { "type": "divination_ticket", "amount": 2 }
+        }
+      ]
+    },
+    {
+      "id": "summer_ice",
+      "name": "夏日刨冰季",
+      "theme_color_hex": "#A8E6CF",
+      "banner_subtitle": "清凉薄荷苏打与草莓冰沙大放送，赢取夏日玉桂限定礼！",
+      "premium_cost_star_candy": 300,
+      "xp_per_tier": 100,
+      "aura_bonus_mult": 0.1,
+      "tiers": [
+        {
+          "tier": 1,
+          "free_reward": { "type": "star_candy", "amount": 25 },
+          "premium_reward": { "type": "costume", "id": "costume_cinna_face", "amount": 1 }
+        },
+        {
+          "tier": 2,
+          "free_reward": { "type": "festival_tokens", "amount": 40 },
+          "premium_reward": { "type": "festival_tokens", "amount": 80 }
+        },
+        {
+          "tier": 3,
+          "free_reward": { "type": "decor_points", "amount": 80 },
+          "premium_reward": { "type": "gacha_ticket", "amount": 2 }
+        },
+        {
+          "tier": 4,
+          "free_reward": { "type": "sugar_crystal", "amount": 5 },
+          "premium_reward": { "type": "furniture", "id": "wp_cinnamoroll_stripes", "amount": 1 }
+        },
+        {
+          "tier": 5,
+          "free_reward": { "type": "festival_tokens", "amount": 60 },
+          "premium_reward": { "type": "costume", "id": "costume_cinna_hand", "amount": 1 }
+        },
+        {
+          "tier": 6,
+          "free_reward": { "type": "gold_hours", "amount": 0.75 },
+          "premium_reward": { "type": "arcade_ticket", "amount": 4 }
+        },
+        {
+          "tier": 7,
+          "free_reward": { "type": "sweetness", "amount": 40 },
+          "premium_reward": { "type": "furniture", "id": "fo_mint_espresso_cart", "amount": 1 }
+        },
+        {
+          "tier": 8,
+          "free_reward": { "type": "festival_tokens", "amount": 80 },
+          "premium_reward": { "type": "festival_tokens", "amount": 120 }
+        },
+        {
+          "tier": 9,
+          "free_reward": { "type": "gacha_ticket", "amount": 1 },
+          "premium_reward": { "type": "collectible", "id": "standee_peach_picnic", "amount": 1 }
+        },
+        {
+          "tier": 10,
+          "free_reward": { "type": "star_candy", "amount": 100 },
+          "premium_reward": { "type": "costume", "id": "costume_berry_outfit", "amount": 1 }
+        }
+      ],
+      "festival_shop": [
+        {
+          "id": "fshop_summer_outfit",
+          "name": "草莓蕾丝蛋糕蓬蓬裙",
+          "cost_tokens": 160,
+          "max_purchases": 1,
+          "reward": { "type": "costume", "id": "costume_berry_outfit", "amount": 1 }
+        },
+        {
+          "id": "fshop_summer_hand",
+          "name": "拉花手冲咖啡壶",
+          "cost_tokens": 110,
+          "max_purchases": 1,
+          "reward": { "type": "costume", "id": "costume_cinna_hand", "amount": 1 }
+        },
+        {
+          "id": "fshop_summer_standee",
+          "name": "蜜桃野餐篮兔立牌",
+          "cost_tokens": 130,
+          "max_purchases": 1,
+          "reward": { "type": "collectible", "id": "standee_peach_picnic", "amount": 1 }
+        },
+        {
+          "id": "fshop_summer_cart",
+          "name": "薄荷手冲咖啡推车",
+          "cost_tokens": 90,
+          "max_purchases": 1,
+          "reward": { "type": "furniture", "id": "fo_mint_espresso_cart", "amount": 1 }
+        },
+        {
+          "id": "fshop_summer_gacha",
+          "name": "夏日盲盒扭蛋券 x2",
+          "cost_tokens": 60,
+          "max_purchases": 3,
+          "reward": { "type": "gacha_ticket", "amount": 2 }
+        },
+        {
+          "id": "fshop_summer_crystal",
+          "name": "冰凉星光糖晶包 x12",
+          "cost_tokens": 45,
+          "max_purchases": 5,
+          "reward": { "type": "sugar_crystal", "amount": 12 }
+        }
+      ]
+    },
+    {
+      "id": "autumn_halloween",
+      "name": "万圣南瓜糖夜",
+      "theme_color_hex": "#E9A96B",
+      "banner_subtitle": "不给糖就捣蛋！点亮焦糖南瓜灯，收集星空占卜与烘焙好礼！",
+      "premium_cost_star_candy": 300,
+      "xp_per_tier": 100,
+      "aura_bonus_mult": 0.1,
+      "tiers": [
+        {
+          "tier": 1,
+          "free_reward": { "type": "star_candy", "amount": 25 },
+          "premium_reward": { "type": "costume", "id": "costume_baker_face", "amount": 1 }
+        },
+        {
+          "tier": 2,
+          "free_reward": { "type": "festival_tokens", "amount": 40 },
+          "premium_reward": { "type": "festival_tokens", "amount": 80 }
+        },
+        {
+          "tier": 3,
+          "free_reward": { "type": "decor_points", "amount": 80 },
+          "premium_reward": { "type": "divination_ticket", "amount": 2 }
+        },
+        {
+          "tier": 4,
+          "free_reward": { "type": "sugar_crystal", "amount": 5 },
+          "premium_reward": { "type": "furniture", "id": "wp_caramel_gingham", "amount": 1 }
+        },
+        {
+          "tier": 5,
+          "free_reward": { "type": "festival_tokens", "amount": 60 },
+          "premium_reward": { "type": "costume", "id": "costume_baker_hat", "amount": 1 }
+        },
+        {
+          "tier": 6,
+          "free_reward": { "type": "gold_hours", "amount": 0.75 },
+          "premium_reward": { "type": "gacha_ticket", "amount": 2 }
+        },
+        {
+          "tier": 7,
+          "free_reward": { "type": "sweetness", "amount": 40 },
+          "premium_reward": { "type": "furniture", "id": "fo_caramel_brick_oven", "amount": 1 }
+        },
+        {
+          "tier": 8,
+          "free_reward": { "type": "festival_tokens", "amount": 80 },
+          "premium_reward": { "type": "festival_tokens", "amount": 120 }
+        },
+        {
+          "tier": 9,
+          "free_reward": { "type": "divination_ticket", "amount": 1 },
+          "premium_reward": { "type": "collectible", "id": "standee_caramel_chef", "amount": 1 }
+        },
+        {
+          "tier": 10,
+          "free_reward": { "type": "star_candy", "amount": 100 },
+          "premium_reward": { "type": "costume", "id": "costume_star_face", "amount": 1 }
+        }
+      ],
+      "festival_shop": [
+        {
+          "id": "fshop_autumn_face",
+          "name": "流星碎钻泪滴眼妆",
+          "cost_tokens": 150,
+          "max_purchases": 1,
+          "reward": { "type": "costume", "id": "costume_star_face", "amount": 1 }
+        },
+        {
+          "id": "fshop_autumn_hat",
+          "name": "蓬松焦糖主厨高帽",
+          "cost_tokens": 100,
+          "max_purchases": 1,
+          "reward": { "type": "costume", "id": "costume_baker_hat", "amount": 1 }
+        },
+        {
+          "id": "fshop_autumn_standee",
+          "name": "焦糖布丁主厨立牌",
+          "cost_tokens": 140,
+          "max_purchases": 1,
+          "reward": { "type": "collectible", "id": "standee_caramel_chef", "amount": 1 }
+        },
+        {
+          "id": "fshop_autumn_oven",
+          "name": "焦糖布丁迷你烤炉",
+          "cost_tokens": 95,
+          "max_purchases": 1,
+          "reward": { "type": "furniture", "id": "fo_caramel_brick_oven", "amount": 1 }
+        },
+        {
+          "id": "fshop_autumn_divination",
+          "name": "万圣星光占卜券 x2",
+          "cost_tokens": 55,
+          "max_purchases": 3,
+          "reward": { "type": "divination_ticket", "amount": 2 }
+        },
+        {
+          "id": "fshop_autumn_arcade",
+          "name": "南瓜街机欢乐币 x4",
+          "cost_tokens": 40,
+          "max_purchases": 4,
+          "reward": { "type": "arcade_ticket", "amount": 4 }
+        }
+      ]
+    },
+    {
+      "id": "winter_xmas",
+      "name": "圣诞姜饼糖屋",
+      "theme_color_hex": "#B8D8F8",
+      "banner_subtitle": "壁炉热可可与铃铛雪夜降临，解锁冬日暖绒装与星空水晶球！",
+      "premium_cost_star_candy": 300,
+      "xp_per_tier": 100,
+      "aura_bonus_mult": 0.12,
+      "tiers": [
+        {
+          "tier": 1,
+          "free_reward": { "type": "star_candy", "amount": 30 },
+          "premium_reward": { "type": "costume", "id": "costume_winter_face", "amount": 1 }
+        },
+        {
+          "tier": 2,
+          "free_reward": { "type": "festival_tokens", "amount": 45 },
+          "premium_reward": { "type": "festival_tokens", "amount": 85 }
+        },
+        {
+          "tier": 3,
+          "free_reward": { "type": "decor_points", "amount": 90 },
+          "premium_reward": { "type": "gacha_ticket", "amount": 2 }
+        },
+        {
+          "tier": 4,
+          "free_reward": { "type": "sugar_crystal", "amount": 6 },
+          "premium_reward": { "type": "furniture", "id": "wp_starry_violet_sky", "amount": 1 }
+        },
+        {
+          "tier": 5,
+          "free_reward": { "type": "festival_tokens", "amount": 65 },
+          "premium_reward": { "type": "costume", "id": "costume_winter_hat", "amount": 1 }
+        },
+        {
+          "tier": 6,
+          "free_reward": { "type": "gold_hours", "amount": 1.0 },
+          "premium_reward": { "type": "divination_ticket", "amount": 2 }
+        },
+        {
+          "tier": 7,
+          "free_reward": { "type": "sweetness", "amount": 45 },
+          "premium_reward": { "type": "furniture", "id": "de_starlight_snowglobe", "amount": 1 }
+        },
+        {
+          "tier": 8,
+          "free_reward": { "type": "festival_tokens", "amount": 85 },
+          "premium_reward": { "type": "festival_tokens", "amount": 130 }
+        },
+        {
+          "tier": 9,
+          "free_reward": { "type": "gacha_ticket", "amount": 1 },
+          "premium_reward": { "type": "collectible", "id": "standee_goldleaf_crown", "amount": 1 }
+        },
+        {
+          "tier": 10,
+          "free_reward": { "type": "star_candy", "amount": 120 },
+          "premium_reward": { "type": "costume", "id": "costume_star_outfit", "amount": 1 }
+        }
+      ],
+      "festival_shop": [
+        {
+          "id": "fshop_winter_cloak",
+          "name": "银河星尘烫金斗篷",
+          "cost_tokens": 180,
+          "max_purchases": 1,
+          "reward": { "type": "costume", "id": "costume_star_outfit", "amount": 1 }
+        },
+        {
+          "id": "fshop_winter_hat",
+          "name": "雪球绒边姜饼兔耳帽",
+          "cost_tokens": 130,
+          "max_purchases": 1,
+          "reward": { "type": "costume", "id": "costume_winter_hat", "amount": 1 }
+        },
+        {
+          "id": "fshop_winter_standee",
+          "name": "金箔星糖皇冠立牌",
+          "cost_tokens": 170,
+          "max_purchases": 1,
+          "reward": { "type": "collectible", "id": "standee_goldleaf_crown", "amount": 1 }
+        },
+        {
+          "id": "fshop_winter_globe",
+          "name": "紫罗兰星空水晶球",
+          "cost_tokens": 95,
+          "max_purchases": 1,
+          "reward": { "type": "furniture", "id": "de_starlight_snowglobe", "amount": 1 }
+        },
+        {
+          "id": "fshop_winter_gacha",
+          "name": "圣诞盲盒扭蛋券 x2",
+          "cost_tokens": 60,
+          "max_purchases": 3,
+          "reward": { "type": "gacha_ticket", "amount": 2 }
+        },
+        {
+          "id": "fshop_winter_crystal",
+          "name": "星夜冰糖晶簇 x15",
+          "cost_tokens": 50,
+          "max_purchases": 5,
+          "reward": { "type": "sugar_crystal", "amount": 15 }
+        }
+      ]
+    }
+  ],
+  "login_rewards": [
+    {
+      "day": 1,
+      "title": "第 1 天·开业糖罐见面礼",
+      "rewards": [
+        { "type": "star_candy", "amount": 40 },
+        { "type": "decor_points", "amount": 80 }
+      ]
+    },
+    {
+      "day": 2,
+      "title": "第 2 天·农场甜心补给包",
+      "rewards": [
+        { "type": "ingredient", "id": "sugar", "amount": 8 },
+        { "type": "ingredient", "id": "fruit", "amount": 6 },
+        { "type": "sugar_crystal", "amount": 6 }
+      ]
+    },
+    {
+      "day": 3,
+      "title": "第 3 天·手气满满盲盒礼",
+      "rewards": [
+        { "type": "gacha_ticket", "amount": 2 },
+        { "type": "sweetness", "amount": 40 }
+      ]
+    },
+    {
+      "day": 4,
+      "title": "第 4 天·星光占卜下午茶",
+      "rewards": [
+        { "type": "divination_ticket", "amount": 2 },
+        { "type": "arcade_ticket", "amount": 3 },
+        { "type": "gold_hours", "amount": 1.0 }
+      ]
+    },
+    {
+      "day": 5,
+      "title": "第 5 天·草莓甜心衣橱礼",
+      "rewards": [
+        { "type": "costume", "id": "costume_berry_face", "amount": 1 },
+        { "type": "star_candy", "amount": 60 }
+      ]
+    },
+    {
+      "day": 6,
+      "title": "第 6 天·节日庆典徽章礼",
+      "rewards": [
+        { "type": "festival_tokens", "amount": 100 },
+        { "type": "sugar_crystal", "amount": 12 },
+        { "type": "decor_points", "amount": 150 }
+      ]
+    },
+    {
+      "day": 7,
+      "title": "第 7 天·玉桂兔终极绘本礼盒",
+      "rewards": [
+        { "type": "star_candy", "amount": 150 },
+        { "type": "gacha_ticket", "amount": 3 },
+        { "type": "collectible", "id": "standee_cinnamoroll_barista", "amount": 1 },
+        { "type": "costume", "id": "costume_cinna_outfit", "amount": 1 }
+      ]
+    }
+  ]
+}

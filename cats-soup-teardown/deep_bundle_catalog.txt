@@ -1,0 +1,1989 @@
+
+======================================================================
+PREFABS/PLACES (257)
+======================================================================
+  airplane.bin  (55KB)
+  birthday3rdcarpet.bin  (252KB)
+  blossom26spguest.bin  (142KB)
+  christmas24balloon.bin  (226KB)
+  christmas25spguest.bin  (108KB)
+  dolphinriding.bin  (191KB)
+  eventplace1.bin  (118KB)
+  eventplace10.bin  (194KB)
+  eventplace1000.bin  (33KB)
+  eventplace1001.bin  (105KB)
+  eventplace1002.bin  (331KB)
+  eventplace1003.bin  (70KB)
+  eventplace1004.bin  (32KB)
+  eventplace1005.bin  (306KB)
+  eventplace1006.bin  (44KB)
+  eventplace11.bin  (155KB)
+  eventplace12.bin  (110KB)
+  eventplace13.bin  (153KB)
+  eventplace14.bin  (152KB)
+  eventplace15.bin  (181KB)
+  eventplace16.bin  (209KB)
+  eventplace17.bin  (118KB)
+  eventplace18.bin  (140KB)
+  eventplace19.bin  (129KB)
+  eventplace2.bin  (88KB)
+  eventplace20.bin  (149KB)
+  eventplace21.bin  (139KB)
+  eventplace22.bin  (43KB)
+  eventplace23.bin  (225KB)
+  eventplace24.bin  (140KB)
+  eventplace25.bin  (29KB)
+  eventplace26.bin  (32KB)
+  eventplace27.bin  (31KB)
+  eventplace28.bin  (35KB)
+  eventplace29.bin  (28KB)
+  eventplace3.bin  (175KB)
+  eventplace30.bin  (31KB)
+  eventplace31.bin  (30KB)
+  eventplace32.bin  (28KB)
+  eventplace33.bin  (163KB)
+  eventplace34.bin  (29KB)
+  eventplace35.bin  (176KB)
+  eventplace36.bin  (3KB)
+  eventplace37.bin  (41KB)
+  eventplace38.bin  (22KB)
+  eventplace39.bin  (50KB)
+  eventplace4.bin  (324KB)
+  eventplace40.bin  (3KB)
+  eventplace41.bin  (262KB)
+  eventplace42.bin  (207KB)
+  eventplace43.bin  (307KB)
+  eventplace44.bin  (157KB)
+  eventplace45.bin  (3KB)
+  eventplace46.bin  (33KB)
+  eventplace5.bin  (103KB)
+  eventplace6.bin  (98KB)
+  eventplace7.bin  (135KB)
+  eventplace8.bin  (187KB)
+  jazzparade.bin  (189KB)
+  magicworkplace1.bin  (33KB)
+  magicworkplace10.bin  (29KB)
+  magicworkplace11.bin  (32KB)
+  magicworkplace12.bin  (32KB)
+  magicworkplace13.bin  (3KB)
+  magicworkplace14.bin  (3KB)
+  magicworkplace15.bin  (3KB)
+  magicworkplace16.bin  (3KB)
+  magicworkplace17.bin  (3KB)
+  magicworkplace18.bin  (29KB)
+  magicworkplace19.bin  (30KB)
+  magicworkplace2.bin  (33KB)
+  magicworkplace20.bin  (33KB)
+  magicworkplace3.bin  (34KB)
+  magicworkplace4.bin  (35KB)
+  magicworkplace5.bin  (34KB)
+  magicworkplace6.bin  (35KB)
+  magicworkplace7.bin  (36KB)
+  magicworkplace8.bin  (86KB)
+  magicworkplace9.bin  (28KB)
+  place0.bin  (1377KB)
+  place1.bin  (87KB)
+  place10.bin  (49KB)
+  place1000.bin  (3KB)
+  place1001.bin  (28KB)
+  place1002.bin  (28KB)
+  place101.bin  (38KB)
+  place102.bin  (104KB)
+  place103.bin  (30KB)
+  place104.bin  (18KB)
+  place105.bin  (60KB)
+  place106.bin  (51KB)
+  place107.bin  (774KB)
+  place108.bin  (49KB)
+  place109.bin  (51KB)
+  place11.bin  (139KB)
+  place110.bin  (143KB)
+  place111.bin  (170KB)
+  place112.bin  (79KB)
+  place117.bin  (208KB)
+  place12.bin  (67KB)
+  place13.bin  (104KB)
+  place14.bin  (19KB)
+  place15.bin  (64KB)
+  place16.bin  (104KB)
+  place17.bin  (1118KB)
+  place18.bin  (168KB)
+  place19.bin  (83KB)
+  place199.bin  (17KB)
+  place2.bin  (66KB)
+  place20.bin  (78KB)
+  place21.bin  (74KB)
+  place22.bin  (230KB)
+  place23.bin  (64KB)
+  place24.bin  (328KB)
+  place25.bin  (94KB)
+  place26.bin  (68KB)
+  place27.bin  (99KB)
+  place28.bin  (186KB)
+  place29.bin  (60KB)
+  place3.bin  (39KB)
+  place30.bin  (544KB)
+  place31.bin  (128KB)
+  place32.bin  (316KB)
+  place33.bin  (79KB)
+  place34.bin  (426KB)
+  place35.bin  (129KB)
+  place36.bin  (176KB)
+  place37.bin  (119KB)
+  place38.bin  (283KB)
+  place39.bin  (134KB)
+  place4.bin  (73KB)
+  place40.bin  (85KB)
+  place401.bin  (3KB)
+  place402.bin  (677KB)
+  place403.bin  (680KB)
+  place404.bin  (678KB)
+  place405.bin  (159KB)
+  place41.bin  (154KB)
+  place42.bin  (204KB)
+  place43.bin  (270KB)
+  place44.bin  (175KB)
+  place45.bin  (123KB)
+  place46.bin  (283KB)
+  place47.bin  (111KB)
+  place48.bin  (230KB)
+  place49.bin  (249KB)
+  place5.bin  (265KB)
+  place50.bin  (175KB)
+  place501.bin  (109KB)
+  place51.bin  (332KB)
+  place52.bin  (176KB)
+  place53.bin  (119KB)
+  place54.bin  (243KB)
+  place55.bin  (67KB)
+  place56.bin  (255KB)
+  place57.bin  (106KB)
+  place58.bin  (205KB)
+  place59.bin  (105KB)
+  place5_normal.bin  (114KB)
+  place5_theme1007.bin  (126KB)
+  place5_theme14.bin  (99KB)
+  place5_theme15.bin  (126KB)
+  place6.bin  (124KB)
+  place60.bin  (310KB)
+  place600.bin  (53KB)
+  place601.bin  (57KB)
+  place602.bin  (161KB)
+  place603.bin  (163KB)
+  place604.bin  (191KB)
+  place605.bin  (300KB)
+  place606.bin  (132KB)
+  place607.bin  (63KB)
+  place608.bin  (89KB)
+  place609.bin  (91KB)
+  place61.bin  (97KB)
+  place610.bin  (77KB)
+  place611.bin  (119KB)
+  place612.bin  (99KB)
+  place613.bin  (57KB)
+  place614.bin  (93KB)
+  place615.bin  (140KB)
+  place616.bin  (132KB)
+  place617.bin  (73KB)
+  place618.bin  (89KB)
+  place619.bin  (57KB)
+  place62.bin  (354KB)
+  place620.bin  (128KB)
+  place621.bin  (138KB)
+  place622.bin  (94KB)
+  place623.bin  (103KB)
+  place624.bin  (54KB)
+  place625.bin  (129KB)
+  place626.bin  (53KB)
+  place627.bin  (79KB)
+  place628.bin  (97KB)
+  place629.bin  (82KB)
+  place63.bin  (118KB)
+  place630.bin  (111KB)
+  place631.bin  (123KB)
+  place632.bin  (95KB)
+  place633.bin  (278KB)
+  place634.bin  (119KB)
+  place635.bin  (219KB)
+  place636.bin  (107KB)
+  place637.bin  (198KB)
+  place64.bin  (171KB)
+  place65.bin  (114KB)
+  place66.bin  (319KB)
+  place67.bin  (73KB)
+  place68.bin  (121KB)
+  place69.bin  (123KB)
+  place7.bin  (1139KB)
+  place70.bin  (267KB)
+  place71.bin  (101KB)
+  place72.bin  (94KB)
+  place73.bin  (101KB)
+  place74.bin  (206KB)
+  place75.bin  (62KB)
+  place76.bin  (140KB)
+  place77.bin  (142KB)
+  place78.bin  (37KB)
+  place79.bin  (91KB)
+  place8.bin  (4KB)
+  place80.bin  (234KB)
+  place81.bin  (55KB)
+  place82.bin  (143KB)
+  place83.bin  (124KB)
+  place84.bin  (179KB)
+  place85.bin  (69KB)
+  place86.bin  (51KB)
+  place87.bin  (366KB)
+  place88.bin  (77KB)
+  place89.bin  (76KB)
+  place9.bin  (125KB)
+  place90.bin  (210KB)
+  place91.bin  (124KB)
+  place92.bin  (70KB)
+  place93.bin  (123KB)
+  place94.bin  (91KB)
+  place95.bin  (83KB)
+  place96.bin  (85KB)
+  place97.bin  (173KB)
+  place98.bin  (82KB)
+  place99.bin  (65KB)
+  sanrio26spguest.bin  (356KB)
+  skyisland26spguest.bin  (152KB)
+  sled.bin  (71KB)
+  spookycarriage.bin  (135KB)
+  springflowercarriage.bin  (61KB)
+  sugarfairy.bin  (39KB)
+  swarmofbats.bin  (36KB)
+  valentinecarpet.bin  (199KB)
+  zq_ailisi.bin  (70KB)
+  zq_caishenmiao.bin  (260KB)
+  zq_dreamswhales.bin  (139KB)
+  zq_flyerpapa.bin  (139KB)
+  zq_huangpapa.bin  (153KB)
+
+======================================================================
+PREFABS/FUNC (92)
+======================================================================
+  butterfly.bin  (36KB)
+  cookroom.bin  (95KB)
+  decorate100101.bin  (40KB)
+  decorate100201_shang.bin  (29KB)
+  decorate100201_xia.bin  (3KB)
+  decorate100201_youshang.bin  (30KB)
+  decorate100201_youxia.bin  (3KB)
+  decorate100201_youzhong.bin  (29KB)
+  decorate100201_zuoshang.bin  (31KB)
+  decorate100201_zuoxia.bin  (31KB)
+  decorate100201_zuozhong.bin  (29KB)
+  decorate100301.bin  (118KB)
+  decorate100302.bin  (132KB)
+  decorate100303.bin  (145KB)
+  decorate100304.bin  (157KB)
+  decorate100305.bin  (155KB)
+  decorate100306.bin  (189KB)
+  decorate100307.bin  (203KB)
+  decorate100308.bin  (203KB)
+  decorate100309.bin  (203KB)
+  decorate100401_shang.bin  (3KB)
+  decorate100401_xia.bin  (3KB)
+  decorate100401_youshang.bin  (3KB)
+  decorate100401_youxia.bin  (3KB)
+  decorate100401_youzhong.bin  (3KB)
+  decorate100401_zhong.bin  (3KB)
+  decorate100401_zuoshang.bin  (3KB)
+  decorate100401_zuoxia.bin  (3KB)
+  decorate100401_zuozhong.bin  (3KB)
+  decorate100501_shang.bin  (3KB)
+  decorate100501_xia.bin  (3KB)
+  decorate100501_youshang.bin  (3KB)
+  decorate100501_youxia.bin  (3KB)
+  decorate100501_youzhong.bin  (3KB)
+  decorate100501_zhong.bin  (3KB)
+  decorate100501_zuoshang.bin  (3KB)
+  decorate100501_zuoxia.bin  (3KB)
+  decorate100501_zuozhong.bin  (3KB)
+  ef_footstep_autumn.bin  (32KB)
+  ef_footstep_beach.bin  (31KB)
+  ef_footstep_cherry.bin  (29KB)
+  ef_footstep_cherrypurple.bin  (31KB)
+  ef_footstep_cherrywhite.bin  (30KB)
+  ef_footstep_halloween.bin  (31KB)
+  ef_footstep_halloween03.bin  (35KB)
+  ef_footstep_halloween2.bin  (32KB)
+  ef_footstep_jazz.bin  (34KB)
+  ef_footstep_normal.bin  (30KB)
+  ef_footstep_rain.bin  (45KB)
+  ef_footstep_skyisland.bin  (32KB)
+  ef_footstep_snow.bin  (31KB)
+  ef_footstep_waterdrop.bin  (32KB)
+  ef_footstep_wisteria.bin  (33KB)
+  ef_footstep_xmas.bin  (30KB)
+  ef_footstep_xmas_sugarfairy.bin  (31KB)
+  ef_footstep_yellowautumn.bin  (32KB)
+  ef_footstep_zqals.bin  (31KB)
+  ef_footstep_zqcake.bin  (31KB)
+  ef_footstep_zqgreatwall.bin  (31KB)
+  ef_footstep_zqgugong.bin  (31KB)
+  effectwind0.bin  (31KB)
+  effectwind10.bin  (33KB)
+  effectwind1000.bin  (34KB)
+  effectwind1001.bin  (33KB)
+  effectwind1002.bin  (32KB)
+  effectwind1003.bin  (30KB)
+  effectwind1004.bin  (31KB)
+  effectwind1006.bin  (32KB)
+  effectwind1007.bin  (32KB)
+  effectwind11.bin  (32KB)
+  effectwind13.bin  (38KB)
+  effectwind14.bin  (34KB)
+  effectwind15.bin  (33KB)
+  effectwind16.bin  (32KB)
+  effectwind17.bin  (33KB)
+  effectwind2.bin  (30KB)
+  effectwind3.bin  (30KB)
+  effectwind6.bin  (34KB)
+  effectwind7.bin  (31KB)
+  effectwind8.bin  (33KB)
+  effectwind9.bin  (33KB)
+  fareffect1301.bin  (35KB)
+  fareffect1401.bin  (31KB)
+  fareffect1402.bin  (36KB)
+  fareffect1501.bin  (65KB)
+  fareffect901.bin  (29KB)
+  fareffect902.bin  (33KB)
+  fareffect903.bin  (29KB)
+  set_basketballseal.bin  (150KB)
+  set_penguin.bin  (120KB)
+  set_piratemonkey.bin  (235KB)
+  set_redpanda.bin  (53KB)
+
+======================================================================
+PREFABS/BALLOON/ (31)
+======================================================================
+  balloon1.bin
+  balloon10.bin
+  balloon1000.bin
+  balloon1001.bin
+  balloon1002.bin
+  balloon1003.bin
+  balloon1004.bin
+  balloon1005.bin
+  balloon11.bin
+  balloon12.bin
+  balloon13.bin
+  balloon14.bin
+  balloon15.bin
+  balloon16.bin
+  balloon17.bin
+  balloon18.bin
+  balloon19.bin
+  balloon2.bin
+  balloon20.bin
+  balloon21.bin
+  balloon22.bin
+  balloon23.bin
+  balloon24.bin
+  balloon25.bin
+  balloon3.bin
+  balloon4.bin
+  balloon5.bin
+  balloon6.bin
+  balloon7.bin
+  balloon8.bin
+  balloon9.bin
+
+======================================================================
+PREFABS/MEDAL/ (6)
+======================================================================
+  medal001.bin
+  medal002.bin
+  medal003.bin
+  medal004.bin
+  medal005.bin
+  medal006.bin
+
+======================================================================
+PREFABS/THEME/ (3)
+======================================================================
+  theme1007_ailisi.bin
+  theme14_bat.bin
+  theme15_sugarfairy.bin
+
+======================================================================
+PREFABS/EQUIP/ PREFIX SUMMARY (1629 total)
+======================================================================
+  head: 694
+  acce: 503
+  pet: 290
+  k_head: 73
+  k_acce: 66
+  npc_pet: 3
+
+======================================================================
+PREFABS/FURNITURE/ PREFIX SUMMARY (2111 total)
+======================================================================
+  deco: 70
+  table: 67
+  light: 58
+  carpet: 50
+  zq_tourphoto: 50
+  chair: 46
+  pot: 42
+  window: 41
+  zq: 30
+  frame: 27
+  flower: 26
+  shelf: 24
+  garland: 23
+  doll: 21
+  food: 21
+  sofa: 21
+  tree: 21
+  fence: 17
+  plant: 17
+  balloon: 15
+  cup: 15
+  candle: 14
+  zq_autumn: 14
+  zq_newyear: 14
+  zq_halloween: 13
+  zq_magic: 13
+  zq_vday: 13
+  zq_xmas: 13
+  zq_zhongqiu: 13
+  chest: 12
+  basket: 9
+  desk: 9
+  dessert: 9
+  door: 9
+  bookshelf: 8
+  cushion: 8
+  hanger: 8
+  poster: 8
+  bed: 7
+  bird: 7
+  cake: 7
+  clock: 7
+  firework: 7
+  book: 6
+  curtain: 6
+  displaystand: 6
+  drum: 6
+  toy_train: 6
+  bench: 5
+  coral: 5
+  filter: 5
+  fruit: 5
+  jar: 5
+  lamp: 5
+  menu: 5
+  sticker: 5
+  stove: 5
+  teapot: 5
+  bell: 4
+  building: 4
+
+======================================================================
+PREFABS/TOWERPROPS/ PREFIX SUMMARY (1127 total)
+======================================================================
+  prop_halloween: 71
+  prop_christmas: 64
+  prop_valentine: 54
+  prop_modern: 50
+  prop_winter: 43
+  prop_normal: 42
+  prop_blossom: 36
+  prop_autumn: 35
+  prop_newyear: 32
+  prop_undersea: 32
+  prop_botanic: 30
+  prop_zq_springfestival: 29
+  prop_zq_forest: 26
+  prop_log: 25
+  prop_provence: 25
+  prop_zq_rose: 25
+  prop_morocco: 24
+  prop_zq_witch: 24
+  prop_antique: 23
+  prop_birthday: 23
+  prop_zq: 23
+  prop_western: 22
+  prop_zq_coffee: 22
+  prop_beach: 21
+  prop_flower: 21
+  prop_santorini: 21
+  prop_dot_normal_f: 20
+  prop_wedding: 20
+  prop_zq_beach: 20
+  prop_forestlibrary: 19
+  prop_camping: 18
+  prop_marine: 18
+  prop_nightamusement: 18
+  prop_sanrio: 18
+  prop_hanselgrethel: 16
+  prop_spring: 16
+  prop_tropical: 16
+  prop_jazz: 15
+  prop_present: 14
+  prop_skyisland: 14
+  prop_secondanniv: 11
+  prop_xmassnoopy: 7
+  prop_snoopy: 6
+  default_wall: 3
+  floor: 3
+  prop_elvesshoemaker: 3
+  prop_fairyforest: 3
+  prop_thumbelinya: 3
+  default_floor: 1
+  floor_edge: 1
+  prop_celebration: 1
+
+======================================================================
+PREFABS/LAMP/ PREFIX SUMMARY (122 total)
+======================================================================
+  lamp: 122
+
+======================================================================
+ALL SOUND BUNDLES (138)
+======================================================================
+  sound/audiomixer.bin  (3KB)
+  sound/bgm/001_field_07.bin  (1356KB)
+  sound/bgm/002_menu_03.bin  (563KB)
+  sound/bgm/003_menu_02.bin  (359KB)
+  sound/bgm/004_field_08.bin  (981KB)
+  sound/bgm/005_field_05.bin  (993KB)
+  sound/bgm/006_shop_02.bin  (775KB)
+  sound/bgm/007_shop_03.bin  (790KB)
+  sound/bgm/008_field_02.bin  (1359KB)
+  sound/bgm/009_field_03.bin  (745KB)
+  sound/bgm/010_the_journey_begins.bin  (996KB)
+  sound/bgm/011_jingle_bell.bin  (1254KB)
+  sound/bgm/012_joy_to_the_world.bin  (1253KB)
+  sound/bgm/013_the_first_noel.bin  (2077KB)
+  sound/bgm/014_we wish you a merry christmas.bin  (1553KB)
+  sound/bgm/015_field_09_catssong.bin  (466KB)
+  sound/bgm/016_field_10_springbgm2.bin  (743KB)
+  sound/bgm/017_event_04.bin  (768KB)
+  sound/bgm/018_valentine24_01.bin  (1369KB)
+  sound/bgm/019_easter24_01.bin  (704KB)
+  sound/bgm/020_wedding24_01.bin  (718KB)
+  sound/bgm/021_santorini24_01.bin  (567KB)
+  sound/bgm/022_ocean24_01.bin  (871KB)
+  sound/bgm/023_birthday3rd_01.bin  (1570KB)
+  sound/bgm/024_field_07_orchestra.bin  (577KB)
+  sound/bgm/025_menu_03_orchestra.bin  (861KB)
+  sound/bgm/026_normal_01.bin  (1037KB)
+  sound/bgm/027_normal_02.bin  (1515KB)
+  sound/bgm/028_normal_03.bin  (1417KB)
+  sound/bgm/029_normal_04.bin  (1942KB)
+  sound/bgm/030_normal_05.bin  (1381KB)
+  sound/bgm/031_normal_06.bin  (805KB)
+  sound/bgm/032_normal_07.bin  (826KB)
+  sound/bgm/033_normal_08.bin  (717KB)
+  sound/bgm/034_normal_09.bin  (1643KB)
+  sound/bgm/035_normal_10.bin  (1105KB)
+  sound/bgm/036_field_07_bossanova.bin  (2269KB)
+  sound/bgm/037_menu_03_latin.bin  (1523KB)
+  sound/bgm/038_field_08_waltz.bin  (1817KB)
+  sound/bgm/039_halloween24_01.bin  (1112KB)
+  sound/bgm/040_winter24_01.bin  (2097KB)
+  sound/bgm/041_christmas24_01.bin  (1955KB)
+  sound/bgm/042_christmas24_02.bin  (992KB)
+  sound/bgm/043_normal_11.bin  (1626KB)
+  sound/bgm/044_normal_12.bin  (1065KB)
+  sound/bgm/045_normal_13.bin  (1554KB)
+  sound/bgm/046_normal_14.bin  (1060KB)
+  sound/bgm/047_normal_15.bin  (1760KB)
+  sound/bgm/048_normal_16.bin  (949KB)
+  sound/bgm/049_normal_17.bin  (2166KB)
+  sound/bgm/050_normal_18.bin  (717KB)
+  sound/bgm/051_normal_19.bin  (393KB)
+  sound/bgm/052_normal_20.bin  (1532KB)
+  sound/bgm/053_menu_03_christmas24.bin  (1170KB)
+  sound/bgm/054_undersea25_1.bin  (938KB)
+  sound/bgm/055_undersea25_2.bin  (1848KB)
+  sound/bgm/056_undersea25_3.bin  (551KB)
+  sound/bgm/057_jazz25_1.bin  (2937KB)
+  sound/bgm/058_christmas25_1.bin  (1623KB)
+  sound/bgm/059_christmas25_2.bin  (2012KB)
+  sound/bgm/060_valentine26_1.bin  (1928KB)
+  sound/bgm/061_blossom26_1.bin  (1458KB)
+  sound/bgm/062_blossom26_2.bin  (1917KB)
+  sound/bgm/063_sanrio26_1.bin  (1215KB)
+  sound/bgm/064_sanrio26_2.bin  (1650KB)
+  sound/bgm/065_undersea26_1.bin  (2517KB)
+  sound/bgm/24641.bin  (1164KB)
+  sound/bgm/77151.bin  (575KB)
+  sound/bgm/bgm_aquarium1.bin  (1457KB)
+  sound/bgm/jump-into-the-sea.bin  (48KB)
+  sound/bgm/little_star.bin  (230KB)
+  sound/bgm/observatory.bin  (558KB)
+  sound/bgm/puyingmao.bin  (3883KB)
+  sound/bgm/the_flight_of_the_moonlit_night.bin  (571KB)
+  sound/effect/001_water_boiling_loop_4.bin  (34KB)
+  sound/effect/002_chopping_wood_1.bin  (6KB)
+  sound/effect/003_gathering_plants_4.bin  (16KB)
+  sound/effect/004_boink_v3_by_simonrue_id-61847.bin  (9KB)
+  sound/effect/005_512763__tosha73__working-mixer.bin  (24KB)
+  sound/effect/006_dragging_stone_8.bin  (27KB)
+  sound/effect/007_260881__trautwein__cat-purr.bin  (54KB)
+  sound/effect/008_chopping_wood_3.bin  (4KB)
+  sound/effect/009_cutting_on_cutting_board_3.bin  (3KB)
+  sound/effect/010_eating_8.bin  (40KB)
+  sound/effect/010_meat_sizzling_on_frying_pan_1.bin  (47KB)
+  sound/effect/011_336008__rudmer-rotteveel__whistlefirework.bin  (18KB)
+  sound/effect/012_389689__shamewap__squishy-sounds-near.bin  (8KB)
+  sound/effect/013_bee_buzz.bin  (16KB)
+  sound/effect/014_soundeffect-lab_put_a_bucket_down.bin  (4KB)
+  sound/effect/015_433589__jackthemurray__stream.bin  (57KB)
+  sound/effect/016_415518__krokoi63__painting.bin  (14KB)
+  sound/effect/017_guitar.bin  (21KB)
+  sound/effect/018_woong_park.bin  (41KB)
+  sound/effect/019_dagger_stab_flesh_3.bin  (7KB)
+  sound/effect/020_bogul.bin  (80KB)
+  sound/effect/021_332163__ivolipa__hammering-rock.bin  (6KB)
+  sound/effect/022_464998__dartcheff__stereo-engine.bin  (194KB)
+  sound/effect/023_593855__igroglaz__chop.bin  (10KB)
+  sound/effect/024_place42.bin  (23KB)
+  sound/effect/025_pouringrice.bin  (7KB)
+  sound/effect/026_firewood.bin  (15KB)
+  sound/effect/027_cat_meow_4.bin  (6KB)
+  sound/effect/028_catsong.bin  (21KB)
+  sound/effect/029_sword_stab_flesh6.bin  (6KB)
+  sound/effect/030_toy_hammer.bin  (4KB)
+  sound/effect/031_dj.bin  (34KB)
+  sound/effect/032_timpany.bin  (37KB)
+  sound/effect/033_chu.bin  (4KB)
+  sound/effect/034_windcut.bin  (2KB)
+  sound/effect/035_scratchpaper.bin  (6KB)
+  sound/effect/036_ballhit.bin  (5KB)
+  sound/effect/037_place80.bin  (189KB)
+  sound/effect/038_bath.bin  (41KB)
+  sound/effect/039_place83.bin  (15KB)
+  sound/effect/040_balloon_popping.bin  (5KB)
+  sound/effect/041_place85.bin  (4KB)
+  sound/effect/042_purring.bin  (17KB)
+  sound/effect/043_soccer_ball_kick.bin  (10KB)
+  sound/effect/044_wood_hit.bin  (5KB)
+  sound/effect/045_place98.bin  (32KB)
+  sound/effect/046_sled.bin  (8KB)
+  sound/effect/047_arcade_game.bin  (56KB)
+  sound/effect/048_bubble_pop.bin  (33KB)
+  sound/effect/049_golf.bin  (5KB)
+  sound/effect/050_place614.bin  (19KB)
+  sound/effect/051_place615.bin  (42KB)
+  sound/effect/052_walnut.bin  (13KB)
+  sound/effect/054_ice_and_water_poured_into_glass_-_final.bin  (18KB)
+  sound/effect/440163__mozfoo__prop-plane.bin  (21KB)
+  sound/effect/envisound1.bin  (15KB)
+  sound/effect/envisound2.bin  (181KB)
+  sound/effect/envisound3.bin  (177KB)
+  sound/effect/envisound4.bin  (24KB)
+  sound/effect/envisound5.bin  (17KB)
+  sound/effect/eventplace33.bin  (97KB)
+  sound/effect/potato_head_blues.bin  (241KB)
+  sound/effect/rockingchair.bin  (20KB)
+  sound/effect/water_boiling_loop_4.bin  (35KB)
+
+======================================================================
+TEXTURE/COOKING/ (50)
+======================================================================
+  cooktype1.bin
+  cooktype10.bin
+  cooktype101.bin
+  cooktype102.bin
+  cooktype103.bin
+  cooktype104.bin
+  cooktype105.bin
+  cooktype106.bin
+  cooktype107.bin
+  cooktype108.bin
+  cooktype109.bin
+  cooktype11.bin
+  cooktype110.bin
+  cooktype111.bin
+  cooktype112.bin
+  cooktype12.bin
+  cooktype13.bin
+  cooktype14.bin
+  cooktype15.bin
+  cooktype16.bin
+  cooktype17.bin
+  cooktype18.bin
+  cooktype19.bin
+  cooktype2.bin
+  cooktype20.bin
+  cooktype21.bin
+  cooktype22.bin
+  cooktype23.bin
+  cooktype24.bin
+  cooktype25.bin
+  cooktype26.bin
+  cooktype27.bin
+  cooktype28.bin
+  cooktype29.bin
+  cooktype3.bin
+  cooktype30.bin
+  cooktype31.bin
+  cooktype32.bin
+  cooktype33.bin
+  cooktype34.bin
+  cooktype35.bin
+  cooktype36.bin
+  cooktype38.bin
+  cooktype4.bin
+  cooktype42.bin
+  cooktype5.bin
+  cooktype6.bin
+  cooktype7.bin
+  cooktype8.bin
+  cooktype9.bin
+
+======================================================================
+TEXTURE/FISH/ (126)
+======================================================================
+  fish0.bin
+  fish1.bin
+  fish10.bin
+  fish100.bin
+  fish101.bin
+  fish102.bin
+  fish103.bin
+  fish104.bin
+  fish105.bin
+  fish106.bin
+  fish107.bin
+  fish108.bin
+  fish109.bin
+  fish11.bin
+  fish12.bin
+  fish13.bin
+  fish14.bin
+  fish15.bin
+  fish16.bin
+  fish17.bin
+  fish18.bin
+  fish19.bin
+  fish1933.bin
+  fish1934.bin
+  fish2.bin
+  fish20.bin
+  fish21.bin
+  fish22.bin
+  fish23.bin
+  fish24.bin
+  fish25.bin
+  fish26.bin
+  fish27.bin
+  fish28.bin
+  fish29.bin
+  fish3.bin
+  fish4.bin
+  fish400.bin
+  fish401.bin
+  fish402.bin
+  fish403.bin
+  fish404.bin
+  fish405.bin
+  fish406.bin
+  fish407.bin
+  fish408.bin
+  fish409.bin
+  fish410.bin
+  fish411.bin
+  fish412.bin
+  fish413.bin
+  fish414.bin
+  fish415.bin
+  fish416.bin
+  fish417.bin
+  fish418.bin
+  fish419.bin
+  fish420.bin
+  fish421.bin
+  fish422.bin
+  fish423.bin
+  fish424.bin
+  fish5.bin
+  fish6.bin
+  fish60.bin
+  fish61.bin
+  fish62.bin
+  fish63.bin
+  fish64.bin
+  fish65.bin
+  fish66.bin
+  fish67.bin
+  fish68.bin
+  fish69.bin
+  fish7.bin
+  fish70.bin
+  fish71.bin
+  fish72.bin
+  fish73.bin
+  fish74.bin
+  fish75.bin
+  fish76.bin
+  fish77.bin
+  fish78.bin
+  fish79.bin
+  fish8.bin
+  fish80.bin
+  fish81.bin
+  fish82.bin
+  fish83.bin
+  fish84.bin
+  fish85.bin
+  fish86.bin
+  fish87.bin
+  fish88.bin
+  fish89.bin
+  fish9.bin
+  fish90.bin
+  fish91.bin
+  fish92.bin
+  fish93.bin
+  fish94.bin
+  fish95.bin
+  fish_coin.bin
+  fish_equip164.bin
+  fish_equip165.bin
+  fish_equip166.bin
+  fish_equip178.bin
+  fish_equip20038.bin
+  fish_equip21038.bin
+  fish_equip22038.bin
+  fish_equip247.bin
+  fish_equip260.bin
+  fish_equip359.bin
+  fish_equip4030.bin
+  fish_equip4052.bin
+  fish_equip4142.bin
+  fish_equip4188.bin
+  fish_equip48.bin
+  fish_equip5045.bin
+  fish_equip5151.bin
+  fish_equip5191.bin
+  fish_equip5192.bin
+  fish_equip52.bin
+  fish_equip65.bin
+  fish_travel3074.bin
+
+======================================================================
+TEXTURE/FLAG/ (7)
+======================================================================
+  flag_chn.bin
+  flag_idn.bin
+  flag_jpn.bin
+  flag_kor.bin
+  flag_phl.bin
+  flag_usa.bin
+  flag_vnm.bin
+
+======================================================================
+TEXTURE/SUBGAME/ (10)
+======================================================================
+  01_butterfly/collectbutterfly_00.bin
+  01_butterfly/collectbutterfly_01.bin
+  01_butterfly/collectbutterfly_02.bin
+  01_butterfly/collectbutterfly_03.bin
+  01_butterfly/subgame_illust_01.bin
+  02_mole/collectmole_00.bin
+  02_mole/collectmole_01.bin
+  02_mole/collectmole_02.bin
+  02_mole/collectmole_03.bin
+  02_mole/subgame_illust_02.bin
+
+======================================================================
+TEXTURE/UI/ (7)
+======================================================================
+  banner/telescope/guide_telescope1.bin
+  banner/telescope/guide_telescope2.bin
+  banner/telescope/guide_telescope3.bin
+  banner/telescope/guide_telescope4.bin
+  banner/telescope/guide_telescope5.bin
+  icon_lock.bin
+  icon_unlock.bin
+
+======================================================================
+TEXTURE/CHAPTERCARTOON/ (32)
+======================================================================
+  cartoon01_jishen.bin
+  cartoon01_kiki.bin
+  cartoon02_jishen.bin
+  cartoon02_kiki.bin
+  cartoon03_jishen.bin
+  cartoon03_kiki.bin
+  cartoon04_jishen.bin
+  cartoon04_kiki.bin
+  cartoon05_jishen.bin
+  cartoon05_kiki.bin
+  cartoon06_guagongdeng.bin
+  cartoon06_teety.bin
+  cartoon07_guagongdeng.bin
+  cartoon07_teety.bin
+  cartoon08_guagongdeng.bin
+  cartoon08_teety.bin
+  cartoon09_guagongdeng.bin
+  cartoon09_teety.bin
+  cartoon10_guagongdeng.bin
+  cartoon10_teety.bin
+  cartoon11_bingxi.bin
+  cartoon11_pawpaw.bin
+  cartoon12_bingxi.bin
+  cartoon12_pawpaw.bin
+  cartoon13_bingxi.bin
+  cartoon13_pawpaw.bin
+  cartoon14_bingxi.bin
+  cartoon14_pawpaw.bin
+  cartoon15_bingxi.bin
+  cartoon15_pawpaw.bin
+  cartoon16_epilogue.bin
+  cartoon16_houji.bin
+
+======================================================================
+TEXTURE/CHAPTERINFOYEAR/ (6)
+======================================================================
+  cartoon01_meishi.bin
+  cartoon02_meishi.bin
+  cartoon03_meishi.bin
+  cartoon04_meishi.bin
+  cartoon05_meishi.bin
+  cartoon06_houji.bin
+
+======================================================================
+TEXTURE/TRAVELTEX/ (121)
+======================================================================
+  travelblossom25_1.bin
+  travelblossom25_2.bin
+  travelblossom25_3.bin
+  travelblossom25_4.bin
+  travelblossom25_5.bin
+  travelblossom26_1.bin
+  travelblossom26_2.bin
+  travelblossom26_3.bin
+  travelblossom26_4.bin
+  travelblossom26_5.bin
+  travelblossom26_6.bin
+  travelchristmas24_1.bin
+  travelchristmas24_2.bin
+  travelchristmas24_3.bin
+  travelchristmas24_4.bin
+  travelchristmas24_5.bin
+  travelchristmas25_1.bin
+  travelchristmas25_2.bin
+  travelchristmas25_3.bin
+  travelchristmas25_4.bin
+  travelchristmas25_5.bin
+  travelchristmas25_6.bin
+  traveldestination0.bin
+  traveldestination1.bin
+  traveldestination10.bin
+  traveldestination10001.bin
+  traveldestination10002.bin
+  traveldestination10003.bin
+  traveldestination10004.bin
+  traveldestination10005.bin
+  traveldestination10006.bin
+  traveldestination10007.bin
+  traveldestination10008.bin
+  traveldestination10009.bin
+  traveldestination10010.bin
+  traveldestination10011.bin
+  traveldestination10012.bin
+  traveldestination10013.bin
+  traveldestination10014.bin
+  traveldestination10015.bin
+  traveldestination10016.bin
+  traveldestination10017.bin
+  traveldestination10018.bin
+  traveldestination10019.bin
+  traveldestination10020.bin
+  traveldestination10021.bin
+  traveldestination10022.bin
+  traveldestination10023.bin
+  traveldestination10024.bin
+  traveldestination10025.bin
+  traveldestination10032.bin
+  traveldestination11.bin
+  traveldestination12.bin
+  traveldestination13.bin
+  traveldestination14.bin
+  traveldestination15.bin
+  traveldestination16.bin
+  traveldestination17.bin
+  traveldestination18.bin
+  traveldestination19.bin
+  traveldestination2.bin
+  traveldestination20.bin
+  traveldestination21.bin
+  traveldestination22.bin
+  traveldestination23.bin
+  traveldestination24.bin
+  traveldestination25.bin
+  traveldestination26.bin
+  traveldestination27.bin
+  traveldestination28.bin
+  traveldestination29.bin
+  traveldestination3.bin
+  traveldestination30.bin
+  traveldestination31.bin
+  traveldestination32.bin
+  traveldestination33.bin
+  traveldestination34.bin
+  traveldestination35.bin
+  traveldestination36.bin
+  traveldestination37.bin
+  traveldestination38.bin
+  traveldestination39.bin
+  traveldestination4.bin
+  traveldestination40.bin
+  traveldestination41.bin
+  traveldestination42.bin
+  traveldestination43.bin
+  traveldestination44.bin
+  traveldestination45.bin
+  traveldestination46.bin
+  traveldestination47.bin
+  traveldestination48.bin
+  traveldestination49.bin
+  traveldestination5.bin
+  traveldestination50.bin
+  traveldestination51.bin
+  traveldestination52.bin
+  traveldestination53.bin
+  traveldestination54.bin
+  traveldestination6.bin
+  traveldestination7.bin
+  traveldestination8.bin
+  traveldestination9.bin
+  traveljazz25_1.bin
+  traveljazz25_2.bin
+  traveljazz25_3.bin
+  traveljazz25_4.bin
+  traveljazz25_5.bin
+  traveljazz25_6.bin
+  travelskyisland26_1.bin
+  travelskyisland26_2.bin
+  travelskyisland26_3.bin
+  travelskyisland26_4.bin
+  travelskyisland26_5.bin
+  travelskyisland26_6.bin
+  travelundersea25_1.bin
+  travelundersea25_2.bin
+  travelundersea25_3.bin
+  travelundersea25_4.bin
+  travelundersea25_5.bin
+  travelundersea25_6.bin
+
+======================================================================
+TEXTURE/TOURTASK/ (156)
+======================================================================
+  story/tourstory_pic10_1.bin
+  story/tourstory_pic10_2.bin
+  story/tourstory_pic10_3.bin
+  story/tourstory_pic10_4.bin
+  story/tourstory_pic10_5.bin
+  story/tourstory_pic10_6.bin
+  story/tourstory_pic10_7.bin
+  story/tourstory_pic10_8.bin
+  story/tourstory_pic11_1.bin
+  story/tourstory_pic11_2.bin
+  story/tourstory_pic11_3.bin
+  story/tourstory_pic11_4.bin
+  story/tourstory_pic11_5.bin
+  story/tourstory_pic11_6.bin
+  story/tourstory_pic11_7.bin
+  story/tourstory_pic11_8.bin
+  story/tourstory_pic12_1.bin
+  story/tourstory_pic12_2.bin
+  story/tourstory_pic12_3.bin
+  story/tourstory_pic12_4.bin
+  story/tourstory_pic12_5.bin
+  story/tourstory_pic12_6.bin
+  story/tourstory_pic12_7.bin
+  story/tourstory_pic12_8.bin
+  story/tourstory_pic13_1.bin
+  story/tourstory_pic13_2.bin
+  story/tourstory_pic13_3.bin
+  story/tourstory_pic13_4.bin
+  story/tourstory_pic13_5.bin
+  story/tourstory_pic13_6.bin
+  story/tourstory_pic14_1.bin
+  story/tourstory_pic14_2.bin
+  story/tourstory_pic14_3.bin
+  story/tourstory_pic14_4.bin
+  story/tourstory_pic15_1.bin
+  story/tourstory_pic15_2.bin
+  story/tourstory_pic15_3.bin
+  story/tourstory_pic15_4.bin
+  story/tourstory_pic15_5.bin
+  story/tourstory_pic15_6.bin
+  story/tourstory_pic16_1.bin
+  story/tourstory_pic16_2.bin
+  story/tourstory_pic16_3.bin
+  story/tourstory_pic16_4.bin
+  story/tourstory_pic17_1.bin
+  story/tourstory_pic17_2.bin
+  story/tourstory_pic17_3.bin
+  story/tourstory_pic17_4.bin
+  story/tourstory_pic18_1.bin
+  story/tourstory_pic18_2.bin
+  story/tourstory_pic18_3.bin
+  story/tourstory_pic18_4.bin
+  story/tourstory_pic18_5.bin
+  story/tourstory_pic18_6.bin
+  story/tourstory_pic19_1.bin
+  story/tourstory_pic19_2.bin
+  story/tourstory_pic19_3.bin
+  story/tourstory_pic19_4.bin
+  story/tourstory_pic1_1.bin
+  story/tourstory_pic1_2.bin
+  story/tourstory_pic1_3.bin
+  story/tourstory_pic1_4.bin
+  story/tourstory_pic1_5.bin
+  story/tourstory_pic1_6.bin
+  story/tourstory_pic20_1.bin
+  story/tourstory_pic20_2.bin
+  story/tourstory_pic20_3.bin
+  story/tourstory_pic20_4.bin
+  story/tourstory_pic21_1.bin
+  story/tourstory_pic21_2.bin
+  story/tourstory_pic21_3.bin
+  story/tourstory_pic21_4.bin
+  story/tourstory_pic21_5.bin
+  story/tourstory_pic21_6.bin
+  story/tourstory_pic22_1.bin
+  story/tourstory_pic22_2.bin
+  story/tourstory_pic22_3.bin
+  story/tourstory_pic22_4.bin
+  story/tourstory_pic23_1.bin
+  story/tourstory_pic23_2.bin
+  story/tourstory_pic23_3.bin
+  story/tourstory_pic23_4.bin
+  story/tourstory_pic24_1.bin
+  story/tourstory_pic24_2.bin
+  story/tourstory_pic24_3.bin
+  story/tourstory_pic24_4.bin
+  story/tourstory_pic24_5.bin
+  story/tourstory_pic24_6.bin
+  story/tourstory_pic25_1.bin
+  story/tourstory_pic25_2.bin
+  story/tourstory_pic25_3.bin
+  story/tourstory_pic25_4.bin
+  story/tourstory_pic2_1.bin
+  story/tourstory_pic2_10.bin
+  story/tourstory_pic2_2.bin
+  story/tourstory_pic2_3.bin
+  story/tourstory_pic2_4.bin
+  story/tourstory_pic2_5.bin
+  story/tourstory_pic2_6.bin
+  story/tourstory_pic2_7.bin
+  story/tourstory_pic2_8.bin
+  story/tourstory_pic2_9.bin
+  story/tourstory_pic3_1.bin
+  story/tourstory_pic3_2.bin
+  story/tourstory_pic3_3.bin
+  story/tourstory_pic3_4.bin
+  story/tourstory_pic3_5.bin
+  story/tourstory_pic3_6.bin
+  story/tourstory_pic4_1.bin
+  story/tourstory_pic4_2.bin
+  story/tourstory_pic4_3.bin
+  story/tourstory_pic4_4.bin
+  story/tourstory_pic4_5.bin
+  story/tourstory_pic4_6.bin
+  story/tourstory_pic4_7.bin
+  story/tourstory_pic4_8.bin
+  story/tourstory_pic5_1.bin
+  story/tourstory_pic5_2.bin
+  story/tourstory_pic5_3.bin
+  story/tourstory_pic5_4.bin
+  story/tourstory_pic5_5.bin
+  story/tourstory_pic5_6.bin
+  story/tourstory_pic5_7.bin
+  story/tourstory_pic5_8.bin
+  story/tourstory_pic6_1.bin
+  story/tourstory_pic6_2.bin
+  story/tourstory_pic6_3.bin
+  story/tourstory_pic6_4.bin
+  story/tourstory_pic6_5.bin
+  story/tourstory_pic6_6.bin
+  story/tourstory_pic6_7.bin
+  story/tourstory_pic6_8.bin
+  story/tourstory_pic7_1.bin
+  story/tourstory_pic7_2.bin
+  story/tourstory_pic7_3.bin
+  story/tourstory_pic7_4.bin
+  story/tourstory_pic7_5.bin
+  story/tourstory_pic7_6.bin
+  story/tourstory_pic7_7.bin
+  story/tourstory_pic7_8.bin
+  story/tourstory_pic8_1.bin
+  story/tourstory_pic8_2.bin
+  story/tourstory_pic8_3.bin
+  story/tourstory_pic8_4.bin
+  story/tourstory_pic8_5.bin
+  story/tourstory_pic8_6.bin
+  story/tourstory_pic8_7.bin
+  story/tourstory_pic8_8.bin
+  story/tourstory_pic9_1.bin
+  story/tourstory_pic9_2.bin
+  story/tourstory_pic9_3.bin
+  story/tourstory_pic9_4.bin
+  story/tourstory_pic9_5.bin
+  story/tourstory_pic9_6.bin
+  story/tourstory_pic9_7.bin
+  story/tourstory_pic9_8.bin
+
+======================================================================
+UI NON-SHOP BUNDLES (662)
+======================================================================
+  ui/artifact/illustratedreward1.bin
+  ui/artifact/illustratedreward2.bin
+  ui/artifact/illustratedreward3.bin
+  ui/artifact/set_artifact.bin
+  ui/artifact/set_artifactbook.bin
+  ui/artifact/set_artifactdetail.bin
+  ui/artifact/set_artifactflowerdetail.bin
+  ui/broadcast/list_broadcastlabel.bin
+  ui/broadcast/set_broadcast.bin
+  ui/chapterinfoyear/set_eventchapterinfoyear.bin
+  ui/chapterinfoyear/set_guideseasonevent_chapterinfoyear.bin
+  ui/commonpopup/popup_ads.bin
+  ui/commonpopup/popup_ads_600.bin
+  ui/commonpopup/popup_confirm.bin
+  ui/commonpopup/popup_confirmresize.bin
+  ui/commonpopup/popup_coupon.bin
+  ui/commonpopup/popup_error_confirm.bin
+  ui/commonpopup/popup_error_confirmresize.bin
+  ui/commonpopup/popup_error_yesnoresize.bin
+  ui/commonpopup/popup_force_confirm_ban.bin
+  ui/commonpopup/popup_guide_telescope.bin
+  ui/commonpopup/popup_legaltermsagreement.bin
+  ui/commonpopup/popup_nohavework.bin
+  ui/commonpopup/popup_nohavework2.bin
+  ui/commonpopup/popup_photoagree.bin
+  ui/commonpopup/popup_price.bin
+  ui/commonpopup/popup_price2.bin
+  ui/commonpopup/popup_process.bin
+  ui/commonpopup/popup_show_cooking.bin
+  ui/commonpopup/popup_showitem.bin
+  ui/commonpopup/popup_showitem2.bin
+  ui/commonpopup/popup_showitem_mini.bin
+  ui/commonpopup/popup_storelink.bin
+  ui/commonpopup/popup_toast.bin
+  ui/commonpopup/popup_toastprice.bin
+  ui/commonpopup/popup_toastresize.bin
+  ui/commonpopup/popup_vouchers.bin
+  ui/commonpopup/popup_yes.bin
+  ui/commonpopup/popup_yesno.bin
+  ui/commonpopup/popup_yesno2.bin
+  ui/commonpopup/popup_yesno3.bin
+  ui/commonpopup/popup_yesno3_zq.bin
+  ui/commonpopup/popup_yesno_check_box.bin
+  ui/commonpopup/popup_yesno_check_icon.bin
+  ui/commonpopup/popup_yesno_delay_ask.bin
+  ui/commonpopup/popup_yesno_privacy_authorize.bin
+  ui/commonpopup/popup_yesnoresize.bin
+  ui/cooking/set_cookbook.bin
+  ui/cooking/set_cookchoice.bin
+  ui/cooking/set_cookdetail.bin
+  ui/designdraw/set_designdraw.bin
+  ui/designdraw/set_designdrawinfo.bin
+  ui/designdraw/set_quickbuyfurniture.bin
+  ui/emoticon/set_emoticon_kakao.bin
+  ui/event/set_catrateup.bin
+  ui/event/set_eventbeginner.bin
+  ui/event/set_eventbeginner_event.bin
+  ui/event/set_eventdaily_day.bin
+  ui/event/set_eventdaily_monthly.bin
+  ui/event/set_eventdaily_return.bin
+  ui/event/set_eventdaily_returnuser.bin
+  ui/event/set_eventdaily_season.bin
+  ui/event/set_eventobservatoryrebate.bin
+  ui/event/set_eventplace.bin
+  ui/event/set_evevtplaypoint.bin
+  ui/event/set_fishrateup.bin
+  ui/event/set_kittyfriendrateup.bin
+  ui/event/set_neweventdailylogin.bin
+  ui/event/set_toursouvenirrateup.bin
+  ui/event/set_welcomeevent_shop.bin
+  ui/event/top_daily1.bin
+  ui/event/top_daily10.bin
+  ui/event/top_daily11.bin
+  ui/event/top_daily2.bin
+  ui/event/top_daily3.bin
+  ui/event/top_daily4.bin
+  ui/event/top_daily5.bin
+  ui/event/top_daily6.bin
+  ui/event/top_daily7.bin
+  ui/event/top_daily8.bin
+  ui/event/top_daily9.bin
+  ui/event/top_event0.bin
+  ui/event/top_event1.bin
+  ui/event/top_event2.bin
+  ui/event/top_event3.bin
+  ui/event/top_event4.bin
+  ui/event/top_newevent1.bin
+  ui/event/top_newevent2.bin
+  ui/event/top_neweventdaily_0.bin
+  ui/event/top_neweventdaily_01.bin
+  ui/event/top_season1001.bin
+  ui/event/top_season1002.bin
+  ui/event/top_season1003.bin
+  ui/event/top_season1004.bin
+  ui/event/top_season1005.bin
+  ui/event/top_season1006.bin
+  ui/event/top_season1007.bin
+  ui/event/top_season1008.bin
+  ui/event/top_season1009.bin
+  ui/event/top_season1010.bin
+  ui/event/top_season1011.bin
+  ui/event/top_season1012.bin
+  ui/event/top_season1013.bin
+  ui/event/top_season1014.bin
+  ui/event/top_season1015.bin
+  ui/event/top_season1016.bin
+  ui/event/top_season1017.bin
+  ui/event/top_season1018.bin
+  ui/event/top_season1019.bin
+  ui/event/top_season1020.bin
+  ui/event/top_season1021.bin
+  ui/event/top_season12.bin
+  ui/event/top_season15.bin
+  ui/event/top_season19.bin
+  ui/event/top_season21.bin
+  ui/event/top_season22.bin
+  ui/event/top_season23.bin
+  ui/event/top_season24.bin
+  ui/event/top_season25.bin
+  ui/event/top_season26.bin
+  ui/event/top_season28.bin
+  ui/event/top_season29.bin
+  ui/event/top_season30.bin
+  ui/event/top_season31.bin
+  ui/event/top_season32.bin
+  ui/event/top_season33.bin
+  ui/event/top_season34.bin
+  ui/event/top_season36.bin
+  ui/event/top_season37.bin
+  ui/event/top_season38.bin
+  ui/event/top_season39.bin
+  ui/event/top_season40.bin
+  ui/event/top_season41.bin
+  ui/event/top_season42.bin
+  ui/event/top_season43.bin
+  ui/event/top_season44.bin
+  ui/event/top_season45.bin
+  ui/event/top_season47.bin
+  ui/event/top_season48.bin
+  ui/event/top_season49.bin
+  ui/event/top_season50.bin
+  ui/event/top_season51.bin
+  ui/event/top_season52.bin
+  ui/event/top_season53.bin
+  ui/event/top_season54.bin
+  ui/event/top_season55.bin
+  ui/event/top_season56.bin
+  ui/event/top_season57.bin
+  ui/event/top_season58.bin
+  ui/event/top_season59.bin
+  ui/event/top_season60.bin
+  ui/event/top_season61.bin
+  ui/event/top_season62.bin
+  ui/event/top_season63.bin
+  ui/event/top_season64.bin
+  ui/event/top_season65.bin
+  ui/event/top_season_leichong_banner.bin
+  ui/event/top_seasonreturn.bin
+  ui/eventcardgame/set_eventcardgame.bin
+  ui/eventcardgame/set_eventcardoptionalreward.bin
+  ui/eventcardgame/set_eventcardrecording.bin
+  ui/eventcardgame/set_eventcardsecondselect.bin
+  ui/eventcardgame/set_eventcardtask.bin
+  ui/eventwishpool/set_eventwishpool.bin
+  ui/eventwishpool/set_eventwishpoolrecording.bin
+  ui/eventwishpool/set_eventwishpooltask.bin
+  ui/facility/set_build.bin
+  ui/facility/set_buildconfirm.bin
+  ui/facility/set_changeforestsize.bin
+  ui/facility/set_facility.bin
+  ui/facility/set_upgrade.bin
+  ui/fish/level2.bin
+  ui/fish/level3.bin
+  ui/fish/level4.bin
+  ui/fish/level5.bin
+  ui/fish/level6.bin
+  ui/fish/level7.bin
+  ui/fish/set_fishbaitchose.bin
+  ui/fish/set_fishpicture.bin
+  ui/fish/set_fishpreview.bin
+  ui/fish/set_fishshop.bin
+  ui/fish/set_fishupgradepop.bin
+  ui/functionwork/icon_telescope.bin
+  ui/functionwork/set_aquainven.bin
+  ui/functionwork/set_aquarium.bin
+  ui/functionwork/set_basketball.bin
+  ui/functionwork/set_bgm.bin
+  ui/functionwork/set_cooking.bin
+  ui/functionwork/set_crane.bin
+  ui/functionwork/set_crane_christmas25.bin
+  ui/functionwork/set_crane_halloween.bin
+  ui/functionwork/set_crane_halloween25.bin
+  ui/functionwork/set_crane_xmas.bin
+  ui/functionwork/set_entercattower.bin
+  ui/functionwork/set_fishing.bin
+  ui/functionwork/set_fishinven.bin
+  ui/functionwork/set_fishpond.bin
+  ui/functionwork/set_fishpopup.bin
+  ui/functionwork/set_functioninfo.bin
+  ui/functionwork/set_furniturecatalog.bin
+  ui/functionwork/set_furnituresell.bin
+  ui/functionwork/set_furnitureshop.bin
+  ui/functionwork/set_gacha.bin
+  ui/functionwork/set_kittyhome.bin
+  ui/functionwork/set_magnetboard.bin
+  ui/functionwork/set_magnetinven.bin
+  ui/functionwork/set_magnetpopup.bin
+  ui/functionwork/set_musicplayer.bin
+  ui/functionwork/set_musicshop.bin
+  ui/functionwork/set_observatory.bin
+  ui/functionwork/set_select_destination.bin
+  ui/functionwork/set_specialorder.bin
+  ui/functionwork/set_telescope.bin
+  ui/functionwork/set_telescope_talelist.bin
+  ui/functionwork/set_theme.bin
+  ui/functionwork/set_ticketads.bin
+  ui/functionwork/set_tradeshop.bin
+  ui/functionwork/set_tradeshopgold.bin
+  ui/functionwork/set_tradeshoppreview.bin
+  ui/functionwork/set_travelalbum.bin
+  ui/guide/recommend_reward.bin
+  ui/guide/set_guide_aquarium.bin
+  ui/guide/set_guide_fittingroom.bin
+  ui/guide/set_guide_furnitureshop.bin
+  ui/guide/set_guide_hiddenshop.bin
+  ui/guide/set_guide_kittytravel.bin
+  ui/guide/set_guide_login.bin
+  ui/guide/set_guide_magnetboard.bin
+  ui/guide/set_guide_observatory.bin
+  ui/guide/set_guide_returnuser.bin
+  ui/guide/set_guide_returnusercongrats.bin
+  ui/guide/set_guide_specialguest.bin
+  ui/guide/set_guide_storage.bin
+  ui/guide/set_guide_telescope.bin
+  ui/guide/set_guide_tradeshop.bin
+  ui/guide/set_guide_wishlist.bin
+  ui/guide/set_guidebook.bin
+  ui/guide/set_guidecatgift.bin
+  ui/guide/set_guidecooking.bin
+  ui/guide/set_guideevent_catgift_01.bin
+  ui/guide/set_guideevent_catgift_02.bin
+  ui/guide/set_guideevent_cattower.bin
+  ui/guide/set_guideevent_eventpass.bin
+  ui/guide/set_guideevent_monthlypass.bin
+  ui/guide/set_guideevent_neweventpass.bin
+  ui/guide/set_guideevent_observatoryrebate.bin
+  ui/guide/set_guideevent_souppass.bin
+  ui/guide/set_guideevent_sunset.bin
+  ui/guide/set_guideevent_winter.bin
+  ui/guide/set_guidenativeinvitation.bin
+  ui/guide/set_guidenewseasoneventpalacestamp.bin
+  ui/guide/set_guideseasonevent_2nd_new.bin
+  ui/guide/set_guideseasonevent_3rd.bin
+  ui/guide/set_guideseasonevent_amusement25.bin
+  ui/guide/set_guideseasonevent_augsummer23.bin
+  ui/guide/set_guideseasonevent_autumn23.bin
+  ui/guide/set_guideseasonevent_autumn24.bin
+  ui/guide/set_guideseasonevent_autumn25.bin
+  ui/guide/set_guideseasonevent_beach23.bin
+  ui/guide/set_guideseasonevent_blossom.bin
+  ui/guide/set_guideseasonevent_blossom23.bin
+  ui/guide/set_guideseasonevent_blossom25.bin
+  ui/guide/set_guideseasonevent_blossom26.bin
+  ui/guide/set_guideseasonevent_c26month8.bin
+  ui/guide/set_guideseasonevent_cardgame.bin
+  ui/guide/set_guideseasonevent_christmas23.bin
+  ui/guide/set_guideseasonevent_christmas24.bin
+  ui/guide/set_guideseasonevent_christmas25.bin
+  ui/guide/set_guideseasonevent_easter24.bin
+  ui/guide/set_guideseasonevent_forest25.bin
+  ui/guide/set_guideseasonevent_halloween23.bin
+  ui/guide/set_guideseasonevent_halloween24.bin
+  ui/guide/set_guideseasonevent_halloween25.bin
+  ui/guide/set_guideseasonevent_holloween.bin
+  ui/guide/set_guideseasonevent_jazz25.bin
+  ui/guide/set_guideseasonevent_marine23.bin
+  ui/guide/set_guideseasonevent_modern24.bin
+  ui/guide/set_guideseasonevent_mountain23.bin
+  ui/guide/set_guideseasonevent_newyear23.bin
+  ui/guide/set_guideseasonevent_newyear24.bin
+  ui/guide/set_guideseasonevent_newyear25.bin
+  ui/guide/set_guideseasonevent_newyear26.bin
+  ui/guide/set_guideseasonevent_ocean24.bin
+  ui/guide/set_guideseasonevent_pic.bin
+  ui/guide/set_guideseasonevent_present26.bin
+  ui/guide/set_guideseasonevent_provence23.bin
+  ui/guide/set_guideseasonevent_sanrio26.bin
+  ui/guide/set_guideseasonevent_santorini24.bin
+  ui/guide/set_guideseasonevent_secretgarden23.bin
+  ui/guide/set_guideseasonevent_semester23.bin
+  ui/guide/set_guideseasonevent_skyisland26.bin
+  ui/guide/set_guideseasonevent_spring24.bin
+  ui/guide/set_guideseasonevent_tropical25.bin
+  ui/guide/set_guideseasonevent_undersea25.bin
+  ui/guide/set_guideseasonevent_undersea26.bin
+  ui/guide/set_guideseasonevent_vacance23.bin
+  ui/guide/set_guideseasonevent_valentine.bin
+  ui/guide/set_guideseasonevent_valentine23.bin
+  ui/guide/set_guideseasonevent_valentine24.bin
+  ui/guide/set_guideseasonevent_valentine25.bin
+  ui/guide/set_guideseasonevent_valentine26.bin
+  ui/guide/set_guideseasonevent_wedding24.bin
+  ui/guide/set_guideseasonevent_winter24.bin
+  ui/guide/set_guideseasonevent_wishpool.bin
+  ui/guide/set_guideseasonevent_xmas22.bin
+  ui/guide/set_guidetourpass.bin
+  ui/guide/set_guidetourtask.bin
+  ui/guide/set_guidetowermagazine.bin
+  ui/guide/set_guidetradeshop.bin
+  ui/kittyhouse/set_newdestination.bin
+  ui/magazine/set_magazine.bin
+  ui/magazine/set_magazinefind.bin
+  ui/magazine/set_magazineinfo.bin
+  ui/magicwork/set_magicwork.bin
+  ui/magicwork/set_magicworklevel.bin
+  ui/magicwork/set_magicworkplace.bin
+  ui/minigameui/01_seashore/set_guide_minigameenter_01_seashore.bin
+  ui/minigameui/01_seashore/set_ingame_minigame_01_seashore.bin
+  ui/minigameui/01_seashore/ui_enter_minigame_01_seashore.bin
+  ui/minigameui/02_nightsky/set_guide_minigameenter_02_nightsky.bin
+  ui/minigameui/02_nightsky/set_ingame_minigame_02_nightsky.bin
+  ui/minigameui/02_nightsky/ui_enter_minigame_02_nightsky.bin
+  ui/minigameui/03_bicycleroad/set_guide_minigameenter_03_bicycleroad.bin
+  ui/minigameui/03_bicycleroad/set_ingame_minigame_03_bicycleroad.bin
+  ui/minigameui/03_bicycleroad/ui_enter_minigame_03_bicycleroad.bin
+  ui/minigameui/04_greenhouse/set_guide_minigameenter_04_greenhouse.bin
+  ui/minigameui/04_greenhouse/set_ingame_minigame_04_greenhouse.bin
+  ui/minigameui/04_greenhouse/ui_enter_minigame_04_greenhouse.bin
+  ui/minigameui/05_cookinglab/set_guide_minigameenter_05_cookinglab.bin
+  ui/minigameui/05_cookinglab/set_ingame_minigame_05_cookinglab.bin
+  ui/minigameui/05_cookinglab/ui_enter_minigame_05_cookinglab.bin
+  ui/minigameui/06_vegetable/set_guide_minigameenter_06_vegetable.bin
+  ui/minigameui/06_vegetable/set_ingame_minigame_06_vegetable.bin
+  ui/minigameui/06_vegetable/ui_enter_minigame_06_vegetable.bin
+  ui/minigameui/07_herbroom/set_guide_minigameenter_07_herbroom.bin
+  ui/minigameui/07_herbroom/set_ingame_minigame_07_herbroom.bin
+  ui/minigameui/07_herbroom/ui_enter_minigame_07_herbroom.bin
+  ui/minigameui/08_forest/set_guide_minigameenter_08_forest.bin
+  ui/minigameui/08_forest/set_ingame_minigame_08_forest.bin
+  ui/minigameui/08_forest/ui_enter_minigame_08_forest.bin
+  ui/minigameui/09_fishing/set_guide_minigameenter_09_fishing.bin
+  ui/minigameui/09_fishing/set_ingame_minigame_09_fishing.bin
+  ui/minigameui/09_fishing/ui_enter_minigame_09_fishing.bin
+  ui/minigameui/enter/set_minipopup_minigamescore.bin
+  ui/minigameui/set_guide_minigameenter.bin
+  ui/minigameui/set_minigameenterui.bin
+  ui/missionyear/set_guidemissionyear.bin
+  ui/missionyear/set_missionyear.bin
+  ui/missionyear/set_missionyearshop.bin
+  ui/msghudonui.bin
+  ui/neweventpass/set_newevent_pass.bin
+  ui/neweventpass/set_neweventpass_mission.bin
+  ui/newseasonevent/list_newseason1.bin
+  ui/newseasonevent/list_newseason2.bin
+  ui/newseasonevent/list_newseason3.bin
+  ui/newseasonevent/set_neweventdaily_season.bin
+  ui/newseasonevent/set_newseasonads.bin
+  ui/newseasonevent/set_newseasonevent.bin
+  ui/newseasonevent/set_newseasoneventpalacedaily.bin
+  ui/newseasonevent/set_newseasoneventpalacestamp.bin
+  ui/newseasonevent/set_newseasoneventpalacestampreward.bin
+  ui/newseasonevent/set_newseasoneventquest.bin
+  ui/newseasonevent/set_newseasoneventshop.bin
+  ui/newseasonevent/set_newseasonluckydraw.bin
+  ui/newseasonevent/set_newseasonluckydrawmsg.bin
+  ui/newseasonevent/top_newpalacedailyday1.bin
+  ui/notice/list_noticebasic_1.bin
+  ui/notice/list_noticelink_1.bin
+  ui/notice/list_noticeroom_1.bin
+  ui/pop/rechareitem.bin
+  ui/pop/set_popeventcardgame.bin
+  ui/pop/set_popeventtwofesmission.bin
+  ui/pop/set_popeventwishpool.bin
+  ui/pop/set_popmontlypass.bin
+  ui/pop/set_popmontlypass2.bin
+  ui/pop/set_popnew_eventdailylogin.bin
+  ui/pop/set_popscoreyear.bin
+  ui/pop/set_poptourpass.bin
+  ui/pop/set_totalrecharge.bin
+  ui/pop/totalrechareitem.bin
+  ui/profile/portrait.bin
+  ui/profile/set_playertitleslot.bin
+  ui/profile/set_primaryimageslot.bin
+  ui/profile/set_primaryoutlineslot.bin
+  ui/profile/set_userprofile.bin
+  ui/profile/set_userprofileintroduction.bin
+  ui/profile/set_userprofilenickname.bin
+  ui/profile/set_userprofileplayertitle.bin
+  ui/profile/set_userprofileprimaryimage.bin
+  ui/profile/set_userprofileslot.bin
+  ui/profilezq/frameeffect/pt_frame005.bin
+  ui/profilezq/frameeffect/pt_frame008.bin
+  ui/profilezq/frameeffect/pt_frame012.bin
+  ui/profilezq/set_friend.bin
+  ui/profilezq/set_giftfriend.bin
+  ui/profilezq/set_giftresult.bin
+  ui/profilezq/set_medal.bin
+  ui/profilezq/set_medalitemdetail.bin
+  ui/profilezq/set_playerinfo.bin
+  ui/profilezq/set_proxyplayerinfo.bin
+  ui/seasonevent/set_diceboardimagereward.bin
+  ui/seasonevent/set_diceboardimagerewardlist.bin
+  ui/seasonevent/set_diceboardimagerewardlistslot.bin
+  ui/seasonevent/set_eventchristmas.bin
+  ui/seasonevent/set_eventnewyear.bin
+  ui/seasonevent/set_eventpass_mission.bin
+  ui/seasonevent/set_seasonevent_3rd.bin
+  ui/seasonevent/set_seasonevent_amusement25.bin
+  ui/seasonevent/set_seasonevent_augsummer23.bin
+  ui/seasonevent/set_seasonevent_autumn23.bin
+  ui/seasonevent/set_seasonevent_autumn24.bin
+  ui/seasonevent/set_seasonevent_autumn25.bin
+  ui/seasonevent/set_seasonevent_beach23.bin
+  ui/seasonevent/set_seasonevent_blossom.bin
+  ui/seasonevent/set_seasonevent_blossom23.bin
+  ui/seasonevent/set_seasonevent_blossom25.bin
+  ui/seasonevent/set_seasonevent_blossom26.bin
+  ui/seasonevent/set_seasonevent_c26month8.bin
+  ui/seasonevent/set_seasonevent_christmas23.bin
+  ui/seasonevent/set_seasonevent_christmas24.bin
+  ui/seasonevent/set_seasonevent_christmas25.bin
+  ui/seasonevent/set_seasonevent_easter24.bin
+  ui/seasonevent/set_seasonevent_forest25.bin
+  ui/seasonevent/set_seasonevent_halloween23.bin
+  ui/seasonevent/set_seasonevent_halloween24.bin
+  ui/seasonevent/set_seasonevent_halloween25.bin
+  ui/seasonevent/set_seasonevent_holloween.bin
+  ui/seasonevent/set_seasonevent_jazz25.bin
+  ui/seasonevent/set_seasonevent_marine23.bin
+  ui/seasonevent/set_seasonevent_modern24.bin
+  ui/seasonevent/set_seasonevent_mountain23.bin
+  ui/seasonevent/set_seasonevent_newchaptermission.bin
+  ui/seasonevent/set_seasonevent_newyear.bin
+  ui/seasonevent/set_seasonevent_newyear23.bin
+  ui/seasonevent/set_seasonevent_newyear24.bin
+  ui/seasonevent/set_seasonevent_newyear25.bin
+  ui/seasonevent/set_seasonevent_newyear26.bin
+  ui/seasonevent/set_seasonevent_ocean24.bin
+  ui/seasonevent/set_seasonevent_pass.bin
+  ui/seasonevent/set_seasonevent_present26.bin
+  ui/seasonevent/set_seasonevent_provence23.bin
+  ui/seasonevent/set_seasonevent_sanrio26.bin
+  ui/seasonevent/set_seasonevent_santorini24.bin
+  ui/seasonevent/set_seasonevent_secretgarden23.bin
+  ui/seasonevent/set_seasonevent_semester23.bin
+  ui/seasonevent/set_seasonevent_shop.bin
+  ui/seasonevent/set_seasonevent_skyisland26.bin
+  ui/seasonevent/set_seasonevent_spring24.bin
+  ui/seasonevent/set_seasonevent_summer.bin
+  ui/seasonevent/set_seasonevent_tropical25.bin
+  ui/seasonevent/set_seasonevent_undersea25.bin
+  ui/seasonevent/set_seasonevent_undersea26.bin
+  ui/seasonevent/set_seasonevent_vacance23.bin
+  ui/seasonevent/set_seasonevent_valentine.bin
+  ui/seasonevent/set_seasonevent_valentine23.bin
+  ui/seasonevent/set_seasonevent_valentine24.bin
+  ui/seasonevent/set_seasonevent_valentine25.bin
+  ui/seasonevent/set_seasonevent_valentine26.bin
+  ui/seasonevent/set_seasonevent_wedding24.bin
+  ui/seasonevent/set_seasonevent_winter24.bin
+  ui/seasonevent/set_seasonevent_xmas.bin
+  ui/seasonevent/set_seasonevent_xmas22.bin
+  ui/seasonevent/set_seasoneventextend.bin
+  ui/seasonevent/set_seasoneventextendconfirm.bin
+  ui/set_accountmigration.bin
+  ui/set_buffinfo.bin
+  ui/set_butterfly.bin
+  ui/set_collectguest.bin
+  ui/set_copyrightsanrio.bin
+  ui/set_curtain.bin
+  ui/set_customerservice.bin
+  ui/set_customprivacycontract.bin
+  ui/set_detail.bin
+  ui/set_eleccat.bin
+  ui/set_enterguidebook.bin
+  ui/set_fakeads.bin
+  ui/set_forestexpansion.bin
+  ui/set_froggift.bin
+  ui/set_gamecenter.bin
+  ui/set_gem.bin
+  ui/set_idfa.bin
+  ui/set_input.bin
+  ui/set_intro.bin
+  ui/set_keepplace.bin
+  ui/set_login.bin
+  ui/set_mailads.bin
+  ui/set_mailads_600.bin
+  ui/set_mailani.bin
+  ui/set_maintaskguide.bin
+  ui/set_master.bin
+  ui/set_minipopup.bin
+  ui/set_minipopup_missionguide.bin
+  ui/set_minipopup_simple.bin
+  ui/set_monthlypass.bin
+  ui/set_movemode.bin
+  ui/set_nativeinvitation.bin
+  ui/set_newbieguide.bin
+  ui/set_offline.bin
+  ui/set_permission.bin
+  ui/set_picturetest.bin
+  ui/set_playground.bin
+  ui/set_popinvitation.bin
+  ui/set_probabilityview.bin
+  ui/set_progresspopup.bin
+  ui/set_purchaseconfirm.bin
+  ui/set_quit.bin
+  ui/set_recommend.bin
+  ui/set_recommendquest.bin
+  ui/set_rewardpopup.bin
+  ui/set_screenshot.bin
+  ui/set_screenshothideui.bin
+  ui/set_screenshoting.bin
+  ui/set_scrolltest.bin
+  ui/set_seasonevent_shop_filter.bin
+  ui/set_shopoptional.bin
+  ui/set_souppass.bin
+  ui/set_souppassgame.bin
+  ui/set_support.bin
+  ui/set_tracking.bin
+  ui/set_ttevents.bin
+  ui/set_unitbatching.bin
+  ui/set_updateforce.bin
+  ui/set_webview.bin
+  ui/set_weixininvitation.bin
+  ui/shareitem/bt_catgift.bin
+  ui/shareitem/bt_feedcuisine.bin
+  ui/shareitem/bt_fish.bin
+  ui/shareitem/bt_fishpicture.bin
+  ui/shareitem/bt_fishpicturerarity.bin
+  ui/shareitem/bt_fishupgrade.bin
+  ui/shareitem/bt_furniture.bin
+  ui/shareitem/bt_item_s.bin
+  ui/shareitem/bt_ltvpackageitem.bin
+  ui/shareitem/bt_packageitem.bin
+  ui/shareitem/catgift_totalrewards.bin
+  ui/shareitem/dotmark.bin
+  ui/shareitem/icon_skill.bin
+  ui/shareitem/icon_skill_tour.bin
+  ui/shareitem/icon_taste.bin
+  ui/shareitem/item_diceround.bin
+  ui/shareitem/item_wx_rc_icon.bin
+  ui/shareitem/item_wx_rc_reward.bin
+  ui/shareitem/list_event.bin
+  ui/stage/bt_reserverewards.bin
+  ui/stage/set_bonus.bin
+  ui/stage/set_collection.bin
+  ui/stage/set_enterstorage.bin
+  ui/stage/set_food.bin
+  ui/stage/set_mail.bin
+  ui/stage/set_notice.bin
+  ui/stage/set_option.bin
+  ui/stage/set_optiongraphicsguide.bin
+  ui/stage/set_picturebook.bin
+  ui/stage/set_privacycontract.bin
+  ui/stage/set_quest.bin
+  ui/stage/set_quickmenu.bin
+  ui/stage/set_storage.bin
+  ui/subgame/01_butterfly/set_subgame_01_butterfly.bin
+  ui/subgame/01_butterfly/subgamebutterfly_og.bin
+  ui/subgame/02_mole/set_subgame_02_mole.bin
+  ui/subgame/02_mole/subgamemole_og.bin
+  ui/subgame/datas/subgamedata_01_butterfly.bin
+  ui/subgame/datas/subgamedata_02_mole.bin
+  ui/subgame/enter/set_subgameenterui.bin
+  ui/subgame/guide/set_guide_subgame.bin
+  ui/subgame/reward/list_subgameperiodreward.bin
+  ui/subgame/reward/list_subgameranking.bin
+  ui/subgame/reward/set_subgamecollectreward.bin
+  ui/subgame/reward/set_subgameranking.bin
+  ui/theme/set_hiddenguest_theme1007.bin
+  ui/theme/set_hiddenguest_theme14.bin
+  ui/theme/set_hiddenguest_theme15.bin
+  ui/theme/set_hiddenshop_theme1007.bin
+  ui/theme/set_hiddenshop_theme14.bin
+  ui/theme/set_hiddenshop_theme15.bin
+  ui/theme/set_thememsg.bin
+  ui/tourtask/set_tourlevelupgrade.bin
+  ui/tourtask/set_toursouvenir.bin
+  ui/tourtask/set_toursouvenirdetail.bin
+  ui/tourtask/set_tourstorydetail.bin
+  ui/tourtask/set_tourtaskbuyspirit.bin
+  ui/tourtask/set_tourtaskbuyspirit_600.bin
+  ui/tourtask/set_tourtaskcat.bin
+  ui/tourtask/set_tourtaskcatskill.bin
+  ui/tourtask/set_tourtaskcatskilldesc.bin
+  ui/tourtask/set_tourtaskcompleteok.bin
+  ui/tourtask/set_tourtasklevel.bin
+  ui/tourtask/set_tourtaskleveldetail.bin
+  ui/tourtask/set_tourtaskmain.bin
+  ui/tourtask/tourpass_10.bin
+  ui/tourtask/tourpass_11.bin
+  ui/tourtask/tourpass_12.bin
+  ui/tourtask/tourpass_13.bin
+  ui/tourtask/tourpass_14.bin
+  ui/tourtask/tourpass_15.bin
+  ui/tourtask/tourpass_16.bin
+  ui/tourtask/tourpass_17.bin
+  ui/tourtask/tourpass_18.bin
+  ui/tourtask/tourpass_19.bin
+  ui/tourtask/tourpass_20.bin
+  ui/tourtask/tourpass_21.bin
+  ui/tourtask/tourpass_22.bin
+  ui/tourtask/tourpass_23.bin
+  ui/tourtask/tourpass_24.bin
+  ui/tourtask/tourpass_25.bin
+  ui/tourtask/tourpass_26.bin
+  ui/tourtask/tourpass_27.bin
+  ui/towermagazine/set_towermagazine.bin
+  ui/towermagazine/set_towermagazinedetail.bin
+  ui/towermagazine/set_towermagazinephoto.bin
+  ui/towermagazine/set_towermagazinereward.bin
+  ui/towermagazine/set_towermagazinerewardpreview.bin
+  ui/towermagazine/set_towermagazinesubmit.bin
+  ui/town/list_elevatoritem.bin
+  ui/town/list_townexpand.bin
+  ui/town/set_preview.bin
+  ui/town/set_previewcat.bin
+  ui/town/set_propcatalog.bin
+  ui/town/set_proppurchase.bin
+  ui/town/set_propstorage.bin
+  ui/town/set_town.bin
+  ui/town/set_towncatarrange.bin
+  ui/town/set_townexpand.bin
+  ui/town/set_townlikerank.bin
+  ui/town/set_townvisitorlists.bin
+  ui/ui_black.bin
+  ui/ui_fakeloading.bin
+  ui/ui_lazyloading.bin
+  ui/ui_loading.bin
+  ui/ui_moneyaddicon.bin
+  ui/ui_processing.bin
+  ui/ui_quicklymoveprogress.bin
+  ui/ui_rigid.bin
+  ui/ui_sharemenu.bin
+  ui/uisprite.bin
+  ui/unit/set_catchange.bin
+  ui/unit/set_catchangeconfirm.bin
+  ui/unit/set_catplay.bin
+  ui/unit/set_catswap.bin
+  ui/unit/set_catswap_filter.bin
+  ui/unit/set_deploycat.bin
+  ui/unit/set_equipinven.bin
+  ui/unit/set_equiponekeyconfirm.bin
+  ui/unit/set_fittingconfirm.bin
+  ui/unit/set_fittingroom.bin
+  ui/unit/set_fittingroom_filter.bin
+  ui/unit/set_furniturelist.bin
+  ui/unit/set_heartinfo.bin
+  ui/unit/set_screenshotitemlist.bin
+  ui/unit/set_show_telescope.bin
+  ui/unit/set_showcat.bin
+  ui/unit/set_showkittycat.bin
+  ui/unit/set_showselectcat.bin
+  ui/unit/set_skillinfo.bin
+  ui/unit/set_telescope_getstar.bin
+  ui/unit/set_unitbuff.bin
+  ui/unit/set_unitgift.bin
+  ui/unit/set_unitgoldbox.bin
+  ui/unit/set_unitinfo.bin
+  ui/unit/set_units.bin
+  ui/unit/set_units_equip.bin
+  ui/unit/set_unitstorage.bin
+
+======================================================================
+CNSUI BUNDLES (22)
+======================================================================
+  cnsui/myroom/item_my_room_slot.bin
+  cnsui/myroom/set_my_room_detail_view.bin
+  cnsui/myroom/set_myroom.bin
+  cnsui/presetroom/item_preset_slot.bin
+  cnsui/presetroom/set_preset_room_detail_view.bin
+  cnsui/presetroom/set_preset_save.bin
+  cnsui/roomstorage/item_room_storage_slot.bin
+  cnsui/roomstorage/set_room_storage.bin
+  cnsui/roomstorage/set_room_storage_apply_view.bin
+  cnsui/roomstorage/set_room_storage_detail_view.bin
+  cnsui/set_furniture_list_view.bin
+  cnsui/set_furniture_list_view_item.bin
+  cnsui/set_guide_showroom.bin
+  cnsui/set_nonfurniture_list_view.bin
+  cnsui/set_room_code_input.bin
+  cnsui/set_tag_list_view.bin
+  cnsui/showroom/item_show_room_slot.bin
+  cnsui/showroom/item_showroom_storage_slot.bin
+  cnsui/showroom/set_show_room_detail_view.bin
+  cnsui/showroom/set_show_room_detail_view_re.bin
+  cnsui/showroom/set_showroom.bin
+  cnsui/showroom/set_showroom_re.bin
+
+======================================================================
+COMMON/PREFABS/ (7)
+======================================================================
+  common/prefabs/bird1.bin (65KB)
+  common/prefabs/cat1.bin (13KB)
+  common/prefabs/giftbox.bin (11KB)
+  common/prefabs/kittycat1.bin (12KB)
+  common/prefabs/line_normal.bin (5KB)
+  common/prefabs/mouse.bin (10KB)
+  common/prefabs/room.bin (5KB)
+
+======================================================================
+COMMON/ANIM/ (26)
+======================================================================
+  common/anim/allot.bin (6KB)
+  common/anim/balloon_float.bin (11KB)
+  common/anim/bingo_cat.bin (6KB)
+  common/anim/bingo_column.bin (6KB)
+  common/anim/bingo_diagonal.bin (6KB)
+  common/anim/bingo_row.bin (6KB)
+  common/anim/cat1.bin (1356KB)
+  common/anim/cat_spring.bin (5KB)
+  common/anim/cat_tower.bin (159KB)
+  common/anim/cooksoup.bin (7KB)
+  common/anim/crain.bin (7KB)
+  common/anim/creat.bin (5KB)
+  common/anim/dice_cat_num.bin (6KB)
+  common/anim/dice_cat_show.bin (6KB)
+  common/anim/floating.bin (6KB)
+  common/anim/frog.bin (5KB)
+  common/anim/kittycat.bin (169KB)
+  common/anim/pod_juice.bin (6KB)
+  common/anim/rot_y_slow.bin (7KB)
+  common/anim/scale_bounce.bin (5KB)
+  common/anim/shake_roop.bin (6KB)
+  common/anim/shopcat_idle.bin (5KB)
+  common/anim/shopcat_tail.bin (6KB)
+  common/anim/show.bin (5KB)
+  common/anim/stepgacha_cat.bin (6KB)
+  common/anim/stepgacha_cat_idle.bin (7KB)
+
+======================================================================
+MANAGER/ (5)
+======================================================================
+  manager/adaptermanager.bin (14KB)
+  manager/assetmanager.bin (509KB)
+  manager/resourcemanager.bin (997KB)
+  manager/soundentitymanager.bin (539KB)
+  manager/systemmanager.bin (6107KB)
+
+======================================================================
+SCENES/ (2)
+======================================================================
+  scenes/cattower.bin (170KB)
+  scenes/main.bin (1037KB)
+
+======================================================================
+SHADER/ (1)
+======================================================================
+  shader/shader.bin (1622KB)

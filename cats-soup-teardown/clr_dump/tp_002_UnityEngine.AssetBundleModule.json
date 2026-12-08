@@ -1,0 +1,140 @@
+{
+ "assembly": "UnityEngine.AssetBundleModule",
+ "types": [
+  {
+   "ns": "UnityEngine",
+   "name": "AssetBundle",
+   "kind": "class",
+   "base": "UnityEngine.Object",
+   "fields": [],
+   "methods": [
+    "returnMainAsset(bundle)",
+    "UnloadAllAssetBundles(unloadAllObjects)",
+    "GetAllLoadedAssetBundles_Native()",
+    "GetAllLoadedAssetBundles()",
+    "LoadFromFileAsync_Internal(path, crc, offset)",
+    "LoadFromFileAsync(path)",
+    "LoadFromFileAsync(path, crc)",
+    "LoadFromFileAsync(path, crc, offset)",
+    "LoadFromFile_Internal(path, crc, offset)",
+    "LoadFromFile(path)",
+    "LoadFromFile(path, crc)",
+    "LoadFromFile(path, crc, offset)",
+    "LoadFromMemoryAsync_Internal(binary, crc)",
+    "LoadFromMemoryAsync(binary)",
+    "LoadFromMemoryAsync(binary, crc)",
+    "LoadFromMemory_Internal(binary, crc)",
+    "LoadFromMemory(binary)",
+    "LoadFromMemory(binary, crc)",
+    "ValidateLoadFromStream(stream)",
+    "LoadFromStreamAsync(stream, crc, managedReadBufferSize)",
+    "LoadFromStreamAsync(stream, crc)",
+    "LoadFromStreamAsync(stream)",
+    "LoadFromStream(stream, crc, managedReadBufferSize)",
+    "LoadFromStream(stream, crc)",
+    "LoadFromStream(stream)",
+    "LoadFromStreamAsyncInternal(stream, crc, managedReadBufferSize)",
+    "LoadFromStreamInternal(stream, crc, managedReadBufferSize)",
+    "Contains(name)",
+    "Load(name)",
+    "Load(name)",
+    "Load(name, type)",
+    "LoadAsync(name, type)",
+    "LoadAll(type)",
+    "LoadAll()",
+    "LoadAll()",
+    "LoadAsset(name)",
+    "LoadAsset(name)",
+    "LoadAsset(name, type)",
+    "LoadAsset_Internal(name, type)",
+    "LoadAssetAsync(name)",
+    "LoadAssetAsync(name)",
+    "LoadAssetAsync(name, type)",
+    "LoadAssetWithSubAssets(name)",
+    "ConvertObjects(rawObjects)",
+    "LoadAssetWithSubAssets(name)",
+    "LoadAssetWithSubAssets(name, type)",
+    "LoadAssetWithSubAssetsAsync(name)",
+    "LoadAssetWithSubAssetsAsync(name)",
+    "LoadAssetWithSubAssetsAsync(name, type)",
+    "LoadAllAssets()",
+    "LoadAllAssets()",
+    "LoadAllAssets(type)",
+    "LoadAllAssetsAsync()",
+    "LoadAllAssetsAsync()",
+    "LoadAllAssetsAsync(type)",
+    "AllAssetNames()",
+    "LoadAssetAsync_Internal(name, type)",
+    "Unload(unloadAllLoadedObjects)",
+    "UnloadAsync(unloadAllLoadedObjects)",
+    "GetAllAssetNames()",
+    "GetAllScenePaths()",
+    "LoadAssetWithSubAssets_Internal(name, type)",
+    "LoadAssetWithSubAssetsAsync_Internal(name, type)",
+    "RecompressAssetBundleAsync(inputPath, outputPath, method, expectedCRC, priority)",
+    "RecompressAssetBundleAsync_Internal(inputPath, outputPath, method, expectedCRC, priority)",
+    "RecompressAssetBundleAsync_Internal_Injected(inputPath, outputPath, method, expectedCRC, priority)"
+   ]
+  },
+  {
+   "ns": "UnityEngine",
+   "name": "AssetBundleCreateRequest",
+   "kind": "class",
+   "base": "UnityEngine.AsyncOperation",
+   "fields": [],
+   "methods": [
+    "SetEnableCompatibilityChecks(set)",
+    "DisableCompatibilityChecks()"
+   ]
+  },
+  {
+   "ns": "UnityEngine",
+   "name": "AssetBundleLoadingCache",
+   "kind": "class",
+   "base": "System.Object",
+   "fields": [],
+   "methods": []
+  },
+  {
+   "ns": "UnityEngine",
+   "name": "AssetBundleManifest",
+   "kind": "class",
+   "base": "UnityEngine.Object",
+   "fields": [],
+   "methods": [
+    "GetAllAssetBundles()",
+    "GetAllAssetBundlesWithVariant()",
+    "GetAssetBundleHash(assetBundleName)",
+    "GetDirectDependencies(assetBundleName)",
+    "GetAllDependencies(assetBundleName)",
+    "GetAssetBundleHash_Injected(assetBundleName, ret)"
+   ]
+  },
+  {
+   "ns": "UnityEngine",
+   "name": "AssetBundleRecompressOperation",
+   "kind": "class",
+   "base": "UnityEngine.AsyncOperation",
+   "fields": [],
+   "methods": []
+  },
+  {
+   "ns": "UnityEngine",
+   "name": "AssetBundleRequest",
+   "kind": "class",
+   "base": "UnityEngine.ResourceRequest",
+   "fields": [],
+   "methods": [
+    "GetResult()"
+   ]
+  },
+  {
+   "ns": "UnityEngine",
+   "name": "AssetBundleUnloadOperation",
+   "kind": "class",
+   "base": "UnityEngine.AsyncOperation",
+   "fields": [],
+   "methods": []
+  }
+ ]
+}

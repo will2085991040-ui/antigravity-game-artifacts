@@ -1,0 +1,512 @@
+=== 04_rooms_and_tower (135 types) ===
+
+[class] DecorateObj : System.Object
+  Fields: _trans, _spr, _isActive, _pos, _resIndex, arrNightEffect
+
+[class] DesignFurnitureData : System.Object
+  Fields: assetIndex, num, ownerId, ownerType, channelType
+
+[class] Entity_Furniture : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_Storage_item : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_ThemeDecorate : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindAllBytheme(theme, mapSize)
+
+[class] Entity_TowerInfo : UnityEngine.ScriptableObject
+  Fields: list, _dicLevelValues
+  Methods: GetLevelValue(type, level), GetLength(type)
+
+[class] Entity_TowerMagazine : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_TowerMagazineReward : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindAllByType(season, type)
+
+[class] Entity_TowerMagazineShop : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_TowerProp : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] FittingRoomSortType : System.Object
+  Fields: btn, select
+
+[class] FurnitureArea : UnityEngine.MonoBehaviour
+  Fields: myTransform, minX, maxX, minY, maxY
+  Methods: Awake(), IsInside(_pos)
+
+[class] FurnitureData : System.Object
+  Fields: _assetIndex, _count, _assetType
+  Methods: UpdateData(data)
+
+[struct] GridInfo : System.ValueType
+  Fields: GridCoord, X, Y
+
+[class] GridState : System.Object
+  Fields: IsShow, GridCoord
+
+[class] MoveModeCMD_KeepAllWork : System.Object
+  Fields: m_TargetList
+  Methods: Execute(_callback), Undo(_callback)
+
+[class] MoveModeCMD_KeepOut : System.Object
+  Fields: m_TargetWork, m_TargetWorkPos
+  Methods: Execute(_callback), Undo(_callback)
+
+[class] MoveModeCMD_KeepWork : System.Object
+  Fields: m_TargetWork, m_TargetWorkPos
+  Methods: Execute(_callback), Undo(_callback), IsTargetPositionOccupied()
+
+[class] MoveModeCMD_MoveWork : System.Object
+  Fields: m_TargetWork, m_TargetWorkPos
+  Methods: Execute(_callback), Undo(_callback), IsTargetPositionOccupied()
+
+[class] MoveModeCMD_SwapWork : System.Object
+  Fields: m_TargetWork_A, m_TargetWorkPos_A, m_TargetWork_B, m_TargetWorkPos_B
+  Methods: Execute(_callback), Undo(_callback)
+
+[class] PacketMyRoomList : System.Object
+  Fields: slot, room_code, like, delete_reserved
+
+[class] PresetData : System.Object
+  Fields: slot_num, app_version, room_data, is_regist, expire_date, tag_1, tag_2, thumbnailData, code, likeCount, delete_reserved, user_nickname, user_profile_primary_icon, user_profile_frame
+  Methods: SetRegistData(room_code, expire), SetExpireDate(expire, is_delete_reserved), IncreaseLikeCount()
+
+[class] PresetRoomData : System.Object
+  Fields: furniture, room_floor, room_wall
+
+[class] PropData : System.Object
+  Fields: assetIndex, haveCount
+
+[class] Props_DynamicDirecting : UnityEngine.MonoBehaviour
+  Fields: Animation, Animator, Normalized_TransitionDuration, Default_State_Name, Anim_PlayAutomatic, _tool, tool_Parent [prop], tool_Pos [prop], tool_Rot [prop], _tool_TargetParts, Tool_Move_Automatic, Tool_Move_Teleport
+  Methods: Awake()
+
+[class] RoomData : System.Object
+  Fields: _assetIndex, _pos, _dir, _layer, _lock
+  Methods: UpdateData(jsObj)
+
+[class] RoomEditMode_SendBack : System.Object
+  Fields: selectHelper, preLayer
+  Methods: Execute(_callback), Undo(_callback)
+
+[class] RoomEditMode_SendBackward : System.Object
+  Fields: selectHelper, preLayer
+  Methods: Execute(_callback), Undo(_callback)
+
+[class] RoomEditMode_SendFoward : System.Object
+  Fields: selectHelper, preLayer
+  Methods: Execute(_callback), Undo(_callback)
+
+[class] RoomEditMode_SendFront : System.Object
+  Fields: selectHelper, preLayer
+  Methods: Execute(_callback), Undo(_callback)
+
+[class] RoomEditMode_SendMove : System.Object
+  Fields: selectHelper, selectPos
+  Methods: Execute(_callback), Undo(_callback)
+
+[class] RoomFurnitureData : System.Object
+  Fields: assetIndex, pos_x, pos_y, pos_z, dir, layer
+  Methods: ToPosVector3()
+
+[class] SpawnTower : .SpawnRoot
+  Fields: instance, lastUnitIndex, shaoBaTrans, pt_shaoBa
+  Methods: Awake(), Start(), OnDestroy(), CapturePortraits_Coroutine(), SetUp_PortraitAll(), SetSampleBodyTransform(_pos, _rot, _animOn, _childRot, _worldPos, _showPet), ReadySampleCat(), RemovePortrait(_unit), ChangeEquip(_unit, _asset, slotIndex, _otherCheck, doSortEquip), UnEquipAndRefreshBody(_unit, _dataReset), RemovePortrait(unitIndex), TimeFlow(isFirstLoop), UpdateData(isCalledFromOnApplicationFocus), RefreshSampleCat(_catTypeIndex, _isKitty, hatEquipAssetIndex, clothEquipAssetIndex, accessoryEquipAssetIndex), ResetSampleCat(_catTypeIndex, _isKitty), OnReconnect(), OnPortraitLoadEquip(_index, uiTex, complete), GetPortrait_Coroutine(_unit, uiTex, complete), ChangeEquipUI(_unit, _asset, slotIndex, _otherCheck), ShowCleanTowerEf(_action)
+
+[class] StorageButton : System.Object
+  Fields: button, text, grayImgs, grayTextures, onoffObjs
+
+[class] TowerAnimationListener : UnityEngine.MonoBehaviour
+  Fields: coroutine_RotateYAxis, Anim, Unit, FocusTower_InteractionPoint, _default_Body_Mat, _insideWater_Mat, _isUpdateFixedPositionOrRotation, _fixedPosition, _fixedRotation
+  Methods: RotateYAxis_Coroutine(time), Random(min, max), MaxIntegerRandom(maxValue), LoopAnimation(stateName, normalizedTransitionDuration, loopMinTime, loopMaxTime), SetTwinkle(view), Sample_WaterOut(), FixPositionOrRotation(waitTime, isPause), Update(), LateUpdate(), Sample_TurnOnWaterTap(), Sample_Sleep(), Sample_WaterIn(slice), Sample_ChangeSlice(slice), Sample_Idle(maxValue), GetDynamicDirecting(), Start_PropAnimation(animName), Stop_PropAnimation(), PropTool_To_Unit(speed), PropTool_To_Prop(speed), pt_A_tv_start(), pt_B_light01_start(), pt_B_bed01_start(), pt_A_speaker_start(), pt_A_light01_full(), pt_A_display01_full(), pt_A_display02_full(), pt_A_chair03_start(), pt_A_chair04_start(), pt_A_display03_full(), pt_B_bed03_end(), pt_B_bed03_idle(), pt_B_light02_full(), pt_B_desk01_start(), pt_B_desk01_start2(), pt_A_display04_full(), pt_A_display05_full(), pt_A_chair05_start(), pt_B_display01_idle(), pt_B_display01_end(), pt_A_chair06_idle(), pt_B_display02_full(), pt_A_bed04_idle(), pt_A_bed04_end(), pt_B_bed04_start(), pt_B_bed04_end(), pt_B_desk03_start(), pt_B_display03_full(), pt_A_desk01_full(), pt_B_display01_start(), B_display05_end(), pt_B_display07_full(), pt_B_display09_start(), pt_B_display10_start(), pt_A_scratcher_full(), pt_B_display12_full(), pt_B_display13_full(), pt_B_display15_full(), pt_B_display17_idle(), BongTestEnd(waitTime), AnimEvent_CloseCatEyes(), AnimEvent_ReOpenCatEyes(), AnimEvent_StartRotateYAxis(time), pt_zq_cat_qiao010_idle(), pt_zq_cat_dian_start(), pt_zq_cat_dian_idle()
+
+[class] TowerCallType : System.Object
+  Fields: None, Friend, LikeRank, VisitorLists, RandomTower
+
+[class] TowerMagazineConst : System.Object
+  Fields: UploadSeasonCDN, UploadTopCDN, DesignWidth, DesignHeight, TowerMagazineRewardType1, TowerMagazineRewardType2, TowerMagazineRewardType3
+  Methods: GetSeasonCdnUrl(), GetTopCdnUrl()
+
+[class] TowerMagazineShopType : System.Object
+  Fields: type, ltAssetShop
+
+[class] TowerObjInfo : System.Object
+  Fields: Info, trans [prop], OrignalRotations, OrignalScales
+  Methods: SetOrignalTrans(transform)
+
+[class] TowerUserDataExtention : System.Object
+  Fields: LeftScale
+  Methods: ChangeRotation(info), UpdateLocalScale(info, transform, towerObjInfo)
+
+[class] TowerVisitData : System.Object
+  Fields: _visitMode, _visitID, _visitName, _callType
+  Methods: SetVisitInfo(mode, id, name, callType), ClearVisitInfo(), CallUIAction(customType), IsOwnerVisitMode()
+
+[class] TowerVisitMode : System.Object
+  Fields: Owner, Guest
+
+[class] Tower_Control : System.Object
+  Fields: Manager [prop], UserData [prop], DB [prop], Stage [prop], speed, hit_position, originCamPos, targetCamPos, mainCam, camTrans, keyDown, screenRatio, startCamSize, minCamSize, maxCamSize, limitSize, startControl, inputPos_s, ray, castHit, dragOn, isOverUI, objectTouch, moveMode, multiTouch, arrangementMode, dragObject, _touchObjCoord, _touchObjPos, inputPos, escapeOn, _lastCastHitTrans, lastCamPos, lookAtMode, coLookAtCam, selectWork
+  Methods: SetModule(manager, db, towerUserData, stage), Remake(), StartCam(), OnUpdate(), MoveSelectObject(checkLastCell), ObjectTouchOn(coord, roundPos), ObjectTouchOff(), SetMaxCamSize(), SetLimitCamSize(areaLevel, check), GetCamLocalPos(), GetCamlPos(), SetCursorOff(), SetCursorOn(_pos), SetArrangementMode(_on), SetMoveMode(_on), CancelSelect(_force), SetTargetCamPos(_pos), MoveModeOn(), MoveModeOff(), LeftMouseDrag(_inputPos, moveCam), SetCamParentPos(), CheckTargetCamPos(), IsLookAtMode(), LookAtModeOff(), LookAtModeOn(_target, _finishCB), LookAtCamCoroutine(_target, _finishCB), SetCatVolume(_vol), KeepBuild(), CleanUp()
+
+[class] Tower_DB : UnityEngine.ScriptableObject
+  Fields: Manager [prop], UserData [prop], DB [prop], Default_CamParentPos, GridValidColor, GridInvalidColor, GridWorkingColor, GridEmptyColor, GridSideColor, EnableArrange, DisableArrange, UnitMoveSpeed, UnitFirstActionMinWaitTime, UnitFirstActionMaxWaitTime, UnitInteractionPointMoveRate, Constants, Interval_Diff
+  Methods: SetModule(manager, db, towerUserData), CellCount(level)
+
+[class] Tower_InteractionPoint : UnityEngine.MonoBehaviour
+  Fields: InteractionName, IsMirrorAnimation, ChangeColor, Tower_PropsInfo
+  Methods: GetInteractionName(), Equals(other), GetHashCode(), IsPropsInteracting()
+
+[class] Tower_Manager : UnityEngine.MonoBehaviour
+  Fields: IsEnterFadeRunning, IsAutoPropShopRequested, s_instance, Props, Stage, Control, T_Units, DB, UserData, MyAudio, navMeshBuilder, UnitFactory, Cat_Origin, CatController, GridTemplete, StructRoot, TileRoot, TileSide_Root, OutBound_Root, BG_FurnitureRoot, CP_FurnitureRoot, LW_FurnitureRoot, RW_FurnitureRoot, F_DotRoot, LW_DotRoot, RW_DotRoot, MainCam_BgCanvas, MainCam_Bg, Grids, SideGrids, GridsCollider, _cor_navMesh, targetTrans, targetInfo, tempTrans, tempInfo, ExistSlots, CheckSlots, Select_Prop_Mat, InsideWater_Mat, CurrentLayer [prop], m_CheckValidList, s_Bottom_Btn_Default, s_Bottom_Btn_Storage, originInfo
+  Methods: IsCatTowerIntroTutorialIndex(index), Awake(), Start(), DelayRefreshNavMesh(), Update(), LateUpdate(), RefreshNavMesh(), SetExistField(coord, objectHeight, ignoreInfo), FindEnablePos(coord, objectInfo), Calculate_DefaultPos(coord, objectSize), ChangeRotation(isTemp), ArrangementTemp(), ReadyArrangementProp(assetIndex), ReadyArrangementProp(asset), ReadyArrangementProp(asset, pos), CompareFloorCount(objectInfo), SetBackground(asset), LoadTextureDelegate(tex), GetPropRoot(gridCoord), FindNearPos(coord, objectSize, lastPos), ReadyArrangementProp_Inner(gridCoord, asset, lastPos), CancelReadyBuild(combineDot), CheckArrangePropColor(modeIndex, trans, objInfo), GetObjectType(objectInfo), SetArrangementMode(setModeOn, moveMode), EqualTrans(moveMode, trans), Change_WallSide(moveMode), TargetCoord(moveMode), RefreshTempTrans(roundPos), RefreshTargetTrans(roundPos), Apply_ArrangementTarget(objInfo, dataInfo), CheckPropQuantity(lastInfo), Cancel_ArrangementTarget(dataInfo), StoreTarget(dataInfo), AskStoreAll(), StoreAllObject(), TargetMoveMode(objInfo), IsSelectObject(), SetTargetTrans(gridCoord, roundPos), CurrentLayerUserData(), ChangeLayer(floor), Append_Cell(layer), Append_Layer(layer), Append_CatCount(layer), In_CatCount(layer), In_CatTower(layer, unitIndex), Out_CatTower(unitIndex), Play_CatMeow(index), RemakeCoord(coord), Modify_ShowCelCellArea(level), Restart(), GetShowLayer(), CalcObjectCount(list, layer), GetTowerObjectCount(layer)
+
+[class] Tower_MapCombine : UnityEngine.MonoBehaviour
+  Methods: CombineTiles(parentNode, map_ogs, objectName, destoryChild, material, assetName), newSubMesh(parentNode, combine, mat)
+
+[class] Tower_Props : System.Object
+  Fields: Manager [prop], UserData [prop], DB [prop], Stage [prop], loadTowerPropsPrefabIndex, _leftObjInfos, _rightObjInfos, _dotlwObjInfos, _dotrwObjInfos, _checkList, _baseObjInfos, _carpetObjInfos, _dotfObjInfos, _checkListFloor
+  Methods: SetModule(manager, db, towerUserData, stage), Remake(), MeshOnOff_DotCoord(coord, enable), IsDot_MeshEnable(dotInfo), Set_MeshEnable(dotInfo, enable), Get_Dot_MeshRenderer(dotInfo), MeshOff_IfOn(), CombineDot(gridCoord, curFloor), Remake(gridCoord, combineDot), AddLoadPropResName(lstResName, curFloor, lstUserDataObjectInfo, lstTowerObjInfos), LoadPropResBeforeRemake(gridCoord, combineDot), OnRemake(gridCoord, combineDot), LoadProp(info), Remove_TowerPropObject(towerObj), OnUpdate(), GetWallExistField(coord, objectHeight, ignoreInfo), GetWallTowerObjInfo(gridCoord, roundPos), GetWallTowerObjInfo(targetTrans), FindTowerObject(list, targetTrans), WallObjectColliderActive(isOn), GetAllInteraction_PropsInfo(), GetInteractionPoints(), GetFloorExistField(coord, objectHeight, ignoreInfo), GetFloorTowerObjInfo(gridCoord, roundPos), FloorObjectColliderActive(isOn), GetAllObjInfo(), CleanUp()
+
+[class] Tower_PropsInfo : UnityEngine.MonoBehaviour
+  Fields: navMeshSourceTags, ChangeRotaionWhenMirrorRotation, ChangeScaleWhenMirrorRotation, InterationRemoveBox, IsInteracting [prop], AssetIndex, InteractionPoints, _entity, meshRenderers, spriteRenderers, _defaultMaterials, _changeMaterial, _changeColor, ColorSpeed, _collider, coTimeFlow, DynamicDirecting [prop]
+  Methods: SetIsInteracting(interactionPoint, towerAnimationListener, rhs), OnDrawGizmos(), Awake(), OnDestroy(), SetMaterial(mat), ChangeMaterial(mat), SetColor(color), InitMaterial(), TimeFlow()
+
+[class] Tower_Stage : System.Object
+  Fields: Manager [prop], UserData [prop], DB [prop], _gridState, SelectCell_Pos [prop], SelectInfo [prop], _oneLineCellCount, EndFloorX [prop], EndFloorY [prop], EndLeftWallX [prop], EndRightWallX [prop], EndWallY [prop], UnitFactory, Units, _currentFrameRay, GroundCollDiff, _groundCollider, OutBoundCount, _validFloorCell, _heightFloorCell, pool_grid, keyDown, _checkInfo, m_LastWallIndex
+  Methods: SetModule(manager, db, towerUserData), InitStructRoot(), ForEachGrid(gridCoord, callback), RoundPos(coord, localPos), RoundPos(localPos), GlobalPosToRoundPos(coord, globalPos, targetCoord), GamePosition(coord, x, y, forceEdgeMode, cellSize), RemoveOldData(), Remake(), SetValidFloorCell(), SetHeightFloorCell(height, checkDots), GetGridDisplayCondition(objectInfo, targetPos, check), GetGridDisplayCondition(x, y), GetGridColor(condition), GetGridType(condition), CheckGridCollision(x, y, isActive), ShowStructChild(cIndex, show), DisplayGrid(isShow, gridCoord), UpdateGrid(), OnUpdate(), CheckEnablePos(info, targetPos), CanArrangement(objectInfo), MakeStruct(mode), MakeGrid(), FullMakeFloorEdge(layerUserData, bForce), ChangeFloorEdge(layerUserData), CleanUp()
+
+[class] Tower_Unit : .Unit
+
+[class] Tower_Units : System.Object
+  Fields: Manager [prop], UserData [prop], DB [prop], Stage [prop], UnitFactory, Units, _woringUnitCoroutine, ValidCells, _validCellsRandom, InteractionPoints
+  Methods: SetModule(manager, db, towerUserData, stage), SuhuffleCells(list), Remake(), SetInteractionPoints(), StopAllUnitWorking(), OnUpdate(), IsValidInterationPoint(InteractionPoint, maxPosition, infos), MoveCat(unit, destPos, needLook, lookDirection, firstMovePos, isInteracting, checkStop, backUpPos), WorkUnit(_unitData, spawnCellX, spawnCellY), CreateUnit(_unitData, spawnCellX, spawnCellY), Teleport(unit, cellX, cellY), HideCats(hideCat), GetUnitByIndex(index), CleanUp()
+
+[class] Tower_UserData : System.Object
+  Fields: Manager [prop], UserData [prop], DB [prop]
+  Methods: SetModule(manager, db, towerUserData), AddPropData(assetIndex, count, free), AddObjectInfo(info), RemoveObjectInfo(info), RemoveAllObjectInfo(layerIndex), CanArrangement(assetIndex), GetArrangeCount(assetIndex), GetArrangeCount(asset), GetLayerData(floor), Append_Layer(floor), Append_Cell(floor), Append_CatCount(floor), AppendState_Layer(floor), AppendState_Cell(floor), AppendState_CatCount(floor), ChangeInteriorData(floor, type, assetIndex), SetDefaultInteriorData(floor), Modify_ShowCelCellArea(floor, level), HavePropDatasFind(index)
+
+[class] Tower_UserDataGuest : .Tower_UserData
+  Fields: removeAllCoords, changedPropTypes
+  Methods: AddPropData(assetIndex, count, free), AddObjectInfo(info), RemoveObjectInfo(info), RemoveAllObjectInfo(layerIndex), CanArrangement(assetIndex), GetArrangeCount(assetIndex), GetArrangeCount(asset), GetLayerData(floor), Append_Layer(floor), Append_Cell(floor), Append_CatCount(floor), AppendState_Layer(floor), AppendState_Cell(floor), AppendState_CatCount(floor), ChangeInteriorData(floor, type, assetIndex), SetDefaultInteriorData(floor), Modify_ShowCelCellArea(floor, level), HavePropDatasFind(index)
+
+[class] Tower_UserDataOwner : .Tower_UserData
+  Fields: changedPropTypes
+  Methods: AddPropData(assetIndex, count, free), AddObjectInfo(info), RemoveObjectInfo(info), RemoveAllObjectInfo(layerIndex), CanArrangement(assetIndex), GetArrangeCount(assetIndex), GetArrangeCount(asset), GetLayerData(floor), Append_Layer(floor), Append_Cell(floor), Append_CatCount(floor), AppendState_Layer(floor), AppendState_Cell(floor), AppendState_CatCount(floor), ChangeInteriorData(floor, type, assetIndex), SetDefaultInteriorData(floor), Modify_ShowCelCellArea(floor, level), HavePropDatasFind(index)
+
+[class] UIFittingRoomMainFilterSlot : UnityEngine.MonoBehaviour
+  Fields: panelSelect, btn, tween
+  Methods: SetSelect(isSelect), TweenAsync()
+
+[class] UIStorageFilterSlot : UnityEngine.MonoBehaviour
+  Fields: btn, select, text, icon
+  Methods: SetText(resName), SetUI(resName), Init(callback), SetSelect(isSelect)
+
+[class] UI_EnterCatTower : UnityEngine.MonoBehaviour
+  Fields: enterDoor_og, enterDoor, bt_open, doorAnim, doorInnerAnim, set_extUI, set_room, set_innerBg, set_core, isInside, showing, bAutoOpen, lb_openTips, _actionDone, _openTips
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetData(bAutoOpen, bAutoPropShop, action, openTips), GoInside(), GoOut(), OpenDoor(), CloseAction()
+
+[class] UI_EnterStorage : UnityEngine.MonoBehaviour
+  Fields: catPos
+  Methods: OnStartUI(), OnCloseUI(), OnClick_Item(), OnClick_Furniture(), OnClick_TowerProp(), OnClick_Work(), OnClick_Forest(), OnClick_Guide()
+
+[class] UI_EventGuideController_Netflix : UnityEngine.MonoBehaviour
+  Methods: Awake()
+
+[class] UI_FittingRoom : UnityEngine.MonoBehaviour
+  Fields: btn_Apply, btn_Guide, tutorialFinger, item, wrapContent, panelNoList, slotCount, column, mainTabs, mainTabPanel, mainTabBg, searchInput, btnResetSearch, btnFilter, filterCount, btnSort, iconSort, btnCloseSortType, panelSortType, _sortTypes, set_name, lb_name, lb_catType, set_left, equipSlot, equipParent, equipSlotGrid, btn_Bookmark, set_right, btn_Recommend, btn_ChangeCat, btn_TouchCat, _dragArea, lightObjs, btn_random, btn_HideUI, spr_HideUI, btn_ScreenShot, _inactivedWhenOnScreenShot, _validTransforWhenScreenOn, sprite_bg, cam_size, cam_x, cam_y, cam_width, cam_height, _equipDragRotateSpeed, _fittingroomCatRoot, _fittingroomCat, _fittingroomKittyCat, _coAction, _lastMouseX, _randomAniName, _isShowUI, _coHideUI, MoveTime, _ui_moveTime, _lastRecommedIndex, _datas, _showSortType, MainFilterCountExceptAll, _targetUnit, _dummyUnit, _isKitty, _originEquipSlot, CurrentTutorial [prop], _btnResetEquip, _fittingRoomSignRes, _coLightOn, _coTutorialFinger, alreadyEquip, Default_SampleBody_Scale, _coCatAnim, _isDonCallHideInit, startPosesA, startPosesB
+  Methods: Awake(), Awake_List(), Awake_Equip(), OnStartUI(), CoLightOn(), CheckTutorial(), CoTutorialFinger(), OnCloseUI(), Set(), SetUnit(), Start_List(), Start_Equip(), CopyUnitDataForDummy(src), OnClick_Apply(), ProcessEquip(tryUneuipSlot, tryEquipSlot), CheckOtherEquip(equipData), RefreshData(), IsMatchMainFilter(asset, filter), CustomSort(), ShowUI(), SetItemData(go, wrapIndex, realIndex), SyncMainTabsSelectionFromFilter(), OnMainFilter(index), OnSubmit_Search(), OnClick_Filter(), OnClick_Sort(), OnValueChange_Sort(idx), SetFilterCount(), SetSortType(), RefreshIconSortScale(), OnClick_PopupDetail(assetIndex), RefreshListKeepingScrollPosition(), RefreshSearchResetButton(), IsPointerOverDragArea(inputPos), ActionCoroutine(), CheckFittingRoomCat(), HideFittingRoomCat(), SetSampleCat(body, _pos, _rot, _animOn, _childRot, _worldPos, _showPet), RefreshSampleCat(isTargetToo), RefreshEquipUI(), SetName(), SetBookMarkButton(), ShowEquipIcon(), OnClick_Bookmark(), OnClick_Equip(), OnClick_ChangeCat(), ChangeTargetUnit(unit), OnClick_Recommand(), ValidTwoAcce(acce1, acce2), CoCatAnim(isRandom), OnClick_EquipReset(), OnClick_TouchCat(), OnCatDragTutorialProgress(), OnClick_UIHide(), OnClick_ScreenShot(), OnUI_ScreenshotClose(), ScreenshotCloseAsync(), SaveUnitData(), SetHideUISprite(), SideUIControl(direct), StartHideUI(hideSide, startTime, direct), OnClick_Random(), PreLoadEquip(_unit, isTargetToo), TryRefreshSampleCat(isTargetToo), ProcessEquipSuccess(catId)
+
+[class] UI_FittingRoom_filter : UnityEngine.MonoBehaviour
+  Fields: uiToggles_Category, uiToggles_Equipped, uiToggles_Owned, clearFilter, btnYes, btnNo, beforeSelectedFilter_Category, curSelectedFilter_Category, beforeSelectedFilter_Equipped, curSelectedFilter_Equipped, beforeSelectedFilter_Owned, curSelectedFilter_Owned, returnFunc, bClickYes
+  Methods: Awake(), OnCloseUI(), SetData(selectedFilter, selectedFilter_owned, selectedFilter_equipped, callBack), SetUI_Category(), SetUI_Owned(), SetUI_Equipped(), OnValueChange_Category(idx), OnValueChange_Onwed(idx), OnValueChange_Equipped(idx)
+
+[class] UI_FurnitureList : UnityEngine.MonoBehaviour
+  Fields: m_WrapContent, m_Item, m_KeepIcon, m_List, m_Action, maxItemCount, column, PrevScrollPosition [prop]
+  Methods: Awake(), OnDisable(), OnStartUI(), OnCloseUI(), ShowUI(), SetList(keepIcon, list, action), SetItemData(go, wrapIndex, realIndex), SetSlotData(trans, index), SelectFurniture()
+
+[class] UI_FurnitureShop : UnityEngine.MonoBehaviour
+  Fields: itemPrefab, itemRoot, refreshButton, dialogueLabel, remainTimeLabel, refreshPopup, shopList, myWork, timeFlowCoroutine, coTimeFlow, bt_ads, lb_num, furniture_TutorialView, isRefreshTimeFlow, getRefreshFurnitureTimeCoroutine, firstVisit, readyAdsOn, remainSecond, nextTime, ltv_Root, coroutine_CheckCoinPackage
+  Methods: Awake(), OnStartUI(), ShowUI(_buy), ShowFurniture(), BuyNow(), UIOn_MiniPopup(), SetDialogue(_state), OnClickCurrentValueInit(), RefreshPopupSetting(), OnClickRefresh(), OnClickAds(), OnClickCoin(), OnClickBlack(), UIOn_Catalog(), UIOn_Sell(), UIOn_Guide(), OnRefreshUI(_buy), OnCloseUI(), TimeFlowRefresh(), CalculateRefreshCount(), CalculateRefreshTime(), ShowAdsButton(), TimeFlow(), GetRefreshFurnitureTime(), OnCheckCoinPackage(), BuyCoinPackage(), RefreshUI(), CheckCoinPackage(), StopCheckCoinPackage(), OnReconnect()
+
+[class] UI_FurnitureShopCatalog : UnityEngine.MonoBehaviour
+  Fields: wrapContent, item, orderTrans, infoLabel, toggle, toggle_Thumb, toggle_Bg, toggle_Outline, toggle_Label, tabCount, asset_furniture, furniture_basic, slotCount, column, isBuy, coTimeFlow, showBasic, tutorial_f_Asset, furniture_TutorialView, Toggle_Label_Pos, slotIndex
+  Methods: Awake(), FindDataList(tabIndex, basic), GetDataList(), ToggleShowBasic(), SetToggle(), OnTabSub(), OnStartUI(), ShowUI(scrollContinue), SetItemData(go, wrapIndex, realIndex), BuyNow(), UIOn_MiniPopup(), CheckCatalogPurchase(count), JudgeMaxCount(), RefreshUI(), OnCloseUI(), TimeFlowRefresh(), BuyNowSuccess(furnitureId), BuyStockFurnitureSuccess(furnitureId), IsFree(furnitureId), GetBasicList(tabIndex), GetOtherList(tabIndex)
+
+[class] UI_FurnitureShopSell : UnityEngine.MonoBehaviour
+  Fields: wrapContent, selectWrapContent, itemPrefab, selectList, heightMax, column, slotIndex, ltFurnitureData
+  Methods: Awake(), OnTabSub(), OnStartUI(), ShowUI(), PutFurniture(), ReturnFurniture(), OnClickSell(), JudgeMaxCountFurniture(), JudgeMaxCountSelect(), SetFurnitureData(go, wrapIndex, realIndex), SetSelectData(go, wrapIndex, realIndex), RefreshUI(), OnCloseUI()
+
+[class] UI_GuideFurnitureshop : UnityEngine.MonoBehaviour
+  Methods: OnCloseUI(), OnClickBg()
+
+[class] UI_MoveMode : UnityEngine.MonoBehaviour
+  Fields: m_Keep, m_KeepButton, m_KeepFollowTarget, m_Storage, m_StorageButton, m_StorageCountLabel, m_ForestSize, m_ForestSizeButton, m_KeepAll, m_KeepAllButton, m_Undo, m_UndoButton, m_Closebutton, m_OKButton, m_CancelButton, closeDuration, mainCam, camTrans, startCamSize, minCamSize, camZoomSpeed, isStartZoom, threshold, prevCameraSize, zoomCoroutine
+  Methods: Awake(), OnShow(), OnHide(), StartZoom(_isZoomIn), ZoomIn(), ZoomOut(), Update(), RefreshKeepBuildCount(), KeepBuild(), CloseUI(), OpenStorage(), ChangeForestSize(), KeepBuildAll(), UndoStep(), UndoAllStep(), AcceptAll(), StopZoomOut()
+
+[class] UI_PropPurchase : UnityEngine.MonoBehaviour
+  Fields: _target, m_Trans_Quantity, m_Label_Quantity, m_Label_Price, _info, _nameText, _msgText, bt_yes, isTutorialIndex, _time, _closeAction, m_CanBuyMaxQuantity, m_BuyQuantity
+  Methods: Awake(), LateUpdate(), InitUI(), SetTargetData(asset, action), OnStartUI(), OnCloseUI(), Buy(), Cancel(), SetBuyQuantity(count), PlusQuantity(), MinusQuantity(), IsFree(propId), GetCost()
+
+[class] UI_QuickBuyFurniture : UnityEngine.MonoBehaviour
+  Fields: icon, lb_desc, lb_price, furnitureIndex, furnitureAsset
+  Methods: SetData(_furnitureIndex), OnStartUI(), OnClickOk(), OnClickCancel()
+
+[class] UI_Storage : UnityEngine.MonoBehaviour
+  Fields: m_title, m_subTitle, m_panelScroll, m_panelScroll_prop, m_WrapContent_normal, m_WrapContent_prop, m_Item, panelNoList, ltTypeTabs, m_filterBg, m_filterList, m_filterArrow, m_curFilterIcon, m_curFilterText, _curType, maxItemCount, column, _focusTabIdx, _subsTabIdx, _subTabOpened, _filter0_y, _itemDatas, _furnitureDatas, _towerPropDatas, _workDatas, _forestDatas, _prevScrollPosition, _prevScrollPosition_TP
+  Methods: Awake(), OnDisable(), SetStorageType(type), OnStartUI(), OnCloseUI(), SetTitle(), ShowUI(), GetMaxCount(), GetPrevScrollPos(), SetPrecScrollPos(index1, index2), MakeData_Item(), MakeData_Furniture(), MakeData_TowerProp(), MakeData_Work(), MakeData_Forest(), SetItemData(go, wrapIndex, realIndex), SetSlotData_Item(trans, index), SetSlotData_Furniture(trans, index), SetSlotData_TowerProp(trans, index), PopupAction(), SetSlotData_Work(trans, index), SetSlotData_Forest(trans, index), OnClickFilter(), SetCurFilter(), OnSubFilter(idx), RefreshSubFilters(), OnTab_Furniture(), OnTab_TowerProp(), OnTab_Work(), OnTab_Forest(), OnClick_Guide()
+
+[class] UI_Tower : .UI_MainRoot
+  Fields: instance, exitBtnTrans, extraRoot, extra_propRoot, extra_Bg, _propName, subMenuCallBack, subMenuFunc, _mainMenuPanels, set_titleTrans, _title, _subTitle, _elevatorBox, _curFloorText, _elevatorCircle, _elevatorWrapContent, _topBar, _prop_Storage, _prop_Shop, _tower_Expand, _tower_Cat, _all_Keep, Expand_R_Diff, Expand_L_Diff, Shrink_R_Diff, Shrink_L_Diff, bt_expandCellArea, bt_shrinkCellArea, _townEx, _coTryOpenPropShop, _propShopInputLocked, SPR_SPRITE_NAME_SHOW, SPR_SPRITE_NAME_CLOSE, SPR_SPRITE_NAME_OPEN, towerMagazinePhotoTransform
+  Methods: Awake(), Start(), OnDestroy(), MainUIOff(off, topBarOff), StartTryOpenPropShopIfReady(), TryOpenPropShopIfReady(), ReleasePropShopInputLockIfHeld(), ExitBtnView(view), InitUI(), FocusOn_ExtraCamOn(), FocusOn_ExtraCamOff(), FocusOnCoroutine(_on, _unit), RefreshUnitCountUI(), SetExtraObject(asset), OnSetExtraObject(asset), UpdatePatternTexture(tex), SetPropName(assetIndex), SetSubTitle(layer), SetSubMenuIcon(index, atlas, spriteName, changeColor, color, imgSize), SetSubMenuIcon(index, spriteName), SetSubMenuIcon(index, spriteName, imgSize), SetSubMenuIcon(index, atlas, spriteName, color), SetSubMenuIcon(index, atlas, spriteName), SetSubMenuIcon(index, spriteName, color), DummyFunction(), ShowSubRoot(), ShowSubMenuOn(_worldPos, _callBack1, _callBack2, _callBack3, _callBack4), UpdateSubMenuPos(_worldPos), OnSubMenuButton1(), OnSubMenuButton2(), OnSubMenuButton3(), OnSubMenuButton4(), OnExit_Tower(), ExitTower(), ChangeViewElevatorBox(), ElevatorBoxOff(), ViewElevatorBox(view), SelectFloor_Scroll(), SelectFloor(floor), UpdateElevatorBox(mode), SetElevatorData(go, wrapIndex, realIndex), UIOn_ExpandTower(), UIOn_PropShop(), UIOn_PropStorage(), UIOn_Screenshot(), UIOn_CatArrange(), ViewTitle(viewTitle), SubMenuOffAction(), FinishTutorial_Inner(index), InitTutorial(), CheckTutorial_Inner(_index), UIOn_AllKeep(), UIOn_ExpandCellArea(), UIOn_ShrinkCellArea(), SetFloorText(layer), ShowLoading(), CatTowerEnter(visitMode, visitId, visitName, callType, openTips), OnReadyUI(), OnReadyData(), OnRemakeByTowerStage(), OnUpdateLikeData(), OnUpdateCleanTower(), OnUpdatePettingCat(), UpdateCleanTowerIcon(), UpdatePettingCatIcon(), OnChangeShowLayer(), OpenTowerMagazinePhotoUI(), CloseTowerMagazinePhotoUI(), IsTowerMagazinePhoto()
+
+[class] UI_TowerCatalog : UnityEngine.MonoBehaviour
+  Fields: ScrollItemCount, TabSize, _menuType, _detailType, wrapContent, item, _mainTabs, _subTabs, _shopList, tutorial_p_Asset, ltv_Root, coroutine_CheckCoinPackage
+  Methods: Awake(), InitUI(), OnStartUI(), Set(), OnCloseUI(), OnTab(), SetMenuType(type, isNoExcute), SetSubTabIcons(), OnTabSub(), SetDetailType(detail, isNoExcute, force), SetPropData(), InitPropScroll(), FindData(type), ShowUI(refresh), SetSizeTabs(tabs, viewCount), SetPropScroll(go, wrapIndex, realIndex), SetPropItemData(trans, index), UIOn_BuyProp(), OnPropBuySuccess(), OnCheckCoinPackage(), BuyCoinPackage(), OnRefreshCoinPackageUI(), CheckCoinPackage(), StopCheckCoinPackage()
+
+[class] UI_TowerExpand : UnityEngine.MonoBehaviour
+  Fields: ScrollItemCount, TabSize, _menuType, wrapContent, item, _mainTabs, _mainTabCount, tutorial_menu
+  Methods: Awake(), InitUI(), OnStartUI(), OnCloseUI(), OnTab(), SetMenuType(type, isNoExcute), ShowUI(refresh), Expand_Target(), SetSizeTabs(tabs, viewCount), SetExpandScroll(go, wrapIndex, realIndex), OnTowerAppendLayer()
+
+[class] UI_TowerLikeRank : UnityEngine.MonoBehaviour
+  Fields: list_townLikeRank, wrapContent, set_topLikeInfo, lstRankTransforms, set_ownInfo, lb_CountDown, tabs, txt_empty, slotIndex, maxCount, MAX_COUNT_ITEM
+  Methods: Awake(), OnStartUI(), OnCloseUI(), GetData(), FindData(playerId), FindIndex(playerId), GetRankValue(), GetMaxCount(), OnTab(), ShowPage(), ShowTotal(isContinue), ShowMonth(isContinue), GetTargetTime(), UpdateOwnInfo(), UpdateTop3Info(), SetItemData(go, wrapIndex, realIndex), UIOn_PlayerInfo(), UIOn_Visit(), OnGetRankDataWithMonth(), OnGetRankDataWithTotal()
+
+[class] UI_TowerMagazine : UnityEngine.MonoBehaviour
+  Fields: TAB_SIZE_BIG, TAB_SIZE_MID, SHOP_ITEM_COUNT, tab_pos_1, tab_pos_2, tabs, set_EveryDay, magazineLike1, magazineLike2, likeWeek, item_LikeWeekRewardItem, WrapContentWeekReward, set_rank, SlotWeekRewardCount, SlotRankCount, WrapContentRank, maxRankCount, item_Refined, set_Refined, WrapContentRefined, SlotRefinedCount, columnRefined, maxRefinedCount, set_My, item_my, WrapContentMy, SlotMyCount, ltOldMy, set_shop, tab_subs, wrapContentShop, itemShop, lb_Crystal, lb_exchangeEndTime, tabSubIndex, lb_towerTimeDesc, towerMagazineAsset, ltWeekLikeReward, ltRank, tabIndex, timeFlowCoroutine, timeSiftFlowCoroutine, lb_time, spr_descBg, spr_descBorder, lb_desc, bt_rewardPreview, set_not, set_have, set_ranking, spr_title, spr_border, lb_towerNum, ltRefined, SHOP_TYPE_CURRENT, SHOP_TYPE_OLD, SHOP_TYPE_AVATAR, ltTowerMagazineShops, ltShop
+  Methods: Awake(), OnStartUI(), RestWeekReward(), OnTab(), ShowUI(), SetEveryDay(), SetWeekLikeRewardItemData(go, wrapIndex, realIndex), OnGetEveryWeekRewardItem(), UIOn_MiniPopUP(rewardType, rewardValue), OnClickTowerMagazineInfo(), RefreshRankUI(), SetRank(rTransform, towerMagazineDraftData), OnClickRankTopTowerMagazineInfo(), OnRankGetTowerMagazineInfo(), SetRankItemData(go, wrapIndex, realIndex), RefreshSift(), SetSiftItemUI(trans, towerMagazineDraftData), RefreshLikeWeek(), RefreshWeekLikeCount(trans), GetWeekLikeSuccess(), OnClickRefreshRandomSift(), OnClickLike(), RefreshSeasonEndedUI(), RefreshRefined(), SetRefined(), SetRefinedItemData(go, wrapIndex, realIndex), OnRefinedGetTowerMagazineInfo(), RefreshMy(), SetMy(), SetMyItemData(go, wrapIndex, realIndex), OnMyGetTowerMagazineInfo(), OnClickGoToTowerMagazine(), OnClickTowerMagazineShop(), CheckRewardStage(), TimeFlow(), TimeFlowSift(), UIOn_TowerMagazineRewardPreview(), OnClickTowerMagazineInfoMy(), OnClickTowerMagazineGuide(), StopTimeSiftCoroutine(), ResetTab(), SetShop(), InitShop(), OnTabSub(), ShowShop(), RestTabSub(), RefreshCrystal(), SetShopItemData(go, wrapIndex, realIndex), SetPropItemData(trans, index), UIOn_BuyProp(), RefreshShop(), OnCloseUI(), LoadImage(imageUrl, icon, check)
+
+[class] UI_TowerMagazineDetail : UnityEngine.MonoBehaviour
+  Fields: border, icon, lb_name, lb_heart, spr_select, isTop, towerMagazineDraftData, isMy, minZoom, maxZoom, zoomSpeed, dragSpeed, textureTrans, previousDistance, isDragging, dragStartPos, currentScale
+  Methods: Awake(), SetData(data, _isTop, _isMy), OnStartUI(), Update(), HandleSingleTouch(), HandleDoubleTouch(), HandleMouseInput(), DragImage(delta), ZoomImage(scaleFactor, midPoint), ConstrainPosition(), ResetImage()
+
+[class] UI_TowerMagazineGuide : UnityEngine.MonoBehaviour
+  Methods: OnStartUI(), OnCloseUI(), OnClickClose()
+
+[class] UI_TowerMagazinePhoto : UnityEngine.MonoBehaviour
+  Fields: border, leftDown, rightUp
+  Methods: ResetSizeUI(), OnClickClose(), OnClickScreenShot()
+
+[class] UI_TowerMagazineReward : UnityEngine.MonoBehaviour
+  Fields: itemPrefab, lb_RankDesc, wrapContent, ltReward, slotCount, stage
+  Methods: Awake(), OnStartUI(), SetData(_stage), SetItemData(go, wrapIndex, realIndex), OnClickGetReward()
+
+[class] UI_TowerMagazineRewardPreview : UnityEngine.MonoBehaviour
+  Fields: itemPrefab, subItemPrefab, wrapContent, rankColors, ltRewards, slotCount, subSlotCount
+  Methods: Awake(), OnStartUI(), SetItemData(go, wrapIndex, realIndex), SetSubItemData(go, wrapIndex, realIndex), GetSubWrapContentByData(go), OnCloseUI()
+
+[class] UI_TowerMagazineShop : UnityEngine.MonoBehaviour
+  Fields: item_instantBase, set_good, smallTitle, scrollView, shopList_orc, shopList, lock_assets, init_SampleBody, dicShopItemTimeLabel, instance_TimeAction, dy, dic_instantTrans, m_isContinue, m_startIndex, lb_remainTime, timeFlowCoroutine, dicShopAsset, bt_vouchers
+  Methods: Awake(), OnStartUI(), GetAssets(), CheckLockAsset(), InitShopList(), Jump(startIndex), ShowUI(isContinue, startIndex, changeSlot), JudgePackageDuration(_lable1, _lable2, _asset, changeColor), SortShopAsset(p1, p2), ShowInstantEventGoods(), OnCloseUI(), BuyNow(), UpdateScrollbars(), HideItems(parentTrans, dicInstantTrans), ShowItems(parentTrans, bShowStatus), CheckTimeFlow(), StartTimeFlow(), ClearTimeFlow(closeUI), TimeFlow(), GetShopAsset(assetIndex), RefreshVouchers(), OnUI_OpenVouchers(), UIOn_MiniPopVouchers(rewardType, rewardIndex), CheckBottomIcon(), RefreshVouchersUI()
+
+[class] UI_TowerMagazineSubmit : UnityEngine.MonoBehaviour
+  Fields: tex, screenTex
+  Methods: LoadScreenShot(_tex), OnClickOk(), OnClickCancel()
+
+[class] UI_TowerNameTitlePart : UnityEngine.MonoBehaviour
+  Fields: inputInteractiveArea, inputField, btn_rename, inputLine, oldValue
+  Methods: Awake(), SetText(content), OnClickRename(), OnSubmitInputName(), OnSelect(state), SetInputAndBtnState(isOn), SetSubTitle(layer)
+
+[class] UI_TowerStorage : UnityEngine.MonoBehaviour
+  Fields: ScrollItemCount, TabSize, _menuType, _detailType, wrapContent, item, hasNoItemTexts, _mainTabs, _subTabs, _shopList, tutorial_p_Asset, _nameText, _haveText, _buildBtn, _buildBtnText, _buildBtnImg, _selectAssetIndex, _selectAssetType, _lastPropDataCount
+  Methods: Awake(), InitUI(), OnStartUI(), OnCloseUI(), OnTab(), SetMenuType(type, isNoExcute), SetSubTabIcons(), OnTabSub(), SetDetailType(detail, isNoExcute, force), SetPropData(), InitPropScroll(forceSelectChange), FindData(type), ShowUI(refresh), SetAssetInfo(asset), SetSizeTabs(tabs, viewCount), SetPropScroll(go, wrapIndex, realIndex), SetPropItemData(trans, index), SelectAsset(), CanArrangement(asset, haveCount, arrangeCount), SetSelectAsset(asset, contiune), ArrangementAsset()
+
+[class] UI_TowerVisitorLists : UnityEngine.MonoBehaviour
+  Fields: list_townVisitorLists, wrapContent
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ShowUI(isContinue), SetItemData(go, wrapIndex, realIndex), UIOn_PlayerInfo(), UIOn_Visit(), OnGetVisitRecord()
+
+[class] UI_UnitStorage : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, icon_skill_og, icon_equip_og, slotIndex, tabMark, _unitStorageWork, _gUnits, sortDir, icon_array, max, coUpdate, units, fakeCoroutine, setting, bottomSlotIndex, trans_bottom_tabs, trans_dress, trans_hobbies, hobbies_slotIndex, hobbies_tabMark, hobbies_item, hobbiesWrapContent, hobbies_icon_array, max_unit, icon_skill_tour_og, set_tourLevProgress, lb_tourLev, lb_tourLevIndex
+  Methods: Awake(), UIOn_Equip(), OnTab(), OnStartUI(), SetSortDir(), ShowUI(_refresh), StartScroll(_isContinue), OnCloseUI(), SetItemData(go, wrapIndex, realIndex), ShowSkill(set_skill, _unit), ShowHeart(_setTrans, _unit), UpdateCoroutine(), UIOn_SkillInfo(), UIOn_MiniRoom(), SelectUnit(), Spawn_UnitFromUnitStorage(), SpawnFree(), SpawnPayed(), ShowPage(), UIOn_Tab_Bottom(), UIOn_Hobbies_SortDir(), UIOn_Hobbies_Tabs(), ShowHobbiesUI(_refresh), StartScroll_Hobbies(_isContinue), SetHobbiesItemData(go, wrapIndex, realIndex), ShowSkill_Tour(set_skill, _unit), UIOn_Tour_SkillInfo(), ShowTaste(bt_taste, _unit), UIOn_Taste_Info(), ShowTourLevel(), UIOn_TourTask()
+
+[class] bt_storage : UnityEngine.MonoBehaviour
+  Fields: panelBg, imgIcon, lbCount, panelPlayMark, button, TempTitleFormat
+  Methods: Awake(), Set_Item(asset, count), Set_Furniture(data, index), Set_TowerProp(asset, count, prevPopupAction), Set_Work(type, data, index), Set_Forest(type, data, index), CheckShorcutCondition(shortcutId), MoveShortcut(shortcutId, targetUnit, targetWork, param1, param2), FindFurnitureFromUnit(asset), FindTowerProp(asset), FindTargetWork(rewardType, assetIndex)
+
+[class] defBuyFurnitureOrPropModel : System.Object
+  Fields: Normal, Free, Discount
+
+[class] defFurnitureType : System.Object
+  Fields: Floor, Wall, Carpet, Room_Part, Furniture_Part, Sundries
+
+[class] CnS.AdventureGameData_07_herbroom : UnityEngine.ScriptableObject
+  Fields: m_GameLimitTime, m_InitialBoxCount, m_MinBoxCount, m_BoxMoveSpeed, m_BoxYSpacing, m_CorrectScore, m_WrongScore, m_ThrowBoxInitialSpeed, m_ThrowBoxDeceleration, m_ThrowBoxRightDirectionX, m_ThrowBoxRightDirectionY, m_ThrowBoxLeftDirectionX, m_ThrowBoxLeftDirectionY, m_BreakBoxInitialSpeed, m_BreakBoxDeceleration, m_ButtonAnimDuration
+
+[class] CnS.BTDecorator : CnS.BTNode
+  Fields: Child
+  Methods: Reset()
+
+[class] CnS.FurnitureHelper : UnityEngine.MonoBehaviour
+  Fields: FurnitureAsset [prop], m_FurnitureType, FurnitureRoomData [prop], m_FurnitureLayer, m_Renderer, m_SpriteRenderers, m_OriginSortingOrders, m_Particles, m_OriginParticleSortingOrders, IsLock [prop], m_OriginSortingOrder, OriginLayer
+  Methods: SetHelper(param, targetRoomData), ApplyLayer(), ApplyLayer(targetLayer), GetFurnitureAsset(asset_index), IsChangeLayer(), ResetOriginLayer()
+
+[class] CnS.InGame_MiniGame_07_herbroom : .InGame_MiniGameBase
+  Fields: d_other, d_box, box_og, spr_box, spr_brokenBox, npc, spr_name_r, spr_name_b, pt_correct_L, pt_correct_R, pt_wrong, Adv_07_CollectR, Adv_07_CollectL, Adv_07_Wrong, CAT_SCALE, MiniGameUI [prop], layer_object, characterDefaultPosition, curTime, sprDelay_r, sprDelay_b, boxIndexes, box_on, box_off, lt_ptCorrect_L, lt_ptCorrect_R, lt_ptWrong, isProcessingInput
+  Methods: Awake(), OnDisable(), SetBindUI(_ui), ResetCatBody(), InitGame(), ReadyGame(), CoReadyGame(), StartGame(), PauseGame(), ContinueGame(), EndGame(isForceExit), ExitGame(), CleanUp(), UpdateGame(), Update(), SpawnBox(), MoveBox(dir), ThrowBox(boxTrans, dir), BreakBox(boxTrans, dir), Click_Red_Button(), Click_Blue_Button()
+
+[class] CnS.MiniRoomController : UnityEngine.MonoBehaviour
+  Fields: THUMBNAIL_WIDTH, THUMBNAIL_HEIGHT, PRESET_SLOT_MAX_COUNT, PRESET_SAVE_RED_DOT_CONDITION_COUNT, SHOW_ROOM_REFRESH_COOLTIME_SEC, SHOW_ROOM_MAX_LIKE_COUNT_PER_DAY, PRESET_THUMBNAIL_IMG_NAME, MYROOM_THUMBNAIL_IMG_NAME, SHOWROOM_THUMBNAIL_IMG_NAME, SAVE_KEY_VOTE_LIKE_LIST, PresetRoomThumbnailDic [prop], MyRoomThumbnailDic [prop], ShowRoomThumbnailDic [prop], TargetUnit [prop], SaveTargetThumbnail [prop], m_UseNoRefresh, m_UseUnlimitedLike, _VoteCodeList, ShowRoomPagePresetDataList [prop], ShowRoomPageThumbnailDic [prop], RoomFurnitureObjectList [prop], currentShowRoomPage, maxShowRoomPage, lastRefreshTime, showRoomRefreshIntervalTimerKey, _curtain_intro, _outlineRoomEditDataList, _stickerRoomEditDataList
+  Methods: ValidateInput(targetUnit, sprite, onEnd), ShowSuccessPopup(), ShowFailurePopup(), SetRoomFocus(enable, sampleBody), CleanupUI(), LoadAndMakePresetRoomData(slot_no, onResult), ResetLikeCountPerDay(), IsRemainRefreshCooltime(), GetMyRoomPresetDataCount(), GetMyRoomPresetDataBySlotNumber(slotNumber), GetMyRoomPresetDataByRoomCode(code), SaveMyRoomPresetData(slotNo, presetData), GetAllMyRoomPresetData(), GetShowRoomPresetDataBySlotNumber(slotNumber), GetShowRoomPresetDataByRoomCode(code), IsExistShowRoomPresetData(room_code), GetAllShowRoomPresetData(), GetShowRoomPagePresetDataCount(), GetShowRoomPagePresetData(index), SaveShowRoomData(slotNo, presetData), ClearShowRoomPageThumbnails(), ReorderFurnitureSprites(targets), GetSortingLayerID(helper), GetSortingOrder(helper), RefreshFurnitureOrder(), RefreshRoomEditData(), ClearRoomEditData(), GetRoomEditDataList(_index), MakeRoomEditDataList(_index), GetPresetThumbnailFilename(slot_no), GetMyRoomThumbnailFilename(slot_no), GetShowRoomThumbnailFilename(slot_no), StoreThumbnail(dic, slot, tex), StoreThumbnail(dic, code, tex)
+
+[class] CnS.MiniRoomPresetController : UnityEngine.MonoBehaviour
+
+[class] CnS.Room : System.Object
+  Fields: assetIndex, count, isOwned, isNeedMore, ownCount
+
+[class] CnS.RoomEditData : System.Object
+  Fields: type, index, count, outlineData, stickerData, isNew, isEquip
+
+[class] CnS.UI_MiniGame_07_herbroom : .UI_MiniGameUIBase
+  Fields: m_ExtraCamBackgroundColor, m_sprReadyState, m_sprCountdownNumber, m_sprStartState, tr_ScoreRoot, txt_score, tr_TimerRoot, txt_remainTime, virtualButtons, btn_red, spr_btn_red, btn_blue, spr_btn_blue, _herbroom, MAX_POINT, digit, suffix
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitInGameUI(), ResetGamePoint(), AddGamePoint(_point), CheckHighScore(), CheckTotalScore(), GetGamePoint(), UpdateGamePointUI(_value), UpdateGameTimerUI(_value), SetTimerDigit(_suffix, _digit), CoReadyCountDown(), OnClick_Show_InGame_Guide(), OnClick_Start_MiniGame(), OnClick_Continue_MiniGame(), OnClick_TryExit_MiniGame(), OnClick_ResultExit_MiniGame(), OnClick_ResultRetry_MiniGame(), OnClick_Red_Button(), OnClick_Blue_Button()
+
+[class] CnS.UI_MyRoom_Slot : UnityEngine.MonoBehaviour
+  Fields: slotNumber, room_slot, room_slot_collider, empty_slot, empty_slot_plus, empty_slot_deco, loading_slot, lock_slot, currentPresetData, callbackAction, cancellationToken [prop]
+  Methods: Awake(), SetCallback(callback), SetRoomSlotPresetData(presetData), SetLoading(isLoading), OnClick_RoomSlot(), OnClick_EmptySlot(), OnClick_LockSlot()
+
+[class] CnS.UI_My_Room_Detail_View : UnityEngine.MonoBehaviour
+  Fields: txt_title_main, txt_title_sub, tr_prev_next_btn_root, tr_regist_menu_btn_root, txt_regist_tag_01, bg_regist_tag_01, txt_regist_tag_02, bg_regist_tag_02, tr_room_menu_btn_root, txt_room_tag_01, bg_room_tag_01, txt_room_tag_02, bg_room_tag_02, txt_room_code, txt_remain_time_title, txt_remain_time_date, txt_like_count, presetRoomId, currentPresetData, onRegistCallback, allPresetDataList, currentIndex, elapseTime
+  Methods: Update(), OnStartUI(), OnCloseUI(), SetDetailViewTarget(miniRoomPresetData, onCallback), RefreshDetailView(), GetMaxCount(), GetPresetData(index), OnClick_Prev(), OnClick_Next(), OnClick_CopyRoomCode(), OnClick_Regist(), OnClick_CancelRegist()
+
+[class] CnS.UI_PresetRoom_Slot : UnityEngine.MonoBehaviour
+  Fields: slotNumber, room_slot, empty_slot, empty_slot_plus, empty_slot_deco, empty_slot_deco_load, currentPresetData, callbackAction, cancellationToken [prop], currentStorageType
+  Methods: Awake(), SetCallback(callback), SetRoomSlotPresetData(storageType, presetData), Load_PresetRoom_Thumbnail(), OnClick_RoomSlot(), OnClick_EmptySlot()
+
+[class] CnS.UI_Preset_Room_Detail_View : UnityEngine.MonoBehaviour
+  Fields: txt_title_main, txt_title_sub, thumbnail_texture, loading_texture, tr_preset_menu_btn_root, btn_regist, currentSlotNum, currentPresetData, allPresetDataList, currentIndex, isPreviousShowFurniturePreview
+  Methods: OnStartUI(), OnCloseUI(), ShowUI(), SetDetailViewTarget(slotNum, targetPresetData), GetMaxCount(), GetPresetData(index), RefreshDetailView(), OnClick_Prev(), OnClick_Next(), OnClick_ApplyPreset(), OnClick_ShowFurnitureList(), OnClick_LoadPresetData(), OnClick_RegisterMyRoomData()
+
+[class] CnS.UI_RoomCode_Input : UnityEngine.MonoBehaviour
+  Fields: lb_opusId, opusId, ResetOnClickRemoveTime, isOnClickFind, targetType, switcher_ShowRoom
+  Methods: OnStartUI(), SetOpenTarget(_targetType), OnChange_InputField(), OnClickFind(), OnCloseUI(), ResetOnClickFind(), StopOnClickRemoveResetTime(), OpenMagazineInfo(md), OnClick_GoToShowRoom()
+
+[class] CnS.UI_RoomEditPanel : UnityEngine.MonoBehaviour
+  Fields: tabs, lb_empty_msg, outline_root, scroll_outline_root, scroll_outline_view, scroll_outline_wrapContent, btn_scroll_outline_list, sticker_root, scroll_sticker_root, scroll_sticker_view, scroll_sticker_wrapContent, btn_scroll_sticker_list, sticker_select_menus, menu_change_lock_switcher, menu_rotate_switcher, menu_undo_switcher, bt_item, item_sticker, scroll_outline_default_position, scroll_outline_default_size, scroll_sticker_default_position, scroll_sticker_default_size, _subIndex, outlineRoomEditDataList, stickerRoomEditDataList, _list_button_show_threshold, _min_sticker_depth, SizeDiff, posDiff, _currentSelectOutlineData, _sticker_edit_mode, _selectedStickerItem, _stickerItemPool, _stickerInputCo, _targetUI, _target_outline_frame
+  Methods: Awake(), OnEnable(), OnDisable(), SetRoomEditPanel(targetUI), GetTutorialItem(), ActivePanel(), DeactivePanel(), OnTabSub(), RefreshUI(_selectedTabType), SetDotMark(), SetMaxItemCount(type), SetItemScrollSize(type, count), StartScroll(type), SetOutlineData(go, wrapIndex, realIndex), AttachOutline(), AttachOutline_FromIndex(_select_index), AttachOutline_FromPopup(_select_index), Apply_Select_Outline(selected_outline_name), OnClick_Outline_ScrollList(), EquipCurrentOutline(_equip), SetStickerData(go, wrapIndex, realIndex), AttachSticker(), AttachSticker_FromIndex(_select_index), AttachSticker_FromPopup(_select_index), Apply_Select_Sticker(stickerData), GetMaxActiveStickerDepth(), StickerInputCoroutine(), UpdateUndoSwitcher(), RaycastTopmostSticker(cam, screenPos), IsInsideTargetArea(screenPos), SetSelectedSticker(item), ShowStickerEditControlMenu(_on), OnMenu_Delete_Select_Sticker(), OnMenu_Delete_All_Sticker(), OnMenu_ChangeLock_Select_Sticker(), OnMenu_Rotate_Select_Sticker(), OnMenu_Done_Select_Sticker(), OnMenu_SendFront_Select_Sticker(), OnMenu_SendForward_Select_Sticker(), OnMenu_SendBackward_Select_Sticker(), OnMenu_SendBack_Select_Sticker(), ReorderSelectedSticker(toFront), OnMenu_Undo_Select_Sticker(), RefreshUndo(), OnMenu_Prev_Select_Sticker(), OnMenu_Next_Select_Sticker(), SelectAdjacentSticker(direction), OnClick_Sticker_ScrollList()
+
+[class] CnS.UI_RoomStorage : UnityEngine.MonoBehaviour
+  Fields: lb_title, lb_title_sub, txt_bottom_msg, tabControl, tabPages, bt_side, tabPage1_slotList, tabPage2_slotList, tabPage3_slotList, currentTabStorage, ltFillTrans, OnSelectSlotAction, OnCloseAction, maxPage, curPage, targetUnitData, toggle, lb_disturbOn, Toggle_Label_Pos, toggle_Bg, toggle_Outline, toggle_Label, disturbOn
+  Methods: Awake(), OnStartUI(), OnCloseUI(), Setting(defaultType, pageIndex, onClose), ShowUI(selectedTabStorage), OnTab(), OnPresetRoomSlotSelect(slotState, designDrawData), OnMyRoomSlotSelect(slotState, designdata), OnShowRoomSlotSelect(slotState, designdata), OnClick_Guide(), NextPage(), PrevPage(), UIOn_DisturbToggle(), UpdateDisturbToggle(), OnPresetRoomSaveSuccess(page), OnReconnect()
+
+[class] CnS.UI_RoomStorage_ApplyView : UnityEngine.MonoBehaviour
+  Fields: thumbnail_texture, txt_info_message, rooData, unitData, onCloseCallback, isYes
+  Methods: OnStartUI(), OnCloseUI(), SetApplyViewTarget(_rooData, _unitData, msg, onClose), RefreshDetailView(), OnClick_Yes(), OnClick_No()
+
+[class] CnS.UI_RoomStorage_DetailView : UnityEngine.MonoBehaviour
+  Fields: txt_title_main, txt_title_sub, tr_prev_next_btn_root, tr_menu_btn_root, portrait_texture, txt_cat_name, menu_btn_switch, tr_room_menu_btn_root, txt_room_code, txt_like_count, btn_myroom_add, btn_showroom_del, bt_side, currentRoomStorageType, presetRoomId, myRoomId, showRoomId, currentPresetData, allPresetDataList, currentIndex
+  Methods: OnStartUI(), OnCloseUI(), SetDetailViewTarget(storageType, targetPresetData), ShowUI(), SetRoomStorageDetailViewTitle(), RefreshRoomData(), RefreshDetailView(), RefreshRoomMenu(), GetMaxCount(), GetPresetData(index), RefreshMyRoomData(), OnClick_Prev(), OnClick_Next(), OnClick_ApplyPreset(), OnClick_CopyRoomCode(), OnClick_RegisterMyRoomData(), OnClick_Delete(), OnClick_DeleteDesignDraw(), SetRooId(), CheckSide()
+
+[class] CnS.UI_RoomStorage_Slot : UnityEngine.MonoBehaviour
+  Fields: storageType, slotNumber, room_slot, empty_slot, empty_slot_plus, empty_slot_deco, empty_slot_deco_load, lock_slot, lock_slot_txt_free, lock_slot_txt_gem, m_SlotState, CurrentPresetData [prop], OnCallbackAction [prop], cancellationToken [prop], ParentRoot [prop], elapseTime, remainSeconds, curIndex
+  Methods: Awake(), SetCallback(parent, callback), SetRoomSlotData(presetData, index), ShowUI(), ShowUI_EmptyState(), ActiveSlotType(state), ShowUI_LockState(), Load_PresetRoom_Thumbnail(), OnClick_RoomSlot()
+
+[class] CnS.UI_Room_FurnitureList : UnityEngine.MonoBehaviour
+  Fields: toggle_filter, list_item_prefab, wrapContent, lb_msg, currentRoomDataDic, currentRoomDataList, closeCallback, show_all_furniture, maxItemCount, SelectShowPreviewFurnitureIndex, isShowRoom
+  Methods: Awake(), OnStartUI(), OnCloseUI(), Setting(roomData, onClose, isShowroom), RefreshData(), SetItemData(go, wrapIndex, realIndex), OnValueChanged(), OnSelectPreviewIndex(assetIndex)
+
+[class] CnS.UI_Room_FurnitureList_Item : UnityEngine.MonoBehaviour
+  Fields: m_icon, m_lbCount, m_lbFunitureName, m_lbFunitureDesc, m_tagTable, m_lbTag1, m_lbTag2, m_Dim, assetIndex, OnShowPreviewCallback
+  Methods: SetItem(roomData, previewCallback), OnClick_Info()
+
+[class] CnS.UI_Room_Guide : UnityEngine.MonoBehaviour
+  Fields: guide_preset_room, guide_my_room, guide_show_room, guide_showroom_page
+  Methods: Setting(roomStorageType, isPage)
+
+[class] CnS.UI_Room_NonFurnitureList : CnS.UI_Room_FurnitureList
+  Fields: yesButtonSwitch, onYesCallback, onNoCallback
+  Methods: SettingNonFurnitureList(roomData, onYes, onNo), RefreshData(), OnClick_Yes(), OnClick_No()
+
+[class] CnS.UI_ShowRoomDaily_Slot : UnityEngine.MonoBehaviour
+  Fields: slotNumber, room_slot, empty_slot, empty_slot_plus, empty_slot_deco, currentPresetData, callbackAction
+  Methods: SetCallback(callback), SetRoomSlotPresetData(presetData), Load_PresetRoom_Thumbnail(), SetFill(), OnClick_RoomSlot(), OnClick_EmptySlot()
+
+[class] CnS.UI_ShowRoom_Slot : UnityEngine.MonoBehaviour
+  Fields: slotNumber, room_slot, empty_slot, empty_slot_plus, empty_slot_deco, currentPresetData, callbackAction
+  Methods: SetCallback(callback), SetRoomSlotPresetData(presetData), Load_PresetRoom_Thumbnail(), SetFill(), OnClick_RoomSlot(), OnClick_EmptySlot()
+
+[class] CnS.UI_Show_Room_Detail_View : UnityEngine.MonoBehaviour
+  Fields: tr_room_menu_btn_root, txt_favorite_count, catIcon, txt_cat_name, txt_room_code, btn_save, bt_DesignQuickSave, currentPresetData
+  Methods: OnStartUI(), OnCloseUI(), SetDetailViewTarget(data), RefreshDetailView(), RefreshLikeCount(), RefreshCat(), RefreshQuickSaveState(_productId), OnClick_CopyRoomCode(), OnClick_SaveRoomStorage(), OnClick_Exit(), OnClickQuickSaveDesignDraw()
+
+[class] CnS.UI_UnitInfo_MyRoom : UnityEngine.MonoBehaviour
+  Fields: tr_guide_btn, slotList, OnSelectSlotAction, OnCloseAction
+  Methods: Awake(), OnStartUI(), OnCloseUI(), Setting(onSelectSlot, onClose), RefreshSlot(), LoadingAllSlot(), OnSlotSelect(isEmpty, slotNumber), OnClick_Guide()
+
+[class] CnS.UI_UnitInfo_PresetRoom : UnityEngine.MonoBehaviour
+  Fields: slotList, lb_title, lb_title_sub, txt_save_msg, bt_side, OnCloseAction, currentStorageType, ltFillTrans, maxPage, curPage, slotNum
+  Methods: Awake(), OnStartUI(), OnCloseUI(), OnPresetRoomSaveSuccess(), OnReconnect(), Setting(storageType, onClose), RefreshSlot(), OnSlotSelect(isEmpty, _roomData), CheckPage(), OnClick_Guide(), NextPage(), PrevPage()
+
+[class] CnS.UI_UnitInfo_ShowRoom : UnityEngine.MonoBehaviour
+  Fields: tr_recommend, tr_guide_btn, tr_effect_light, ltRecommendslot, bt_side, OnCloseAction, ltRecommendFillTrans, maxPage, curPage, tex_page, ltRecommendMagazine, popupList, selectIndex, selectProductIndex, poplistIndex, ltPastMagazineTime, tab_Recommend, tab_RandomDaily, trnNotRecommend, btn_save, bt_DesignQuickSave, ltRandomDailySlot, ltRandomDailyFillTrans, ltRandomDailyData, tr_randomDaily, item_MagazineEveryWeekReward, WrapContentWeekReward, lb_weekLike, pro_WeekLike, bt_top1, bt_top2, lb_topNum, likeTopEffect1, likeTopEffect2, set_topHeart1, set_topHeart2, bt_refresh, notRandomDaily, catTrans, catIcon, txt_cat_name, txt_room_code, txt_favorite_count, refreshEffect1, refreshEffect2, playEffectCoroutine, playLikeTopEffectCoroutine, playLikeTopEffectCoroutine1, SoltWeekRewardCount, ltWeekLikeReward, isClickRefreshEditRecommend, resetClickRefreshCoroutine, curShowRoomTab, likeNoneColor, likeNoneBorderColor, likeActiveColor, likeActiveBorderColor
+  Methods: Awake(), OnStartUI(), OnCloseUI(), Setting(onClose), LightOnOff(isOn), RefreshRecommend(), RefreshRecommendSlot(), RefreshCat(presetData), RefreshQuickSaveState(_productId), OnSlotSelect(isEmpty, data), CheckPage(), OnClick_CopyRoomCode(), RefreshRandomDaily(), RefreshRandomDailySlot(), RefreshRandomDailyEffect(), PlayEffectComplete(), RefreshWeekLikeReward(), RefreshWeekLikeCount(), SetWeekLikeRewardItemData(go, wrapIndex, realIndex), OnGetEveryWeekRewardItem(), UIOn_MiniPopUP(rewardType, rewardValue), GetWeekLikeSuccess(), OnClickTop(), RefreshTopLike(isServer), StopPlayLikeTopEffect(), StopPlayLikeTopEffect1(), PlayLikeTopEffect(sp_Complete, setTopHeart), OnClickRefreshEveryDayCherryPick(), ResetClickRefresh(), StopResetClickRefreshCoroutine(), OnRefreshRandomProductsToServer(), RefreshTopNum(), RefreshRecommendTab(isServer), RefreshMagazineTimePopuplist(), OnPopupListSelectItem(), OnClick_Guide(), OnClick_Exit(), NextPage(), PrevPage(), OnClick_Find(), OnClick_OpenRandomDaily(), OnClick_OpenRecommend(), CheckTab(isServer), SetTabTransform(tabTrans, isGray), OnClick_SaveRoomStorage()
+
+[class] CnS.UnitPlacementData : System.Object
+  Fields: assignments
+  Methods: CheckUnitReplacementRedDot(), Check_RedDot_All_Unit_In_Storage(), Check_RedDot_Match_Done_UnitSkill(unit), Check_RedDot_Match_Done_WorkSkill(unit), StartAllBatchCats(onEndBatch), Swap_All_Cat(onEndBatch), Swap_All_Cat_LastSave(onEndBatch), GetTargetWorks(), GetSortedUnitDatas(), AssignBestFitUnits(works, sortedDatas, usedUnits, usedDatas, noAssignedWorks, assignments), AssignFallbackUnits(noAssignedWorks, remainingDatas, usedUnits, usedDatas, assignments), AssignStorageUnits(units, storageWork, remainingDatas, assignments), CommitAssignments(), Check_Match_Done_WorkSkill(unitData), Check_Match_Done_UnitSkill(unitData)
+
+[class] CnS.UtilEventManager : System.Object
+  Fields: OnThemeChanged, OnOptionChanged, OnFullScreenShot, OnSeasonEventExtended
+  Methods: add_OnThemeChanged(value), remove_OnThemeChanged(value), add_OnOptionChanged(value), remove_OnOptionChanged(value), add_OnFullScreenShot(value), remove_OnFullScreenShot(value), add_OnSeasonEventExtended(value), remove_OnSeasonEventExtended(value), ResetEvent(), Dispatch_OnThemeChanged(), Dispatch_OnOptionChanged(), Dispatch_OnFullScreenShot(isLandscape), Dispatch_OnSeasonEventExtended()
+
+[class] Engine.Decoder : System.Object
+  Methods: decodeUInt32(offset, bytes, length), decodeUInt32(bytes), decodeSInt32(bytes)
+
+[class] Engine.FurnitureLayerData : System.Object
+  Fields: index, layer
+
+[class] Engine.FurnitureManager : 
+  Methods: OnInit(), OnDispose(), OnReconnect(), OnInitFurniture(roleJsonObj), CreateCatalogData(furnitureId), OnUpdateFurniture(roleUpdateJsonObj), SendGetFurniture(), SendServiceGetFurniture(isForce), ReceiveGetFurniture(responseJson, requesJson), SendBuyFurniture(furnitureId, slotIndex), ReceiveBuyFurniture(responseJson, reqJson), SendFurnitureOrder(furnitureId), ReceiveOrderFurniture(responseJson, reqJson), SendRefreshFurniture(refreshType, extData), ReceiveRefreshFurniture(responseJson, reqJson), SendBuyStockFurniture(id, free), ReceiveBuyStockFurniture(responseJson, reqJson), SendFurnitureChangeLayer(targerUnitData, ltFurnitureHelpers), ReceiveFurnitureChangeLayer(responseJson, reqJson), SendPutFurniture(catId, furnitureId, pos, dir, locked, layer), ReceivePutFurniture(resJson, reqJson), SendUnFurniture(catId, furnitureType, paramIndex), ReceiveUnFurniture(resJson, reqJson), SendSetFurniture(catId, index, roomData), SendFurnitureLock(catId, assetIndex, locked), ReceiveFurnitureLock(responseJson, reqJson), SendDeleteAllFurniture(catId, ltFurnitureAssetIndex), ReceiveDeleteAllFurniture(responseJson, reqJson), BuyFurnitureCoinPackage(shopIndex)
+
+[class] Engine.MsgDecoder : System.Object
+  Fields: protos [prop], offset [prop], buffer [prop]
+  Methods: decode(route, buf), decodeMsg(msg, proto, length), decodeArray(list, type, proto), decodeProp(type, proto), decodeObject(type, proto), decodeString(), decodeDouble(), decodeFloat(), ReadRawLittleEndian64(), getHead(), getBytes()
+
+[class] Engine.PresetRoomManager : 
+  Fields: PRESET_SLOT_MAX_COUNT, TargetUnitData [prop]
+  Methods: OnInit(), OnDispose(), GetTargetUnitData(), OnInitData(msgJson), OnUpdateData(msgJson), UpdateDate(msgJson, isUpdate), GetPresetRooms(), GetAllPresetRoomData(), GetPresetRoomById(id), GetPresetRoomByIndex(index), SendPresetRoomSave(catId, presetRoomId), OnReceivePresetRoomSave(jsonMsg, reqJson), SendPresetRoomCancelSave(presetRoomId), OnReceivePresetRoomCancelSave(jsonMsg, reqJson), SendBuildPresetRoom(presetRoomId, catId), OnReceiveBuildPresetRoom(jsonMsg, reqJson), OpenRoomStorage(unitData, firstType), OpenSavePresetRoom(_targetUnitData), GetPresetRoomDataCount(), GetPresetRoomIndex(roomId), OpenMagazineMain(), OpenShowRoom(), Inner_Open_ShowRoom(), UpdateCameraMain(isRender), OnReconnect()
+
+[class] Engine.RedDotNode_CuriosShopProps : Engine.RedDotNode
+  Fields: InitRedDotAct [prop], SaveRedDotAct [prop], CheckRedDotAct [prop], curiosShopPropGods
+  Methods: OnLoadLocalData(), OnSaveLocalData(), OnCheckCuriosShopPropsRedCount()
+
+[class] Engine.RedDotNode_QuickMenuFurnitureShop : Engine.RedDotNode
+  Fields: InitRedDotAct [prop], SaveRedDotAct [prop], CheckRedDotAct [prop], isOpenFurnitureShop, lastFurnitureShop
+  Methods: OnLoadLocalData(), OnSaveLocalData(), OnCheckQuickMenuFurnitureShopRedCount()
+
+[class] Engine.RedDotNode_TowerMagazine : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop], CheckRedDotAct [prop]
+  Methods: OnUpdateUIRedDotTowerMagazine(), OnCheckRedDotTowerMagazine()
+
+[class] Engine.RedDotNode_TowerMagazineEveryDay : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop], CheckRedDotAct [prop], SaveRedDotAct [prop], todayOpenValue
+  Methods: OnSaveLocalData(), SetTowerMagazineRedDotTodayOpen(value), CheckTourTaskPhysicalRedDotTodayOpen(), OnCheckRedDotTowerMagazine(), OnUpdateUIRedDotTowerMagazine()
+
+[class] Engine.TowerMagazineData : System.Object
+  Fields: index, daySubmit, likeCount, likeTotal, ltLikeRewarded, state, siftCalcTime, voteCalcTime, ltMyDraft, ltLike, ltRank, ltRefined, stage
+  Methods: Update(msgdata)
+
+[class] Engine.TowerMagazineDraftData : System.Object
+  Fields: uid, index, name, url, like, state, likeState, rank
+  Methods: Update(msgdata), GetSeasonCdnUrl(), GetTopCdnUrl()
+
+[class] Engine.TowerMagazineManager : 
+  Fields: TowerMagazineAsset, _uploadTexture2D
+  Methods: OnInit(), OnDispose(), OnEnterGame(), UpdateTowerMagazine(responseData, update), EnterTowerMagazine(), CheckTowerMagazineActive(), CheckTowerMagazineSettlement(), CheckTowerMagazineSubmit(), CheckTowerMagazineSift(), CheckTowerMagazineSifting(), CheckTowerMagazineVoteEnd(), CheckTowerMagazineVoteEnding(), CheckTowerMagazineSeasonEnd(), CheckTowerMagazineSeasonEnded(), GetTowerMagazineData(), GetLikeData(index), SendGetMagazineUseUrl(floor), OnReceiveTowerMagazineGetUrl(responseData, reqData), SendTowerMagazineSubmit(layer, fileName), OnReceiveTowerMagazineSubmit(responseData, reqData), StartUploadFile(tex), SendTowerMagazineLike(uid), OnReceiveTowerMagazineLike(responseData, reqData), CheckLikeState(), SendTowerMagazineRandom(), OnReceiveTowerMagazineRandom(responseData, reqData), SendTowerMagazineGetMy(), OnReceiveTowerMagazineGetMy(responseData, reqData), SendTowerMagazineGetLike(), OnReceiveTowerMagazineGetLike(responseData, reqData), UnpackPackage(ltPackage), GetTotalLike(), CheckWeekLikeReward(index), GetWeekLikeMaxCount(), SendTowerMagazineGetLikeReward(), OnReceiveTowerMagazineGetLikeReward(responseData, reqData), SendGetCurSeasonRank(), OnReceiveTowerMagazineGetCurSeason(responseData, reqData), SendTowerMagazinePreSeason(), OnReceiveTowerMagazinePreSeason(responseData, reqData), SortRefined(a, b), SendTowerMagazineRewardStage(), OnReceiveTowerMagazineRewardStage(responseData, reqData), SendTowerMagazineGetReward(), OnReceiveTowerMagazineGetReward(responseData, reqData), GeRefinedTowerMagazineDraftData(index, uid), GetTowerMagazineMyDraftData(), GeTowerMagazineMyDrafted(), GetMyDraftedByIndex(index), GotoCatTowerPhoto(), GetNearTowerMagazine(), GetLikeRewardType(), CheckGetLikeReward(), CheckRewardStage(), SendExchangeShop(index, propIndex), OnReceiveTowerMagazineExchangeShop(responseData, reqData), GetTowerMagazineShops(type)
+
+[class] Engine.TowerManager : 
+  Fields: mVisitData [prop]
+  Methods: OnInit(), OnDispose(), ClearData(), OnMsgTowerUpdate(msgData), OnTowerInfoQuerySync(responseData, requestData), UpdateLayerData(responseData, update), UpdateLayerData(responseData, getLayerDataMethod, layerDataList), UpdatePropData(responseData, update), UpdateLeftWallData(responseData, update), UpdateRightWallData(responseData, update), UpdateFloorData(responseData, update), UpdateCarpetData(responseData, update), UpdateObjectInfo(dataArray, coord, update), UpdateShowLayer(responseData, update), OnTowerAppendLayerSync(responseJson, requestJson), OnTowerAppendCellSync(responseJson, requestJson), OnTowerAppendCatCountSync(responseJson, requestJson), OnTowerSetCatSync(responseJson, requestJson), OnTowerSetPropSync(responseJson, requestJson), OnTowerSetInteriorSync(responseJson, requestJson), OnTowerBuySync(responseJson, requestJson), OnTowerModifyShowCellSync(responseJson, requestJson), OnModifyCurLayerNameSync(responseData, requestData), OnTowerChangeShowLayerSync(responseData, requestData), OnTowerChangeHideLayerSync(responseData, requestData), SendTowerActivating(), SendTowerInfoQuery(), SendAppendCell(floor), SendAppendCatCnt(floor), SendAppendLayer(floor), SendSetCat(opType, catId, layer), SendSetProp(opType, info), SendSetInterior(id, layer, type), SendPropBuy(id, count, free), SendStoreAll(layer), SendModifyShowCell(floor, level), SendModifyCurLayerName(newName), SendChangeShowLayer(floor), IsAlreadyExistsCattower(), GetUnlockWork(), CheckCoordSuccess(Coord), GetObjectInfoData(coord, assetIndex, unitIndex), GetObjectInfoUnitID(coord), FindMissingValue(numbers), OrderByDescending(coord), OnReconnect(), SetVisitInfo(mode, visitId, visitName, callType), ClearVisitInfo(), CallUIAction(customType), IsOwnerVisitMode(), IsCurrentLayerCanClean(), SendChangeHideLayer(hide)
+
+[class] SS.Extension.TowerExtensions : System.Object
+  Fields: _dicDefaultPropData, _dicPropData, c_Index_Transparency_Wall, c_Index_Transparency_Floor
+  Methods: ToCoord(gridCoord), ToDefaultGridCoord(asset), CreateDefaultData(type), FindData(type), SortPropList(a, b), PreLoadTowerPropsByStruct(asset, actionDone), MakeTowerPropsByStruct(asset, mainRoot, subRoot, endFloorX, endFloorY), MakeFloorEdge(parent, isExtraRoot, viewEdge, useDiff, endFloorX, endFloorY), LoadTowerPropsByStruct(asset, mainRoot, subRoot, endFloorX, endFloorY, onDone), ClearTowerPropsChildren(root), NewObjectInfo(floor, gridCoord, index)

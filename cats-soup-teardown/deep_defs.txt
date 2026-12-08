@@ -1,0 +1,239 @@
+=== ALL def* CONSTANTS + WorkPlaceInfo (78 types) ===
+
+[class] WorkPlaceInfo : UnityEngine.MonoBehaviour
+  Fields (37): bodyPoint [prop], tool, tool_LeftHand, tool_SubObject, toolPos [prop], toolRot [prop], toolParent [prop], toolPos_LeftHand [prop], toolRot_LeftHand [prop], toolParent_LeftHand [prop], toolPos_SubObject [prop], toolRot_SubObject [prop], toolParent_SubObject [prop], d_move, d_ride, d_carrierPoint, spotObj, _workSkinObjs, _timerSkinObjs, loopAnim, additional_loopAnim, workStartAction, workExtraAction, workFinishAction, action_ing, useLoopCoroutine, amounts, spriteAnims, textSFX, amountParticleSystem, prev_AcceParent, lt_textSFX, isRunCatWheel, workIndex, unhiddenParticles, hiddenParticles, hiddenObject
+  Methods (100): Awake(), OnDestroy(), SetWorkAction(_workIndex), SwapTool(tool), WorkExtra(_unit), WorkStart(_unit), WorkFinish(_unit), WorkFinish_Inner(_unit, direct), LoopAniStart(_unit), LoopAniFinish(_unit), TimpaniStart(_unit), TimpaniFinish(_unit), RockingHorseStart(_unit), RockingHorseFinish(_unit), DiscJockeyStart(_unit), DiscJockeyFinish(_unit), NeolttwigiStart(_unit), NeolttwigiFinish(_unit), PaintStart(_unit), PaintFinish(_unit), PictureStart(_unit), TradeShopOpen(unit), TradeShopOpen_Cor(), TradeShopClose(unit), TradeShopClose_Cor(), LoopAnim_Material_TextureOffset(), Material_TextureOffset(mat, x, y), LoopAnim_GameObjectActive(active), SwingStart(_unit), SwingFinish(_unit), SwingFinish_Coroutine(_unit), CampFireStart(_unit), PinataStart(_unit), UseToolFinish(_unit), MoveToolParent_Coroutine(_unit), SpringStart(_unit), SpringStart_Coroutine(_unit), SpringFinish(_unit), SpringFinish_Coroutine(_unit), PicnicStart(_unit), PicnicStartCoroutine(_unit), PicnicFinish(_unit), PicnicFinishCoroutine(_unit), BasketMotion(speed, start), BasketMotion(start), GradeStart(_unit), GrapeFinish(_unit), SetUp_CatWheelIdle(), SetUp_CatWheelRun(), CatWheelStart(_unit), CatWheelFinish(_unit), CatballStart(_unit), CatballFinish(_unit), KaraokeStart(_unit), KaraokeFinish(_unit), ToyCarFinish(_unit), IceSleddingStart(_unit), IceSleddingFinish(_unit), BubbleMachineStart(_unit), BubbleMachineFinish(_unit), SurfingStart(_unit), SurfingEnd(_unit), CakeEatingStart(_unit), CakeEatingFinish(_unit), GardeningStart(_unit), GardeningFinish(_unit), KnittingStart(_unit), KnittingFinish(_unit), PotteryStart(_unit), PotteryFinish(_unit), PenpalStart(_unit), PenpalFinish(_unit), FishMobileStart(_unit), FishMobileFinish(_unit), MagicShowStart(_unit), MagicShowFinish(_unit), CloudSwingStart(_unit), CloudSwingFinish(_unit), WaterSlideStart(_unit), WaterSlideFinish(_unit), Simple_AcceHide(_unit), Simple_AcceShow(_unit), LoopAni_CrossFade(index), LoopAni_Finish(), LoopAnim_Play(index), LoopAnim_IsPlaying(), LoopAnim_LastIndex(), End_AnimEvent(), LoopAnim_Stop(), LoopAni_CrossFadeAndFinish(index), WaitAnimToFinish(), InitTools(), InitTool(hand), InitTool_Coroutine(hand), Position_Trans(hand, parent), Position_Trans_Coroutine(hand, parent), Position_Trans_Coroutine(hand, parent, callback), DestroyAllToolObject(), OnOptionChanged(), OnFullScreenShot(isLandscape)
+
+[enum] defAbilitySubIndex : System.Enum
+  Fields (6): Picture, Jar, Balloon, SpecialOrder, OfflineTime, Frog
+
+[enum] defAccountFlags : System.Enum
+  Fields (10): Create_Role, Wx_Subscribe, Treasure_Free_Count, OMNI_CHECKED, INVITE_REWARD, TOWER_PROP_FREE, STOCK_FURNITURE_FREE, Jar_Free_Count, Cook_Free_Speed_Up, Collabo_Banner
+
+[enum] defAchieveIndex : System.Enum
+  Fields (36): SellFood, Build, BuildLvUp, RecipeUnlock, Feed, Gacha, Jar, Fishing, Balloon, Crane, Expand, SoupUpgrade, JuiceUpgrade, FryUpgrade, SpecialOrder, CaptureMission, Frog, CatTower_Floor, CatTower_Expand, CatTower_CatCount, TowerProp_Kinds, Travel_DestCount, Cat_Heart, BasketBall_PlayScore, Costume_Upgrade, Butterfly_Reward, DailyMissionPass_Reward, Fishing_SpecialBait, Buy_WanderingShop, Buy_ButterflyShop, Buy_SouvenirShop, Buy_FurnitureShop, Own_CostumeFriend, Own_Theme, Own_Lamp, End
+
+[class] defAstronomyUseType : System.Object
+  Fields (3): AD, GEM, TICKET
+
+[enum] defBuffIndex : System.Enum
+  Fields (3): nightBuff, umbrella, swan
+
+[class] defBuyFurnitureOrPropModel : System.Object
+  Fields (3): Normal, Free, Discount
+
+[class] defCatCallType : System.Object
+  Fields (3): Normal, FreeStorage, NormalStorage
+
+[class] defCatSkillType : System.Object
+  Fields (2): MAIN, SUB
+
+[enum] defClickPathways : System.Enum
+  Fields (8): PayGround, PayGroundGoto, InstantEventGoods, SpecialGoods, GemGoods, ItemGoods, Experience, CuriosShop
+
+[class] defCollection : System.Object
+  Fields (4): Cat, Fish, Furniture, Equip
+
+[class] defConsumableItem : System.Object
+  Fields (2): ChangeCatLook, SPECIAL_TICKET_CAT_CHANGE
+
+[class] defDyQuestType : System.Object
+  Fields (3): IntoStation, Sign, SignLoop
+
+[enum] defEventBtnType : System.Enum
+  Fields (1): NewSeason
+
+[class] defEventCardGamePoolIndex : System.Object
+  Fields (3): Option1, Option2, Normal
+
+[class] defEventCardGamePoolType : System.Object
+  Fields (2): Option, Normal
+
+[class] defEventProgressType : System.Object
+  Fields (2): Day, Point
+
+[class] defEventType : System.Object
+  Fields (2): Daily, CoinPurchase
+
+[enum] defFishIndex : System.Enum
+  Fields (2): Pudding, Macaron
+
+[enum] defFishType : System.Enum
+  Fields (7): Fish, Pudding, Macaron, Candy, SpecialFish, Item, Milkshake
+
+[class] defFoodType : System.Object
+  Fields (4): None, Soup, Juice, Fry
+
+[class] defFriendUITab : System.Object
+  Fields (4): Info, AddFriend, ReqFriend, FriendList
+
+[class] defFrogRewardType : System.Object
+  Fields (2): NORMAL, AD
+
+[enum] defFuncSwitch : System.Enum
+  Fields (19): Notice, Gameservice, Cdkey, Association, Friendcircle, Questionnaire, Reservation, Activity, Watermark, NewSeasonSign, FriendRecommend, SkipAds, Share, MonthlyPass, GemShop, AccountMigration, OfficialImport, CollaboEntrance, CollaboRedirect
+
+[class] defFurnitureType : System.Object
+  Fields (6): Floor, Wall, Carpet, Room_Part, Furniture_Part, Sundries
+
+[enum] defGuestType : System.Enum
+  Fields (10): Sled, Airplane, Valentinecarpet, Birthday3rdCarpet, Xmas24Balloon, HuangPaPa, FlyerPaPa, DreamsWhales, CaiShenMiao, AiLiSi
+
+[enum] defGuideBook : System.Enum
+  Fields (13): Adventure, Telescope, Travel, FittingRoom, Profile, ShowRoom, Wishlist, Aquarium, MagnetBoard, StampShop, Observatory, Storage, CatPlay
+
+[enum] defImageWayType : System.Enum
+  Fields (12): Normal, FullScreen, MiniRoom, KittyCat, Recommend, EventPalaceStamp, ShareToGameCenter, InviteReward, MagazineSavePhoto, FlowerPicture, EventChristmas, EventNewYear
+
+[class] defLikeRankUITab : System.Object
+  Fields (2): Total, Month
+
+[enum] defLoadType : System.Enum
+  Fields (2): Top, Cell
+
+[enum] defMagnetType : System.Enum
+  Fields (3): Normal, Region, Memorial
+
+[class] defMailType : System.Object
+  Fields (28): None, Shopping, DailyGoods, FurnitureShop, OverFlow, Event, BuildEvent, Timecapsule, Restore, Fishing, Reward, EventReward, AccessEvent1, IssueReward, AccessEvent2, PollReward, MaintenanceReward, PD_Present, AccountLink, IngameNotice, CollaboReward, OfferWallReward, AdminNotice, InitAccount, PushEvent, DelSave, ReservationReward, TotalRechargeReward
+
+[class] defMainTaskId : System.Object
+  Fields (14): ChangeCat, BuildTree, ChangeEquip, ChangeCat2, BonusSpeed, SpecialOrder, UseAdsPlayPoint, FirstFishing, FirstCrane, Upgrade, ClickBGM, Observatory, Aquarium, FurnitureMiniroom
+
+[class] defMinigameTouchEvent : System.Object
+  Fields (12): NULL, Subscribe, Questionnaire, BuildSubscribe, AllClickSubscribe, agreePrivacyContract, disagreePrivacyContract, GameStation, FeedSubscribe, CustomerService1, CustomerService2, CollaboBanner
+
+[enum] defMissionIndex : System.Enum
+  Fields (11): SellFood, CaptureMission, Feed, Gacha, Jar, Fishing, Balloon, Crane, BasketBall, SellFood10, AllClear
+
+[enum] defMissionType : System.Enum
+  Fields (29): SellFood, Build, BuildLvUp, RecipeUnlock, Feed, Equip, Jar, Fishing, Balloon, Crane, Expand, SoupUpgrade, JuiceUpgrade, FryUpgrade, SpecialOrder, CaptureMission, Frog, DailyLogin, MiniRoom, WearEquip, Snail, BasketBall, MissionAll, NewSeasonEventQuestAll, NewSeasonEventQuestCount, CatTower_Floor, CatTower_Expand, CatTower_CatCount, TowerProp_Kinds
+
+[class] defMoneyType : System.Object
+  Fields (84): None, GOLD, ENERGY, GEM, COIN, CASH, PLAY_POINT, MISSION_POINT, ADS, EVENT, TRAVEL_POINT, WELCOME_COIN, SOUVENIR_TOKEN, MACARON, PAID_GEM, VOUCHERS, GOLD_TIME, ENERGY_TIME, TICKET_GOLD1, TICKET_GOLD3, TICKET_GOLD6, TICKET_ENERGY1, TICKET_ENERGY3, TICKET_ENERGY6, TICKET_TREASURE_NORMAL, TICKET_TREASURE_SPECIAL, TICKET_CHANGE_NORMAL, TICKET_CHANGE_SPECIAL, TICKET_CHANGE_FATTYPE0, TICKET_CHANGE_FATTYPE1, TICKET_CHANGE_FATTYPE2, TICKET_RANDOM_FATTYPE, TICKET_CHANGE_KITTY, TICKET_CHANGE_LIMITED, TICKET_CHANGE_LIMITED_CHERRYBLOSSOM, TICKET_CHANGE_LIMITED_HALLOWEEN, TICKET_CHANGE_LIMITED_FORSYTHIA, TICKET_CHANGE_LIMITED_CLOUDYRAGDOLL, TICKET_CHANGE_LIMITED_PURPLE, TICKET_CHANGE_LIMITED_MIDORI, TICKET_CHANGE_LIMITED_NIGHTSKY, TICKET_CHANGE_LIMITED_DAWNSPRING, TICKET_CHANGE_LIMITED_HOPESTAR, TICKET_CHANGE_LIMITED_RAINBOW, TICKET_CHANGE_LIMITED_TWILIGHT, TICKET_CHANGE_LIMITED_CALIVERA, TICKET_CHANGE_LIMITED_SUNLIGHIT, TICKET_CHANGE_LIMITED_CLOVER, TICKET_CHANGE_LIMITED_ASTROCOON, TICKET_CHANGE_LIMITED_SHINYMOON_SKYCOON, TICKET_CHANGE_LIMITED_SEAFLOWER_ABYSSINIAN, TICKET_CHANGE_LIMITED_AURORA_PERSIAN, TICKET_CHANGE_LIMITED_SUNSET_TABBY, TICKET_CHANGE_LIMITED_SUGARPOWDER_MAINECOON, TICKET_CHANGE_LIMITED_SNOWFLAKE_MACARON_PERSIAN, TICKET_CHANGE_LIMITED_LILAC_TABBY, TICKET_CHANGE_LIMITED_SKYRUN_PERSIAN, TRAVELITEM_AIRPLANE, TICKET_CHANGE_LIMITED_SHUANGMEI, TICKET_CHANGE_LIMITED_SUNSET, TICKET_CHANGE_LIMITED_STRAWBERRY, TICKET_CHANGE_LIMITED_MINT, TICKET_CHANGE_LIMITED_SUMMER_PERSIAN, TICKET_CHANGE_LIMITED_CRYSTAL, TICKET_CHANGE_LIMITED_SKY, TICKET_CHANGE_LIMITED_SUCCULENT, TICKET_CHANGE_RADIANT_RUM_SHORTHAI, TICKET_CHANGE_GRAPE_SODA, TICKET_CHANGE_SMALL_STEAMED_BUN_SHORT_HAIR, TICKET_CHANGE_LIMITED_COCOA, TICKET_CHANGE_LIMITED_JELLY, TICKET_CHANGE_EGYPTIAN, TICKET_ADS, TELESCOPE_LENS, BAIT_SPECIAL, CAKE_PIECE, FRUIT_TART, MINIGAME_TOKEN, NEW_SEASON_ITEM, FISH_COIN, TOUR_TASK_SPEED_UP_TICKET, MISSION_YEAR_COIN, MAGIC_WORK, CRYSTAL
+  Methods (1): CheckTicketType_LimitedChange(type)
+
+[class] defNewChapterMissionType : System.Object
+  Fields (1): EventAll
+
+[class] defNewChapterState : System.Object
+  Fields (3): Lock, UnLockWait, UnLock
+
+[class] defNewSeasonEventIndex : System.Object
+  Fields (4): Chapter, Daily, Artifact, StampCollect
+
+[enum] defNewSeasonEventQuestType : System.Enum
+  Fields (28): SellFood, Build, BuildLvUp, RecipeUnlock, Feed, Equip, Jar, Fishing, Balloon, Crane, Expand, SoupUpgrade, JuiceUpgrade, FryUpgrade, SpecialOrder, CaptureMission, Frog, DailyLogin, MiniRoom, WearEquip, Snail, MissionAll, NewSeasonEventQuestAll, NewSeasonEventQuestCount, CatTower_Floor, CatTower_Expand, CatTower_CatCount, TowerProp_Kinds
+
+[class] defNewSeasonEventTimeType : System.Object
+  Fields (2): DateTime, Day
+
+[class] defNewSeasonEventType : System.Object
+  Fields (7): Shop, Quest, Ads, ChapterMission, Daily, Artifact, PalaceStamp
+
+[class] defNewSeasonIndex : System.Object
+  Fields (1): PalaceStamp
+
+[class] defNewStampCollectType : System.Object
+  Fields (4): Chapter, Travel, Artifact, Daily
+
+[class] defNotificationID : System.Object
+  Fields (1): DailyNotice
+
+[enum] defPathway : System.Enum
+  Fields (40): None, ShopAds, MailAds, JiniADS, Gacha, DoubleSpeed, Crane, Fishing, Beginner, Frog, Snail, UnitGift, Observatory, FurnitureShop, EventDownload20M, EventDailySeason, EventDiceBoard, EventBingoBoard, EventCrane, NewSeasonEventAds, NewEventDailySeason, NewSeasonEventQuest, Herb, MagicLibrary, OfflineGold, Semester23, EventPassMission, Butterfly, SnailNew, NewEventPalaceDaily, SurpriseShopGold, TourTaskAdsRefresh, TourTaskBuySpiritAds, EventTravel, BasketBall, SpecialThemeBat, BlockGame, CatPlay, ObservatoryKittyAnotherAppearance, SubGame
+
+[class] defPlayerInfoUITab : System.Object
+  Fields (2): AvatarIcon, AvatarFrame
+
+[enum] defPurchaseLinkType : System.Enum
+  Fields (7): PopupStore, TradeShop, Shop, MonthlyPass, SeasonEventShop, FurnitureShop, None
+
+[enum] defPurchaseSource : System.Enum
+  Fields (32): Shop, CuriosShop, MonthlyPass, NodeShop, EventSeasonPass, DicBoard, ChapterMission, BingoBorad, TicketAds, Observatory, JarPacks, TicketAdsPacks, EventBeginner, EventXmax, NewChapterMission, StepGacha, EventDaily, NewEventDaily, FurnitureShop, NewSeasonEventQuest, EventCherryBlossom, EventEaster, InstanceEvent, FurnitureShopCoinPackage, LTVFirstPayShop, HolidayShop, TourPassPackage, NewEventDailyLogin, GemBox, ExperienceShop, TowerMagazineShop, ShopPackSell
+
+[enum] defQuestType : System.Enum
+  Fields (2): Achieve, Daily
+
+[class] defRedId : System.Object
+  Fields (92): Shop, ShopGem, ShopSpecialLimit, ShopTimeLimit, ShopItem, ShopExperience, ShopFreeGems, CuriosShop, CuriosShopEquip, CuriosShopProps, CuriosShopSkin, QuickMenu, QuickMenuFish, QuickMenuCrane, QuickMenuFurnitureShop, QuickMenuObservatory, QuickMenuHerb, QuickMenuMagicLibrary, QuickMenuArtifactBook, QuickMenuTreasure, QuickMenuWeibo, QuickMenuXiaoHongShu, QuickMenuDouyin, QuickMenuCooking, QuickMenuFriend, QuickMenuSurpriseShop, QuickMenuTourTask, QuickMenuReqFriend, QuickMenuFriendList, QuickMenuFriendInfo, QuickMenuAvatar, QuickMenuAvatarFrame, QuickMenuMedal, QuickMenuGetGift, QuickMenuTelescope, EventOpen, SeasonEvent, SeasonEventExchange, SeasonEventDailyAds, SeasonEventDailyFree, Notice, NoticeNews, NoticeEvent, Fish, Fish_Picture, Fish_Bait, Fish_Shop, Fish_StageReward, Fish_Upgrade, Community, PlayGround, Cat_Gift, ReturnEvent, EventCard, EventCard_Main, EventCard_Count, EventCard_Task_Daily, EventCard_Task_Normal, EventChristmas, EventNewYear, ChapterInfoYear, MissionYear, MissionYearMain, MissionYearShop, MissionYearBlindBox, MagazineRoot, Magazine, MagazineWeekLike, MagazineLikeCount, GemBox, EventWishPool, EventWishPool_Main, EventWishPool_Count, EventWishPool_Daily_Task, EventWishPool_Pay_Task, NewEventPass, NewEventPassMission, TowerMagazine, TowerMagazineEveryDay, TTEvent_Main, TTEvent_Sidebar, TTEvent_FollowGifts, TTEvent_AddShortcut, TTEvent_GameStation, TTEvent_FeedSubscribe, MagicWorkEvent, TourTaskPhysical, TourTaskCat, TourTaskSouvenir, TourTaskStory, QuickMenuTourTaskPass, TourTaskAllStoryComplete
+
+[enum] defRestitutionStatus : System.Enum
+  Fields (3): NotStarted, CompletedNotClaimed, Claimed
+
+[enum] defReturnMissionIndex : System.Enum
+  Fields (70): SellFood, Build, BuildLvUp, RecipeUnlock, Feed, Gacha, Jar, Fishing, Balloon, Crane, Expand, SoupUpgrade, JuiceUpgrade, FryUpgrade, SpecialOrder, CaptureMission, Frog, Login, Miniroom, Equip, Snail, CatNewLook, ViewAds, NewTravelDestination, Costume_Upgrade, BasketBall, CaptureOnlyMission, UnitGift, KittyTravel, Butterfly, PresetSave, MyRoomSave, Telescope, AddWishlist, Adventure, Profile, FittingRoom, Observatory, BuyBgm, SettingBgm, CatPlay, AddFurniture, TouchKittyHouse, IncreaseHeartLevel, CatDeploy_Aquarium, Fishing_SpecialBait, Feed_Macaron, Buy_WanderingShop, Observatory_Kitty, ViewSurpriseShop, UseGem, ViewShowRoom, Buy_ButterflyShop, Capture_Landscape, Use_GoldTicket, Use_RecipeTicket, MagnetReward, ViewStorage, ChangeCatName_SelectedCat, ProfileNickname, ProfileIcon, ProfileFrame, ViewSouvenirShop, MagnetBoard, Equip_SelectedCat, Feed_SelectedCat, CatPlay_SelectedCat, HeartLevel_SelectedCat, DailyMissionAllClear, AllClear
+
+[enum] defRewardStatus : System.Enum
+  Fields (3): NotStarted, CompletedNotClaimed, Claimed
+
+[class] defRewardType : System.Object
+  Fields (224): None, GOLD, ENERGY, GEM, COIN, EQUIP, FURNITURE, FISH, MONTHLY, PACKAGE, BUFF_GOLD, BUFF_HEART, BUILD, MAINEVENTPASS, LAMP, EVENTPLACE, FURNITUREPACKAGE, SPECIALGUEST, SPECIALITEM, EQUIPPACKAGE, PACKAGE2, MUSIC, THEME, PUDDING, MACARON, MONTHLYPASS, TOUR_TASK_PASS, SKIN_WORK, SKIN_SIGN, SKIN_TIMER, SKIN_WORK_PACKAGE, SKIN_SIGN_PACKAGE, SKIN_TIMER_PACKAGE, SKIN_BALLOON, SKIN_BALLOON_PACKAGE, EVENTPASS, REMOVEADS, WORKBONUS, WELCOMEEVENTPASS, REMOVEADS_PACKAGE, SOUPPASS, PRIMARY_OUTLINE, PHOTO_OUTLINE, PHOTO_STICKER, PAID_GEM, SOUVENIR_TOKEN, WELCOME_COIN, TRAVEL_POINT, PLAY_POINT, GOLD_TIME, ENERGY_TIME, TOWER_PROP, TOWER_PROP_PACKAGE, TICKET_GOLD1, TICKET_GOLD3, TICKET_GOLD6, TICKET_ENERGY1, TICKET_ENERGY3, TICKET_ENERGY6, TICKET_TREASURE_NORMAL, TICKET_TREASURE_SPECIAL, TICKET_CHANGE_NORMAL, TICKET_CHANGE_SPECIAL, TICKET_CHANGE_FATTYPE0, TICKET_CHANGE_FATTYPE1, TICKET_CHANGE_FATTYPE2, TICKET_RANDOM_FATTYPE, TICKET_CHANGE_KITTY, TICKET_CHANGE_LIMITED, TICKET_CHANGE_LIMITED_CHERRYBLOSSOM, TICKET_CHANGE_LIMITED_HALLOWEEN, TICKET_CHANGE_LIMITED_FORSYTHIA, TICKET_CHANGE_LIMITED_CLOUDYRAGDOLL, TICKET_CHANGE_LIMITED_PURPLE, TICKET_CHANGE_LIMITED_MIDORI, TICKET_CHANGE_LIMITED_NIGHTSKY, TICKET_CHANGE_LIMITED_DAWNSPRING, TICKET_CHANGE_LIMITED_HOPESTAR, TICKET_CHANGE_LIMITED_RAINBOW, TICKET_CHANGE_LIMITED_TWILIGHT, TICKET_CHANGE_LIMITED_CALIVERA, TICKET_CHANGE_LIMITED_SUNLIGHIT, TICKET_CHANGE_LIMITED_CLOVER, TICKET_CHANGE_LIMITED_ASTROCOON, TICKET_CHANGE_LIMITED_SHINYMOON_SKYCOON, TICKET_CHANGE_LIMITED_SEAFLOWER_ABYSSINIAN, TICKET_CHANGE_LIMITED_AURORA_PERSIAN, TICKET_CHANGE_LIMITED_SUNSET_TABBY, TICKET_CHANGE_LIMITED_SUGARPOWDER_MAINECOON, TICKET_CHANGE_LIMITED_SNOWFLAKE_MACARON_PERSIAN, TICKET_CHANGE_LIMITED_LILAC_TABBY, TICKET_CHANGE_LIMITED_SKYRUN_PERSIAN, TICKET_CHANGE_LIMITED_SHUANGMEI, TICKET_CHANGE_LIMITED_SUNSET, TICKET_CHANGE_LIMITED_STRAWBERRY, TICKET_CHANGE_LIMITED_MINT, TICKET_CHANGE_LIMITED_SUMMER_PERSIAN, TICKET_CHANGE_LIMITED_CRYSTAL, TICKET_CHANGE_LIMITED_SKY, TICKET_CHANGE_LIMITED_SUCCULENT, TICKET_CHANGE_RADIANT_RUM_SHORTHAI, TICKET_CHANGE_GRAPE_SODA, TICKET_CHANGE_SMALL_STEAMED_BUN_SHORT_HAIR, TICKET_CHANGE_LIMITED_COCOA, TICKET_CHANGE_LIMITED_JELLY, TICKET_CHANGE_EGYPTIAN, CHANGE_ITEM, AVATAR, AVATAR_FRAME, MEDAL_ITEM, FISH_SHOP_2200, FISH_SHOP_2201, FISH_SHOP_2211, FISH_BAIT_2220, Milkshake_3, Milkshake_4, TRAVEL_ITEM_BEGIN, TRAVEL_ITEM_END, TRAVEL_EVENT_AREA, TRAVEL_EVENT_REWARD, MAGNET, MAGNET_Temp, TICKET_ADS, MISSION_POINT, TELESCOPE_LENS, BAIT_SPECIAL, SOUPPASS_REWARD, MINIGAME_TOKEN, MINIGAME_CUMULATIVE_SCORE, JAM_2, JAM_3, JAM_4, JAM_5, CAKE_PIECE, FRUIT_TART, COOKIE, DOUBLE_COOKIE, SPECIALTHEME_14, SPECIALTHEME_15, EVENT_WORK_LEVEL, REFRESHDAY, PURCHASEITEM, GOLDTOOL, RESETGOLD, ENERGYTOOL, RESETENERGY, RESETRECIPE, FISHING_NORMAL_ADD_COUNT, CRANE_ADD_COUNT, BASKETBALL_ADD_COUNT, BASKETBALL_TOP_SCORE, CAT_TOWER_UNLOCK_FLOOR, RESET_USER_NICKNAME, RESET_USER_INTRODUCTION, RESET_PAYMENT_AGREEMENT, EQUIPLEVEL1, EQUIPLEVEL2, EQUIPLEVEL3, EQUIPLEVEL4, ACHIEVEMENT_5, CLEARGEM, CLEARFREEGEM, EVENTITEM, CLEARMAIL, ABUSE_BLOCK, ADSEXP, UTYPE, RECHARGEWORK, UNITSREFRESH, EVENT7_NORMAL, EVENT7_PREMIUM, EVENT7_SEASON, EVENT_WELCOME_NORMAL, EVENT_WELCOME_PREMIUM, EVENT_SEASON, EVENT_SEASON_TARGET, EVENT_SEASON_PARTIAL, EVENT_SEASON_ALL_INIT, EVENT_SEASON_GOODS_INIT, EVENT_SEASON_REWARD_INIT, EVENT_CHAPTERMISSION_UNLOCKCHAPTER, EVENT_BLOCK_EVENT_COMPLETE, MONTHLY_PASS_NORMAL_ALL, MONTHLY_PASS_NORMAL_TARGET, MONTHLY_PASS_NORMAL_PARTIAL, MONTHLY_PASS_PREMIUM_ALL, MONTHLY_PASS_PREMIUM_TARGET, MONTHLY_PASS_PREMIUM_PARTIAL, SOUP_PASS_NORMAL_ALL, SOUP_PASS_NORMAL_TARGET, SOUP_PASS_NORMAL_PARTIAL, SOUP_PASS_PREMIUM_ALL, SOUP_PASS_PREMIUM_TARGET, SOUP_PASS_PREMIUM_PARTIAL, EQUIP_CLOTH_ROLLBACK, USER_DATA_CONVERT, USER_STORAGE_BUILD_RECOVER, FREEDELIVERY_30, FREEDELIVERY_60, FREEADSTIME_30, FREEADSTIME_60, FREEADSTIME_30D, FREE_PIRATEMONKEY_EXPERIENCE, FREE_PENGUIN_EXPERIENCE, Vouchers, NEW_SEASON_ITEM, ARTIFACT_TOOL, FISH_COIN, FUNCTION_TYPE, SPECIAL_TICKET_CAT_CHANGE, COOK_TYPE, COOK_SPICE, TOUR_SOUVENIR, TOUR_SOUVENIR_PACKAGE, SevenDailyEvent_PaidPass, TOUR_TASK_COUNT, TOUR_TASK_REDUCE, MISSION_YEAR_COIN, BLIND_BOX_COIN, EMPTY_BLIND_BOX_COIN, GEM_BOX, NEW_EVENT_PASS, GEM_NEW_EVENT_PASS, CRYSTAL
+  Methods (1): IsTravelItem(rewardType)
+
+[class] defRiding : System.Object
+  Fields (5): None, Fly, Rest, N_11, N_12
+
+[class] defSeasonEventIndex : System.Object
+  Fields (81): None, Holloween, Xmas, NewYear, Valentine, Blossom, Easter, Children, Download20m, Summer, Youtube500k, GoodbyeSummer, Anniversary1st, NewHome, Halloween22, Download30m, Winter22, Xmas22, NewYear23, Valentine23, Semester23, CB23, Secretgarden23, Marine23, Beach23, Vacance23, Mountain23, Augsummer23, Anniversary2nd, Autumn23, Halloween23, Provence23, Christmas23, Newyear24, Valentine24, Spring24, Easter24, Wedding24, Modern24, Santorini24, Ocean24, BirthDay3rd, Autumn24, Halloween24, Winter24, Christmas24, Newyear25, Valentine25, Blossom25, Forest25, Amusement25, UnderSea25, Camping25, Tropical25, Jazz25, Halloween25, Autumn25, Christmas25, Newyear26, Valentine26, Blossom26, Sanrio26, Present26, SkyIsland26, UnderSea26, Ginkgowall, Bamboo, Canton, Wedding1003, Cxmas24, C25month1, C25month2, C25month3, C25month4, C25month5, C25month6, C25month7, C25month8, C25month9, C25monthten, C25monthele
+
+[class] defSeasonEventType : System.Object
+  Fields (13): Default, CreatFood, MissionShop, GiftTable, DiceMap, DailyReward, Bingo_LineReward, StepGacha, Bingo_BoardReward, EventWork, ChapterMission, EventTravel, BlockEvent
+
+[enum] defSeasonMissionIndex : System.Enum
+  Fields (10): Login, SellFood50, SellFood150, SellFood200, Miniroom, Equip, Snail, Fishing, Jar, EventAllClear
+
+[class] defShield : System.Object
+  Fields (7): Sloth, MonthlyCard, WelcomePackage, SlothLogicPackage, AdsTicketPackage, Observatory, CuriosShop
+
+[class] defShopIndex : System.Object
+  Fields (111): Gacha, SwitchUnit, SwitchLook, Umbrella, Swan, MagicWand, Pass_Beginner, Pass_Welcome, Pass_Welcome_2, Monthly1_N, Monthly1_A, Monthly2_N, Monthly2_A, Gem_Ads, MonthlyPass, MonthlyPass2, EventSeasonPass, FairyTree, Turtle, Ghost, IceCave, Sauce, Sloth1, Sloth2, Sloth3, Mole, Penguin, RedPanda, PirateMonkey, BasketballSeal, ElecCat, BlossomDeer, DailyEventItem, FriendChick, SwitchSkill_Normal, SwitchSkill_LockMainSkill, SwitchSkill_LockSubSkill, RefreshFurniture, DailyEventItem1, DailyEventItem2, DailyEventItem3, DailyEventItem4, WelcomePackage1, WelcomePackage2, AdsTicketPackage1, AdsTicketPackage2, AdsTicketPackage3, AdsTicketPackage4, SlothLogicPackage1, SlothLogicPackage2, SlothLogicPackage3, SlothLogicPackage4, SlothLogicPackage5, SlothLogicPackage6, ObservatoryPackage1, ObservatoryPackage2, ObservatoryPackage3, FirstFittingRoomPackage, RemoveAds7Day, RemoveAds30Day, RemoveAds180Day, WorkUnit7Day, BirthDay3rdPackage1, BirthDay3rdPackage2, BirthDay3rdPackage3, BirthDay3rdPackage4, BirthDay3rdPackage5, LowPricePackage1, LowPricePackage2, TelescopePackage1, TelescopePackage2, TelescopePackage3, SoupPassPackage, FreeMoleExperience, FreeAdExperience, GemBox, FreePirateMonkeyExperience, FreePenguinExperience, NewDailyEventItem1, NewDailyEventItem2, NewDailyEventItem3, FurnitureCoinPackage1, FurnitureCoinPackage2, FurnitureCoinPackage3, ShopGold1, ShopGold3, ShopGold6, ShopEnergy1, ShopEnergy3, ShopEnergy6, ShopFurniture1, ShopFurniture3, ShopFurniture6, ShopOptional1, ShopOptional2, ShopOptional3, ShopOptional4, ShopOptional5, SlothLogicPackageZq1, SlothLogicPackageZq2, SlothLogicPackageZq3, SlothLogicPackageZq4, SlothLogicPackageZq5, SlothLogicPackageZq6, FirstPayPackage, TourPassPackage, SevenDailyEventPaidPass, MISSION_YEAR_20270, MISSION_YEAR_20271, MISSION_YEAR_20272, NEW_EVENT_PASS_20214
+  Methods (4): Pass_Welcome_ID(), PrevStepIndex(shopIndex), NextStepIndex(shopIndex), IsSeasonEventCascade(shopIndex)
+
+[enum] defShopType : System.Enum
+  Fields (11): Normal, Ticket, FreeAd, PeriodGoods, TimeExperience, CuriosItem, HolidayItem, HolidayItem_7day, HolidayShop, TowerMagazineShop, ShopPack
+
+[class] defShopUITab : System.Object
+  Fields (5): InstantEventGoods, SpecialGoods, GemGoods, ItemGoods, Experience
+
+[class] defSocialMediaRewardType : System.Object
+  Fields (3): Weibo, XiaoHongShu, Douyin
+
+[enum] defThemeInfo : System.Enum
+  Fields (12): ShopIcon, ShopPrefab, MoneyName, FrogIconName, MoneyPoint, MoneyRewardType, CreatureIconName, Guest, GuestIndex, GuestShowRate, HiddenGuestIconName, FrogSpriteName
+
+[class] defThemeSpcialType : System.Object
+  Fields (2): None, Halloween
+
+[class] defThemeType : System.Object
+  Fields (26): Forest, Snow, Cherry, Beach_Standard, Halloween, Beach_Pink, Autumn, Cherry_Purple, Yellow_Autumn, Halloween2, Christmas, Green_Blossom, Coral, Jazz, HalloweenSpecial, SugarFairySpecial, Wisteria, SkyIsland, GreatWall, GreatWall2, GuGong, Beach_LanYanLei, ZhuLin, SnowWorld, CakeForest, AiLiSiForest
+
+[class] defUseAdTicket : System.Object
+  Fields (4): NORMAL, TICKET, FREE_AD, FAKE_AD
+
+[class] defVisitEvent : System.Object
+  Fields (4): Visit, Cleaning, PettingCat, Like
+
+[enum] defWXAdState : System.Enum
+  Fields (4): Init, Loading, Idle, Error
+
+[class] defWXQuestState : System.Object
+  Fields (3): Complete, Lock, Receive
+
+[class] defWXQuestType : System.Object
+  Fields (6): IntoClub, Like, Sign, Sign2, CommentNum, Posting
+
+[enum] defWeatherType : System.Enum
+  Fields (4): None, Windy, Rainy, Max
+
+[enum] defWebLink : System.Enum
+  Fields (6): Observatory, Telescope, SurpriseShop, Gacha, MagicRecipe_iOS, MagicRecipe_AOS
+
+[enum] defWorkGachaOpenTreasure : System.Enum
+  Fields (3): FREE, ADS, GEM
+
+[class] defWorkIndex : System.Object
+  Fields (160): None, Soup, Juice, Fry, Carrot, Cabbage, Corn, Acorn, Broccoli, Lemon, Honey, Wheat, Daikon, Pumpkin, Mushroom, Celery, Walnut, Lotus, Grape, Cucumber, SugarCane, Strawberry, Oats, Garlic, Pineapple, Papaya, Sesame, Cheese, Apple, Redbean, Mangosteen, Asparagus, Potato, Avocado, Onion, Peanut, Tomato, Olive, Beet, Orange, SunflowerSeeds, StarFruit, BambooShoots, Basil, WaterMelon, Eggplant, Tabasco, Pomegranate, SweetPotato, GinsengCut, GrindCoffeeBeans, Memile, FigCut, PitchCut, BananaPeel, DragonFruit, WalnutCrack, CucumberPeeling, Chickpeas, Kakao, SlicePear, Vanilla, Violet, Melon, LeekCut, SliceSkyApple, KiwiCut, Treasure, Jar, Board, Fishing, Balloon, Crane, Aquarium, ElephantTrader, MusicPlayer, BasketBall, Tree, Trampolin, Flower, Chair, FireWork, Hammock, Tent, Spring, Paint, Guitar, Horse, Bar, Swing, Picnic, CatWheel, ToyCar, WatchTV, Watermill, CampFire, Telescope, HomeGym, TeaTime, Karaoke, Pinata, RockingHorse, DiscJockey, Knitting, Timpani, Gardening, IceCream, Catball, CatTower, Block, BalloonDart, Nest, Soccer, Piano, Neolttwigi, MarryGoRound, JumpingBall, IceSledding, Slingshot, WhackAMole, Arcadegame, FlowerArrange, Bubble, Golf, Surfing, CakeEating, Yoga, CrossStitch, CocoaDrink, Pottery, Penpal, CoffeeTime, FishMobile, MagicShow, CloudSwing, WaterSlide, FairyTree, Turtle, Ghost, Herb, IceCave, Sauce, Sloth, EventPlace, MagicLibrary, Observatory, FurnitureShop, UnitStorage, EventPlace2, PictureStudio, EventPlace3, Kitty_TripShop, Kitty_House_Standard, Kitty_House_Standard2, Kitty_House_Standard3, Kitty_Rest_SpringBall, EventWork, TourTask, Cooking, MagicWork
+
+[class] defWorkType : System.Object
+  Fields (10): None, Cook, Material, Energy, Function, Premium, EventWork_Season, EventWork_Standard, Kitty_House, Kitty_Rest

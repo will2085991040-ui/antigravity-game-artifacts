@@ -1,0 +1,328 @@
+{
+  "special_candies": [
+    {
+      "id": "sp_cloud_crystal_hard",
+      "name": "星云棉花冰糖球",
+      "base_candy_id": "candy_base_hard_candy",
+      "cost_ingredients": {
+        "sugar": 3
+      },
+      "cost_sugar_crystal": 1,
+      "price_mult_bonus": 0.08,
+      "color_hex": "#FFF1C9",
+      "desc": "将原味冰糖熬成蓬松云朵糖丝，入口会发出轻轻的星光噼啪声。"
+    },
+    {
+      "id": "sp_dewdrop_aurora_gummy",
+      "name": "晨露极光水信玄冻",
+      "base_candy_id": "candy_base_gummy",
+      "cost_ingredients": {
+        "sugar": 3,
+        "mint_petal": 2
+      },
+      "cost_sugar_crystal": 2,
+      "price_mult_bonus": 0.09,
+      "color_hex": "#CFF5E7",
+      "desc": "晶莹剔透的水滴冻中封印着薄荷花露，在阳光下折射出粉彩虹光。"
+    },
+    {
+      "id": "sp_velvet_cocoa_bar",
+      "name": "丝绒焦糖金箔生巧",
+      "base_candy_id": "candy_base_chocolate",
+      "cost_ingredients": {
+        "cocoa": 4,
+        "sugar": 2
+      },
+      "cost_sugar_crystal": 2,
+      "price_mult_bonus": 0.1,
+      "color_hex": "#9C6B4C",
+      "desc": "在原味生巧表面洒上细碎食用金箔与慢熬焦糖，丝滑得像云端绒毯。"
+    },
+    {
+      "id": "sp_fairy_apple_crown",
+      "name": "童话琉璃苹果皇冠糖",
+      "base_candy_id": "candy_apple_hard_candy",
+      "cost_ingredients": {
+        "sugar": 4,
+        "fruit": 3
+      },
+      "cost_sugar_crystal": 2,
+      "price_mult_bonus": 0.1,
+      "color_hex": "#F9A1B1",
+      "desc": "给焦糖苹果棒棒糖戴上水晶糖霜小皇冠，每咬一口都清脆香甜。"
+    },
+    {
+      "id": "sp_strawberry_parfait_gummy",
+      "name": "草莓奶霜云朵软糖杯",
+      "base_candy_id": "candy_strawberry_gummy",
+      "cost_ingredients": {
+        "fruit": 4,
+        "sugar": 3
+      },
+      "cost_sugar_crystal": 3,
+      "price_mult_bonus": 0.12,
+      "color_hex": "#F9B8CE",
+      "desc": "在草莓爆浆果冻顶挤上蓬松香草奶盖，是兔兔下午茶的点单冠军。"
+    },
+    {
+      "id": "sp_berry_rose_truffle",
+      "name": "玫瑰草莓白巧松露塔",
+      "base_candy_id": "candy_strawberry_chocolate",
+      "cost_ingredients": {
+        "cocoa": 4,
+        "fruit": 4
+      },
+      "cost_sugar_crystal": 3,
+      "price_mult_bonus": 0.12,
+      "color_hex": "#E6A8B8",
+      "desc": "揉入玫瑰露与冻干草莓碎的升级松露，连包装纸都散发花果芬芳。"
+    },
+    {
+      "id": "sp_golden_hive_drop",
+      "name": "百花蜂巢琥珀蜜糖",
+      "base_candy_id": "candy_honey_hard_candy",
+      "cost_ingredients": {
+        "sugar": 5,
+        "mint_petal": 3
+      },
+      "cost_sugar_crystal": 3,
+      "price_mult_bonus": 0.13,
+      "color_hex": "#FFDA79",
+      "desc": "以糖云岛百花蜜慢火凝结的六角蜂巢硬糖，温暖又润喉。"
+    },
+    {
+      "id": "sp_caramel_custard_bear",
+      "name": "小兔焦糖奶酪布丁冻",
+      "base_candy_id": "candy_caramel_gummy",
+      "cost_ingredients": {
+        "sugar": 5,
+        "cocoa": 4
+      },
+      "cost_sugar_crystal": 4,
+      "price_mult_bonus": 0.14,
+      "color_hex": "#E9C496",
+      "desc": "倒扣在焦糖镜面上的抖动兔耳布丁软糖，摇一摇还会微微点头。"
+    },
+    {
+      "id": "sp_glacier_mint_gem",
+      "name": "星河薄荷冰晶钻石糖",
+      "base_candy_id": "candy_mint_hard_candy",
+      "cost_ingredients": {
+        "mint_petal": 6,
+        "sugar": 4
+      },
+      "cost_sugar_crystal": 4,
+      "price_mult_bonus": 0.15,
+      "color_hex": "#B8EBD6",
+      "desc": "多面切割的清凉薄荷水晶糖，含在嘴里仿佛吹过晴空薄荷微风。"
+    },
+    {
+      "id": "sp_sunbeam_lemon_fizz",
+      "name": "晴空柠檬气泡QQ糖",
+      "base_candy_id": "candy_lemon_gummy",
+      "cost_ingredients": {
+        "fruit": 6,
+        "sugar": 5
+      },
+      "cost_sugar_crystal": 4,
+      "price_mult_bonus": 0.16,
+      "color_hex": "#FFF099",
+      "desc": "裹着酸甜跳跳糖粉的柠檬软糖，每一颗都在舌尖奏响夏日汽水乐章。"
+    },
+    {
+      "id": "sp_midnight_cherry_gem",
+      "name": "黑森林红宝石酒心巧",
+      "base_candy_id": "candy_cherry_chocolate",
+      "cost_ingredients": {
+        "cocoa": 6,
+        "fruit": 6
+      },
+      "cost_sugar_crystal": 5,
+      "price_mult_bonus": 0.18,
+      "color_hex": "#BA5B7C",
+      "desc": "在丝绒黑巧中藏入整颗蜜渍樱桃与果香流心，是高阶贵宾的挚爱。"
+    },
+    {
+      "id": "sp_cinnamoroll_vanilla_roll",
+      "name": "玉桂香草雪花太妃卷",
+      "base_candy_id": "candy_vanilla_cream_hard_candy",
+      "cost_ingredients": {
+        "sugar": 7,
+        "cocoa": 5,
+        "mint_petal": 4
+      },
+      "cost_sugar_crystal": 5,
+      "price_mult_bonus": 0.19,
+      "color_hex": "#FFF4DA",
+      "desc": "手工拉出千层奶香纹理的玉桂香草太妃卷，配拿铁堪称绝配。"
+    },
+    {
+      "id": "sp_sakura_peach_mochi",
+      "name": "落樱白桃爆汁大福冻",
+      "base_candy_id": "candy_peach_gummy",
+      "cost_ingredients": {
+        "fruit": 8,
+        "mint_petal": 5,
+        "sugar": 6
+      },
+      "cost_sugar_crystal": 6,
+      "price_mult_bonus": 0.21,
+      "color_hex": "#FFD8CC",
+      "desc": "裹着柔糯冰皮与樱花糖霜的白桃果冻，散发初春果园的温柔甜香。"
+    },
+    {
+      "id": "sp_starry_blueberry_galaxy",
+      "name": "星夜蓝莓银河玻璃糖",
+      "base_candy_id": "candy_blueberry_hard_candy",
+      "cost_ingredients": {
+        "fruit": 8,
+        "sugar": 8,
+        "mint_petal": 6
+      },
+      "cost_sugar_crystal": 7,
+      "price_mult_bonus": 0.23,
+      "color_hex": "#A9BCEB",
+      "desc": "紫蓝渐变的透明星空糖球，内嵌可食用星尘与酸甜蓝莓酸奶夹心。"
+    },
+    {
+      "id": "sp_royal_matcha_crown",
+      "name": "皇家宇治抹茶星糖砖",
+      "base_candy_id": "candy_matcha_chocolate",
+      "cost_ingredients": {
+        "cocoa": 9,
+        "mint_petal": 8,
+        "sugar": 8,
+        "fruit": 6
+      },
+      "cost_sugar_crystal": 8,
+      "price_mult_bonus": 0.25,
+      "color_hex": "#A7D397",
+      "desc": "融合顶采宇治抹茶、可可脂与星光糖晶的糖果屋镇店之宝！"
+    }
+  ],
+  "destinations": [
+    {
+      "id": "dest_cotton_meadow",
+      "name": "棉花糖云朵草甸",
+      "emoji": "☁️",
+      "duration_sec": 30,
+      "cost_sweetness": 10,
+      "guaranteed_ingredients": {
+        "sugar": 6,
+        "mint_petal": 2
+      },
+      "star_candy_reward": 12,
+      "postcard_titles": [
+        "在棉花糖云上打滚的午后",
+        "蒲公英吹落了满山白砂糖",
+        "和云朵羊一起数星星糖"
+      ],
+      "rare_bunny_chance": 0.15,
+      "color_hex": "#FFF5E4",
+      "desc": "漂浮在低空的软绵绵糖云草甸，兔兔去转一圈就能抱回满满白砂糖！"
+    },
+    {
+      "id": "dest_berry_harbor",
+      "name": "草莓奶昔果酱港",
+      "emoji": "🍓",
+      "duration_sec": 45,
+      "cost_sweetness": 15,
+      "guaranteed_ingredients": {
+        "fruit": 6,
+        "sugar": 3
+      },
+      "star_candy_reward": 16,
+      "postcard_titles": [
+        "粉红灯塔下的草莓气泡潮",
+        "果酱小船满载而归的清晨",
+        "在码头尝到了限定草莓大福"
+      ],
+      "rare_bunny_chance": 0.18,
+      "color_hex": "#F9B8CE",
+      "desc": "海水都是粉嫩草莓苏打的梦幻港口，总能邂逅爱吃水果的小兔旅伴。"
+    },
+    {
+      "id": "dest_cocoa_volcano",
+      "name": "热可可熔岩暖泉岛",
+      "emoji": "🍫",
+      "duration_sec": 60,
+      "cost_sweetness": 20,
+      "guaranteed_ingredients": {
+        "cocoa": 7,
+        "sugar": 4
+      },
+      "star_candy_reward": 22,
+      "postcard_titles": [
+        "飘着棉花糖的暖呼呼可可温泉",
+        "焦糖面包山谷的金色夕阳",
+        "在火山口烤好了松软布朗尼"
+      ],
+      "rare_bunny_chance": 0.2,
+      "color_hex": "#D6A577",
+      "desc": "冒着香甜热可可泡泡的温暖温泉岛，盛产顶级的丝绒可可豆。"
+    },
+    {
+      "id": "dest_mint_glacier",
+      "name": "薄荷苏打琉璃冰川",
+      "emoji": "🧊",
+      "duration_sec": 90,
+      "cost_sweetness": 25,
+      "guaranteed_ingredients": {
+        "mint_petal": 8,
+        "sugar": 5
+      },
+      "star_candy_reward": 28,
+      "postcard_titles": [
+        "薄荷极光在冰晶糖塔上起舞",
+        "坐着奶油雪橇滑过苏打冰河",
+        "采到了清晨第一片清露薄荷"
+      ],
+      "rare_bunny_chance": 0.23,
+      "color_hex": "#DCECE5",
+      "desc": "晶莹清爽的粉彩薄荷冰川岛，空气里都是微凉沁甜的苏打香气。"
+    },
+    {
+      "id": "dest_sakura_observatory",
+      "name": "樱花茶屋空中浮岛",
+      "emoji": "🌸",
+      "duration_sec": 120,
+      "cost_sweetness": 35,
+      "guaranteed_ingredients": {
+        "fruit": 7,
+        "mint_petal": 7,
+        "cocoa": 4
+      },
+      "star_candy_reward": 35,
+      "postcard_titles": [
+        "落樱飘进热抹茶碗里的瞬间",
+        "风铃叮咚响彻云端木栈道",
+        "樱花树下的三色团子茶话会"
+      ],
+      "rare_bunny_chance": 0.26,
+      "color_hex": "#FFD6E5",
+      "desc": "终年落樱缤纷的悬空和风树屋岛，常有稀有樱花云朵兔前来小憩。"
+    },
+    {
+      "id": "dest_starlight_archipelago",
+      "name": "银河星糖秘境群岛",
+      "emoji": "🌌",
+      "duration_sec": 180,
+      "cost_sweetness": 45,
+      "guaranteed_ingredients": {
+        "sugar": 8,
+        "cocoa": 8,
+        "fruit": 8,
+        "mint_petal": 8
+      },
+      "star_candy_reward": 45,
+      "postcard_titles": [
+        "用捕星网兜住一整片紫罗兰银河",
+        "金色弯月码头停泊着糖果飞艇",
+        "传说中的星夜兔向我挥了挥耳朵"
+      ],
+      "rare_bunny_chance": 0.3,
+      "color_hex": "#D8C8F2",
+      "desc": "糖云岛最遥远的璀璨星海秘境，藏着丰厚星星糖与传说兔兔的足迹！"
+    }
+  ]
+}

@@ -1,0 +1,478 @@
+﻿IL2CPP Metadata v39: 167 images, 19918 types (sum=19918), 147037 methods, 84797 fields, 26089 properties, 1309 events, 24645 string literals
+
+=== SANITY CHECK Assembly-CSharp.dll FIRST 12 NON-COMPILER TYPES ===
+  [7] .SideloaderDebugPanel (F=11, P=1, M=15)
+       fields:  ['MY_HIDE_BUTTON_NAME', 'MY_CONTAINER_NAME', 'STATUS_GROUP_CONTAINER_NAME', 'STATUS_GROUP_FOLDOUT_NAME', 'HANDLE_DOWNLOAD_BUTTON_NAME', 'HANDLE_ID_LABEL_NAME', '_uiDocument', '_statusGroupVisualAsset']
+       props:   ['_rootElement']
+       methods: ['get__rootElement', 'Show', 'Hide', 'Start', 'OnDestroy', 'WaitToInitializeAssetHandlers', 'InitializeStatusGroups', 'InitializeStatusGroup']
+  [8] .CurrencyBurst (F=1, P=0, M=4)
+       fields:  ['ParticleSystem']
+       methods: ['Awake', 'OnExitPool', 'Update', '.ctor']
+  [9] .QuestClickableDetails (F=4, P=0, M=3)
+       fields:  ['clickableButton', '_questType', 'objectiveEntryView', 'mainQuestEntryView']
+       methods: ['SetupQuestClickableDetails', 'ShowQuestDetails', '.ctor']
+  [10] .GraphicLockedColorModifier (F=2, P=0, M=3)
+       fields:  ['OverlayColor', 'image']
+       methods: ['Awake', 'SetLockedColor', '.ctor']
+  [11] .LocalizerExtensions (F=1, P=0, M=5)
+       fields:  ['_shortNumberReplacer']
+       methods: ['ShortenNumber', 'ShortenNumber', 'ShortenNumber', 'ShortenNumber', '.cctor']
+  [12] .ConnectCrystalLevelBehaviour (F=3, P=5, M=10)
+       fields:  ['currentLevel', 'crystalLevels', '<OnLevelChanged>k__BackingField']
+       props:   ['MaxLevel', 'OnLevelChanged', 'CurrentLevel', 'Color', 'Overlay']
+       methods: ['get_MaxLevel', 'get_OnLevelChanged', 'set_OnLevelChanged', 'Start', 'get_CurrentLevel', 'set_CurrentLevel', 'LevelUp', 'get_Color']
+  [13] .ConnectCrystalRenderer (F=6, P=0, M=5)
+       fields:  ['spriteRenderer', 'particleEffectGO', 'particleEffectClearGO', 'connectCrystalTile', 'connectCrystalLevelBehaviour', 'canvas']
+       methods: ['Awake', 'ReorderCrystal', 'OnLevelChanged', 'OnTileDestroyed', '.ctor']
+  [15] .ConnectMergeSelection (F=4, P=0, M=5)
+       fields:  ['gameBoard', 'selection', 'selectionValidator', 'OnTurnEnded']
+       methods: ['.ctor', 'Execute', 'ClearSelectionLine', 'IncreaseScore', 'PopSelected']
+  [16] .ConnectMinigameSettings (F=3, P=0, M=1)
+       fields:  ['PrimaryRewardScoreThreshold', 'SecondaryRewardScoreThreshold', 'Turns']
+       methods: ['.ctor']
+  [17] .ConnectScoreRevenue (F=1, P=0, M=2)
+       fields:  ['selection']
+       methods: ['.ctor', 'GetValue']
+  [18] .DiceMinigameSettings (F=2, P=0, M=1)
+       fields:  ['PrimaryRewardScoreThreshold', 'SecondaryRewardScoreThreshold']
+       methods: ['.ctor']
+  [19] .DiceStartGamePopup (F=1, P=0, M=2)
+       fields:  ['_awarder']
+       methods: ['SpawnRewards', '.ctor']
+
+=== STUDIO / GAME ASSEMBLIES (43) ===
+  Assembly-CSharp.dll                                  types=1974 (raw=2948) methods=20906 fields=14978
+  Armoury.dll                                          types= 457 (raw= 573) methods= 3256 fields= 1823
+  Armoury.Offers.dll                                   types=  69 (raw=  81) methods=  361 fields=  257
+  Armoury.FacebookAudienceNetwork.dll                  types=  54 (raw=  63) methods=  556 fields=  201
+  Armoury.Storyboard.dll                               types=  49 (raw=  82) methods=  453 fields=  458
+  Armoury.Economy.UnityIAP.dll                         types=  42 (raw=  55) methods=  452 fields=  218
+  Armoury.RogueOps.dll                                 types=  41 (raw=  56) methods=  268 fields=  193
+  Armoury.Cloud.dll                                    types=  35 (raw=  98) methods=  525 fields=  286
+  Armoury.Goals.dll                                    types=  34 (raw=  53) methods=  502 fields=  181
+  Armoury.UIEntities.dll                               types=  34 (raw=  50) methods=  304 fields=  181
+  Armoury.Gachapon.dll                                 types=  22 (raw=  29) methods=  207 fields=   91
+  Armoury.UITools.dll                                  types=  22 (raw=  29) methods=  145 fields=   92
+  Armoury.Sideloading.dll                              types=  21 (raw=  41) methods=  210 fields=  143
+  Armoury.UserPrivilege.dll                            types=  21 (raw=  47) methods=  218 fields=  126
+  Armoury.DataValidation.dll                           types=  19 (raw=  20) methods=   74 fields=   29
+  Armoury.Guidance.dll                                 types=  18 (raw=  31) methods=  178 fields=  158
+  Armoury.DebuggerUI.dll                               types=  17 (raw=  27) methods=  108 fields=   76
+  Armoury.CrontabParser.dll                            types=  11 (raw=  21) methods=   72 fields=   53
+  Game.CaravanShopRotation.dll                         types=  11 (raw=  20) methods=   61 fields=   84
+  Armoury.ShopUI.dll                                   types=  10 (raw=  16) methods=  121 fields=   66
+  Armoury.TextMeshPro.dll                              types=  10 (raw=  14) methods=   86 fields=   45
+  Armoury.BackendSupport.dll                           types=  10 (raw=  12) methods=   97 fields=   64
+  Armoury.GameClock.dll                                types=   9 (raw=  10) methods=   41 fields=   29
+  Armoury.Tooltip.dll                                  types=   8 (raw=  11) methods=   66 fields=   70
+  Armoury.Experiments.Curves.dll                       types=   8 (raw=   9) methods=   70 fields=   13
+  Armoury.RogueHarbourPublisherAnalytics.dll           types=   7 (raw=  14) methods=   97 fields=  165
+  Armoury.Aws.dll                                      types=   7 (raw=   9) methods=   52 fields=   36
+  Armoury.PlayerSupport.dll                            types=   6 (raw=   7) methods=   64 fields=   31
+  Armoury.Singular.dll                                 types=   6 (raw=   8) methods=   32 fields=   24
+  Armoury.RemoteSaveSnapshots.dll                      types=   5 (raw=  13) methods=   67 fields=   43
+  Armoury.Paperdoll.dll                                types=   4 (raw=   8) methods=   29 fields=   29
+  Armoury.Notification.dll                             types=   4 (raw=   5) methods=   28 fields=   10
+  Armoury.UnityAnalytics.dll                           types=   2 (raw=   4) methods=   14 fields=   15
+  Armoury.BackendSupport.PlayFabSupport.dll            types=   2 (raw=   4) methods=   16 fields=    7
+  Armoury.Economy.PlayFab.dll                          types=   1 (raw=   6) methods=   26 fields=   15
+  Armoury.RogueHarbourPublisherAnalytics.Cloud.dll     types=   1 (raw=   2) methods=   14 fields=   21
+  Armoury.Cloud.GooglePlay.dll                         types=   1 (raw=   6) methods=   24 fields=    7
+  Armoury.RogueHarbourPublisherAnalytics.Storyboard.dll types=   1 (raw=   2) methods=    4 fields=    7
+  Armoury.RogueHarbourPublisherAnalytics.UIEntities.dll types=   1 (raw=   2) methods=    8 fields=    7
+  Armoury.SaveQueue.dll                                types=   1 (raw=   3) methods=   14 fields=   11
+  Armoury.RogueHarbourPublisherAnalytics.ShopUI.dll    types=   1 (raw=   2) methods=    3 fields=    1
+  Armoury.iOSAppTT.dll                                 types=   1 (raw=   2) methods=    4 fields=    3
+  Armoury.RogueHarbourPublisherAnalytics.Soda.dll      types=   1 (raw=   2) methods=    6 fields=    1
+
+=== THIRD-PARTY / PLUGIN ASSEMBLIES (29) ===
+  PlayFab.dll                                          types= 849 (raw= 870) methods= 3267 fields= 4741
+  Newtonsoft.Json.dll                                  types= 306 (raw= 496) methods= 4181 fields= 2195
+  Facebook.Unity.dll                                   types= 213 (raw= 225) methods= 1806 fields=  421
+  spine-csharp.dll                                     types= 132 (raw= 135) methods= 1347 fields=  765
+  spine-unity.dll                                      types= 124 (raw= 130) methods=  955 fields=  576
+  DOTween.dll                                          types= 110 (raw= 201) methods= 1180 fields=  687
+  spine-unity-examples.dll                             types= 104 (raw= 135) methods=  634 fields=  794
+  Google.Play.Games.dll                                types=  84 (raw= 163) methods=  822 fields=  473
+  GoogleMobileAds.Common.dll                           types=  54 (raw=  57) methods=  356 fields=  136
+  Firebase.App.dll                                     types=  52 (raw=  61) methods=  796 fields=  181
+  MaxSdk.Scripts.dll                                   types=  52 (raw=  66) methods=  493 fields=  262
+  GoogleMobileAds.Android.dll                          types=  46 (raw=  47) methods=  756 fields=  293
+  GoogleMobileAds.Core.dll                             types=  30 (raw=  31) methods=   79 fields=  125
+  Firebase.Platform.dll                                types=  28 (raw=  42) methods=  209 fields=   89
+  GoogleMobileAds.dll                                  types=  22 (raw=  70) methods=  441 fields=  172
+  Firebase.Crashlytics.dll                             types=  22 (raw=  29) methods=  245 fields=   88
+  SingularSDK.dll                                      types=  21 (raw=  22) methods=  152 fields=  164
+  Firebase.Analytics.dll                               types=  19 (raw=  21) methods=  211 fields=  162
+  RTLTMPro.dll                                         types=  19 (raw=  20) methods=   91 fields=  179
+  DOTween.Modules.dll                                  types=  16 (raw=  92) methods=  334 fields=  135
+  Lofelt.NiceVibrations.dll                            types=  14 (raw=  19) methods=  112 fields=   82
+  DOTweenPro.dll                                       types=  13 (raw=  14) methods=   55 fields=  101
+  spine-timeline.dll                                   types=  13 (raw=  14) methods=   54 fields=   48
+  GoogleMobileAds.Ump.dll                              types=  12 (raw=  23) methods=   59 fields=   40
+  GoogleMobileAds.Ump.Android.dll                      types=   9 (raw=  11) methods=   38 fields=   32
+  DOTweenPro.Scripts.dll                               types=   5 (raw=   8) methods=   54 fields=   83
+  Facebook.Unity.Settings.dll                          types=   4 (raw=   6) methods=   53 fields=   41
+  FacebookAnalytics.dll                                types=   2 (raw=   3) methods=   19 fields=   22
+  Facebook.Unity.Android.dll                           types=   1 (raw=   2) methods=    3 fields=    2
+
+=== STUDIO NAMESPACE BREAKDOWN (156 namespaces) ===
+   502  Assembly-CSharp.dll :: Game
+   435  Assembly-CSharp.dll :: (global)
+   275  Armoury.dll :: Armoury
+   263  Assembly-CSharp.dll :: Game.Frontend
+   158  Assembly-CSharp.dll :: UnityEngine.UI.Extensions
+    96  Assembly-CSharp.dll :: Game.DynamicNumbers
+    83  Assembly-CSharp.dll :: TheraBytes.BetterUi
+    65  Armoury.Offers.dll :: Armoury.Offers
+    54  Armoury.dll :: (global)
+    47  Assembly-CSharp.dll :: Game.Economy
+    43  Armoury.Storyboard.dll :: Armoury.Storyboard
+    42  Armoury.FacebookAudienceNetwork.dll :: AudienceNetwork
+    40  Assembly-CSharp.dll :: Game.Farming
+    40  Assembly-CSharp.dll :: Game.Frontend.Components
+    39  Armoury.dll :: Armoury.Economy
+    32  Assembly-CSharp.dll :: Armoury.RogueBackend
+    31  Armoury.dll :: Armoury.Saving
+    27  Armoury.Cloud.dll :: Armoury.Cloud
+    26  Armoury.Goals.dll :: Armoury.Goals
+    25  Armoury.UIEntities.dll :: Armoury.UI
+    24  Assembly-CSharp.dll :: Game.Map
+    23  Assembly-CSharp.dll :: Game.Furniture
+    19  Assembly-CSharp.dll :: Game.CraftingSkills
+    18  Armoury.Guidance.dll :: Armoury.Guidance
+    18  Armoury.Sideloading.dll :: Armoury.Sideloading
+    17  Armoury.UITools.dll :: Armoury.UI
+    14  Assembly-CSharp.dll :: Game.Frontend.Familiars
+    13  Assembly-CSharp.dll :: UnityEngine.UI.Extensions.ColorPicker
+    13  Assembly-CSharp.dll :: Helpshift
+    13  Armoury.dll :: Armoury.Advertisement
+    11  Assembly-CSharp.dll :: WaterSortPuzzleGame.BottleCodes
+    11  Armoury.RogueOps.dll :: Armoury.RogueOps.Campaigns
+    11  Armoury.DebuggerUI.dll :: Armoury.DebuggerUI
+    11  Game.CaravanShopRotation.dll :: Game
+    11  Armoury.DataValidation.dll :: Armoury.DataValidation.Attributes
+    10  Assembly-CSharp.dll :: Game.Audio
+    10  Armoury.dll :: Armoury.DynamicNumbers
+    10  Armoury.RogueOps.dll :: Armoury.RogueOps
+    10  Armoury.RogueOps.dll :: (global)
+    10  Armoury.Gachapon.dll :: Armoury.Gachapon
+     9  Assembly-CSharp.dll :: Game.Analytics
+     9  Armoury.dll :: Armoury.Analytics
+     9  Armoury.Economy.UnityIAP.dll :: LipingShare.LCLib.Asn1Processor
+     9  Armoury.Economy.UnityIAP.dll :: (global)
+     9  Armoury.Economy.UnityIAP.dll :: Armoury.Economy
+     8  Assembly-CSharp.dll :: Game.SeasonPass
+     8  Assembly-CSharp.dll :: Game.FirstEgg
+     8  Armoury.Economy.UnityIAP.dll :: Armoury.Security
+     8  Armoury.Tooltip.dll :: Armoury
+     8  Armoury.Experiments.Curves.dll :: Armoury
+     7  Assembly-CSharp.dll :: WaterSortPuzzleGame.BottleCodes.Animation
+     7  Assembly-CSharp.dll :: Game.Tarot
+     7  Assembly-CSharp.dll :: Game.Chapter
+     7  Armoury.dll :: Armoury.TimeWindowRules
+     7  Armoury.RogueOps.dll :: Armoury.RogueOps.UserMetricsSyncing
+     7  Armoury.FacebookAudienceNetwork.dll :: (global)
+     7  Armoury.RogueHarbourPublisherAnalytics.dll :: Armoury.Analytics
+     7  Armoury.UserPrivilege.dll :: Armoury.UserPrivilege
+     7  Armoury.UserPrivilege.dll :: Armoury.UserPrivilege.Responses
+     7  Armoury.CrontabParser.dll :: Armoury.CrontabParser
+     6  Assembly-CSharp.dll :: Armoury
+     6  Assembly-CSharp.dll :: Game.Runtime.Frontend
+     6  Assembly-CSharp.dll :: Game.Animation
+     6  Armoury.dll :: Armoury.Economy.RFM
+     6  Armoury.Gachapon.dll :: Armoury.Gachapon.Rules
+     6  Armoury.ShopUI.dll :: Armoury
+     6  Armoury.Aws.dll :: Armoury.Aws
+     6  Armoury.BackendSupport.dll :: Armoury.BackendSupport.SharedModels
+     5  Assembly-CSharp.dll :: Game.Gameplay
+     5  Assembly-CSharp.dll :: Game.Gameplay.Witches
+     5  Assembly-CSharp.dll :: Game.Frontend.Widgets
+     5  Armoury.Cloud.dll :: (global)
+     5  Armoury.Goals.dll :: (global)
+     5  Armoury.UIEntities.dll :: (global)
+     5  Armoury.UITools.dll :: (global)
+     5  Armoury.GameClock.dll :: Armoury.Time
+     4  Assembly-CSharp.dll :: Armoury.Experimental.SimpleStateMachine
+     4  Armoury.dll :: Armoury.WeightedListModifiers
+     4  Armoury.Economy.UnityIAP.dll :: UnityEngine.Purchasing.Security
+     4  Armoury.FacebookAudienceNetwork.dll :: AudienceNetwork.Utility
+     4  Armoury.TextMeshPro.dll :: Armoury
+     4  Armoury.PlayerSupport.dll :: Armoury.PlayerSupport.Components
+     4  Armoury.BackendSupport.dll :: Armoury.BackendSupport.Core
+     4  Armoury.Notification.dll :: Armoury.Notifications
+     3  Assembly-CSharp.dll :: UnityEngine.UI
+     3  Assembly-CSharp.dll :: UnityEngine.UI.Extensions.EasingCore
+     3  Assembly-CSharp.dll :: UnityEngine.UI.Extensions.Tweens
+     3  Assembly-CSharp.dll :: UnityEngine.Purchasing.Security
+     3  Assembly-CSharp.dll :: Ilumisoft.MergeDice
+     3  Assembly-CSharp.dll :: Game.Utils
+     3  Assembly-CSharp.dll :: Game.LoginRewards
+     3  Assembly-CSharp.dll :: Game.Gameplay.Farming
+     3  Assembly-CSharp.dll :: Game.Shop
+     3  Assembly-CSharp.dll :: Game.Frontend.Tarot
+     3  Assembly-CSharp.dll :: Game.AbundanceJar
+     3  Assembly-CSharp.dll :: Game.DataValidation
+     3  Assembly-CSharp.dll :: Game.ChainedOffers
+     3  Armoury.dll :: Armoury.GDPR
+     3  Armoury.Sideloading.dll :: (global)
+     3  Armoury.UserPrivilege.dll :: (global)
+     3  Armoury.Gachapon.dll :: (global)
+     3  Armoury.DebuggerUI.dll :: Armoury
+     3  Armoury.TextMeshPro.dll :: (global)
+     3  Armoury.DataValidation.dll :: Armoury.DataValidation
+     3  Armoury.Paperdoll.dll :: Armoury.Paperdoll
+     2  Assembly-CSharp.dll :: WaterSortPuzzleGame
+     2  Assembly-CSharp.dll :: Armoury.Analytics
+     2  Assembly-CSharp.dll :: Armoury.UI
+     2  Assembly-CSharp.dll :: Game.Gameplay.Familiars
+     2  Assembly-CSharp.dll :: Game.PiggyBank
+     2  Armoury.Storyboard.dll :: (global)
+     2  Armoury.UIEntities.dll :: Armoury.UI.PlayerSupport
+     2  Armoury.ShopUI.dll :: (global)
+     2  Armoury.ShopUI.dll :: Armoury.Economy
+     2  Armoury.RemoteSaveSnapshots.dll :: Armoury
+     2  Armoury.Singular.dll :: Armoury.Singular
+     2  Armoury.DataValidation.dll :: Armoury.DataValidation.Exceptions
+     2  Armoury.UnityAnalytics.dll :: Armoury.UnityAnalytics
+     2  Armoury.BackendSupport.PlayFabSupport.dll :: Armoury.BackendSupport.PlayFabSupport
+     1  Assembly-CSharp.dll :: TMPro.Examples
+
+=== STRING LITERALS EXTRACTED: 24582 readable strings (out of 24645) ===
+
+--- URLs (62) ---
+   does not have an implementation of the RecordRenderGraph method. Please implement this method, or consider turning on Compatibility Mode (RenderGraph disabled) in the menu Edit > 
+  <enc:KeyEncryptionMethod enc:Algorithm="http://www.microsoft.com/xml/security/algorithm/PKCS1-v1.5-KeyEx" xmlns:enc="http://www.microsoft.com/xml/security/encryption/v1.0" />
+  Expected schema root. Make sure the root element is <schema> and the namespace is 'http://www.w3.org/2001/XMLSchema' for an XSD schema or 'urn:schemas-microsoft-com:xml-data' for a
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, <link="https://www.google.ca"><
+  Prefix "xml" is reserved for use by XML and can be mapped only to namespace name "http://www.w3.org/XML/1998/namespace".
+  The 'xmlns' attribute is bound to the reserved namespace 'http://www.w3.org/2000/xmlns/'.
+  The prefix 'xml' is bound to the namespace name 'http://www.w3.org/XML/1998/namespace'. Other prefixes must not be bound to this namespace name, and it must not be declared as the 
+  The prefix 'xmlns' is bound to the namespace name 'http://www.w3.org/2000/xmlns/'. It must not be declared. Other prefixes must not be bound to this namespace name, and it must not
+  The root element of a W3C XML Schema should be <schema> and its namespace should be 'http://www.w3.org/2001/XMLSchema'.
+  The target namespace of an attribute declaration, whether local or global, must not match http://www.w3.org/2001/XMLSchema-instance.
+  To use Unity's dashboard services, you need to link your Unity project to a project ID. To do this, go to Project Settings to select your organization, select your project and then
+  Type '{0}' is not allowed here. See https://go.microsoft.com/fwlink/?linkid=2132227 for more details.
+  http://
+  http://james.newtonking.com/projects/json
+  http://microsoft.com/wsdl/types/
+  http://schemas.microsoft.com/clr/assem/
+  http://schemas.microsoft.com/clr/ns/
+  http://schemas.microsoft.com/clr/nsassem/
+  http://schemas.microsoft.com/ws/2008/06/identity/claims/role
+  http://schemas.xmlsoap.org/soap/encoding/
+  http://schemas.xmlsoap.org/ws/2005/05/identity/claims/name
+  http://schemas.xmlsoap.org/wsdl/
+  http://someone.is.screwing.with.the.headers.com/
+  http://www.w3.org/
+  http://www.w3.org/1999/XMLSchema-instance
+  http://www.w3.org/2000/09/xmldsig#dsa-sha1
+  http://www.w3.org/2000/09/xmldsig#hmac-sha1
+  http://www.w3.org/2000/09/xmldsig#rsa-sha1
+  http://www.w3.org/2000/09/xmldsig#sha1
+  http://www.w3.org/2000/10/XMLSchema-instance
+  http://www.w3.org/2000/xmlns/
+  http://www.w3.org/2001/04/xmldsig-more#hmac-ripemd160
+  http://www.w3.org/2001/04/xmldsig-more#hmac-sha256
+  http://www.w3.org/2001/04/xmldsig-more#hmac-sha384
+  http://www.w3.org/2001/04/xmldsig-more#hmac-sha512
+  http://www.w3.org/2001/04/xmldsig-more#rsa-sha256
+  http://www.w3.org/2001/04/xmldsig-more#rsa-sha384
+  http://www.w3.org/2001/04/xmldsig-more#rsa-sha512
+  http://www.w3.org/2001/04/xmldsig-more#sha384
+  http://www.w3.org/2001/04/xmlenc#sha256
+  http://www.w3.org/2001/04/xmlenc#sha512
+  http://www.w3.org/2001/XMLSchema
+  http://www.w3.org/2001/XMLSchema#string
+  http://www.w3.org/2001/XMLSchema-instance
+  http://www.w3.org/2003/11/xpath-datatypes
+  http://www.w3.org/XML/1998/namespace
+  https://
+  https://collect.analytics.unity3d.com/api/analytics/collect/v2/projects/{0}/environments/{1}
+  https://connect.facebook.net
+  https://developers.facebook.com/tools/accesstoken/?app_id={0}
+  https://docs.unity3d.com//{0}.{1}/Documentation/ScriptReference/Rendering.RayTracingShader.html
+  https://docs.unity3d.com/Manual/{0}.html{1}
+  https://docs.unity3d.com/Packages/com.unity.ugui@
+  https://docs.unity3d.com/Packages/{0}@{1}/manual/
+  https://docs.unity3d.com/Packages/{0}@{1}/manual/{2}.html{3}
+  https://graph.{0}/{1}/
+  https://localhost/
+  https://pagead2.googlesyndication.com/pagead/ping?e=1
+  https://play.google.com/store/apps/details?id=
+  https://rh-player-support-site.s3.us-west-2.amazonaws.com/Potions+And+Spells/game_card.jpeg
+  https://unity.com/legal/game-player-and-app-user-privacy-policy
+  https://www.gstatic.com/firebase/ssl/roots.pem
+
+--- SERVICE / BACKEND ENDPOINT STRINGS (86) ---
+  ,"amplitude":
+  .amazonaws.com/
+  .s3.amazonaws.com/?list-type=2&encoding-type=url
+  A Firebase shared library (.dll / .so) could not be loaded.
+
+  A Firebase static library (e.g libApp.a) was not linked with your
+iOS or tvOS application.
+
+  AppLovin MAX
+  ApplovinMax
+  Awake : calling Singular Init
+  Debug [AppLovin MAX] 
+  Detected multiple FirebaseApp proxies for {0}
+  Don't call Firebase functions before CheckDependencies has finished
+  Don't call other Firebase functions while CheckDependencies is running.
+  Error [AppLovin MAX] 
+  Firebase Services
+  Firebase's libApp.so was not found for this device's architecture
+in your APK.
+
+  Firebase.AI.FirebaseAI
+  Firebase.Analytics.FirebaseAnalytics, Firebase.Analytics
+  Firebase.AppCheck.FirebaseAppCheck, Firebase.AppCheck
+  Firebase.Auth.FirebaseAuth, Firebase.Auth
+  Firebase.Crashlytics
+  Firebase.Crashlytics.Crashlytics
+  Firebase.Crashlytics.Crashlytics, Firebase.Crashlytics
+  Firebase.Database.FirebaseDatabase, Firebase.Database
+  Firebase.Functions.FirebaseFunctions, Firebase.Functions
+  Firebase.Installations.FirebaseInstallations, Firebase.Installations
+  Firebase.Messaging.FirebaseMessaging, Firebase.Messaging
+  Firebase.Performance.FirebasePerformance, Firebase.Performance
+  Firebase.RemoteConfig.FirebaseRemoteConfig, Firebase.RemoteConfig
+  Firebase.Storage.FirebaseStorage, Firebase.Storage
+  Firebase.TestLab.GameLoop, Firebase.TestLab
+  HandlePushNotification called before Singular SDK initialized. ignoring.
+  HelpShift
+  Helpshift:showSingleFAQ
+  HelpshiftUnityPlugin
+  MaxSdk.SetSdkKey() has been deprecated and will be removed in a future release. Please set your SDK key in the AppLovin Integration Manager.
+  SingularSDK Awake, InitializeOnAwake={0}
+  SingularSDK DeepLinkHandler called! message='{0}'
+  SingularSDK HandlePushNotification is an iOS-only API which is not availalbe for Android. skipping.
+  SingularSDK InitializeSingularSDK, APIKey={0}
+  SingularSDK InitializeSingularSDK, no instance available - cannot initialize
+  SingularSDK SetDeferredDeepLinkHandler, no instance available - cannot set deferred deeplink handler!
+  SingularSDK SingularDeviceAttributionCallback called! message='{0}'
+  SingularSDKObject
+  Singular_InitSkipped
+  Singular_Initialized
+  Unable to create FirebaseCrashlytics instance.
+  Warning [AppLovin MAX] 
+  [AppLovinMaxApi] Ad ID "
+  [AppLovinMaxApi] Interstitial Loaded
+  [AppLovinMaxApi] Interstitial clicked
+  [AppLovinMaxApi] Interstitial dismissed
+  [AppLovinMaxApi] Interstitial displayed
+  [AppLovinMaxApi] Interstitial failed to display. Error {0}
+  [AppLovinMaxApi] Interstitial failed to load. Error {0}
+  [AppLovinMaxApi] Interstitial rewarded
+  [AppLovinMaxApi] SDK Initialized
+  [AppLovinMaxApi] Saving before showing ad
+  [AppLovinMaxApi] Starting ad from network 
+  [SingularApi] Disabling Singular for development builds
+  [SingularLog]: 
+  ] LogRevenueEvent | Sending singular event
+  ] LogRevenueEvent | no receipt. Using Singular Custom Revenue method
+  ] LogRevenueEvent | use Singular IAP event
+  ] Restarting singular session
+  com.applovin.mediation.unity.MaxUnityAdManager$BackgroundCallback
+  com.applovin.mediation.unity.MaxUnityPlugin
+  com.helpshift.HSDebugLog
+  com.helpshift.log.HSLogger
+  com.helpshift.unityproxy.HelpshiftEventDelegate
+  com.helpshift.unityproxy.HelpshiftLoginEventDelegate
+  com.helpshift.unityproxy.HelpshiftProactiveConfigEventDelegate
+  com.helpshift.unityproxy.HelpshiftUnityAPI
+  com.rogueharbour.armourynativedevice.NativeDeviceBridge
+  com.singular.sdk.Singular
+  com.singular.unitybridge.SingularUnityBridge
+  https://rh-player-support-site.s3.us-west-2.amazonaws.com/Potions+And+Spells/game_card.jpeg
+
+--- IAP / SKU / MONETIZATION STRINGS (74) ---
+  .vip_active
+  .vip_unowned
+  AssetLoader::Sprites/Shop Icons:vip_benefit_icon_tarot
+  Bundles.building_bundle_01
+  Bundles.season_pass
+  Bundles.vip_basic_30d
+  Bundles.vip_season_pass
+  Bundles.vip_tarot_pass
+  Bundles.vip_ultra_pass
+  Diamonds
+  Diamonds.
+  HighPriorityBundles.vip_ultra_pass
+  IAPOrDiamondsPurchase
+  Scroll Shop To Diamonds
+  ] Failed to expire "vip_basic" during VIP migration: 
+  __iap__
+  building/iap_offline_chest
+  bundle_id
+  com.rogueharbour.armourynativedevice.NativeDeviceBridge
+  currency/Diamonds/name
+  currency_balance_diamonds
+  diamond_not_enough
+  furnitureSpecialShopRefreshCostDiamonds
+  hatcheryDiamondCostPerMinute
+  hatcheryDiamondTimeWarpPurchasableID
+  hatcheryDiamondTimeWarpTime
+  iap_analytic_context
+  iap_failed_code
+  iap_failed_reason
+  iap_id
+  iap_local_currency
+  iap_local_price
+  iap_placement_category
+  iap_placement_id
+  largestDiamondCost
+  largestDiamondPurchaseTime
+  local/vip/daily_vip_rewards/body
+  local/vip/daily_vip_rewards/title
+  new_sku_price_in_micros
+  old_sku_period_string
+  old_sku_price_in_micros
+  old_sku_remaining_seconds
+  popup_autoplay_bundle_confirmation
+  popup_build/iap_build
+  popup_build/iap_shop
+  popup_season_pass
+  popup_season_pass_info
+  popup_season_pass_last_chance_confirmation
+  popup_season_pass_shop_confirmation
+  popup_vip_benefit
+  popup_vip_daily_rewards
+  popup_vip_info
+  popup_vip_sale
+  popup_vip_sale_confirmed
+  popup_vip_tarot_sale
+  popup_vip_ultra_sale
+  popup_vip_zodiac_sale
+  saveOnIAPORDiamondsPurchase
+  season_pass
+  season_pass_end
+  season_pass_rewards
+  sku_details_response_error
+  smallestDiamondCost
+  special_desc/tarot_vip_cooldown
+  tooltip/diamonds_reward_widget
+  vip_basic
+  vip_basic_30d
+  vip_confirmed_popup/active
+  vip_confirmed_popup/extended
+  vip_info_popup/zodiac/day_reward
+  vip_sale_popup/ad_remover_description
+  vip_sale_popup/cta
+  vip_sale_popup/zodiac_pass_duration
+  vip_ultra_pass
+
+--- DEBUG / CHEAT / MCP STRINGS (10) ---
+  .debug_test
+  127.0.0.1
+  DEBUG_DISPLAY
+  ENABLE_DEBUG_MODE
+  _DEBUG_ENVIRONMENTREFLECTIONS_OFF
+  _debug_test
+  debug_test
+  debug_upcoming_
+  https://localhost/
+  localhost
+
+Saved studio_classes_outline.txt, il2cpp_literals.json, il2cpp_all_literals.txt, il2cpp_assemblies.json

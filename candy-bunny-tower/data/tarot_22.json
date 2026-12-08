@@ -1,0 +1,415 @@
+{
+  "sets": [
+    {
+      "id": "arcana_dawn",
+      "name": "晨曦初遇阿卡纳",
+      "card_ids": [
+        "tarot_00",
+        "tarot_01",
+        "tarot_02",
+        "tarot_03",
+        "tarot_04",
+        "tarot_05"
+      ],
+      "set_bonus_mult": 0.15,
+      "color_hex": "#FFF1C9"
+    },
+    {
+      "id": "arcana_alchemy",
+      "name": "甜点炼金阿卡纳",
+      "card_ids": [
+        "tarot_06",
+        "tarot_07",
+        "tarot_08",
+        "tarot_09",
+        "tarot_10",
+        "tarot_11"
+      ],
+      "set_bonus_mult": 0.2,
+      "color_hex": "#F9B8CE"
+    },
+    {
+      "id": "arcana_moon",
+      "name": "月影星糖阿卡纳",
+      "card_ids": [
+        "tarot_12",
+        "tarot_13",
+        "tarot_14",
+        "tarot_15",
+        "tarot_16"
+      ],
+      "set_bonus_mult": 0.25,
+      "color_hex": "#DCECE5"
+    },
+    {
+      "id": "arcana_crown",
+      "name": "糖塔加冕阿卡纳",
+      "card_ids": [
+        "tarot_17",
+        "tarot_18",
+        "tarot_19",
+        "tarot_20",
+        "tarot_21"
+      ],
+      "set_bonus_mult": 0.35,
+      "color_hex": "#D8C8F2"
+    }
+  ],
+  "cards": [
+    {
+      "id": "tarot_00",
+      "number": 0,
+      "roman": "0",
+      "name": "0 愚者棉花糖兔",
+      "set_id": "arcana_dawn",
+      "color_hex": "#FFF5E4",
+      "accent_hex": "#FFE28A",
+      "emoji": "☁️",
+      "owned_bonus_mult": 0.02,
+      "blessing_text": "轻装出发吧！未知的云朵小径藏着第一份甜蜜奇遇。",
+      "blessing_reward": {
+        "type": "star_candy",
+        "amount": 20
+      }
+    },
+    {
+      "id": "tarot_01",
+      "number": 1,
+      "roman": "I",
+      "name": "I 糖浆魔术师",
+      "set_id": "arcana_dawn",
+      "color_hex": "#FFE28A",
+      "accent_hex": "#F28FB0",
+      "emoji": "🪄",
+      "owned_bonus_mult": 0.02,
+      "blessing_text": "魔杖轻点铜锅，平凡糖浆即刻化作闪闪发光的灵感奇迹。",
+      "blessing_reward": {
+        "type": "gold_hours",
+        "amount": 0.5
+      }
+    },
+    {
+      "id": "tarot_02",
+      "number": 2,
+      "roman": "II",
+      "name": "II 月光女祭司兔",
+      "set_id": "arcana_dawn",
+      "color_hex": "#D8C8F2",
+      "accent_hex": "#FFFDF9",
+      "emoji": "🌙",
+      "owned_bonus_mult": 0.02,
+      "blessing_text": "倾听静夜茶杯里的细语，温柔直觉会指引你找到最佳配方。",
+      "blessing_reward": {
+        "type": "sweetness",
+        "amount": 25
+      }
+    },
+    {
+      "id": "tarot_03",
+      "number": 3,
+      "roman": "III",
+      "name": "III 草莓甜点皇后",
+      "set_id": "arcana_dawn",
+      "color_hex": "#F9B8CE",
+      "accent_hex": "#FFE28A",
+      "emoji": "🍓",
+      "owned_bonus_mult": 0.03,
+      "blessing_text": "丰饶与甜美将溢满整座糖果塔，每一份付出都会结出硕果。",
+      "blessing_reward": {
+        "type": "decor_points",
+        "amount": 60
+      }
+    },
+    {
+      "id": "tarot_04",
+      "number": 4,
+      "roman": "IV",
+      "name": "IV 焦糖堡皇帝兔",
+      "set_id": "arcana_dawn",
+      "color_hex": "#D6A577",
+      "accent_hex": "#F8C95A",
+      "emoji": "👑",
+      "owned_bonus_mult": 0.03,
+      "blessing_text": "稳固的甜点王国由你亲手筑起，工坊秩序井然、财源滚滚。",
+      "blessing_reward": {
+        "type": "gold_hours",
+        "amount": 0.75
+      }
+    },
+    {
+      "id": "tarot_05",
+      "number": 5,
+      "roman": "V",
+      "name": "V 可可教皇老兔",
+      "set_id": "arcana_dawn",
+      "color_hex": "#B88456",
+      "accent_hex": "#FFF5E4",
+      "emoji": "📜",
+      "owned_bonus_mult": 0.03,
+      "blessing_text": "传承百年的古老糖谱为你翻开，智慧与暖意常伴左右。",
+      "blessing_reward": {
+        "type": "sugar_crystal",
+        "amount": 5
+      }
+    },
+    {
+      "id": "tarot_06",
+      "number": 6,
+      "roman": "VI",
+      "name": "VI 双子马卡龙恋人",
+      "set_id": "arcana_alchemy",
+      "color_hex": "#FFD6E5",
+      "accent_hex": "#DCECE5",
+      "emoji": "💞",
+      "owned_bonus_mult": 0.03,
+      "blessing_text": "默契搭档让双倍甜蜜发生，兔兔们的羁绊今日格外闪耀。",
+      "blessing_reward": {
+        "type": "sweetness",
+        "amount": 35
+      }
+    },
+    {
+      "id": "tarot_07",
+      "number": 7,
+      "roman": "VII",
+      "name": "VII 糖霜战车兔",
+      "set_id": "arcana_alchemy",
+      "color_hex": "#A8E6CF",
+      "accent_hex": "#FFE28A",
+      "emoji": "🎠",
+      "owned_bonus_mult": 0.03,
+      "blessing_text": "驾驭甜点餐车全速前进！今天一切订单与建造都顺风顺水。",
+      "blessing_reward": {
+        "type": "sweetness_buff",
+        "mult": 2.0,
+        "duration": 150
+      }
+    },
+    {
+      "id": "tarot_08",
+      "number": 8,
+      "roman": "VIII",
+      "name": "VIII 姜饼力量小兔",
+      "set_id": "arcana_alchemy",
+      "color_hex": "#DFB07D",
+      "accent_hex": "#F48FB1",
+      "emoji": "🍪",
+      "owned_bonus_mult": 0.03,
+      "blessing_text": "真正的力量温柔而坚定，就像慢火烘焙出的暖香姜饼。",
+      "blessing_reward": {
+        "type": "macaron",
+        "amount": 2
+      }
+    },
+    {
+      "id": "tarot_09",
+      "number": 9,
+      "roman": "IX",
+      "name": "IX 提灯隐士茶兔",
+      "set_id": "arcana_alchemy",
+      "color_hex": "#CFE3DA",
+      "accent_hex": "#FFE9B3",
+      "emoji": "🏮",
+      "owned_bonus_mult": 0.03,
+      "blessing_text": "捧一杯热茶放慢脚步，静谧时光会为你点亮新的糖果灵感。",
+      "blessing_reward": {
+        "type": "decor_points",
+        "amount": 75
+      }
+    },
+    {
+      "id": "tarot_10",
+      "number": 10,
+      "roman": "X",
+      "name": "X 幸运转盘波板糖",
+      "set_id": "arcana_alchemy",
+      "color_hex": "#F9B8CE",
+      "accent_hex": "#A8E6CF",
+      "emoji": "🍭",
+      "owned_bonus_mult": 0.04,
+      "blessing_text": "好运的波板糖转盘开始旋转，意想不到的惊喜正在靠近！",
+      "blessing_reward": {
+        "type": "gacha_ticket",
+        "amount": 1
+      }
+    },
+    {
+      "id": "tarot_11",
+      "number": 11,
+      "roman": "XI",
+      "name": "XI 天平秤糖正义兔",
+      "set_id": "arcana_alchemy",
+      "color_hex": "#EBF6FA",
+      "accent_hex": "#F8C95A",
+      "emoji": "⚖️",
+      "owned_bonus_mult": 0.03,
+      "blessing_text": "甜与咸、柔与脆恰到好处，你的用心调配定能赢得满堂喝彩。",
+      "blessing_reward": {
+        "type": "star_candy",
+        "amount": 30
+      }
+    },
+    {
+      "id": "tarot_12",
+      "number": 12,
+      "roman": "XII",
+      "name": "XII 倒挂棒棒糖吊人",
+      "set_id": "arcana_moon",
+      "color_hex": "#DCECE5",
+      "accent_hex": "#D8C8F2",
+      "emoji": "🍬",
+      "owned_bonus_mult": 0.03,
+      "blessing_text": "换个角度看世界，倒挂的糖果树屋同样可爱又充满奇妙视角。",
+      "blessing_reward": {
+        "type": "arcade_ticket",
+        "amount": 3
+      }
+    },
+    {
+      "id": "tarot_13",
+      "number": 13,
+      "roman": "XIII",
+      "name": "XIII 蜕变黑巧重生兔",
+      "set_id": "arcana_moon",
+      "color_hex": "#8D6857",
+      "accent_hex": "#FFE28A",
+      "emoji": "🍫",
+      "owned_bonus_mult": 0.04,
+      "blessing_text": "黑巧融化只为铸成更精致的新造型，告别旧章迎来焕新甜蜜。",
+      "blessing_reward": {
+        "type": "sugar_crystal",
+        "amount": 7
+      }
+    },
+    {
+      "id": "tarot_14",
+      "number": 14,
+      "roman": "XIV",
+      "name": "XIV 调和奶茶节制兔",
+      "set_id": "arcana_moon",
+      "color_hex": "#F4DFC0",
+      "accent_hex": "#B4DFCE",
+      "emoji": "🧋",
+      "owned_bonus_mult": 0.04,
+      "blessing_text": "将茶香与奶霜完美融合，从容节奏能带来最持久的幸福回甘。",
+      "blessing_reward": {
+        "type": "sweetness_buff",
+        "mult": 2.2,
+        "duration": 180
+      }
+    },
+    {
+      "id": "tarot_15",
+      "number": 15,
+      "roman": "XV",
+      "name": "XV 恶作剧跳跳糖恶魔",
+      "set_id": "arcana_moon",
+      "color_hex": "#A78BD9",
+      "accent_hex": "#F28FB0",
+      "emoji": "😈",
+      "owned_bonus_mult": 0.04,
+      "blessing_text": "偶尔贪吃一颗噼啪跳跳糖也无妨，调皮的小放纵最能解压！",
+      "blessing_reward": {
+        "type": "gold_hours",
+        "amount": 1.0
+      }
+    },
+    {
+      "id": "tarot_16",
+      "number": 16,
+      "roman": "XVI",
+      "name": "XVI 爆浆松饼高塔",
+      "set_id": "arcana_moon",
+      "color_hex": "#F5C259",
+      "accent_hex": "#D6A577",
+      "emoji": "🥞",
+      "owned_bonus_mult": 0.04,
+      "blessing_text": "堆叠到云端的松饼高塔突然爆出甜蜜枫糖瀑布，满屋欢笑！",
+      "blessing_reward": {
+        "type": "decor_points",
+        "amount": 95
+      }
+    },
+    {
+      "id": "tarot_17",
+      "number": 17,
+      "roman": "XVII",
+      "name": "XVII 银河星星糖使者",
+      "set_id": "arcana_crown",
+      "color_hex": "#D8C8F2",
+      "accent_hex": "#FFE28A",
+      "emoji": "🌟",
+      "owned_bonus_mult": 0.04,
+      "blessing_text": "抬头望见满天星星糖，你许下的每个温柔心愿都在悄然成真。",
+      "blessing_reward": {
+        "type": "star_candy",
+        "amount": 40
+      }
+    },
+    {
+      "id": "tarot_18",
+      "number": 18,
+      "roman": "XVIII",
+      "name": "XVIII 弯月奶油梦境兔",
+      "set_id": "arcana_crown",
+      "color_hex": "#E8DDF8",
+      "accent_hex": "#F9B8CE",
+      "emoji": "🌜",
+      "owned_bonus_mult": 0.04,
+      "blessing_text": "在奶油弯月上做个甜甜的美梦，醒来便有暖阳与新兔相迎。",
+      "blessing_reward": {
+        "type": "divination_ticket",
+        "amount": 1
+      }
+    },
+    {
+      "id": "tarot_19",
+      "number": 19,
+      "roman": "XIX",
+      "name": "XIX 琥珀蜜糖太阳兔",
+      "set_id": "arcana_crown",
+      "color_hex": "#FFE28A",
+      "accent_hex": "#F8C95A",
+      "emoji": "☀️",
+      "owned_bonus_mult": 0.05,
+      "blessing_text": "灿烂阳光洒满每一层糖果屋，今天是无忧无虑的满分大吉日！",
+      "blessing_reward": {
+        "type": "sweetness_buff",
+        "mult": 2.5,
+        "duration": 180
+      }
+    },
+    {
+      "id": "tarot_20",
+      "number": 20,
+      "roman": "XX",
+      "name": "XX 金铃烘焙审判兔",
+      "set_id": "arcana_crown",
+      "color_hex": "#FFF2C2",
+      "accent_hex": "#E8AD38",
+      "emoji": "🔔",
+      "owned_bonus_mult": 0.05,
+      "blessing_text": "叮铃铃——完美甜点出炉的钟声响起，收获荣耀与欢呼吧！",
+      "blessing_reward": {
+        "type": "gacha_ticket",
+        "amount": 1
+      }
+    },
+    {
+      "id": "tarot_21",
+      "number": 21,
+      "roman": "XXI",
+      "name": "XXI 糖果屋世界",
+      "set_id": "arcana_crown",
+      "color_hex": "#FFEAF0",
+      "accent_hex": "#A78BD9",
+      "emoji": "🏰",
+      "owned_bonus_mult": 0.05,
+      "blessing_text": "圆满的糖果绘本世界为你展开，愿你与所有兔兔永远被甜蜜包围！",
+      "blessing_reward": {
+        "type": "star_candy",
+        "amount": 60
+      }
+    }
+  ]
+}

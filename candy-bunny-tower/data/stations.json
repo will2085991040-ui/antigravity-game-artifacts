@@ -1,0 +1,2744 @@
+{
+  "master_stations": [
+    {
+      "id": "master_hard_candy",
+      "name": "熬糖锅",
+      "category": "master",
+      "master_line": "hard_candy",
+      "unlock_order": 1,
+      "floor_index": 1,
+      "unlock_cost_mantissa": 0.0,
+      "unlock_cost_exp": 0,
+      "base_upgrade_cost_mantissa": 1.5,
+      "base_upgrade_cost_exp": 1,
+      "base_output_mantissa": 1.0,
+      "base_output_exp": 1,
+      "cycle_seconds": 4.0,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_base_hard_candy",
+          "name": "原味冰糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FFF1C9"
+        }
+      ],
+      "cats_and_soup_origin": "Soup (煮汤)",
+      "color_hex": "#FFE28A",
+      "icon_key": "station_hard_candy"
+    },
+    {
+      "id": "master_gummy",
+      "name": "果冻模具",
+      "category": "master",
+      "master_line": "gummy",
+      "unlock_order": 4,
+      "floor_index": 1,
+      "unlock_cost_mantissa": 7.08,
+      "unlock_cost_exp": 9,
+      "base_upgrade_cost_mantissa": 1.77,
+      "base_upgrade_cost_exp": 9,
+      "base_output_mantissa": 1.06,
+      "base_output_exp": 8,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_base_gummy",
+          "name": "原味水滴冻",
+          "master_line": "gummy",
+          "color_hex": "#CFF5E7"
+        }
+      ],
+      "cats_and_soup_origin": "Juice (榨汁)",
+      "color_hex": "#A8E6CF",
+      "icon_key": "station_gummy"
+    },
+    {
+      "id": "master_chocolate",
+      "name": "巧克力炉",
+      "category": "master",
+      "master_line": "chocolate",
+      "unlock_order": 8,
+      "floor_index": 2,
+      "unlock_cost_mantissa": 1.0,
+      "unlock_cost_exp": 22,
+      "base_upgrade_cost_mantissa": 2.5,
+      "base_upgrade_cost_exp": 21,
+      "base_output_mantissa": 1.67,
+      "base_output_exp": 20,
+      "cycle_seconds": 5.0,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_base_chocolate",
+          "name": "原味生巧",
+          "master_line": "chocolate",
+          "color_hex": "#8C5A3C"
+        }
+      ],
+      "cats_and_soup_origin": "Stir-Fry (翻炒)",
+      "color_hex": "#B88456",
+      "icon_key": "station_chocolate"
+    }
+  ],
+  "ingredient_stations": [
+    {
+      "id": "ing_apple",
+      "name": "苹果站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 2,
+      "floor_index": 1,
+      "unlock_cost_mantissa": 1.26,
+      "unlock_cost_exp": 3,
+      "base_upgrade_cost_mantissa": 3.15,
+      "base_upgrade_cost_exp": 2,
+      "base_output_mantissa": 2.06,
+      "base_output_exp": 1,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_apple_hard_candy",
+          "name": "焦糖苹果棒棒糖",
+          "master_line": "hard_candy",
+          "color_hex": "#F9A1B1"
+        },
+        {
+          "id": "candy_apple_gummy",
+          "name": "苹果脆心软糖",
+          "master_line": "gummy",
+          "color_hex": "#FBD0D6"
+        },
+        {
+          "id": "candy_apple_chocolate",
+          "name": "苹果肉桂夹心巧",
+          "master_line": "chocolate",
+          "color_hex": "#B86B5E"
+        }
+      ],
+      "cats_and_soup_origin": "Carrot (胡萝卜)",
+      "color_hex": "#F78CA2",
+      "icon_key": "station_apple"
+    },
+    {
+      "id": "ing_strawberry",
+      "name": "草莓站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 3,
+      "floor_index": 1,
+      "unlock_cost_mantissa": 2.82,
+      "unlock_cost_exp": 6,
+      "base_upgrade_cost_mantissa": 7.05,
+      "base_upgrade_cost_exp": 5,
+      "base_output_mantissa": 4.98,
+      "base_output_exp": 4,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_strawberry_hard_candy",
+          "name": "草莓牛奶硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#F9B8CE"
+        },
+        {
+          "id": "candy_strawberry_gummy",
+          "name": "草莓爆浆果冻",
+          "master_line": "gummy",
+          "color_hex": "#F48FB1"
+        },
+        {
+          "id": "candy_strawberry_chocolate",
+          "name": "草莓白巧松露",
+          "master_line": "chocolate",
+          "color_hex": "#E6A8B8"
+        }
+      ],
+      "cats_and_soup_origin": "Cabbage (卷心菜)",
+      "color_hex": "#F9B8CE",
+      "icon_key": "station_strawberry"
+    },
+    {
+      "id": "ing_honey",
+      "name": "蜂蜜站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 5,
+      "floor_index": 2,
+      "unlock_cost_mantissa": 6.31,
+      "unlock_cost_exp": 12,
+      "base_upgrade_cost_mantissa": 1.58,
+      "base_upgrade_cost_exp": 12,
+      "base_output_mantissa": 1.2,
+      "base_output_exp": 11,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_honey_hard_candy",
+          "name": "琥珀蜂蜜润喉糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FFDA79"
+        },
+        {
+          "id": "candy_honey_gummy",
+          "name": "蜂蜜柠檬QQ冻",
+          "master_line": "gummy",
+          "color_hex": "#FFEAA7"
+        },
+        {
+          "id": "candy_honey_chocolate",
+          "name": "蜂蜜蜂巢脆巧",
+          "master_line": "chocolate",
+          "color_hex": "#C9964C"
+        }
+      ],
+      "cats_and_soup_origin": "Corn (玉米)",
+      "color_hex": "#FFD97D",
+      "icon_key": "station_honey"
+    },
+    {
+      "id": "ing_caramel",
+      "name": "焦糖站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 6,
+      "floor_index": 2,
+      "unlock_cost_mantissa": 6.31,
+      "unlock_cost_exp": 15,
+      "base_upgrade_cost_mantissa": 1.58,
+      "base_upgrade_cost_exp": 15,
+      "base_output_mantissa": 9.46,
+      "base_output_exp": 13,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_caramel_hard_candy",
+          "name": "海盐太妃硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#DDA874"
+        },
+        {
+          "id": "candy_caramel_gummy",
+          "name": "焦糖布丁软糖",
+          "master_line": "gummy",
+          "color_hex": "#E9C496"
+        },
+        {
+          "id": "candy_caramel_chocolate",
+          "name": "焦糖流心生巧",
+          "master_line": "chocolate",
+          "color_hex": "#9E6B43"
+        }
+      ],
+      "cats_and_soup_origin": "Acorn (橡子)",
+      "color_hex": "#D6A577",
+      "icon_key": "station_caramel"
+    },
+    {
+      "id": "ing_mint",
+      "name": "薄荷站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 7,
+      "floor_index": 2,
+      "unlock_cost_mantissa": 6.31,
+      "unlock_cost_exp": 18,
+      "base_upgrade_cost_mantissa": 1.58,
+      "base_upgrade_cost_exp": 18,
+      "base_output_mantissa": 1.03,
+      "base_output_exp": 17,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_mint_hard_candy",
+          "name": "清凉薄荷水晶糖",
+          "master_line": "hard_candy",
+          "color_hex": "#B8EBD6"
+        },
+        {
+          "id": "candy_mint_gummy",
+          "name": "薄荷苏打水滴冻",
+          "master_line": "gummy",
+          "color_hex": "#CEF3E4"
+        },
+        {
+          "id": "candy_mint_chocolate",
+          "name": "薄荷黑巧薄片",
+          "master_line": "chocolate",
+          "color_hex": "#6B8F80"
+        }
+      ],
+      "cats_and_soup_origin": "Broccoli (西兰花)",
+      "color_hex": "#B4E4D1",
+      "icon_key": "station_mint"
+    },
+    {
+      "id": "ing_lemon",
+      "name": "柠檬站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 9,
+      "floor_index": 3,
+      "unlock_cost_mantissa": 2.0,
+      "unlock_cost_exp": 25,
+      "base_upgrade_cost_mantissa": 4.99,
+      "base_upgrade_cost_exp": 24,
+      "base_output_mantissa": 3.52,
+      "base_output_exp": 23,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_lemon_hard_candy",
+          "name": "酸甜柠檬维C糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FFF099"
+        },
+        {
+          "id": "candy_lemon_gummy",
+          "name": "蜂蜜柠檬软糖",
+          "master_line": "gummy",
+          "color_hex": "#FFF6BA"
+        },
+        {
+          "id": "candy_lemon_chocolate",
+          "name": "柠檬白巧贝壳",
+          "master_line": "chocolate",
+          "color_hex": "#E8D98A"
+        }
+      ],
+      "cats_and_soup_origin": "Lemon (柠檬)",
+      "color_hex": "#FFF08A",
+      "icon_key": "station_lemon"
+    },
+    {
+      "id": "ing_cherry",
+      "name": "樱桃站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 10,
+      "floor_index": 3,
+      "unlock_cost_mantissa": 5.01,
+      "unlock_cost_exp": 28,
+      "base_upgrade_cost_mantissa": 1.25,
+      "base_upgrade_cost_exp": 28,
+      "base_output_mantissa": 9.52,
+      "base_output_exp": 26,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_cherry_hard_candy",
+          "name": "樱桃红宝石棒棒糖",
+          "master_line": "hard_candy",
+          "color_hex": "#EC7D95"
+        },
+        {
+          "id": "candy_cherry_gummy",
+          "name": "樱桃酒心果冻",
+          "master_line": "gummy",
+          "color_hex": "#F3A3B5"
+        },
+        {
+          "id": "candy_cherry_chocolate",
+          "name": "黑森林樱桃松露",
+          "master_line": "chocolate",
+          "color_hex": "#8A4652"
+        }
+      ],
+      "cats_and_soup_origin": "Honey (蜂蜜)",
+      "color_hex": "#EB7A92",
+      "icon_key": "station_cherry"
+    },
+    {
+      "id": "ing_vanilla_cream",
+      "name": "香草奶油站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 11,
+      "floor_index": 3,
+      "unlock_cost_mantissa": 1.58,
+      "unlock_cost_exp": 32,
+      "base_upgrade_cost_mantissa": 3.96,
+      "base_upgrade_cost_exp": 31,
+      "base_output_mantissa": 2.38,
+      "base_output_exp": 30,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_vanilla_cream_hard_candy",
+          "name": "香草牛奶太妃糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FFF4DA"
+        },
+        {
+          "id": "candy_vanilla_cream_gummy",
+          "name": "香草奶冻布丁",
+          "master_line": "gummy",
+          "color_hex": "#FFF8E8"
+        },
+        {
+          "id": "candy_vanilla_cream_chocolate",
+          "name": "香草白巧方块",
+          "master_line": "chocolate",
+          "color_hex": "#EBDDC0"
+        }
+      ],
+      "cats_and_soup_origin": "Wheat (小麦)",
+      "color_hex": "#FFF3D6",
+      "icon_key": "station_vanilla_cream"
+    },
+    {
+      "id": "ing_peach",
+      "name": "蜜桃站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 12,
+      "floor_index": 3,
+      "unlock_cost_mantissa": 6.31,
+      "unlock_cost_exp": 35,
+      "base_upgrade_cost_mantissa": 1.58,
+      "base_upgrade_cost_exp": 35,
+      "base_output_mantissa": 1.03,
+      "base_output_exp": 34,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_peach_hard_candy",
+          "name": "白桃乌龙水果糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FFC5B4"
+        },
+        {
+          "id": "candy_peach_gummy",
+          "name": "水蜜桃汁QQ冻",
+          "master_line": "gummy",
+          "color_hex": "#FFD8CC"
+        },
+        {
+          "id": "candy_peach_chocolate",
+          "name": "蜜桃粉巧夹心",
+          "master_line": "chocolate",
+          "color_hex": "#DC9B8C"
+        }
+      ],
+      "cats_and_soup_origin": "Radish (白萝卜)",
+      "color_hex": "#FFC1AE",
+      "icon_key": "station_peach"
+    },
+    {
+      "id": "ing_blueberry",
+      "name": "蓝莓站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 13,
+      "floor_index": 4,
+      "unlock_cost_mantissa": 3.98,
+      "unlock_cost_exp": 39,
+      "base_upgrade_cost_mantissa": 9.95,
+      "base_upgrade_cost_exp": 38,
+      "base_output_mantissa": 7.03,
+      "base_output_exp": 37,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_blueberry_hard_candy",
+          "name": "蓝莓酸奶硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#A9BCEB"
+        },
+        {
+          "id": "candy_blueberry_gummy",
+          "name": "蓝莓爆珠软糖",
+          "master_line": "gummy",
+          "color_hex": "#C1CFF2"
+        },
+        {
+          "id": "candy_blueberry_chocolate",
+          "name": "蓝莓黑巧豆",
+          "master_line": "chocolate",
+          "color_hex": "#6D7AA6"
+        }
+      ],
+      "cats_and_soup_origin": "Pumpkin (南瓜)",
+      "color_hex": "#9EB4E8",
+      "icon_key": "station_blueberry"
+    },
+    {
+      "id": "ing_matcha",
+      "name": "抹茶站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 14,
+      "floor_index": 4,
+      "unlock_cost_mantissa": 3.16,
+      "unlock_cost_exp": 43,
+      "base_upgrade_cost_mantissa": 7.91,
+      "base_upgrade_cost_exp": 42,
+      "base_output_mantissa": 6.01,
+      "base_output_exp": 41,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_matcha_hard_candy",
+          "name": "宇治抹茶牛奶糖",
+          "master_line": "hard_candy",
+          "color_hex": "#B0D9A1"
+        },
+        {
+          "id": "candy_matcha_gummy",
+          "name": "抹茶红豆水信玄冻",
+          "master_line": "gummy",
+          "color_hex": "#C8E6BC"
+        },
+        {
+          "id": "candy_matcha_chocolate",
+          "name": "宇治抹茶生巧",
+          "master_line": "chocolate",
+          "color_hex": "#759B69"
+        }
+      ],
+      "cats_and_soup_origin": "Mushrooms (蘑菇)",
+      "color_hex": "#A7D397",
+      "icon_key": "station_matcha"
+    },
+    {
+      "id": "ing_hazelnut",
+      "name": "榛果站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 15,
+      "floor_index": 4,
+      "unlock_cost_mantissa": 3.16,
+      "unlock_cost_exp": 47,
+      "base_upgrade_cost_mantissa": 7.91,
+      "base_upgrade_cost_exp": 46,
+      "base_output_mantissa": 4.74,
+      "base_output_exp": 45,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_hazelnut_hard_candy",
+          "name": "焦糖榛果脆糖",
+          "master_line": "hard_candy",
+          "color_hex": "#D1A579"
+        },
+        {
+          "id": "candy_hazelnut_gummy",
+          "name": "榛果奶香软糖",
+          "master_line": "gummy",
+          "color_hex": "#E2C19E"
+        },
+        {
+          "id": "candy_hazelnut_chocolate",
+          "name": "费列罗榛果松露",
+          "master_line": "chocolate",
+          "color_hex": "#8B5E3C"
+        }
+      ],
+      "cats_and_soup_origin": "Celery (芹菜)",
+      "color_hex": "#C99A6B",
+      "icon_key": "station_hazelnut"
+    },
+    {
+      "id": "ing_grape",
+      "name": "葡萄站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 16,
+      "floor_index": 4,
+      "unlock_cost_mantissa": 3.98,
+      "unlock_cost_exp": 51,
+      "base_upgrade_cost_mantissa": 9.95,
+      "base_upgrade_cost_exp": 50,
+      "base_output_mantissa": 6.5,
+      "base_output_exp": 49,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_grape_hard_candy",
+          "name": "巨峰葡萄果汁糖",
+          "master_line": "hard_candy",
+          "color_hex": "#CCAEEB"
+        },
+        {
+          "id": "candy_grape_gummy",
+          "name": "剥皮葡萄QQ糖",
+          "master_line": "gummy",
+          "color_hex": "#DEC8F5"
+        },
+        {
+          "id": "candy_grape_chocolate",
+          "name": "葡萄干黑巧块",
+          "master_line": "chocolate",
+          "color_hex": "#7F609E"
+        }
+      ],
+      "cats_and_soup_origin": "Lotus Root (莲藕)",
+      "color_hex": "#C5A3E8",
+      "icon_key": "station_grape"
+    },
+    {
+      "id": "ing_lychee",
+      "name": "荔枝站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 17,
+      "floor_index": 5,
+      "unlock_cost_mantissa": 6.31,
+      "unlock_cost_exp": 55,
+      "base_upgrade_cost_mantissa": 1.58,
+      "base_upgrade_cost_exp": 55,
+      "base_output_mantissa": 1.11,
+      "base_output_exp": 54,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_lychee_hard_candy",
+          "name": "冰爽荔枝水晶糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FCE4E9"
+        },
+        {
+          "id": "candy_lychee_gummy",
+          "name": "荔枝玫瑰冻冻",
+          "master_line": "gummy",
+          "color_hex": "#F8C8D4"
+        },
+        {
+          "id": "candy_lychee_chocolate",
+          "name": "荔枝白巧珍珠",
+          "master_line": "chocolate",
+          "color_hex": "#E6CFD5"
+        }
+      ],
+      "cats_and_soup_origin": "Grapes (葡萄)",
+      "color_hex": "#FBE0E6",
+      "icon_key": "station_lychee"
+    },
+    {
+      "id": "ing_brown_sugar",
+      "name": "甘蔗黑糖站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 18,
+      "floor_index": 5,
+      "unlock_cost_mantissa": 1.26,
+      "unlock_cost_exp": 60,
+      "base_upgrade_cost_mantissa": 3.15,
+      "base_upgrade_cost_exp": 59,
+      "base_output_mantissa": 2.39,
+      "base_output_exp": 58,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_brown_sugar_hard_candy",
+          "name": "古法黑糖姜暖糖",
+          "master_line": "hard_candy",
+          "color_hex": "#B58360"
+        },
+        {
+          "id": "candy_brown_sugar_gummy",
+          "name": "黑糖珍珠QQ冻",
+          "master_line": "gummy",
+          "color_hex": "#C99C7C"
+        },
+        {
+          "id": "candy_brown_sugar_chocolate",
+          "name": "黑糖厚乳巧克力",
+          "master_line": "chocolate",
+          "color_hex": "#784F36"
+        }
+      ],
+      "cats_and_soup_origin": "Sugarcane (甘蔗)",
+      "color_hex": "#A97654",
+      "icon_key": "station_brown_sugar"
+    },
+    {
+      "id": "ing_raspberry",
+      "name": "树莓站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 19,
+      "floor_index": 5,
+      "unlock_cost_mantissa": 3.16,
+      "unlock_cost_exp": 64,
+      "base_upgrade_cost_mantissa": 7.91,
+      "base_upgrade_cost_exp": 63,
+      "base_output_mantissa": 4.74,
+      "base_output_exp": 62,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_raspberry_hard_candy",
+          "name": "覆盆子酸甜硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#EC82A6"
+        },
+        {
+          "id": "candy_raspberry_gummy",
+          "name": "树莓果酱夹心冻",
+          "master_line": "gummy",
+          "color_hex": "#F4A4C0"
+        },
+        {
+          "id": "candy_raspberry_chocolate",
+          "name": "树莓粉红宝石巧",
+          "master_line": "chocolate",
+          "color_hex": "#BA5B7C"
+        }
+      ],
+      "cats_and_soup_origin": "Strawberry (草莓)",
+      "color_hex": "#E8789E",
+      "icon_key": "station_raspberry"
+    },
+    {
+      "id": "ing_oat_milk",
+      "name": "燕麦奶站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 20,
+      "floor_index": 5,
+      "unlock_cost_mantissa": 1.0,
+      "unlock_cost_exp": 69,
+      "base_upgrade_cost_mantissa": 2.5,
+      "base_upgrade_cost_exp": 68,
+      "base_output_mantissa": 1.63,
+      "base_output_exp": 67,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_oat_milk_hard_candy",
+          "name": "烤燕麦牛奶硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#EFE2D1"
+        },
+        {
+          "id": "candy_oat_milk_gummy",
+          "name": "燕麦拿铁奶冻",
+          "master_line": "gummy",
+          "color_hex": "#F6EDE0"
+        },
+        {
+          "id": "candy_oat_milk_chocolate",
+          "name": "燕麦脆脆牛奶巧",
+          "master_line": "chocolate",
+          "color_hex": "#BFA488"
+        }
+      ],
+      "cats_and_soup_origin": "Oats (燕麦)",
+      "color_hex": "#EADBC8",
+      "icon_key": "station_oat_milk"
+    },
+    {
+      "id": "ing_cinnamon",
+      "name": "肉桂站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 21,
+      "floor_index": 6,
+      "unlock_cost_mantissa": 3.98,
+      "unlock_cost_exp": 73,
+      "base_upgrade_cost_mantissa": 9.95,
+      "base_upgrade_cost_exp": 72,
+      "base_output_mantissa": 7.03,
+      "base_output_exp": 71,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_cinnamon_hard_candy",
+          "name": "肉桂苹果暖心糖",
+          "master_line": "hard_candy",
+          "color_hex": "#D19471"
+        },
+        {
+          "id": "candy_cinnamon_gummy",
+          "name": "肉桂蜂蜜软糖",
+          "master_line": "gummy",
+          "color_hex": "#E3B091"
+        },
+        {
+          "id": "candy_cinnamon_chocolate",
+          "name": "肉桂香料黑巧",
+          "master_line": "chocolate",
+          "color_hex": "#8A563C"
+        }
+      ],
+      "cats_and_soup_origin": "Garlic (大蒜)",
+      "color_hex": "#C88762",
+      "icon_key": "station_cinnamon"
+    },
+    {
+      "id": "ing_pineapple",
+      "name": "凤梨站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 22,
+      "floor_index": 6,
+      "unlock_cost_mantissa": 2.0,
+      "unlock_cost_exp": 78,
+      "base_upgrade_cost_mantissa": 4.99,
+      "base_upgrade_cost_exp": 77,
+      "base_output_mantissa": 3.79,
+      "base_output_exp": 76,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_pineapple_hard_candy",
+          "name": "金钻凤梨水果糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FFE57A"
+        },
+        {
+          "id": "candy_pineapple_gummy",
+          "name": "凤梨百香果冻",
+          "master_line": "gummy",
+          "color_hex": "#FFF0A6"
+        },
+        {
+          "id": "candy_pineapple_chocolate",
+          "name": "凤梨椰香白巧",
+          "master_line": "chocolate",
+          "color_hex": "#E6CA67"
+        }
+      ],
+      "cats_and_soup_origin": "Pineapple (菠萝)",
+      "color_hex": "#FFE066",
+      "icon_key": "station_pineapple"
+    },
+    {
+      "id": "ing_mango",
+      "name": "芒果站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 23,
+      "floor_index": 6,
+      "unlock_cost_mantissa": 1.26,
+      "unlock_cost_exp": 83,
+      "base_upgrade_cost_mantissa": 3.15,
+      "base_upgrade_cost_exp": 82,
+      "base_output_mantissa": 1.89,
+      "base_output_exp": 81,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_mango_hard_candy",
+          "name": "芒果冰沙硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FFCB70"
+        },
+        {
+          "id": "candy_mango_gummy",
+          "name": "爆汁芒果布丁冻",
+          "master_line": "gummy",
+          "color_hex": "#FFDD99"
+        },
+        {
+          "id": "candy_mango_chocolate",
+          "name": "芒果百香果夹心巧",
+          "master_line": "chocolate",
+          "color_hex": "#D99A44"
+        }
+      ],
+      "cats_and_soup_origin": "Papaya (木瓜)",
+      "color_hex": "#FFC45E",
+      "icon_key": "station_mango"
+    },
+    {
+      "id": "ing_black_sesame",
+      "name": "黑芝麻站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 24,
+      "floor_index": 6,
+      "unlock_cost_mantissa": 1.0,
+      "unlock_cost_exp": 88,
+      "base_upgrade_cost_mantissa": 2.5,
+      "base_upgrade_cost_exp": 87,
+      "base_output_mantissa": 1.63,
+      "base_output_exp": 86,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_black_sesame_hard_candy",
+          "name": "炒香黑芝麻酥糖",
+          "master_line": "hard_candy",
+          "color_hex": "#9E9AA4"
+        },
+        {
+          "id": "candy_black_sesame_gummy",
+          "name": "黑芝麻流心麻薯冻",
+          "master_line": "gummy",
+          "color_hex": "#B8B4BE"
+        },
+        {
+          "id": "candy_black_sesame_chocolate",
+          "name": "黑芝麻厚切生巧",
+          "master_line": "chocolate",
+          "color_hex": "#5B5661"
+        }
+      ],
+      "cats_and_soup_origin": "Sesame (芝麻)",
+      "color_hex": "#8E8A94",
+      "icon_key": "station_black_sesame"
+    },
+    {
+      "id": "ing_seasalt_cheese",
+      "name": "海盐芝士站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 25,
+      "floor_index": 7,
+      "unlock_cost_mantissa": 1.0,
+      "unlock_cost_exp": 93,
+      "base_upgrade_cost_mantissa": 2.5,
+      "base_upgrade_cost_exp": 92,
+      "base_output_mantissa": 1.77,
+      "base_output_exp": 91,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_seasalt_cheese_hard_candy",
+          "name": "海盐芝士奶盖糖",
+          "master_line": "hard_candy",
+          "color_hex": "#C8E6F4"
+        },
+        {
+          "id": "candy_seasalt_cheese_gummy",
+          "name": "芝士布蕾软糖",
+          "master_line": "gummy",
+          "color_hex": "#FFF0BA"
+        },
+        {
+          "id": "candy_seasalt_cheese_chocolate",
+          "name": "海盐芝士白巧块",
+          "master_line": "chocolate",
+          "color_hex": "#A9C8D9"
+        }
+      ],
+      "cats_and_soup_origin": "Cheese (芝士)",
+      "color_hex": "#BCE0F0",
+      "icon_key": "station_seasalt_cheese"
+    },
+    {
+      "id": "ing_green_apple",
+      "name": "青苹果站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 26,
+      "floor_index": 7,
+      "unlock_cost_mantissa": 1.26,
+      "unlock_cost_exp": 98,
+      "base_upgrade_cost_mantissa": 3.15,
+      "base_upgrade_cost_exp": 97,
+      "base_output_mantissa": 2.39,
+      "base_output_exp": 96,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_green_apple_hard_candy",
+          "name": "青苹果酸爽气泡糖",
+          "master_line": "hard_candy",
+          "color_hex": "#C2EA9B"
+        },
+        {
+          "id": "candy_green_apple_gummy",
+          "name": "青苹果脆脆软糖",
+          "master_line": "gummy",
+          "color_hex": "#D6F2B8"
+        },
+        {
+          "id": "candy_green_apple_chocolate",
+          "name": "青苹果抹茶白巧",
+          "master_line": "chocolate",
+          "color_hex": "#8DB86A"
+        }
+      ],
+      "cats_and_soup_origin": "Apples (苹果)",
+      "color_hex": "#B7E48C",
+      "icon_key": "station_green_apple"
+    },
+    {
+      "id": "ing_red_bean_mochi",
+      "name": "红豆麻薯站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 27,
+      "floor_index": 7,
+      "unlock_cost_mantissa": 2.0,
+      "unlock_cost_exp": 103,
+      "base_upgrade_cost_mantissa": 4.99,
+      "base_upgrade_cost_exp": 102,
+      "base_output_mantissa": 2.99,
+      "base_output_exp": 101,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_red_bean_mochi_hard_candy",
+          "name": "红豆抹茶牛奶糖",
+          "master_line": "hard_candy",
+          "color_hex": "#D48B95"
+        },
+        {
+          "id": "candy_red_bean_mochi_gummy",
+          "name": "红豆雪媚娘软冻",
+          "master_line": "gummy",
+          "color_hex": "#E8B7BD"
+        },
+        {
+          "id": "candy_red_bean_mochi_chocolate",
+          "name": "红豆糯米夹心巧",
+          "master_line": "chocolate",
+          "color_hex": "#8F5059"
+        }
+      ],
+      "cats_and_soup_origin": "Red Beans (红豆)",
+      "color_hex": "#C97C86",
+      "icon_key": "station_red_bean_mochi"
+    },
+    {
+      "id": "ing_mangosteen",
+      "name": "山竹站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 28,
+      "floor_index": 7,
+      "unlock_cost_mantissa": 3.98,
+      "unlock_cost_exp": 108,
+      "base_upgrade_cost_mantissa": 9.95,
+      "base_upgrade_cost_exp": 107,
+      "base_output_mantissa": 6.5,
+      "base_output_exp": 106,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_mangosteen_hard_candy",
+          "name": "蜜甜山竹冰晶糖",
+          "master_line": "hard_candy",
+          "color_hex": "#EEDCF7"
+        },
+        {
+          "id": "candy_mangosteen_gummy",
+          "name": "山竹果肉水滴冻",
+          "master_line": "gummy",
+          "color_hex": "#F7EEFC"
+        },
+        {
+          "id": "candy_mangosteen_chocolate",
+          "name": "山竹丝滑白巧",
+          "master_line": "chocolate",
+          "color_hex": "#9F76B5"
+        }
+      ],
+      "cats_and_soup_origin": "Mangosteen (山竹)",
+      "color_hex": "#C299D6",
+      "icon_key": "station_mangosteen"
+    },
+    {
+      "id": "ing_pistachio",
+      "name": "开心果站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 29,
+      "floor_index": 8,
+      "unlock_cost_mantissa": 1.0,
+      "unlock_cost_exp": 114,
+      "base_upgrade_cost_mantissa": 2.5,
+      "base_upgrade_cost_exp": 113,
+      "base_output_mantissa": 1.77,
+      "base_output_exp": 112,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_pistachio_hard_candy",
+          "name": "盐焗开心果牛轧糖",
+          "master_line": "hard_candy",
+          "color_hex": "#C2E0AC"
+        },
+        {
+          "id": "candy_pistachio_gummy",
+          "name": "开心果奶冻软糖",
+          "master_line": "gummy",
+          "color_hex": "#D5EBBE"
+        },
+        {
+          "id": "candy_pistachio_chocolate",
+          "name": "迪拜开心果脆巧",
+          "master_line": "chocolate",
+          "color_hex": "#84A86C"
+        }
+      ],
+      "cats_and_soup_origin": "Asparagus (芦笋)",
+      "color_hex": "#B5D99C",
+      "icon_key": "station_pistachio"
+    },
+    {
+      "id": "ing_taro_purple_yam",
+      "name": "紫薯芋泥站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 30,
+      "floor_index": 8,
+      "unlock_cost_mantissa": 3.16,
+      "unlock_cost_exp": 119,
+      "base_upgrade_cost_mantissa": 7.91,
+      "base_upgrade_cost_exp": 118,
+      "base_output_mantissa": 6.01,
+      "base_output_exp": 117,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_taro_purple_yam_hard_candy",
+          "name": "香芋牛奶硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#D6C0ED"
+        },
+        {
+          "id": "candy_taro_purple_yam_gummy",
+          "name": "芋泥波波QQ冻",
+          "master_line": "gummy",
+          "color_hex": "#E5D6F5"
+        },
+        {
+          "id": "candy_taro_purple_yam_chocolate",
+          "name": "紫薯芋泥松露巧",
+          "master_line": "chocolate",
+          "color_hex": "#977AB5"
+        }
+      ],
+      "cats_and_soup_origin": "Potatoes (土豆)",
+      "color_hex": "#CDB4E8",
+      "icon_key": "station_taro_purple_yam"
+    },
+    {
+      "id": "ing_coconut",
+      "name": "椰子站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 31,
+      "floor_index": 8,
+      "unlock_cost_mantissa": 1.26,
+      "unlock_cost_exp": 125,
+      "base_upgrade_cost_mantissa": 3.15,
+      "base_upgrade_cost_exp": 124,
+      "base_output_mantissa": 1.89,
+      "base_output_exp": 123,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_coconut_hard_candy",
+          "name": "海南烤椰子酥糖",
+          "master_line": "hard_candy",
+          "color_hex": "#F7F2EA"
+        },
+        {
+          "id": "candy_coconut_gummy",
+          "name": "椰奶冻冻方块",
+          "master_line": "gummy",
+          "color_hex": "#FCF9F4"
+        },
+        {
+          "id": "candy_coconut_chocolate",
+          "name": "椰蓉脆心白巧",
+          "master_line": "chocolate",
+          "color_hex": "#DFD4C3"
+        }
+      ],
+      "cats_and_soup_origin": "Avocado (牛油果)",
+      "color_hex": "#F5EFE6",
+      "icon_key": "station_coconut"
+    },
+    {
+      "id": "ing_rose_petal",
+      "name": "玫瑰花瓣站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 32,
+      "floor_index": 8,
+      "unlock_cost_mantissa": 6.31,
+      "unlock_cost_exp": 130,
+      "base_upgrade_cost_mantissa": 1.58,
+      "base_upgrade_cost_exp": 130,
+      "base_output_mantissa": 1.03,
+      "base_output_exp": 129,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_rose_petal_hard_candy",
+          "name": "玫瑰荔枝花瓣糖",
+          "master_line": "hard_candy",
+          "color_hex": "#F6B0C4"
+        },
+        {
+          "id": "candy_rose_petal_gummy",
+          "name": "玫瑰露水晶软冻",
+          "master_line": "gummy",
+          "color_hex": "#FACCD9"
+        },
+        {
+          "id": "candy_rose_petal_chocolate",
+          "name": "玫瑰丝绒黑巧",
+          "master_line": "chocolate",
+          "color_hex": "#A85E74"
+        }
+      ],
+      "cats_and_soup_origin": "Onion (洋葱)",
+      "color_hex": "#F4A4BA",
+      "icon_key": "station_rose_petal"
+    },
+    {
+      "id": "ing_peanut_brittle",
+      "name": "花生酥站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 33,
+      "floor_index": 9,
+      "unlock_cost_mantissa": 3.98,
+      "unlock_cost_exp": 136,
+      "base_upgrade_cost_mantissa": 9.95,
+      "base_upgrade_cost_exp": 135,
+      "base_output_mantissa": 7.03,
+      "base_output_exp": 134,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_peanut_brittle_hard_candy",
+          "name": "焦糖花生牛轧硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#EAC797"
+        },
+        {
+          "id": "candy_peanut_brittle_gummy",
+          "name": "花生酱夹心软糖",
+          "master_line": "gummy",
+          "color_hex": "#F2D8B3"
+        },
+        {
+          "id": "candy_peanut_brittle_chocolate",
+          "name": "花生脆脆牛奶巧",
+          "master_line": "chocolate",
+          "color_hex": "#B08452"
+        }
+      ],
+      "cats_and_soup_origin": "Peanut (花生)",
+      "color_hex": "#E5BE8A",
+      "icon_key": "station_peanut_brittle"
+    },
+    {
+      "id": "ing_sakura",
+      "name": "樱花站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 34,
+      "floor_index": 9,
+      "unlock_cost_mantissa": 3.16,
+      "unlock_cost_exp": 142,
+      "base_upgrade_cost_mantissa": 7.91,
+      "base_upgrade_cost_exp": 141,
+      "base_output_mantissa": 6.01,
+      "base_output_exp": 140,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_sakura_hard_candy",
+          "name": "樱花盐渍水晶糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FFD1E2"
+        },
+        {
+          "id": "candy_sakura_gummy",
+          "name": "樱花水信玄果冻",
+          "master_line": "gummy",
+          "color_hex": "#FFE3EE"
+        },
+        {
+          "id": "candy_sakura_chocolate",
+          "name": "樱花草莓粉巧",
+          "master_line": "chocolate",
+          "color_hex": "#E39EB8"
+        }
+      ],
+      "cats_and_soup_origin": "Tomatoes (番茄)",
+      "color_hex": "#FFC8DC",
+      "icon_key": "station_sakura"
+    },
+    {
+      "id": "ing_osmanthus",
+      "name": "桂花站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 35,
+      "floor_index": 9,
+      "unlock_cost_mantissa": 3.16,
+      "unlock_cost_exp": 148,
+      "base_upgrade_cost_mantissa": 7.91,
+      "base_upgrade_cost_exp": 147,
+      "base_output_mantissa": 4.74,
+      "base_output_exp": 146,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_osmanthus_hard_candy",
+          "name": "金桂蜜酿冰糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FFE9A8"
+        },
+        {
+          "id": "candy_osmanthus_gummy",
+          "name": "桂花酒酿QQ冻",
+          "master_line": "gummy",
+          "color_hex": "#FFF2C9"
+        },
+        {
+          "id": "candy_osmanthus_chocolate",
+          "name": "桂花龙井生巧",
+          "master_line": "chocolate",
+          "color_hex": "#C9A55A"
+        }
+      ],
+      "cats_and_soup_origin": "Olives (橄榄)",
+      "color_hex": "#FFE394",
+      "icon_key": "station_osmanthus"
+    },
+    {
+      "id": "ing_yuzu",
+      "name": "柚子站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 36,
+      "floor_index": 9,
+      "unlock_cost_mantissa": 3.98,
+      "unlock_cost_exp": 154,
+      "base_upgrade_cost_mantissa": 9.95,
+      "base_upgrade_cost_exp": 153,
+      "base_output_mantissa": 6.5,
+      "base_output_exp": 152,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_yuzu_hard_candy",
+          "name": "蜂蜜柚子清润糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FFEC99"
+        },
+        {
+          "id": "candy_yuzu_gummy",
+          "name": "黄金柚子果粒冻",
+          "master_line": "gummy",
+          "color_hex": "#FFF4BD"
+        },
+        {
+          "id": "candy_yuzu_chocolate",
+          "name": "柚子柑橘黑巧",
+          "master_line": "chocolate",
+          "color_hex": "#B89A48"
+        }
+      ],
+      "cats_and_soup_origin": "Beets (甜菜)",
+      "color_hex": "#FFE680",
+      "icon_key": "station_yuzu"
+    },
+    {
+      "id": "ing_orange",
+      "name": "香橙站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 37,
+      "floor_index": 10,
+      "unlock_cost_mantissa": 6.31,
+      "unlock_cost_exp": 160,
+      "base_upgrade_cost_mantissa": 1.58,
+      "base_upgrade_cost_exp": 160,
+      "base_output_mantissa": 1.11,
+      "base_output_exp": 159,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_orange_hard_candy",
+          "name": "血橙维C水果糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FFBD7D"
+        },
+        {
+          "id": "candy_orange_gummy",
+          "name": "鲜橙果肉软糖",
+          "master_line": "gummy",
+          "color_hex": "#FFD4A6"
+        },
+        {
+          "id": "candy_orange_chocolate",
+          "name": "糖渍橙皮黑巧",
+          "master_line": "chocolate",
+          "color_hex": "#B5733C"
+        }
+      ],
+      "cats_and_soup_origin": "Oranges (橙子)",
+      "color_hex": "#FFB36B",
+      "icon_key": "station_orange"
+    },
+    {
+      "id": "ing_almond",
+      "name": "杏仁巴旦木站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 38,
+      "floor_index": 10,
+      "unlock_cost_mantissa": 1.26,
+      "unlock_cost_exp": 167,
+      "base_upgrade_cost_mantissa": 3.15,
+      "base_upgrade_cost_exp": 166,
+      "base_output_mantissa": 2.39,
+      "base_output_exp": 165,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_almond_hard_candy",
+          "name": "琥珀焦糖巴旦木糖",
+          "master_line": "hard_candy",
+          "color_hex": "#E5C4A0"
+        },
+        {
+          "id": "candy_almond_gummy",
+          "name": "杏仁豆腐软冻",
+          "master_line": "gummy",
+          "color_hex": "#F4E5D2"
+        },
+        {
+          "id": "candy_almond_chocolate",
+          "name": "整颗巴旦木脆巧",
+          "master_line": "chocolate",
+          "color_hex": "#9E7752"
+        }
+      ],
+      "cats_and_soup_origin": "Sunflower Seeds (葵花籽)",
+      "color_hex": "#DFBA92",
+      "icon_key": "station_almond"
+    },
+    {
+      "id": "ing_starfruit",
+      "name": "杨桃星星站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 39,
+      "floor_index": 10,
+      "unlock_cost_mantissa": 3.16,
+      "unlock_cost_exp": 173,
+      "base_upgrade_cost_mantissa": 7.91,
+      "base_upgrade_cost_exp": 172,
+      "base_output_mantissa": 4.74,
+      "base_output_exp": 171,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_starfruit_hard_candy",
+          "name": "杨桃星形水晶糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FAEC96"
+        },
+        {
+          "id": "candy_starfruit_gummy",
+          "name": "星星杨桃果冻",
+          "master_line": "gummy",
+          "color_hex": "#FCF3BA"
+        },
+        {
+          "id": "candy_starfruit_chocolate",
+          "name": "星光杨桃白巧",
+          "master_line": "chocolate",
+          "color_hex": "#D9C662"
+        }
+      ],
+      "cats_and_soup_origin": "Starfruit (杨桃)",
+      "color_hex": "#F7E57C",
+      "icon_key": "station_starfruit"
+    },
+    {
+      "id": "ing_rum_raisin",
+      "name": "朗姆葡萄站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 40,
+      "floor_index": 11,
+      "unlock_cost_mantissa": 1.0,
+      "unlock_cost_exp": 180,
+      "base_upgrade_cost_mantissa": 2.5,
+      "base_upgrade_cost_exp": 179,
+      "base_output_mantissa": 1.63,
+      "base_output_exp": 178,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_rum_raisin_hard_candy",
+          "name": "朗姆焦糖太妃糖",
+          "master_line": "hard_candy",
+          "color_hex": "#C497BF"
+        },
+        {
+          "id": "candy_rum_raisin_gummy",
+          "name": "朗姆酒心葡萄冻",
+          "master_line": "gummy",
+          "color_hex": "#D9B7D5"
+        },
+        {
+          "id": "candy_rum_raisin_chocolate",
+          "name": "朗姆葡萄干生巧",
+          "master_line": "chocolate",
+          "color_hex": "#7A4F75"
+        }
+      ],
+      "cats_and_soup_origin": "Bamboo Shoot (竹笋)",
+      "color_hex": "#B585B0",
+      "icon_key": "station_rum_raisin"
+    },
+    {
+      "id": "ing_lavender",
+      "name": "薰衣草站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 41,
+      "floor_index": 11,
+      "unlock_cost_mantissa": 3.98,
+      "unlock_cost_exp": 186,
+      "base_upgrade_cost_mantissa": 9.95,
+      "base_upgrade_cost_exp": 185,
+      "base_output_mantissa": 7.03,
+      "base_output_exp": 184,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_lavender_hard_candy",
+          "name": "普罗旺斯薰衣草糖",
+          "master_line": "hard_candy",
+          "color_hex": "#D1C2F2"
+        },
+        {
+          "id": "candy_lavender_gummy",
+          "name": "薰衣草蓝莓星空冻",
+          "master_line": "gummy",
+          "color_hex": "#E2D8F8"
+        },
+        {
+          "id": "candy_lavender_chocolate",
+          "name": "薰衣草伯爵黑巧",
+          "master_line": "chocolate",
+          "color_hex": "#8570B3"
+        }
+      ],
+      "cats_and_soup_origin": "Basil (罗勒)",
+      "color_hex": "#C7B5EE",
+      "icon_key": "station_lavender"
+    },
+    {
+      "id": "ing_watermelon",
+      "name": "西瓜站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 42,
+      "floor_index": 11,
+      "unlock_cost_mantissa": 2.0,
+      "unlock_cost_exp": 193,
+      "base_upgrade_cost_mantissa": 4.99,
+      "base_upgrade_cost_exp": 192,
+      "base_output_mantissa": 3.79,
+      "base_output_exp": 191,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_watermelon_hard_candy",
+          "name": "冰镇西瓜气泡硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FC9CA8"
+        },
+        {
+          "id": "candy_watermelon_gummy",
+          "name": "西瓜双层QQ糖",
+          "master_line": "gummy",
+          "color_hex": "#BFE8B7"
+        },
+        {
+          "id": "candy_watermelon_chocolate",
+          "name": "西瓜薄荷跳跳巧",
+          "master_line": "chocolate",
+          "color_hex": "#C2606E"
+        }
+      ],
+      "cats_and_soup_origin": "Watermelon (西瓜)",
+      "color_hex": "#FA8B99",
+      "icon_key": "station_watermelon"
+    },
+    {
+      "id": "ing_mulberry",
+      "name": "桑葚紫莓站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 43,
+      "floor_index": 12,
+      "unlock_cost_mantissa": 1.26,
+      "unlock_cost_exp": 200,
+      "base_upgrade_cost_mantissa": 3.15,
+      "base_upgrade_cost_exp": 199,
+      "base_output_mantissa": 1.89,
+      "base_output_exp": 198,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_mulberry_hard_candy",
+          "name": "紫莓桑葚果味硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#AF8BC7"
+        },
+        {
+          "id": "candy_mulberry_gummy",
+          "name": "桑葚爆浆果冻",
+          "master_line": "gummy",
+          "color_hex": "#C8ACDB"
+        },
+        {
+          "id": "candy_mulberry_chocolate",
+          "name": "桑葚红酒黑巧",
+          "master_line": "chocolate",
+          "color_hex": "#66467D"
+        }
+      ],
+      "cats_and_soup_origin": "Eggplant (茄子)",
+      "color_hex": "#9F78BA",
+      "icon_key": "station_mulberry"
+    },
+    {
+      "id": "ing_popping_cola",
+      "name": "跳跳可乐站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 44,
+      "floor_index": 12,
+      "unlock_cost_mantissa": 1.0,
+      "unlock_cost_exp": 207,
+      "base_upgrade_cost_mantissa": 2.5,
+      "base_upgrade_cost_exp": 206,
+      "base_output_mantissa": 1.63,
+      "base_output_exp": 205,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_poppcola_hard_candy",
+          "name": "复古跳跳可乐硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#D18D74"
+        },
+        {
+          "id": "candy_poppcola_gummy",
+          "name": "可乐瓶气泡QQ糖",
+          "master_line": "gummy",
+          "color_hex": "#E0AA94"
+        },
+        {
+          "id": "candy_poppcola_chocolate",
+          "name": "跳跳糖可乐黑巧",
+          "master_line": "chocolate",
+          "color_hex": "#7D4735"
+        }
+      ],
+      "cats_and_soup_origin": "Tabasco Peppers (塔巴斯科辣椒)",
+      "color_hex": "#C47D63",
+      "icon_key": "station_popping_cola"
+    },
+    {
+      "id": "ing_pomegranate",
+      "name": "红石榴宝石站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 45,
+      "floor_index": 12,
+      "unlock_cost_mantissa": 1.0,
+      "unlock_cost_exp": 214,
+      "base_upgrade_cost_mantissa": 2.5,
+      "base_upgrade_cost_exp": 213,
+      "base_output_mantissa": 1.77,
+      "base_output_exp": 212,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_pomegranate_hard_candy",
+          "name": "红石榴星钻水晶糖",
+          "master_line": "hard_candy",
+          "color_hex": "#EC7C94"
+        },
+        {
+          "id": "candy_pomegranate_gummy",
+          "name": "石榴籽爆珠冻冻",
+          "master_line": "gummy",
+          "color_hex": "#F4A3B5"
+        },
+        {
+          "id": "candy_pomegranate_chocolate",
+          "name": "红宝石石榴松露巧",
+          "master_line": "chocolate",
+          "color_hex": "#963E52"
+        }
+      ],
+      "cats_and_soup_origin": "Pomegranate (石榴)",
+      "color_hex": "#E56B85",
+      "icon_key": "station_pomegranate"
+    },
+    {
+      "id": "ing_sweet_potato",
+      "name": "烤蜜薯糖站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 46,
+      "floor_index": 13,
+      "unlock_cost_mantissa": 1.26,
+      "unlock_cost_exp": 221,
+      "base_upgrade_cost_mantissa": 3.15,
+      "base_upgrade_cost_exp": 220,
+      "base_output_mantissa": 2.39,
+      "base_output_exp": 219,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_sweet_potato_hard_candy",
+          "name": "焦糖烤蜜薯硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#EBB683"
+        },
+        {
+          "id": "candy_sweet_potato_gummy",
+          "name": "蜜薯流心麻薯冻",
+          "master_line": "gummy",
+          "color_hex": "#F5CFA6"
+        },
+        {
+          "id": "candy_sweet_potato_chocolate",
+          "name": "焦香蜜薯松露巧",
+          "master_line": "chocolate",
+          "color_hex": "#A66A3E"
+        }
+      ],
+      "cats_and_soup_origin": "Sweet Potato (红薯)",
+      "color_hex": "#E6A972",
+      "icon_key": "station_sweet_potato"
+    },
+    {
+      "id": "ing_gingerbread",
+      "name": "姜饼蜂蜜站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 47,
+      "floor_index": 13,
+      "unlock_cost_mantissa": 2.0,
+      "unlock_cost_exp": 228,
+      "base_upgrade_cost_mantissa": 4.99,
+      "base_upgrade_cost_exp": 227,
+      "base_output_mantissa": 2.99,
+      "base_output_exp": 226,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_gingerbread_hard_candy",
+          "name": "暖冬姜饼蜂蜜糖",
+          "master_line": "hard_candy",
+          "color_hex": "#DAA477"
+        },
+        {
+          "id": "candy_gingerbread_gummy",
+          "name": "姜汁红糖QQ冻",
+          "master_line": "gummy",
+          "color_hex": "#E8BC96"
+        },
+        {
+          "id": "candy_gingerbread_chocolate",
+          "name": "肉桂姜饼脆心巧",
+          "master_line": "chocolate",
+          "color_hex": "#8F5A38"
+        }
+      ],
+      "cats_and_soup_origin": "Ginseng (人参)",
+      "color_hex": "#D19564",
+      "icon_key": "station_gingerbread"
+    },
+    {
+      "id": "ing_espresso_mocha",
+      "name": "手冲摩卡站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 48,
+      "floor_index": 13,
+      "unlock_cost_mantissa": 3.98,
+      "unlock_cost_exp": 235,
+      "base_upgrade_cost_mantissa": 9.95,
+      "base_upgrade_cost_exp": 234,
+      "base_output_mantissa": 6.5,
+      "base_output_exp": 233,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_espresso_mocha_hard_candy",
+          "name": "丝滑摩卡咖啡糖",
+          "master_line": "hard_candy",
+          "color_hex": "#AE846B"
+        },
+        {
+          "id": "candy_espresso_mocha_gummy",
+          "name": "浓缩拿铁咖啡冻",
+          "master_line": "gummy",
+          "color_hex": "#C7A48F"
+        },
+        {
+          "id": "candy_espresso_mocha_chocolate",
+          "name": "特浓摩卡可可生巧",
+          "master_line": "chocolate",
+          "color_hex": "#5E3E2E"
+        }
+      ],
+      "cats_and_soup_origin": "Coffee Beans (咖啡豆)",
+      "color_hex": "#9E745B",
+      "icon_key": "station_espresso_mocha"
+    },
+    {
+      "id": "ing_buckwheat_tea",
+      "name": "焦香荞麦茶站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 49,
+      "floor_index": 13,
+      "unlock_cost_mantissa": 1.0,
+      "unlock_cost_exp": 243,
+      "base_upgrade_cost_mantissa": 2.5,
+      "base_upgrade_cost_exp": 242,
+      "base_output_mantissa": 1.77,
+      "base_output_exp": 241,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_buckwheat_tea_hard_candy",
+          "name": "焙香荞麦麦芽糖",
+          "master_line": "hard_candy",
+          "color_hex": "#E6CEA9"
+        },
+        {
+          "id": "candy_buckwheat_tea_gummy",
+          "name": "黄金荞麦茶奶冻",
+          "master_line": "gummy",
+          "color_hex": "#F2E0C2"
+        },
+        {
+          "id": "candy_buckwheat_tea_chocolate",
+          "name": "荞麦脆米牛奶巧",
+          "master_line": "chocolate",
+          "color_hex": "#A8875E"
+        }
+      ],
+      "cats_and_soup_origin": "Buckwheat (荞麦)",
+      "color_hex": "#DFC39B",
+      "icon_key": "station_buckwheat_tea"
+    },
+    {
+      "id": "ing_fig",
+      "name": "蜜酿无花果站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 50,
+      "floor_index": 14,
+      "unlock_cost_mantissa": 3.16,
+      "unlock_cost_exp": 250,
+      "base_upgrade_cost_mantissa": 7.91,
+      "base_upgrade_cost_exp": 249,
+      "base_output_mantissa": 6.01,
+      "base_output_exp": 248,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_fig_hard_candy",
+          "name": "蜜酿无花果水晶糖",
+          "master_line": "hard_candy",
+          "color_hex": "#DB9EB5"
+        },
+        {
+          "id": "candy_fig_gummy",
+          "name": "红心无花果软冻",
+          "master_line": "gummy",
+          "color_hex": "#EBBFD0"
+        },
+        {
+          "id": "candy_fig_chocolate",
+          "name": "无花果红酒黑巧",
+          "master_line": "chocolate",
+          "color_hex": "#8B4E66"
+        }
+      ],
+      "cats_and_soup_origin": "Fig (无花果)",
+      "color_hex": "#D28FA8",
+      "icon_key": "station_fig"
+    },
+    {
+      "id": "ing_apricot",
+      "name": "金杏果酱站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 51,
+      "floor_index": 14,
+      "unlock_cost_mantissa": 1.26,
+      "unlock_cost_exp": 258,
+      "base_upgrade_cost_mantissa": 3.15,
+      "base_upgrade_cost_exp": 257,
+      "base_output_mantissa": 1.89,
+      "base_output_exp": 256,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_apricot_hard_candy",
+          "name": "阳光金杏酸甜糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FFC48D"
+        },
+        {
+          "id": "candy_apricot_gummy",
+          "name": "杏子果酱爆浆冻",
+          "master_line": "gummy",
+          "color_hex": "#FFD9B3"
+        },
+        {
+          "id": "candy_apricot_chocolate",
+          "name": "蜜杏杏仁白巧块",
+          "master_line": "chocolate",
+          "color_hex": "#D4884A"
+        }
+      ],
+      "cats_and_soup_origin": "Peach / Apricot (油桃/杏)",
+      "color_hex": "#FFB878",
+      "icon_key": "station_apricot"
+    },
+    {
+      "id": "ing_banana_split",
+      "name": "焦糖香蕉站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 52,
+      "floor_index": 14,
+      "unlock_cost_mantissa": 6.31,
+      "unlock_cost_exp": 265,
+      "base_upgrade_cost_mantissa": 1.58,
+      "base_upgrade_cost_exp": 265,
+      "base_output_mantissa": 1.03,
+      "base_output_exp": 264,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_banana_split_hard_candy",
+          "name": "香蕉牛奶太妃糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FDE892"
+        },
+        {
+          "id": "candy_banana_split_gummy",
+          "name": "香蕉布丁QQ软糖",
+          "master_line": "gummy",
+          "color_hex": "#FFF1B8"
+        },
+        {
+          "id": "candy_banana_split_chocolate",
+          "name": "焦糖香蕉脆皮巧",
+          "master_line": "chocolate",
+          "color_hex": "#C9A148"
+        }
+      ],
+      "cats_and_soup_origin": "Banana (香蕉)",
+      "color_hex": "#FCE27C",
+      "icon_key": "station_banana_split"
+    },
+    {
+      "id": "ing_dragonfruit",
+      "name": "火龙果红心站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 53,
+      "floor_index": 14,
+      "unlock_cost_mantissa": 3.98,
+      "unlock_cost_exp": 273,
+      "base_upgrade_cost_mantissa": 9.95,
+      "base_upgrade_cost_exp": 272,
+      "base_output_mantissa": 7.03,
+      "base_output_exp": 271,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_dragonfruit_hard_candy",
+          "name": "红心火龙果冰晶糖",
+          "master_line": "hard_candy",
+          "color_hex": "#F48EB6"
+        },
+        {
+          "id": "candy_dragonfruit_gummy",
+          "name": "火龙果椰奶冻冻",
+          "master_line": "gummy",
+          "color_hex": "#F9B8D1"
+        },
+        {
+          "id": "candy_dragonfruit_chocolate",
+          "name": "玫红火龙果粉巧",
+          "master_line": "chocolate",
+          "color_hex": "#B84C78"
+        }
+      ],
+      "cats_and_soup_origin": "Dragon Fruit (火龙果)",
+      "color_hex": "#F07AA8",
+      "icon_key": "station_dragonfruit"
+    },
+    {
+      "id": "ing_walnut_praline",
+      "name": "核桃帕林糖站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 54,
+      "floor_index": 15,
+      "unlock_cost_mantissa": 3.16,
+      "unlock_cost_exp": 281,
+      "base_upgrade_cost_mantissa": 7.91,
+      "base_upgrade_cost_exp": 280,
+      "base_output_mantissa": 6.01,
+      "base_output_exp": 279,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_walnut_praline_hard_candy",
+          "name": "法式核桃帕林硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#CCA078"
+        },
+        {
+          "id": "candy_walnut_praline_gummy",
+          "name": "琥珀核桃奶酪冻",
+          "master_line": "gummy",
+          "color_hex": "#E0BE9F"
+        },
+        {
+          "id": "candy_walnut_praline_chocolate",
+          "name": "焦糖核桃仁黑巧",
+          "master_line": "chocolate",
+          "color_hex": "#7D5434"
+        }
+      ],
+      "cats_and_soup_origin": "Walnut Crack (砸核桃)",
+      "color_hex": "#C29166",
+      "icon_key": "station_walnut_praline"
+    },
+    {
+      "id": "ing_cucumber_lime",
+      "name": "青瓜青柠站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 55,
+      "floor_index": 15,
+      "unlock_cost_mantissa": 3.16,
+      "unlock_cost_exp": 289,
+      "base_upgrade_cost_mantissa": 7.91,
+      "base_upgrade_cost_exp": 288,
+      "base_output_mantissa": 4.74,
+      "base_output_exp": 287,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_cucumber_lime_hard_candy",
+          "name": "青瓜青柠冰爽糖",
+          "master_line": "hard_candy",
+          "color_hex": "#B8E8C3"
+        },
+        {
+          "id": "candy_cucumber_lime_gummy",
+          "name": "青柠苏打水滴冻",
+          "master_line": "gummy",
+          "color_hex": "#D2F2D9"
+        },
+        {
+          "id": "candy_cucumber_lime_chocolate",
+          "name": "青柠薄荷白巧片",
+          "master_line": "chocolate",
+          "color_hex": "#6FA37C"
+        }
+      ],
+      "cats_and_soup_origin": "Cucumber Peeling (削黄瓜)",
+      "color_hex": "#A9E2B6",
+      "icon_key": "station_cucumber_lime"
+    },
+    {
+      "id": "ing_chestnut_montblanc",
+      "name": "栗子蒙布朗站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 56,
+      "floor_index": 15,
+      "unlock_cost_mantissa": 3.98,
+      "unlock_cost_exp": 297,
+      "base_upgrade_cost_mantissa": 9.95,
+      "base_upgrade_cost_exp": 296,
+      "base_output_mantissa": 6.5,
+      "base_output_exp": 295,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_chestnut_montblanc_hard_candy",
+          "name": "糖炒板栗酥心糖",
+          "master_line": "hard_candy",
+          "color_hex": "#CFA37D"
+        },
+        {
+          "id": "candy_chestnut_montblanc_gummy",
+          "name": "蒙布朗栗蓉软冻",
+          "master_line": "gummy",
+          "color_hex": "#E3C1A3"
+        },
+        {
+          "id": "candy_chestnut_montblanc_chocolate",
+          "name": "法式栗子奶油松露",
+          "master_line": "chocolate",
+          "color_hex": "#825838"
+        }
+      ],
+      "cats_and_soup_origin": "Chickpeas (鹰嘴豆)",
+      "color_hex": "#C5946B",
+      "icon_key": "station_chestnut_montblanc"
+    },
+    {
+      "id": "ing_ruby_cocoa",
+      "name": "红宝石可可站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 57,
+      "floor_index": 15,
+      "unlock_cost_mantissa": 6.31,
+      "unlock_cost_exp": 305,
+      "base_upgrade_cost_mantissa": 1.58,
+      "base_upgrade_cost_exp": 305,
+      "base_output_mantissa": 1.11,
+      "base_output_exp": 304,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_ruby_cocoa_hard_candy",
+          "name": "红宝石可可琉璃糖",
+          "master_line": "hard_candy",
+          "color_hex": "#DE8B9F"
+        },
+        {
+          "id": "candy_ruby_cocoa_gummy",
+          "name": "莓果可可奶冻",
+          "master_line": "gummy",
+          "color_hex": "#EBB3C1"
+        },
+        {
+          "id": "candy_ruby_cocoa_chocolate",
+          "name": "厄瓜多尔红宝生巧",
+          "master_line": "chocolate",
+          "color_hex": "#944256"
+        }
+      ],
+      "cats_and_soup_origin": "Cacao (可可豆)",
+      "color_hex": "#D4788E",
+      "icon_key": "station_ruby_cocoa"
+    },
+    {
+      "id": "ing_snow_pear",
+      "name": "秋月雪梨站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 58,
+      "floor_index": 16,
+      "unlock_cost_mantissa": 1.26,
+      "unlock_cost_exp": 314,
+      "base_upgrade_cost_mantissa": 3.15,
+      "base_upgrade_cost_exp": 313,
+      "base_output_mantissa": 2.39,
+      "base_output_exp": 312,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_snow_pear_hard_candy",
+          "name": "冰糖秋月雪梨糖",
+          "master_line": "hard_candy",
+          "color_hex": "#F7EEBC"
+        },
+        {
+          "id": "candy_snow_pear_gummy",
+          "name": "川贝雪梨水晶冻",
+          "master_line": "gummy",
+          "color_hex": "#FAF4D4"
+        },
+        {
+          "id": "candy_snow_pear_chocolate",
+          "name": "雪梨桂花白巧块",
+          "master_line": "chocolate",
+          "color_hex": "#CDBB70"
+        }
+      ],
+      "cats_and_soup_origin": "Pear (梨子)",
+      "color_hex": "#F4E8A8",
+      "icon_key": "station_snow_pear"
+    },
+    {
+      "id": "ing_madagascar_vanilla",
+      "name": "马达加斯加香草站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 59,
+      "floor_index": 16,
+      "unlock_cost_mantissa": 3.16,
+      "unlock_cost_exp": 322,
+      "base_upgrade_cost_mantissa": 7.91,
+      "base_upgrade_cost_exp": 321,
+      "base_output_mantissa": 4.74,
+      "base_output_exp": 320,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_madagascar_vanilla_hard_candy",
+          "name": "海盐香草荚硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#FAF0DC"
+        },
+        {
+          "id": "candy_madagascar_vanilla_gummy",
+          "name": "波本香草籽奶冻",
+          "master_line": "gummy",
+          "color_hex": "#FDF7EA"
+        },
+        {
+          "id": "candy_madagascar_vanilla_chocolate",
+          "name": "香草荚白巧松露",
+          "master_line": "chocolate",
+          "color_hex": "#D6C198"
+        }
+      ],
+      "cats_and_soup_origin": "Vanilla Bean (香草荚)",
+      "color_hex": "#F8ECD2",
+      "icon_key": "station_madagascar_vanilla"
+    },
+    {
+      "id": "ing_violet_sugar",
+      "name": "星霜紫罗兰站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 60,
+      "floor_index": 16,
+      "unlock_cost_mantissa": 1.0,
+      "unlock_cost_exp": 331,
+      "base_upgrade_cost_mantissa": 2.5,
+      "base_upgrade_cost_exp": 330,
+      "base_output_mantissa": 1.63,
+      "base_output_exp": 329,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_violet_sugar_hard_candy",
+          "name": "法式糖渍紫罗兰",
+          "master_line": "hard_candy",
+          "color_hex": "#D0B8F0"
+        },
+        {
+          "id": "candy_violet_sugar_gummy",
+          "name": "紫罗兰露水晶冻",
+          "master_line": "gummy",
+          "color_hex": "#E3D4F7"
+        },
+        {
+          "id": "candy_violet_sugar_chocolate",
+          "name": "紫罗兰蓝莓白巧",
+          "master_line": "chocolate",
+          "color_hex": "#8A6BB8"
+        }
+      ],
+      "cats_and_soup_origin": "Violet (紫罗兰)",
+      "color_hex": "#C5A8EB",
+      "icon_key": "station_violet_sugar"
+    },
+    {
+      "id": "ing_musk_melon",
+      "name": "蜜汁哈密瓜站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 61,
+      "floor_index": 17,
+      "unlock_cost_mantissa": 3.98,
+      "unlock_cost_exp": 339,
+      "base_upgrade_cost_mantissa": 9.95,
+      "base_upgrade_cost_exp": 338,
+      "base_output_mantissa": 7.03,
+      "base_output_exp": 337,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_musk_melon_hard_candy",
+          "name": "静冈哈密瓜硬糖",
+          "master_line": "hard_candy",
+          "color_hex": "#C7EBB3"
+        },
+        {
+          "id": "candy_musk_melon_gummy",
+          "name": "蜜瓜爆汁果冻",
+          "master_line": "gummy",
+          "color_hex": "#DCF4CE"
+        },
+        {
+          "id": "candy_musk_melon_chocolate",
+          "name": "哈密瓜奶霜白巧",
+          "master_line": "chocolate",
+          "color_hex": "#85B36E"
+        }
+      ],
+      "cats_and_soup_origin": "Melon (哈密瓜)",
+      "color_hex": "#BBE6A3",
+      "icon_key": "station_musk_melon"
+    },
+    {
+      "id": "ing_earl_grey",
+      "name": "伯爵红茶站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 62,
+      "floor_index": 17,
+      "unlock_cost_mantissa": 2.0,
+      "unlock_cost_exp": 348,
+      "base_upgrade_cost_mantissa": 4.99,
+      "base_upgrade_cost_exp": 347,
+      "base_output_mantissa": 3.79,
+      "base_output_exp": 346,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_earl_grey_hard_candy",
+          "name": "佛手柑伯爵茶糖",
+          "master_line": "hard_candy",
+          "color_hex": "#D4AE8A"
+        },
+        {
+          "id": "candy_earl_grey_gummy",
+          "name": "伯爵奶茶波波冻",
+          "master_line": "gummy",
+          "color_hex": "#E6CBB0"
+        },
+        {
+          "id": "candy_earl_grey_chocolate",
+          "name": "伯爵红茶丝绒巧",
+          "master_line": "chocolate",
+          "color_hex": "#875D3B"
+        }
+      ],
+      "cats_and_soup_origin": "Leek (大葱)",
+      "color_hex": "#C99F78",
+      "icon_key": "station_earl_grey"
+    },
+    {
+      "id": "ing_cloud_berry",
+      "name": "云端极光莓站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 63,
+      "floor_index": 17,
+      "unlock_cost_mantissa": 1.26,
+      "unlock_cost_exp": 357,
+      "base_upgrade_cost_mantissa": 3.15,
+      "base_upgrade_cost_exp": 356,
+      "base_output_mantissa": 1.89,
+      "base_output_exp": 355,
+      "cycle_seconds": 4.5,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_cloud_berry_hard_candy",
+          "name": "极光云莓玻璃糖",
+          "master_line": "hard_candy",
+          "color_hex": "#BBE1F8"
+        },
+        {
+          "id": "candy_cloud_berry_gummy",
+          "name": "天空果冻星云块",
+          "master_line": "gummy",
+          "color_hex": "#D9EFFC"
+        },
+        {
+          "id": "candy_cloud_berry_chocolate",
+          "name": "云端蓝莓银河巧",
+          "master_line": "chocolate",
+          "color_hex": "#6A9EC2"
+        }
+      ],
+      "cats_and_soup_origin": "Sky Apple (天空苹果)",
+      "color_hex": "#A9D8F5",
+      "icon_key": "station_cloud_berry"
+    },
+    {
+      "id": "ing_golden_kiwi",
+      "name": "黄金奇异果站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 64,
+      "floor_index": 18,
+      "unlock_cost_mantissa": 1.0,
+      "unlock_cost_exp": 366,
+      "base_upgrade_cost_mantissa": 2.5,
+      "base_upgrade_cost_exp": 365,
+      "base_output_mantissa": 1.63,
+      "base_output_exp": 364,
+      "cycle_seconds": 4.9,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_golden_kiwi_hard_candy",
+          "name": "黄金奇异果维C糖",
+          "master_line": "hard_candy",
+          "color_hex": "#E1E890"
+        },
+        {
+          "id": "candy_golden_kiwi_gummy",
+          "name": "奇异果籽爆珠冻",
+          "master_line": "gummy",
+          "color_hex": "#EEF2B8"
+        },
+        {
+          "id": "candy_golden_kiwi_chocolate",
+          "name": "奇异果青柠白巧",
+          "master_line": "chocolate",
+          "color_hex": "#9FA846"
+        }
+      ],
+      "cats_and_soup_origin": "Kiwi (猕猴桃)",
+      "color_hex": "#D9E27B",
+      "icon_key": "station_golden_kiwi"
+    },
+    {
+      "id": "ing_macadamia",
+      "name": "夏威夷果奶油站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 65,
+      "floor_index": 18,
+      "unlock_cost_mantissa": 1.0,
+      "unlock_cost_exp": 375,
+      "base_upgrade_cost_mantissa": 2.5,
+      "base_upgrade_cost_exp": 374,
+      "base_output_mantissa": 1.77,
+      "base_output_exp": 373,
+      "cycle_seconds": 5.3,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_macadamia_hard_candy",
+          "name": "海盐夏威夷果牛轧",
+          "master_line": "hard_candy",
+          "color_hex": "#F6E5CC"
+        },
+        {
+          "id": "candy_macadamia_gummy",
+          "name": "夏威夷果奶霜冻",
+          "master_line": "gummy",
+          "color_hex": "#FAF0DF"
+        },
+        {
+          "id": "candy_macadamia_chocolate",
+          "name": "整颗夏威夷果巧",
+          "master_line": "chocolate",
+          "color_hex": "#C2A178"
+        }
+      ],
+      "cats_and_soup_origin": "Classic Walnut (经典核桃)",
+      "color_hex": "#F2DEC0",
+      "icon_key": "station_macadamia"
+    },
+    {
+      "id": "ing_starlight_honeydew",
+      "name": "星夜露水糖站",
+      "category": "ingredient",
+      "master_line": "",
+      "unlock_order": 66,
+      "floor_index": 18,
+      "unlock_cost_mantissa": 1.26,
+      "unlock_cost_exp": 384,
+      "base_upgrade_cost_mantissa": 3.15,
+      "base_upgrade_cost_exp": 383,
+      "base_output_mantissa": 2.39,
+      "base_output_exp": 382,
+      "cycle_seconds": 5.7,
+      "price_bonus_per_level": 0.0335,
+      "candies": [
+        {
+          "id": "candy_starlight_honeydew_hard_candy",
+          "name": "星穹露水水晶糖",
+          "master_line": "hard_candy",
+          "color_hex": "#D0F0F5"
+        },
+        {
+          "id": "candy_starlight_honeydew_gummy",
+          "name": "流星蜜露星辰冻",
+          "master_line": "gummy",
+          "color_hex": "#E5F7FA"
+        },
+        {
+          "id": "candy_starlight_honeydew_chocolate",
+          "name": "星夜金箔皇家巧",
+          "master_line": "chocolate",
+          "color_hex": "#78AEB8"
+        }
+      ],
+      "cats_and_soup_origin": "Classic Cucumber (经典青瓜)",
+      "color_hex": "#C2EBF0",
+      "icon_key": "station_starlight_honeydew"
+    }
+  ],
+  "floors": [
+    {
+      "floor_index": 1,
+      "name": "奶油薄荷糖果厅",
+      "theme_id": "cream_mint_lobby",
+      "unlock_cost_mantissa": 0.0,
+      "unlock_cost_exp": 0,
+      "wall_color_hex": "#FFF5E4",
+      "stripe_color_hex": "#DCECE5",
+      "wood_color_hex": "#D6A577",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 2,
+      "name": "焦糖烘焙工坊",
+      "theme_id": "caramel_bakery",
+      "unlock_cost_mantissa": 2.84,
+      "unlock_cost_exp": 12,
+      "wall_color_hex": "#FBF0DC",
+      "stripe_color_hex": "#F2DFC4",
+      "wood_color_hex": "#C89362",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 3,
+      "name": "草莓奶霜果园",
+      "theme_id": "berry_orchard",
+      "unlock_cost_mantissa": 8.98,
+      "unlock_cost_exp": 24,
+      "wall_color_hex": "#FFF0F4",
+      "stripe_color_hex": "#FADCE5",
+      "wood_color_hex": "#D69F86",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 4,
+      "name": "抹茶森系茶室",
+      "theme_id": "matcha_tea_loft",
+      "unlock_cost_mantissa": 1.79,
+      "unlock_cost_exp": 39,
+      "wall_color_hex": "#F3F8EE",
+      "stripe_color_hex": "#DCEAD3",
+      "wood_color_hex": "#B99268",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 5,
+      "name": "黑糖燕麦糖坊",
+      "theme_id": "oat_brown_sugar",
+      "unlock_cost_mantissa": 2.84,
+      "unlock_cost_exp": 55,
+      "wall_color_hex": "#F9F1E6",
+      "stripe_color_hex": "#EBDAC5",
+      "wood_color_hex": "#B58152",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 6,
+      "name": "热带暖阳温室",
+      "theme_id": "tropical_sunroom",
+      "unlock_cost_mantissa": 1.79,
+      "unlock_cost_exp": 73,
+      "wall_color_hex": "#FFF8E1",
+      "stripe_color_hex": "#FCEBB8",
+      "wood_color_hex": "#D9A46B",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 7,
+      "name": "海盐芝士甜品台",
+      "theme_id": "seasalt_cheese_bar",
+      "unlock_cost_mantissa": 4.5,
+      "unlock_cost_exp": 92,
+      "wall_color_hex": "#EFF7FA",
+      "stripe_color_hex": "#D8ECF3",
+      "wood_color_hex": "#C9A17C",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 8,
+      "name": "玫瑰芋泥花园",
+      "theme_id": "rose_taro_garden",
+      "unlock_cost_mantissa": 4.5,
+      "unlock_cost_exp": 113,
+      "wall_color_hex": "#F8F0FA",
+      "stripe_color_hex": "#E8DAF2",
+      "wood_color_hex": "#C4957E",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 9,
+      "name": "樱桂和风糖阁",
+      "theme_id": "sakura_osmanthus_pavilion",
+      "unlock_cost_mantissa": 1.79,
+      "unlock_cost_exp": 136,
+      "wall_color_hex": "#FFF3F0",
+      "stripe_color_hex": "#FBE0DA",
+      "wood_color_hex": "#C78D69",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 10,
+      "name": "柑橘星光阁楼",
+      "theme_id": "citrus_starlight_attic",
+      "unlock_cost_mantissa": 2.84,
+      "unlock_cost_exp": 160,
+      "wall_color_hex": "#FFF7E8",
+      "stripe_color_hex": "#FDE5BC",
+      "wood_color_hex": "#CA935C",
+      "slots_count": 3
+    },
+    {
+      "floor_index": 11,
+      "name": "薰衣草仲夏梦境",
+      "theme_id": "lavender_summer_dream",
+      "unlock_cost_mantissa": 4.5,
+      "unlock_cost_exp": 179,
+      "wall_color_hex": "#F4F0FC",
+      "stripe_color_hex": "#E3D9F7",
+      "wood_color_hex": "#B88C74",
+      "slots_count": 3
+    },
+    {
+      "floor_index": 12,
+      "name": "星空红宝石顶阁",
+      "theme_id": "starry_ruby_observatory",
+      "unlock_cost_mantissa": 5.67,
+      "unlock_cost_exp": 199,
+      "wall_color_hex": "#F0EEF9",
+      "stripe_color_hex": "#DDD6F3",
+      "wood_color_hex": "#9F745C",
+      "slots_count": 3
+    },
+    {
+      "floor_index": 13,
+      "name": "摩卡烘豆咖啡阁",
+      "theme_id": "mocha_roastery_loft",
+      "unlock_cost_mantissa": 5.67,
+      "unlock_cost_exp": 220,
+      "wall_color_hex": "#F6EDE2",
+      "stripe_color_hex": "#E5D3BE",
+      "wood_color_hex": "#A97856",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 14,
+      "name": "仲夏热带果香廊",
+      "theme_id": "summer_orchard_veranda",
+      "unlock_cost_mantissa": 1.42,
+      "unlock_cost_exp": 250,
+      "wall_color_hex": "#FFF5E8",
+      "stripe_color_hex": "#FCDFC2",
+      "wood_color_hex": "#CC8E5E",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 15,
+      "name": "可可坚果栗子屋",
+      "theme_id": "cocoa_praline_cellar",
+      "unlock_cost_mantissa": 1.42,
+      "unlock_cost_exp": 281,
+      "wall_color_hex": "#F5ECE4",
+      "stripe_color_hex": "#E4D2C1",
+      "wood_color_hex": "#9E6E4B",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 16,
+      "name": "紫罗兰雪梨花房",
+      "theme_id": "violet_pear_conservatory",
+      "unlock_cost_mantissa": 5.67,
+      "unlock_cost_exp": 313,
+      "wall_color_hex": "#F6F0FA",
+      "stripe_color_hex": "#E5D7F4",
+      "wood_color_hex": "#B58A7A",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 17,
+      "name": "英伦伯爵下午茶厅",
+      "theme_id": "earl_grey_tea_salon",
+      "unlock_cost_mantissa": 1.79,
+      "unlock_cost_exp": 339,
+      "wall_color_hex": "#EEF6F2",
+      "stripe_color_hex": "#D6E9E0",
+      "wood_color_hex": "#B68B66",
+      "slots_count": 4
+    },
+    {
+      "floor_index": 18,
+      "name": "云端星糖梦幻穹顶",
+      "theme_id": "celestial_sugar_dome",
+      "unlock_cost_mantissa": 4.5,
+      "unlock_cost_exp": 365,
+      "wall_color_hex": "#F2F0FC",
+      "stripe_color_hex": "#DCE3FA",
+      "wood_color_hex": "#9A7484",
+      "slots_count": 4
+    }
+  ]
+}

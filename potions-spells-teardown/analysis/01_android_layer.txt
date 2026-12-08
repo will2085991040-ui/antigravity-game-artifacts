@@ -1,0 +1,2504 @@
+﻿=== BASE MANIFEST ROOT ===
+{
+  "android:versionCode": "2032",
+  "android:versionName": "0.10.0",
+  "android:installLocation": "2",
+  "android:compileSdkVersion": "36",
+  "android:compileSdkVersionCodename": "16",
+  "android:requiredSplitTypes": "base__abi",
+  "android:splitTypes": "",
+  "package": "com.rogueharbour.potionsandspells",
+  "platformBuildVersionCode": "36",
+  "platformBuildVersionName": "16"
+}
+=== ARM64 MANIFEST ROOT ===
+{
+  "android:versionCode": "2032",
+  "android:splitTypes": "base__abi",
+  "package": "com.rogueharbour.potionsandspells",
+  "split": "config.arm64_v8a"
+}
+
+Permissions (18): ['android.permission.INTERNET', 'android.permission.ACCESS_NETWORK_STATE', 'BIND_GET_INSTALL_REFERRER_SERVICE', 'com.android.vending.CHECK_LICENSE', 'com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE', 'com.google.android.gms.permission.AD_ID', 'android.permission.VIBRATE', 'android.permission.ACCESS_ADSERVICES_TOPICS', 'android.permission.ACCESS_ADSERVICES_ATTRIBUTION', 'android.permission.ACCESS_ADSERVICES_AD_ID', 'android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE', 'android.permission.WAKE_LOCK', 'com.android.vending.BILLING', 'android.permission.ACCESS_WIFI_STATE', 'android.permission.FOREGROUND_SERVICE', 'com.amazon.privacypass.ATTEST', 'com.rogueharbour.potionsandspells.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION', 'android.permission.POST_NOTIFICATIONS']
+Custom Permissions (1): [{'android:name': 'com.rogueharbour.potionsandspells.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION', 'android:protectionLevel': '0x2'}]
+Uses-Features (5): [{'android:glEsVersion': '0x30000'}, {'android:name': 'android.hardware.vulkan.version', 'android:required': 'false'}, {'android:name': 'android.hardware.touchscreen', 'android:required': 'false'}, {'android:name': 'android.hardware.touchscreen.multitouch', 'android:required': 'false'}, {'android:name': 'android.hardware.touchscreen.multitouch.distinct', 'android:required': 'false'}]
+Queries (36): 36
+
+=== APPLICATION ATTRS ===
+{
+  "android:label": "@0x7f120028",
+  "android:icon": "@0x7f0f0000",
+  "android:name": "com.safedk.android.SafeDKApplication",
+  "android:hardwareAccelerated": "true",
+  "android:supportsRtl": "true",
+  "android:extractNativeLibs": "true",
+  "android:appCategory": "0",
+  "android:appComponentFactory": "androidx.core.app.CoreComponentFactory",
+  "android:enableOnBackInvokedCallback": "true"
+}
+
+=== APPLICATION COMPONENTS === {'receiver': 16, 'provider': 15, 'meta-data': 31, 'activity': 101, 'service': 16, 'uses-library': 3}
+
+--- ACTIVITY (101) ---
+  com.unity3d.player.UnityPlayerActivity exported=true intents=[{"actions": ["android.intent.action.MAIN"], "categories": ["android.intent.category.LAUNCHER"], "data": []}]
+  com.facebook.unity.FBUnityLoginActivity
+  com.facebook.unity.FBUnityDialogsActivity
+  com.facebook.unity.FBUnityGamingServicesFriendFinderActivity
+  com.facebook.unity.FBUnityAppLinkActivity exported=true
+  com.facebook.unity.FBUnityDeepLinkingActivity exported=true
+  com.facebook.unity.FBUnityGameRequestActivity
+  com.facebook.FacebookActivity
+  com.facebook.CustomTabMainActivity
+  com.facebook.CustomTabActivity exported=true intents=[{"actions": ["android.intent.action.VIEW"], "categories": ["android.intent.category.DEFAULT", "android.intent.category.BROWSABLE"], "data": [{"android:scheme": "fbconnect", "android:host": "cct.com.rogueharbour.potionsandspells"}]}]
+  com.moloco.sdk.xenoss.sdkdevkit.android.adrenderer.internal.templates.renderer.fullscreen.FullscreenWebviewActivity exported=false
+  com.moloco.sdk.xenoss.sdkdevkit.android.adrenderer.internal.vast.VastActivity exported=false
+  com.moloco.sdk.xenoss.sdkdevkit.android.adrenderer.internal.staticrenderer.StaticAdActivity exported=false
+  com.moloco.sdk.xenoss.sdkdevkit.android.adrenderer.internal.mraid.MraidActivity exported=false
+  com.unity3d.ads.adplayer.FullScreenWebViewDisplay exported=false
+  com.android.billingclient.api.ProxyBillingActivity exported=false
+  com.android.billingclient.api.ProxyBillingActivityV2 exported=false
+  com.google.games.bridge.GenericResolutionActivity exported=false
+  com.google.android.gms.games.internal.v2.resolution.GamesResolutionActivity exported=false
+  com.google.android.gms.games.internal.v2.appshortcuts.PlayGamesAppShortcutsActivity exported=true
+  com.applovin.adview.AppLovinFullscreenActivity exported=false
+  com.applovin.adview.AppLovinFullscreenImmersiveActivity exported=false
+  com.applovin.sdk.AppLovinWebViewActivity
+  com.applovin.mediation.MaxDebuggerActivity
+  com.applovin.mediation.MaxDebuggerDetailActivity
+  com.applovin.mediation.MaxDebuggerMultiAdActivity
+  com.applovin.mediation.MaxDebuggerAdUnitsListActivity
+  com.applovin.mediation.MaxDebuggerAdUnitWaterfallsListActivity
+  com.applovin.mediation.MaxDebuggerAdUnitDetailActivity
+  com.applovin.mediation.MaxDebuggerCmpNetworksListActivity
+  com.applovin.mediation.MaxDebuggerTcfConsentStatusesListActivity
+  com.applovin.mediation.MaxDebuggerTcfInfoListActivity
+  com.applovin.mediation.MaxDebuggerTcfStringActivity
+  com.applovin.mediation.MaxDebuggerTestLiveNetworkActivity
+  com.applovin.mediation.MaxDebuggerTestModeNetworkActivity
+  com.applovin.mediation.MaxDebuggerUnifiedFlowActivity
+  com.applovin.mediation.MaxDebuggerWaterfallSegmentsActivity
+  com.applovin.mediation.MaxDebuggerAxonEventsListActivity
+  com.applovin.creative.MaxCreativeDebuggerActivity
+  com.applovin.creative.MaxCreativeDebuggerDisplayedAdActivity
+  com.inmobi.ads.rendering.InMobiAdActivity
+  com.inmobi.ads.rendering.InMobiInAppBrowserActivity
+  com.google.android.gms.common.api.GoogleApiActivity exported=false
+  com.facebook.ads.AudienceNetworkActivity exported=false
+  com.google.android.gms.ads.AdActivity exported=false
+  com.google.android.gms.ads.OutOfContextTestingActivity exported=false
+  com.google.android.gms.ads.NotificationHandlerActivity exported=false
+  io.bidmachine.nativead.view.VideoPlayerActivity
+  io.bidmachine.rendering.ad.fullscreen.FullScreenActivity
+  io.bidmachine.rendering.ad.view.ExpandActivity
+  io.bidmachine.iab.mraid.MraidActivity
+  io.bidmachine.iab.vast.activity.VastActivity
+  com.google.android.play.core.hsdp.service.HsdpShimActivity exported=false
+  com.bytedance.sdk.openadsdk.activity.single.TTCeilingLandingPageActivity
+  com.bytedance.sdk.openadsdk.activity.single.IABLandingPageActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTLandingPageActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTPlayableLandingPageActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTVideoLandingPageLink2Activity
+  com.bytedance.sdk.openadsdk.activity.single.TTHistoryLandingPageActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTHistoryActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTDelegateActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTWebsiteActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTAppOpenAdActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTAppOpenAdTransActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTRewardVideoActivity
+  com.bytedance.sdk.openadsdk.activity.TTRewardWebActivity
+  com.bytedance.sdk.openadsdk.activity.TTFullWebActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTRewardExpressVideoActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTFullScreenVideoActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTFullScreenExpressVideoActivity
+  com.bytedance.sdk.openadsdk.activity.single.TTAdActivity
+  com.vungle.ads.internal.ui.VungleActivity
+  com.helpshift.activities.HSMainActivity
+  com.helpshift.proactive.HSProactiveNotificationActivity
+  com.helpshift.activities.HSDebugActivity
+  com.helpshift.unityproxy.activity.UnityDelegateActivity
+  com.google.games.bridge.NativeBridgeActivity
+  com.fyber.inneractive.sdk.activities.InneractiveInternalBrowserActivity
+  com.fyber.inneractive.sdk.activities.InneractiveFullscreenAdActivity
+  com.fyber.inneractive.sdk.activities.InneractiveRichMediaVideoPlayerActivityCore
+  com.fyber.inneractive.sdk.activities.InternalStoreWebpageActivity
+  com.fyber.inneractive.sdk.activities.FyberReportAdActivity
+  com.ironsource.sdk.controller.ControllerActivity
+  com.ironsource.sdk.controller.InterstitialActivity
+  com.ironsource.sdk.controller.OpenUrlActivity
+  com.unity3d.ironsourceads.internal.services.InlineStoreActivity
+  com.ironsource.mediationsdk.testSuite.TestSuiteActivity exported=false
+  sg.bigo.ads.ad.splash.AdSplashActivity
+  sg.bigo.ads.ad.splash.LandscapeAdSplashActivity
+  sg.bigo.ads.controller.form.AdFormActivity
+  sg.bigo.ads.api.AdActivity
+  sg.bigo.ads.api.PopupAdActivity
+  sg.bigo.ads.api.LandingStyleableActivity
+  sg.bigo.ads.api.LandscapeAdActivity
+  sg.bigo.ads.api.CompanionAdActivity
+  sg.bigo.ads.api.LandscapeCompanionAdActivity
+  sg.bigo.ads.core.mraid.MraidVideoActivity
+  com.mbridge.msdk.config.activity.MBRewardVideoActivity exported=false
+  com.mbridge.msdk.activity.MBCommonActivity exported=false
+  com.mbridge.msdk.out.LoadingActivity
+  com.mbridge.msdk.reward.player.MBRewardVideoActivity
+
+--- ACTIVITY-ALIAS (0) ---
+
+--- SERVICE (16) ---
+  com.unity3d.ads.adplayer.AdTaskRemovalDetectionService exported=false
+  com.google.android.gms.measurement.AppMeasurementService exported=false
+  com.google.android.gms.measurement.AppMeasurementJobService exported=false
+  com.google.android.gms.nearby.exposurenotification.WakeUpService exported=true
+  com.applovin.impl.adview.activity.FullscreenAdService exported=false
+  com.applovin.impl.adview.activity.AppRestartDuringAdDetectionService exported=false
+  com.google.firebase.components.ComponentDiscoveryService exported=false
+  com.google.android.gms.ads.AdService exported=false
+  com.google.firebase.sessions.SessionLifecycleService exported=false
+  androidx.work.impl.background.systemalarm.SystemAlarmService exported=false
+  androidx.work.impl.background.systemjob.SystemJobService exported=true
+  androidx.work.impl.foreground.SystemForegroundService exported=false
+  androidx.room.MultiInstanceInvalidationService exported=false
+  com.google.android.datatransport.runtime.backends.TransportBackendDiscovery exported=false
+  com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService exported=false
+  com.mbridge.msdk.config.activity.MBAdTaskWatchService exported=false
+
+--- RECEIVER (16) ---
+  com.adjust.sdk.AdjustReferrerReceiver exported=true intents=[{"actions": ["com.android.vending.INSTALL_REFERRER"], "categories": [], "data": []}]
+  com.facebook.CurrentAccessTokenExpirationBroadcastReceiver exported=false intents=[{"actions": ["com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"], "categories": [], "data": []}]
+  com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver exported=false intents=[{"actions": ["com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"], "categories": [], "data": []}]
+  com.google.android.gms.measurement.AppMeasurementReceiver exported=false
+  androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver exported=false
+  androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy exported=false intents=[{"actions": ["android.intent.action.ACTION_POWER_CONNECTED", "android.intent.action.ACTION_POWER_DISCONNECTED"], "categories": [], "data": []}]
+  androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy exported=false intents=[{"actions": ["android.intent.action.BATTERY_OKAY", "android.intent.action.BATTERY_LOW"], "categories": [], "data": []}]
+  androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy exported=false intents=[{"actions": ["android.intent.action.DEVICE_STORAGE_LOW", "android.intent.action.DEVICE_STORAGE_OK"], "categories": [], "data": []}]
+  androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy exported=false intents=[{"actions": ["android.net.conn.CONNECTIVITY_CHANGE"], "categories": [], "data": []}]
+  androidx.work.impl.background.systemalarm.RescheduleReceiver exported=false intents=[{"actions": ["android.intent.action.BOOT_COMPLETED", "android.intent.action.TIME_SET", "android.intent.action.TIMEZONE_CHANGED"], "categories": [], "data": []}]
+  androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver exported=false intents=[{"actions": ["androidx.work.impl.background.systemalarm.UpdateProxies"], "categories": [], "data": []}]
+  androidx.work.impl.diagnostics.DiagnosticsReceiver exported=true intents=[{"actions": ["androidx.work.diagnostics.REQUEST_DIAGNOSTICS"], "categories": [], "data": []}]
+  androidx.profileinstaller.ProfileInstallReceiver exported=true intents=[{"actions": ["androidx.profileinstaller.action.INSTALL_PROFILE"], "categories": [], "data": []}, {"actions": ["androidx.profileinstaller.action.SKIP_FILE"], "categories": [], "data": []}, {"actions": ["androidx.profileinstaller.action.SAVE_PROFILE"], "categories": [], "data": []}, {"actions": ["androidx.profileinstaller.action.BENCHMARK_OPERATION"], "categories": [], "data": []}]
+  com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver exported=false
+  com.unity.androidnotifications.UnityNotificationManager exported=false
+  com.mbridge.msdk.foundation.same.broadcast.NetWorkChangeReceiver exported=true intents=[{"actions": ["android.net.conn.CONNECTIVITY_CHANGE"], "categories": [], "data": []}]
+
+--- PROVIDER (15) ---
+  com.facebook.FacebookContentProvider exported=true authorities=com.facebook.app.FacebookContentProvider838783132334754
+  androidx.startup.InitializationProvider exported=false authorities=com.rogueharbour.potionsandspells.androidx-startup
+  com.facebook.internal.FacebookInitProvider exported=false authorities=com.rogueharbour.potionsandspells.FacebookInitProvider
+  com.google.android.gms.games.provider.PlayGamesInitProvider exported=false authorities=com.rogueharbour.potionsandspells.playgamesinitprovider
+  com.applovin.sdk.AppLovinInitProvider exported=false authorities=com.rogueharbour.potionsandspells.applovininitprovider
+  com.facebook.ads.AudienceNetworkContentProvider exported=false authorities=com.rogueharbour.potionsandspells.AudienceNetworkContentProvider
+  com.google.android.gms.ads.MobileAdsInitProvider exported=false authorities=com.rogueharbour.potionsandspells.mobileadsinitprovider
+  com.google.firebase.provider.FirebaseInitProvider exported=false authorities=com.rogueharbour.potionsandspells.firebaseinitprovider
+  io.bidmachine.BidMachineInitProvider exported=false authorities=com.rogueharbour.potionsandspells.bidmachineinitprovider
+  com.vungle.ads.VungleProvider exported=false authorities=com.rogueharbour.potionsandspells.vungle-provider
+  com.squareup.picasso.PicassoProvider exported=false authorities=com.rogueharbour.potionsandspells.com.squareup.picasso
+  com.ironsource.lifecycle.IronsourceLifecycleProvider exported=false authorities=com.rogueharbour.potionsandspells.IronsourceLifecycleProvider
+  com.ironsource.lifecycle.LevelPlayActivityLifecycleProvider exported=false authorities=com.rogueharbour.potionsandspells.LevelPlayActivityLifecycleProvider
+  sg.bigo.ads.controller.provider.BigoAdsProvider exported=false authorities=com.rogueharbour.potionsandspells.BigoAdsProvider
+  com.mbridge.msdk.config.component.status.MBComponentLifecycleProvider exported=false authorities=com.rogueharbour.potionsandspells.mbcomponentlifcycleprovider
+
+--- META-DATA (31) ---
+  com.google.android.gms.ads.APPLICATION_ID = ca-app-pub...5510 (len=38)
+  com.facebook.sdk.ApplicationId = fb838783132334754
+  com.facebook.sdk.ClientToken = 2b5ce69e10...31f| (len=33)
+  com.facebook.sdk.AutoLogAppEventsEnabled = false
+  com.facebook.sdk.AdvertiserIDCollectionEnabled = true
+  unity.splash-mode = 0
+  unity.splash-enable = true
+  unity.launch-fullscreen = true
+  unity.render-outside-safearea = true
+  notch.config = portrait|landscape
+  unity.auto-report-fully-drawn = true
+  unity.strip-engine-code = true
+  unity.run-without-focus = true
+  unity.auto-set-game-state = true
+  applovin.sdk.verbose_logging = true
+  com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION = true
+  com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING = true
+  com.google.android.play.billingclient.version = 8.0.0
+  com.google.android.gms.games.version = @0x7f12015f
+  com.google.android.gms.version = @0x7f0b0007
+  com.bytedance.sdk.pangle.version = 8.3.0.4
+  com.google.unity.ads.UNITY_VERSION = 6000.3.23f1
+  com.google.android.gms.games.APP_ID = 537891703586
+  com.google.android.gms.games.unityVersion = 2.1.0
+  custom_notification_android_activity = com.unity3...vity (len=38)
+  com.unity.androidnotifications.exact_scheduling = 0
+  com.android.vending.splits.required = true
+  com.android.stamp.source = https://pl...tore (len=29)
+  com.android.stamp.type = STAMP_TYPE..._APK (len=27)
+  com.android.vending.splits = @0x7f150003
+  com.android.vending.derived.apk.id = 4
+
+=== ROOT .properties & META-INF/*.version ===
+  billing.properties: version=8.0.0 | client=billing | billing_client=8.0.0
+  firebase-analytics.properties: version=23.0.0 | client=firebase-analytics | firebase-analytics_client=23.0.0
+  firebase-encoders-proto.properties: version=16.0.0 | client=firebase-encoders-proto | firebase-encoders-proto_client=16.0.0
+  firebase-encoders.properties: version=17.0.0 | client=firebase-encoders | firebase-encoders_client=17.0.0
+  firebase-measurement-connector.properties: version=20.0.1 | client=firebase-measurement-connector | firebase-measurement-connector_client=20.0.1
+  hsdp.properties: version=2.0.1 | client=hsdp | hsdp_client=2.0.1
+  info.txt: name: Singular-v12.11.0-03ae108.master | env: release | git_commit: 03ae108 | git_branch: master | version_name: 12.11.0 | version_code:1 | build_date: Mon, 26 Jan 2026 14:28:26 +0000
+  play-services-ads-api.properties: version=25.5.0 | client=play-services-ads-api | play-services-ads-api_client=25.5.0
+  play-services-ads-identifier.properties: version=18.0.1 | client=play-services-ads-identifier | play-services-ads-identifier_client=18.0.1
+  play-services-ads.properties: version=25.5.0 | client=play-services-ads | play-services-ads_client=25.5.0
+  play-services-appset.properties: version=16.0.2 | client=play-services-appset | play-services-appset_client=16.0.2
+  play-services-base.properties: version=18.10.0 | client=play-services-base | play-services-base_client=18.10.0
+  play-services-basement.properties: version=18.10.0 | client=play-services-basement | play-services-basement_client=18.10.0
+  play-services-cronet.properties: version=18.0.1 | client=play-services-cronet | play-services-cronet_client=18.0.1
+  play-services-games-v2.properties: version=21.0.0 | client=play-services-games-v2 | play-services-games-v2_client=21.0.0
+  play-services-location.properties: version=19.0.0 | client=play-services-location | play-services-location_client=19.0.0
+  play-services-measurement-api.properties: version=23.0.0 | client=play-services-measurement-api | play-services-measurement-api_client=23.0.0
+  play-services-measurement-base.properties: version=23.0.0 | client=play-services-measurement-base | play-services-measurement-base_client=23.0.0
+  play-services-measurement-impl.properties: version=23.0.0 | client=play-services-measurement-impl | play-services-measurement-impl_client=23.0.0
+  play-services-measurement-sdk-api.properties: version=23.0.0 | client=play-services-measurement-sdk-api | play-services-measurement-sdk-api_client=23.0.0
+  play-services-measurement-sdk.properties: version=23.0.0 | client=play-services-measurement-sdk | play-services-measurement-sdk_client=23.0.0
+  play-services-measurement.properties: version=23.0.0 | client=play-services-measurement | play-services-measurement_client=23.0.0
+  play-services-nearby.properties: version=18.5.0 | client=play-services-nearby | play-services-nearby_client=18.5.0
+  play-services-places-placereport.properties: version=17.0.0 | client=play-services-places-placereport | play-services-places-placereport_client=17.0.0
+  play-services-stats.properties: version=17.0.2 | client=play-services-stats | play-services-stats_client=17.0.2
+  play-services-tasks.properties: version=18.4.1 | client=play-services-tasks | play-services-tasks_client=18.4.1
+  user-messaging-platform.properties: version=4.0.0 | client=user-messaging-platform | user-messaging-platform_client=4.0.0
+
+META-INF *.version (83):
+  androidx.activity_activity-compose.version: 1.9.0
+  androidx.activity_activity-ktx.version: 1.9.0
+  androidx.activity_activity.version: 1.9.0
+  androidx.annotation_annotation-experimental.version: 1.4.1
+  androidx.appcompat_appcompat-resources.version: 1.4.2
+  androidx.appcompat_appcompat.version: 1.2.0
+  androidx.arch.core_core-runtime.version: task ':arch:core:core-runtime:writeVersionFile' property 'version'
+  androidx.asynclayoutinflater_asynclayoutinflater.version: 1.0.0
+  androidx.autofill_autofill.version: 1.0.0
+  androidx.browser_browser.version: 1.9.0
+  androidx.cardview_cardview.version: 1.0.0
+  androidx.compose.animation_animation-core.version: 1.2.1
+  androidx.compose.animation_animation.version: 1.2.1
+  androidx.compose.foundation_foundation-layout.version: 1.2.1
+  androidx.compose.foundation_foundation.version: 1.2.1
+  androidx.compose.material_material-icons-core.version: 1.2.1
+  androidx.compose.material_material-ripple.version: 1.2.1
+  androidx.compose.material_material.version: 1.2.1
+  androidx.compose.runtime_runtime-saveable.version: 1.2.1
+  androidx.compose.runtime_runtime.version: 1.2.1
+  androidx.compose.ui_ui-geometry.version: 1.2.1
+  androidx.compose.ui_ui-graphics.version: 1.2.1
+  androidx.compose.ui_ui-text.version: 1.2.1
+  androidx.compose.ui_ui-unit.version: 1.2.1
+  androidx.compose.ui_ui-util.version: 1.2.1
+  androidx.compose.ui_ui.version: 1.2.1
+  androidx.coordinatorlayout_coordinatorlayout.version: 1.0.0
+  androidx.core_core-ktx.version: 1.13.0
+  androidx.core_core.version: 1.13.0
+  androidx.cursoradapter_cursoradapter.version: 1.0.0
+  androidx.customview_customview-poolingcontainer.version: 1.0.0
+  androidx.customview_customview.version: 1.0.0
+  androidx.datastore_datastore-core.version: 1.1.7
+  androidx.datastore_datastore-preferences-core.version: 1.1.7
+  androidx.datastore_datastore-preferences.version: 1.1.7
+  androidx.datastore_datastore.version: 1.1.7
+  androidx.documentfile_documentfile.version: 1.0.0
+  androidx.drawerlayout_drawerlayout.version: 1.0.0
+  androidx.exifinterface_exifinterface.version: 1.3.6
+  androidx.fragment_fragment.version: 1.3.0
+  androidx.interpolator_interpolator.version: 1.0.0
+  androidx.legacy_legacy-support-core-ui.version: 1.0.0
+  androidx.legacy_legacy-support-core-utils.version: 1.0.0
+  androidx.legacy_legacy-support-v4.version: 1.0.0
+  androidx.lifecycle_lifecycle-livedata-core.version: task ':lifecycle:lifecycle-livedata-core:writeVersionFile' property 'version'
+  androidx.lifecycle_lifecycle-livedata.version: task ':lifecycle:lifecycle-livedata:writeVersionFile' property 'version'
+  androidx.lifecycle_lifecycle-process.version: task ':lifecycle:lifecycle-process:writeVersionFile' property 'version'
+  androidx.lifecycle_lifecycle-runtime-compose.version: task ':lifecycle:lifecycle-runtime-compose:writeVersionFile' property 'version'
+  androidx.lifecycle_lifecycle-runtime-ktx.version: task ':lifecycle:lifecycle-runtime-ktx:writeVersionFile' property 'version'
+  androidx.lifecycle_lifecycle-runtime.version: task ':lifecycle:lifecycle-runtime:writeVersionFile' property 'version'
+  androidx.lifecycle_lifecycle-service.version: task ':lifecycle:lifecycle-service:writeVersionFile' property 'version'
+  androidx.lifecycle_lifecycle-viewmodel-ktx.version: task ':lifecycle:lifecycle-viewmodel-ktx:writeVersionFile' property 'version'
+  androidx.lifecycle_lifecycle-viewmodel-savedstate.version: task ':lifecycle:lifecycle-viewmodel-savedstate:writeVersionFile' property 'version'
+  androidx.lifecycle_lifecycle-viewmodel.version: task ':lifecycle:lifecycle-viewmodel:writeVersionFile' property 'version'
+  androidx.loader_loader.version: 1.0.0
+  androidx.localbroadcastmanager_localbroadcastmanager.version: 1.0.0
+  androidx.media_media.version: 1.6.0
+  androidx.print_print.version: 1.0.0
+  androidx.privacysandbox.ads_ads-adservices-java.version: 1.1.0-beta11
+  androidx.privacysandbox.ads_ads-adservices.version: 1.1.0-beta11
+  androidx.profileinstaller_profileinstaller.version: 1.3.1
+  androidx.recyclerview_recyclerview.version: 1.3.0
+  androidx.room_room-ktx.version: 2.5.2
+  androidx.room_room-runtime.version: 2.5.2
+  androidx.savedstate_savedstate-ktx.version: 1.2.1
+  androidx.savedstate_savedstate.version: 1.2.1
+  androidx.slidingpanelayout_slidingpanelayout.version: 1.0.0
+  androidx.sqlite_sqlite-framework.version: 2.3.1
+  androidx.sqlite_sqlite.version: 2.3.1
+  androidx.startup_startup-runtime.version: 1.1.1
+  androidx.swiperefreshlayout_swiperefreshlayout.version: 1.0.0
+  androidx.tracing_tracing.version: 1.0.0
+  androidx.vectordrawable_vectordrawable-animated.version: 1.1.0
+  androidx.vectordrawable_vectordrawable.version: 1.1.0
+  androidx.versionedparcelable_versionedparcelable.version: 1.1.1
+  androidx.viewpager_viewpager.version: 1.0.0
+  androidx.webkit_webkit.version: 1.12.1
+  androidx.work_work-runtime-ktx.version: 2.8.1
+  androidx.work_work-runtime.version: 2.8.1
+  kotlinx_coroutines_android.version: 1.10.2
+  kotlinx_coroutines_core.version: 1.10.2
+  kotlinx_coroutines_play_services.version: 1.10.2
+  kotlinx_coroutines_slf4j.version: 1.10.2
+
+META-INF signature files: []
+APK Sig Block (base.apk): size=12280, pairs=[('0x7109871a', 2623), ('0xf05368c0', 2623), ('0x6dff800d', 3057), ('0x2146444e', 365), ('0x42726577', 3528)]
+  cert hints: [('0x7109871a', ['Google Inc.1', 'Android1', 'Android0 ', 'Google Inc.1', 'Android1', 'Android0']), ('0xf05368c0', ['Google Inc.1', 'Android1', 'Android0 ', 'Google Inc.1', 'Android1', 'Android0'])]
+APK Sig Block (arm64.apk): size=12280, pairs=[('0x7109871a', 2623), ('0xf05368c0', 2623), ('0x6dff800d', 3057), ('0x42726577', 3905)]
+  cert hints: [('0x7109871a', ['Google Inc.1', 'Android1', 'Android0 ', 'Google Inc.1', 'Android1', 'Android0']), ('0xf05368c0', ['Google Inc.1', 'Android1', 'Android0 ', 'Google Inc.1', 'Android1', 'Android0'])]
+
+=== res/xml/* ===
+--- res/xml/ad_services_config.xml ---
+<ad-services-config>
+  <attribution allowAllToAccess="true" />
+  <custom-audiences allowAllToAccess="true" />
+  <topics allowAllToAccess="true" />
+</ad-services-config>
+--- res/xml/com_android_billingclient_phenotype.xml ---
+<phenotype-registrations>
+  <phenotype-registration>
+    <configuration-package />
+    <log-sources>
+      <log-source />
+    </log-sources>
+    <auto-subpackage />
+  </phenotype-registration>
+</phenotype-registrations>
+--- res/xml/image_share_filepaths.xml ---
+<paths>
+  <files-path name="image_provider_images" path="image_provider/" />
+</paths>
+--- res/xml/splits0.xml ---
+<splits>
+  <module name="">
+    <language>
+      <entry key="af" split="" />
+      <entry key="am" split="" />
+      <entry key="ar" split="" />
+      <entry key="as" split="" />
+      <entry key="az" split="" />
+      <entry key="be" split="" />
+      <entry key="bg" split="" />
+      <entry key="bn" split="" />
+      <entry key="bs" split="" />
+      <entry key="ca" split="" />
+      <entry key="cs" split="" />
+      <entry key="da" split="" />
+      <entry key="de" split="" />
+      <entry key="el" split="" />
+      <entry key="en" split="" />
+      <entry key="es" split="" />
+      <entry key="et" split="" />
+      <entry key="eu" split="" />
+      <entry key="fa" split="" />
+      <entry key="fi" split="" />
+      <entry key="fr" split="" />
+      <entry key="gl" split="" />
+      <entry key="gu" split="" />
+      <entry key="hi" split="" />
+      <entry key="hr" split="" />
+      <entry key="hu" split="" />
+      <entry key="hy" split="" />
+      <entry key="in" split="" />
+      <entry key="is" split="" />
+      <entry key="it" split="" />
+      <entry key="iw" split="" />
+      <entry key="ja" split="" />
+      <entry key="ka" split="" />
+      <entry key="kk" split="" />
+      <entry key="km" split="" />
+      <entry key="kn" split="" />
+      <entry key="ko" split="" />
+      <entry key="ky" split="" />
+      <entry key="lo" split="" />
+      <entry key="lt" split="" />
+      <entry key="lv" split="" />
+      <entry key="mk" split="" />
+      <entry key="ml" split="
+
+=== DEX FILES ANALYSIS ===
+  classes.dex: DEX v037, size=6.88MB, classes=4293, methods=65339, strings=51874
+  classes10.dex: DEX v037, size=7.00MB, classes=6634, methods=65473, strings=64087
+  classes11.dex: INVALID/CORRUPT header  (size=0)
+  classes13.dex: DEX v037, size=7.85MB, classes=7252, methods=65449, strings=65559
+  classes2.dex: DEX v037, size=7.65MB, classes=7281, methods=65478, strings=63517
+  classes3.dex: DEX v037, size=8.24MB, classes=7840, methods=65428, strings=64362
+  classes4.dex: DEX v037, size=4.79MB, classes=5233, methods=40324, strings=42622
+  classes5.dex: DEX v037, size=0.10MB, classes=41, methods=360, strings=820
+  classes6.dex: DEX v037, size=7.00MB, classes=4307, methods=65186, strings=51243
+  classes7.dex: DEX v037, size=7.87MB, classes=5822, methods=65196, strings=63203
+  classes8.dex: DEX v037, size=8.03MB, classes=6055, methods=65485, strings=69067
+  classes9.dex: DEX v037, size=7.70MB, classes=6143, methods=65488, strings=65096
+  assets/audience_network/classes.dex: DEX v035, size=5.20MB, classes=3605, methods=30913, strings=32685
+
+TOTAL INTACT DEX: classes=64506, methods=660119
+
+=== TOP 60 JAVA/KOTLIN PACKAGES (3-level) ===
+  10842  com.google.android
+   3715  com.facebook.ads
+   2895  com.mbridge.msdk
+   2628  com.bytedance.sdk
+   2584  com.moloco.sdk
+   2174  io.bidmachine.media3
+   1841  com.google.common
+   1728  sg.bigo.ads
+   1495  com.inmobi.media
+   1484  androidx.compose.ui
+   1409  com.fyber.inneractive
+   1204  com.unity3d.ads
+   1184  androidx.compose.foundation
+    989  com.applovin.impl
+    980  com.ironsource.adqualitysdk
+    960  androidx.media3.exoplayer
+    927  androidx.compose.material
+    850  com.explorestack.protobuf
+    808  com.iab.omid
+    784  com.google.firebase
+    695  io.bidmachine.protobuf
+    584  com.vungle.ads
+    544  io.bidmachine.rendering
+    536  io.bidmachine.analytics
+    519  com.bytedance.adsdk
+    493  io.ktor.client
+    492  androidx.datastore.preferences
+    481  com.unity3d.services
+    434  androidx.compose.runtime
+    384  androidx.media3.extractor
+    375  com.google.protobuf
+    358  com.applovin.shadow
+    342  kotlinx.coroutines.flow
+    333  androidx.media3.common
+    324  androidx.compose.animation
+    314  com.google.unity
+    303  com.applovin.mediation
+    296  io.ktor.http
+    294  io.bidmachine.ads
+    283  com.safedk.android
+    275  io.bidmachine.util
+    238  io.bidmachine.iab
+    232  org.checkerframework.checker
+    224  com.facebook.appevents
+    215  com.google.zxing
+    213  androidx.work.impl
+    206  androidx.core.view
+    202  androidx.core.app
+    196  com.ironsource.mediationsdk
+    194  com.bykv.vk
+    184  androidx.recyclerview.widget
+    181  androidx.appcompat.widget
+    171  com.unity3d.player
+    170  io.ktor.util
+    166  com.ironsource.sdk
+    162  io.ktor.utils
+    161  androidx.privacysandbox.ads
+    160  com.facebook.internal
+    149  com.android.billingclient
+    146  com.facebook.share
+
+=== GAME-SPECIFIC / STUDIO PACKAGES IN DEX ===
+      1  androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$maximumSize$1
+      1  androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setMaxSqlCacheSize$1
+      1  androidx.room.AutoClosingRoomOpenHelper$AutoClosingSupportSQLiteDatabase$setMaximumSize$1
+      1  androidx.room.RenameTable
+      1  androidx.room.RenameTable$Entries
+      1  androidx.webkit.UserAgentMetadata
+      1  androidx.webkit.UserAgentMetadata$1
+      1  androidx.webkit.UserAgentMetadata$BrandVersion
+      1  androidx.webkit.UserAgentMetadata$BrandVersion$Builder
+      1  androidx.webkit.UserAgentMetadata$Builder
+      1  coil.decode.AssetMetadata
+      1  coil.decode.ImageSource$Metadata
+      1  coil.decode.ResourceMetadata
+      1  com.amplitude.BuildConfig
+      1  com.amplitude.R
+      1  com.amplitude.R$color
+      1  com.amplitude.R$drawable
+      1  com.amplitude.R$id
+      1  com.amplitude.R$layout
+      1  com.amplitude.R$string
+     15  com.amplitude.analytics
+     52  com.amplitude.api
+      7  com.amplitude.eventexplorer
+      1  com.amplitude.unity
+      2  com.amplitude.util
+     10  com.applovin.adview
+      6  com.applovin.communicator
+      1  com.applovin.creative
+    989  com.applovin.impl
+    303  com.applovin.mediation
+      1  com.applovin.quality
+     41  com.applovin.sdk
+    358  com.applovin.shadow
+      1  com.bytedance.R
+      1  com.bytedance.R$anim
+      1  com.bytedance.R$animator
+      1  com.bytedance.R$attr
+      1  com.bytedance.R$bool
+      1  com.bytedance.R$color
+      1  com.bytedance.R$dimen
+      1  com.bytedance.R$drawable
+      1  com.bytedance.R$id
+      1  com.bytedance.R$integer
+      1  com.bytedance.R$interpolator
+      1  com.bytedance.R$layout
+      1  com.bytedance.R$string
+      1  com.bytedance.R$style
+      1  com.bytedance.R$styleable
+      1  com.bytedance.R$xml
+    519  com.bytedance.adsdk
+     21  com.bytedance.kgy
+     17  com.bytedance.pag
+   2628  com.bytedance.sdk
+    850  com.explorestack.protobuf
+      1  com.facebook.AccessTokenCache
+      1  com.facebook.AccessTokenCache$Companion
+      1  com.facebook.AccessTokenCache$SharedPreferencesTokenCachingStrategyFactory
+      1  com.facebook.AccessTokenManager$$ExternalSyntheticLambda0
+      1  com.facebook.AccessTokenManager$$ExternalSyntheticLambda1
+      1  com.facebook.AccessTokenManager$$ExternalSyntheticLambda2
+      1  com.facebook.AccessTokenManager$$ExternalSyntheticLambda3
+      1  com.facebook.AccessTokenManager$$ExternalSyntheticLambda4
+      1  com.facebook.AccessTokenManager$$ExternalSyntheticLambda5
+      1  com.facebook.AccessTokenManager$$ExternalSyntheticLambda6
+      1  com.facebook.AccessTokenManager$$ExternalSyntheticLambda7
+      1  com.facebook.AccessTokenSource
+      1  com.facebook.AccessTokenSource$WhenMappings
+      1  com.facebook.AuthenticationTokenClaims
+      1  com.facebook.AuthenticationTokenClaims$Companion
+      1  com.facebook.AuthenticationTokenClaims$Companion$CREATOR$1
+      1  com.facebook.AuthenticationTokenHeader
+      1  com.facebook.AuthenticationTokenHeader$Companion
+      1  com.facebook.AuthenticationTokenHeader$Companion$CREATOR$1
+      1  com.facebook.AuthenticationTokenManager
+      1  com.facebook.AuthenticationTokenManager$Companion
+      1  com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver
+      1  com.facebook.AuthenticationTokenTracker
+      1  com.facebook.AuthenticationTokenTracker$Companion
+      1  com.facebook.AuthenticationTokenTracker$CurrentAuthenticationTokenBroadcastReceiver
+      1  com.facebook.CurrentAccessTokenExpirationBroadcastReceiver
+      1  com.facebook.CustomTabMainActivity
+      1  com.facebook.CustomTabMainActivity$Companion
+      1  com.facebook.CustomTabMainActivity$WhenMappings
+      1  com.facebook.CustomTabMainActivity$onCreate$redirectReceiver$1
+      1  com.facebook.FacebookActivity
+      1  com.facebook.FacebookActivity$Companion
+      1  com.facebook.FacebookAuthorizationException
+      1  com.facebook.FacebookAuthorizationException$Companion
+      1  com.facebook.FacebookBroadcastReceiver
+      1  com.facebook.FacebookButtonBase
+      1  com.facebook.FacebookButtonBase$$ExternalSyntheticLambda0
+      1  com.facebook.FacebookDialogException
+      1  com.facebook.FacebookDialogException$Companion
+      1  com.facebook.FacebookException$$ExternalSyntheticLambda0
+      1  com.facebook.FacebookGraphResponseException
+      1  com.facebook.FacebookOperationCanceledException
+      1  com.facebook.FacebookOperationCanceledException$Companion
+      1  com.facebook.FacebookRequestError
+      1  com.facebook.FacebookRequestError$Category
+      1  com.facebook.FacebookRequestError$Companion
+      1  com.facebook.FacebookRequestError$Companion$CREATOR$1
+      1  com.facebook.FacebookRequestError$Range
+      1  com.facebook.FacebookSdk
+      1  com.facebook.FacebookSdk$$ExternalSyntheticLambda0
+      1  com.facebook.FacebookSdk$$ExternalSyntheticLambda1
+      1  com.facebook.FacebookSdk$$ExternalSyntheticLambda2
+      1  com.facebook.FacebookSdk$$ExternalSyntheticLambda3
+      1  com.facebook.FacebookSdk$$ExternalSyntheticLambda4
+      1  com.facebook.FacebookSdk$$ExternalSyntheticLambda5
+      1  com.facebook.FacebookSdk$$ExternalSyntheticLambda6
+      1  com.facebook.FacebookSdk$$ExternalSyntheticLambda7
+      1  com.facebook.FacebookSdk$$ExternalSyntheticLambda8
+      1  com.facebook.FacebookSdk$GraphRequestCreator
+      1  com.facebook.FacebookSdk$InitializeCallback
+      1  com.facebook.FacebookSdkVersion
+      1  com.facebook.FacebookServiceException
+      1  com.facebook.FacebookServiceException$Companion
+      1  com.facebook.GraphRequest$$ExternalSyntheticLambda0
+      1  com.facebook.GraphRequest$Companion$$ExternalSyntheticLambda0
+      1  com.facebook.GraphRequest$Companion$$ExternalSyntheticLambda1
+      1  com.facebook.GraphRequest$Companion$$ExternalSyntheticLambda2
+      1  com.facebook.GraphRequestAsyncTask
+      1  com.facebook.GraphRequestAsyncTask$Companion
+      1  com.facebook.GraphRequestBatch
+      1  com.facebook.GraphRequestBatch$Callback
+      1  com.facebook.GraphRequestBatch$Companion
+      1  com.facebook.GraphRequestBatch$OnProgressCallback
+      1  com.facebook.GraphResponse
+      1  com.facebook.GraphResponse$Companion
+      1  com.facebook.GraphResponse$PagingDirection
+      1  com.facebook.HttpMethod
+      1  com.facebook.LegacyTokenHelper
+      1  com.facebook.LegacyTokenHelper$Companion
+      1  com.facebook.LoggingBehavior
+      1  com.facebook.LoginStatusCallback
+      1  com.facebook.Profile
+      1  com.facebook.Profile$Companion
+      1  com.facebook.Profile$Companion$CREATOR$1
+      1  com.facebook.Profile$Companion$fetchProfileForCurrentAccessToken$1
+      1  com.facebook.ProfileCache
+      1  com.facebook.ProfileCache$Companion
+      1  com.facebook.ProfileTracker
+      1  com.facebook.ProfileTracker$ProfileBroadcastReceiver
+      1  com.facebook.ProgressOutputStream
+      1  com.facebook.ProgressOutputStream$$ExternalSyntheticLambda0
+      1  com.facebook.RequestOutputStream
+      1  com.facebook.RequestProgress
+      1  com.facebook.UserSettingsManager
+      1  com.facebook.UserSettingsManager$UserSetting
+      1  com.facebook.WebDialog
+   3715  com.facebook.ads
+    224  com.facebook.appevents
+     17  com.facebook.applinks
+     44  com.facebook.bolts
+     19  com.facebook.common
+     14  com.facebook.core
+      2  com.facebook.devicerequests
+    126  com.facebook.gamingservices
+    160  com.facebook.internal
+      1  com.facebook.kotlin
+    119  com.facebook.login
+      5  com.facebook.ppml
+    146  com.facebook.share
+     39  com.facebook.unity
+      2  com.facebook.video
+   1409  com.fyber.inneractive
+     35  com.fyber.marketplace
+    784  com.google.firebase
+    314  com.google.unity
+      1  com.helpshift.AndroidOSUtil
+      1  com.helpshift.HSActivityEventHandler
+      1  com.helpshift.HSDebugLog
+      1  com.helpshift.HSDebugLog$$ExternalSyntheticLambda0
+      1  com.helpshift.HSInstallCredsChangeManager
+      1  com.helpshift.HSInstallHelper
+      1  com.helpshift.HSPluginEventBridge
+      1  com.helpshift.HSPluginEventBridge$PluginEventsAPI
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda0
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda1
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda10
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda11
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda12
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda13
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda14
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda15
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda16
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda17
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda18
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda19
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda2
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda20
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda21
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda22
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda3
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda4
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda5
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda6
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda7
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda8
+      1  com.helpshift.Helpshift$$ExternalSyntheticLambda9
+      1  com.helpshift.HelpshiftAuthenticationFailureReason
+      1  com.helpshift.HelpshiftEventsListener
+      1  com.helpshift.HelpshiftInstallException
+      1  com.helpshift.UnsupportedOSVersionException
+      3  com.helpshift.activities
+      7  com.helpshift.analytics
+      4  com.helpshift.attachment
+      4  com.helpshift.cache
+      8  com.helpshift.chat
+      7  com.helpshift.concurrency
+      2  com.helpshift.config
+      3  com.helpshift.core
+      1  com.helpshift.exception
+     14  com.helpshift.faq
+      5  com.helpshift.internal
+      6  com.helpshift.lifecycle
+      9  com.helpshift.log
+      4  com.helpshift.migrator
+     21  com.helpshift.network
+     18  com.helpshift.notification
+      1  com.helpshift.platform
+      6  com.helpshift.poller
+     45  com.helpshift.proactive
+      5  com.helpshift.storage
+     13  com.helpshift.unityproxy
+     15  com.helpshift.user
+      1  com.helpshift.user_lifecyle
+     28  com.helpshift.util
+      1  com.helpshift.views
+      1  com.inmobi.adquality
+     44  com.inmobi.ads
+      1  com.inmobi.compliance
+   1495  com.inmobi.media
+     12  com.inmobi.sdk
+      1  com.inmobi.signals
+     13  com.inmobi.unification
+      6  com.inmobi.unifiedId
+      1  com.ironsource.A
+      1  com.ironsource.A$$ExternalSyntheticLambda0
+      1  com.ironsource.A$$ExternalSyntheticLambda1
+      1  com.ironsource.A$$ExternalSyntheticLambda2
+      1  com.ironsource.A$$ExternalSyntheticLambda3
+      1  com.ironsource.A$$ExternalSyntheticLambda4
+      1  com.ironsource.A$$ExternalSyntheticLambda5
+      1  com.ironsource.A$$ExternalSyntheticLambda6
+      1  com.ironsource.A$$ExternalSyntheticLambda7
+      1  com.ironsource.A$$ExternalSyntheticLambda8
+      1  com.ironsource.A$$ExternalSyntheticLambda9
+      1  com.ironsource.A0
+      1  com.ironsource.A3
+      1  com.ironsource.A5
+      1  com.ironsource.A6
+      1  com.ironsource.A6$a
+      1  com.ironsource.A7
+      1  com.ironsource.A8
+      1  com.ironsource.A9
+      1  com.ironsource.Aa
+      1  com.ironsource.Ab
+      1  com.ironsource.Ab$a
+      1  com.ironsource.Ac
+      1  com.ironsource.Ad
+      1  com.ironsource.Ad$a
+      1  com.ironsource.Ae
+      1  com.ironsource.Af
+      1  com.ironsource.Af$a
+      1  com.ironsource.Ag
+      1  com.ironsource.B
+      1  com.ironsource.B0
+      1  com.ironsource.B1
+      1  com.ironsource.B2
+      1  com.ironsource.B2$a
+      1  com.ironsource.B2$a$$ExternalSyntheticLambda0
+      1  com.ironsource.B2$a$$ExternalSyntheticLambda1
+      1  com.ironsource.B3
+      1  com.ironsource.B4
+      1  com.ironsource.B4$a
+      1  com.ironsource.B5
+      1  com.ironsource.B6
+      1  com.ironsource.B7
+      1  com.ironsource.B7$a
+      1  com.ironsource.B8
+      1  com.ironsource.B9
+      1  com.ironsource.Ba
+      1  com.ironsource.Bb
+      1  com.ironsource.Bb$a
+      1  com.ironsource.Bb-IA
+      1  com.ironsource.Bc
+      1  com.ironsource.Bd
+      1  com.ironsource.Be
+      1  com.ironsource.Bf
+      1  com.ironsource.Bg
+      1  com.ironsource.C
+      1  com.ironsource.C0
+      1  com.ironsource.C1
+      1  com.ironsource.C2
+      1  com.ironsource.C2$a
+      1  com.ironsource.C2$b
+      1  com.ironsource.C2$c
+      1  com.ironsource.C3
+      1  com.ironsource.C4
+      1  com.ironsource.C5
+      1  com.ironsource.C6
+      1  com.ironsource.C7
+      1  com.ironsource.C8
+      1  com.ironsource.C9
+      1  com.ironsource.Ca
+      1  com.ironsource.Cb
+      1  com.ironsource.Cc
+      1  com.ironsource.Cc$a
+      1  com.ironsource.Cd
+      1  com.ironsource.Cd$$ExternalSyntheticLambda0
+      1  com.ironsource.Cd$a
+      1  com.ironsource.Cd$b
+      1  com.ironsource.Ce
+      1  com.ironsource.Cf
+      1  com.ironsource.Cg
+      1  com.ironsource.Cg$a
+      1  com.ironsource.D
+      1  com.ironsource.D0
+      1  com.ironsource.D1
+      1  com.ironsource.D2
+      1  com.ironsource.D3
+      1  com.ironsource.D4
+      1  com.ironsource.D4$a
+      1  com.ironsource.D5
+      1  com.ironsource.D6
+      1  com.ironsource.D7
+      1  com.ironsource.D7$a
+      1  com.ironsource.D8
+      1  com.ironsource.D9
+      1  com.ironsource.D9$$ExternalSyntheticLambda0
+      1  com.ironsource.D9$$ExternalSyntheticLambda1
+      1  com.ironsource.D9$$ExternalSyntheticLambda2
+      1  com.ironsource.D9$$ExternalSyntheticLambda3
+      1  com.ironsource.D9$$ExternalSyntheticLambda4
+      1  com.ironsource.Da
+      1  com.ironsource.Db
+      1  com.ironsource.Db$a
+      1  com.ironsource.Dc
+      1  com.ironsource.Dc$a
+      1  com.ironsource.Dd
+      1  com.ironsource.De
+      1  com.ironsource.Df
+      1  com.ironsource.Df$a
+      1  com.ironsource.Dg
+      1  com.ironsource.E
+      1  com.ironsource.E0
+      1  com.ironsource.E0$a
+      1  com.ironsource.E0$b
+      1  com.ironsource.E1
+      1  com.ironsource.E2
+      1  com.ironsource.E2$a
+      1  com.ironsource.E2$b
+      1  com.ironsource.E2$c
+      1  com.ironsource.E2$d
+      1  com.ironsource.E2$e
+      1  com.ironsource.E3
+      1  com.ironsource.E4
+      1  com.ironsource.E5
+      1  com.ironsource.E6
+      1  com.ironsource.E7
+      1  com.ironsource.E8
+      1  com.ironsource.E9
+      1  com.ironsource.Ea
+      1  com.ironsource.Ea$$ExternalSyntheticLambda0
+      1  com.ironsource.Eb
+      1  com.ironsource.Eb$a
+      1  com.ironsource.Ec
+      1  com.ironsource.Ec$$ExternalSyntheticLambda0
+      1  com.ironsource.Ed
+      1  com.ironsource.Ed$$ExternalSyntheticLambda0
+      1  com.ironsource.Ee
+      1  com.ironsource.Ee$a
+      1  com.ironsource.Ee$b
+      1  com.ironsource.Ef
+      1  com.ironsource.Ef$$ExternalSyntheticLambda0
+      1  com.ironsource.Ef$a
+      1  com.ironsource.Ef$b
+      1  com.ironsource.Eg
+      1  com.ironsource.F
+      1  com.ironsource.F0
+      1  com.ironsource.F1
+      1  com.ironsource.F2
+      1  com.ironsource.F2$a
+      1  com.ironsource.F2$b
+      1  com.ironsource.F2$c
+      1  com.ironsource.F2$d
+      1  com.ironsource.F2$e
+      1  com.ironsource.F2$f
+      1  com.ironsource.F2$g
+      1  com.ironsource.F2$h
+      1  com.ironsource.F2$i
+      1  com.ironsource.F2$j
+      1  com.ironsource.F2$k
+      1  com.ironsource.F2$l
+      1  com.ironsource.F3
+      1  com.ironsource.F4
+      1  com.ironsource.F5
+      1  com.ironsource.F6
+      1  com.ironsource.F7
+      1  com.ironsource.F8
+      1  com.ironsource.F8$a
+      1  com.ironsource.F8$b
+      1  com.ironsource.F8$c
+      1  com.ironsource.F8$c$a
+      1  com.ironsource.F9
+      1  com.ironsource.F9$$ExternalSyntheticLambda0
+      1  com.ironsource.F9$$ExternalSyntheticLambda1
+      1  com.ironsource.F9$a
+      1  com.ironsource.Fa
+      1  com.ironsource.Fb
+      1  com.ironsource.Fb$a
+      1  com.ironsource.Fb$b
+      1  com.ironsource.Fb$c
+      1  com.ironsource.Fb$d
+      1  com.ironsource.Fc
+      1  com.ironsource.Fd
+      1  com.ironsource.Fe
+      1  com.ironsource.Fe$$ExternalSyntheticLambda0
+      1  com.ironsource.Fe$$ExternalSyntheticLambda1
+      1  com.ironsource.Fe$$ExternalSyntheticLambda10
+      1  com.ironsource.Fe$$ExternalSyntheticLambda11
+      1  com.ironsource.Fe$$ExternalSyntheticLambda12
+      1  com.ironsource.Fe$$ExternalSyntheticLambda13
+      1  com.ironsource.Fe$$ExternalSyntheticLambda14
+      1  com.ironsource.Fe$$ExternalSyntheticLambda2
+      1  com.ironsource.Fe$$ExternalSyntheticLambda3
+      1  com.ironsource.Fe$$ExternalSyntheticLambda4
+      1  com.ironsource.Fe$$ExternalSyntheticLambda5
+      1  com.ironsource.Fe$$ExternalSyntheticLambda6
+      1  com.ironsource.Fe$$ExternalSyntheticLambda7
+      1  com.ironsource.Fe$$ExternalSyntheticLambda8
+      1  com.ironsource.Fe$$ExternalSyntheticLambda9
+      1  com.ironsource.Fe$a
+      1  com.ironsource.Fe$b
+      1  com.ironsource.Fe$b$$ExternalSyntheticLambda0
+      1  com.ironsource.Fe$b$$ExternalSyntheticLambda1
+      1  com.ironsource.Ff
+      1  com.ironsource.Ff$a
+      1  com.ironsource.Fg
+      1  com.ironsource.G
+      1  com.ironsource.G$a
+      1  com.ironsource.G$a$a
+      1  com.ironsource.G$b
+      1  com.ironsource.G$c
+      1  com.ironsource.G$d
+      1  com.ironsource.G0
+      1  com.ironsource.G1
+      1  com.ironsource.G2
+      1  com.ironsource.G2$a
+      1  com.ironsource.G3
+      1  com.ironsource.G4
+      1  com.ironsource.G4$a
+      1  com.ironsource.G5
+      1  com.ironsource.G6
+      1  com.ironsource.G6$a
+      1  com.ironsource.G7
+      1  com.ironsource.G7$a
+      1  com.ironsource.G8
+      1  com.ironsource.G8$a
+      1  com.ironsource.G9
+      1  com.ironsource.G9$$ExternalSyntheticLambda0
+      1  com.ironsource.Ga
+      1  com.ironsource.Gb
+      1  com.ironsource.Gc
+      1  com.ironsource.Gd
+      1  com.ironsource.Gd$a
+      1  com.ironsource.Ge
+      1  com.ironsource.Ge$$ExternalSyntheticLambda0
+      1  com.ironsource.Ge$$ExternalSyntheticLambda1
+      1  com.ironsource.Ge$$ExternalSyntheticLambda2
+      1  com.ironsource.Ge$$ExternalSyntheticLambda3
+      1  com.ironsource.Ge$$ExternalSyntheticLambda4
+      1  com.ironsource.Ge$$ExternalSyntheticLambda5
+      1  com.ironsource.Ge$$ExternalSyntheticLambda6
+      1  com.ironsource.Ge$$ExternalSyntheticLambda7
+      1  com.ironsource.Ge$a
+      1  com.ironsource.Ge$a$$ExternalSyntheticLambda0
+      1  com.ironsource.Ge$a$$ExternalSyntheticLambda1
+      1  com.ironsource.Gf
+      1  com.ironsource.Gf$$ExternalSyntheticLambda0
+      1  com.ironsource.Gg
+      1  com.ironsource.H
+      1  com.ironsource.H$$ExternalSyntheticLambda0
+      1  com.ironsource.H0
+      1  com.ironsource.H1
+      1  com.ironsource.H2
+      1  com.ironsource.H3
+      1  com.ironsource.H4
+      1  com.ironsource.H4$a
+      1  com.ironsource.H5
+      1  com.ironsource.H5$a
+      1  com.ironsource.H5$b
+      1  com.ironsource.H5$c
+      1  com.ironsource.H6
+      1  com.ironsource.H7
+      1  com.ironsource.H8
+      1  com.ironsource.H8$a
+      1  com.ironsource.H8$b
+      1  com.ironsource.H8$b$a
+      1  com.ironsource.H9
+      1  com.ironsource.H9$$ExternalSyntheticLambda0
+      1  com.ironsource.H9$$ExternalSyntheticLambda1
+      1  com.ironsource.Ha
+      1  com.ironsource.Ha$$ExternalSyntheticLambda10
+      1  com.ironsource.Ha$$ExternalSyntheticLambda11
+      1  com.ironsource.Ha$$ExternalSyntheticLambda12
+      1  com.ironsource.Ha$$ExternalSyntheticLambda13
+      1  com.ironsource.Ha$$ExternalSyntheticLambda14
+      1  com.ironsource.Ha$$ExternalSyntheticLambda15
+      1  com.ironsource.Ha$a
+      1  com.ironsource.Hb
+      1  com.ironsource.Hc
+      1  com.ironsource.Hd
+      1  com.ironsource.Hd$a
+      1  com.ironsource.He
+      1  com.ironsource.Hf
+      1  com.ironsource.Hf$a
+      1  com.ironsource.Hg
+      1  com.ironsource.Hg$a
+      1  com.ironsource.I
+      1  com.ironsource.I0
+      1  com.ironsource.I1
+      1  com.ironsource.I2
+      1  com.ironsource.I2$$ExternalSyntheticLambda0
+      1  com.ironsource.I2$$ExternalSyntheticLambda1
+      1  com.ironsource.I2$$ExternalSyntheticLambda2
+      1  com.ironsource.I2$$ExternalSyntheticLambda3
+      1  com.ironsource.I2$$ExternalSyntheticLambda4
+      1  com.ironsource.I2$$ExternalSyntheticLambda5
+      1  com.ironsource.I2$$ExternalSyntheticLambda6
+      1  com.ironsource.I2$$ExternalSyntheticLambda7
+      1  com.ironsource.I2$$ExternalSyntheticLambda8
+      1  com.ironsource.I2$$ExternalSyntheticLambda9
+      1  com.ironsource.I3
+      1  com.ironsource.I3$a
+      1  com.ironsource.I4
+      1  com.ironsource.I5
+      1  com.ironsource.I5$a
+      1  com.ironsource.I6
+      1  com.ironsource.I7
+      1  com.ironsource.I8
+      1  com.ironsource.I9
+      1  com.ironsource.Ia
+      1  com.ironsource.Ib
+      1  com.ironsource.Ic
+      1  com.ironsource.Id
+      1  com.ironsource.Id$a
+      1  com.ironsource.Id$b
+      1  com.ironsource.Ie
+      1  com.ironsource.If
+      1  com.ironsource.If$a
+      1  com.ironsource.If$b
+      1  com.ironsource.Ig
+      1  com.ironsource.Ig$a
+      1  com.ironsource.Ig$b
+      1  com.ironsource.J
+      1  com.ironsource.J0
+      1  com.ironsource.J1
+      1  com.ironsource.J2
+      1  com.ironsource.J3
+      1  com.ironsource.J3$a
+      1  com.ironsource.J4
+      1  com.ironsource.J5
+      1  com.ironsource.J6
+      1  com.ironsource.J7
+      1  com.ironsource.J8
+      1  com.ironsource.J8$a
+      1  com.ironsource.J9
+      1  com.ironsource.J9$a
+      1  com.ironsource.Ja
+      1  com.ironsource.Ja$$ExternalSyntheticLambda0
+      1  com.ironsource.Ja$$ExternalSyntheticLambda1
+      1  com.ironsource.Ja$$ExternalSyntheticLambda2
+      1  com.ironsource.Ja$a
+      1  com.ironsource.Ja$b
+      1  com.ironsource.Ja$c
+      1  com.ironsource.Ja$d
+      1  com.ironsource.Ja$d$$ExternalSyntheticLambda0
+      1  com.ironsource.Ja$d$$ExternalSyntheticLambda1
+      1  com.ironsource.Jb
+      1  com.ironsource.Jc
+      1  com.ironsource.Jd
+      1  com.ironsource.Je
+      1  com.ironsource.Je$a
+      1  com.ironsource.Jf
+      1  com.ironsource.Jf$$ExternalSyntheticLambda0
+      1  com.ironsource.Jf$$ExternalSyntheticLambda1
+      1  com.ironsource.Jf$a
+      1  com.ironsource.Jf$b
+      1  com.ironsource.Jg
+      1  com.ironsource.K
+      1  com.ironsource.K0
+      1  com.ironsource.K1
+      1  com.ironsource.K2
+      1  com.ironsource.K3
+      1  com.ironsource.K4
+      1  com.ironsource.K5
+      1  com.ironsource.K6
+      1  com.ironsource.K7
+      1  com.ironsource.K8
+      1  com.ironsource.K8$$ExternalSyntheticLambda0
+      1  com.ironsource.K8$a
+      1  com.ironsource.K8$b
+      1  com.ironsource.K8$c
+      1  com.ironsource.K9
+      1  com.ironsource.Ka
+      1  com.ironsource.Kb
+      1  com.ironsource.Kc
+      1  com.ironsource.Kd
+      1  com.ironsource.Kd$a
+      1  com.ironsource.Kd$a$a
+      1  com.ironsource.Kd$b
+      1  com.ironsource.Kd$c
+      1  com.ironsource.Ke
+      1  com.ironsource.Kf
+      1  com.ironsource.Kg
+      1  com.ironsource.Kg$a
+      1  com.ironsource.Kg$b
+      1  com.ironsource.Kg$c
+      1  com.ironsource.L
+      1  com.ironsource.L0
+      1  com.ironsource.L1
+      1  com.ironsource.L2
+      1  com.ironsource.L3
+      1  com.ironsource.L3$a
+      1  com.ironsource.L4
+      1  com.ironsource.L5
+      1  com.ironsource.L6
+      1  com.ironsource.L7
+      1  com.ironsource.L8
+      1  com.ironsource.L8$a
+      1  com.ironsource.L9
+      1  com.ironsource.La
+      1  com.ironsource.Lb
+      1  com.ironsource.Lc
+      1  com.ironsource.Ld
+      1  com.ironsource.Le
+      1  com.ironsource.Le$a
+      1  com.ironsource.Lf
+      1  com.ironsource.Lf$$ExternalSyntheticLambda0
+      1  com.ironsource.Lf$$ExternalSyntheticLambda1
+      1  com.ironsource.Lg
+      1  com.ironsource.M
+      1  com.ironsource.M0
+      1  com.ironsource.M0$a
+      1  com.ironsource.M1
+      1  com.ironsource.M2
+      1  com.ironsource.M3
+      1  com.ironsource.M3$a
+      1  com.ironsource.M4
+      1  com.ironsource.M5
+      1  com.ironsource.M6
+      1  com.ironsource.M7
+      1  com.ironsource.M8
+      1  com.ironsource.M8$a
+      1  com.ironsource.M9
+      1  com.ironsource.M9$a
+      1  com.ironsource.M9$b
+      1  com.ironsource.M9$c
+      1  com.ironsource.M9$d
+      1  com.ironsource.Ma
+      1  com.ironsource.Ma$$ExternalSyntheticLambda0
+      1  com.ironsource.Ma$$ExternalSyntheticLambda1
+      1  com.ironsource.Ma$$ExternalSyntheticLambda2
+      1  com.ironsource.Mb
+      1  com.ironsource.Mc
+      1  com.ironsource.Md
+      1  com.ironsource.Md$$ExternalSyntheticLambda0
+      1  com.ironsource.Me
+      1  com.ironsource.Mf
+      1  com.ironsource.Mg
+      1  com.ironsource.N
+      1  com.ironsource.N0
+      1  com.ironsource.N0$a
+      1  com.ironsource.N1
+      1  com.ironsource.N2
+      1  com.ironsource.N3
+      1  com.ironsource.N4
+      1  com.ironsource.N5
+      1  com.ironsource.N6
+      1  com.ironsource.N7
+      1  com.ironsource.N8
+      1  com.ironsource.N8$a
+      1  com.ironsource.N9
+      1  com.ironsource.Na
+      1  com.ironsource.Nb
+      1  com.ironsource.Nb$a
+      1  com.ironsource.Nc
+      1  com.ironsource.Nc$a
+      1  com.ironsource.Nd
+      1  com.ironsource.Ne
+      1  com.ironsource.Ne$a
+      1  com.ironsource.Nf
+      1  com.ironsource.Ng
+      1  com.ironsource.Ng$a
+      1  com.ironsource.O
+      1  com.ironsource.O$a
+      1  com.ironsource.O0
+      1  com.ironsource.O0$a
+      1  com.ironsource.O0$b
+      1  com.ironsource.O1
+      1  com.ironsource.O2
+      1  com.ironsource.O3
+      1  com.ironsource.O3$a
+      1  com.ironsource.O4
+      1  com.ironsource.O5
+      1  com.ironsource.O5$a
+      1  com.ironsource.O6
+      1  com.ironsource.O7
+      1  com.ironsource.O7$a
+      1  com.ironsource.O8
+      1  com.ironsource.O9
+      1  com.ironsource.Oa
+      1  com.ironsource.Ob
+      1  com.ironsource.Oc
+      1  com.ironsource.Od
+      1  com.ironsource.Od$a
+      1  com.ironsource.Od$b
+      1  com.ironsource.Od$c
+      1  com.ironsource.Od$d
+      1  com.ironsource.Od$e
+      1  com.ironsource.Od$f
+      1  com.ironsource.Od$g
+      1  com.ironsource.Od$h
+      1  com.ironsource.Od$i
+      1  com.ironsource.Od$j
+      1  com.ironsource.Od$k
+      1  com.ironsource.Od$l
+      1  com.ironsource.Od$m
+      1  com.ironsource.Od$n
+      1  com.ironsource.Od$o
+      1  com.ironsource.Od$p
+      1  com.ironsource.Oe
+      1  com.ironsource.Of
+      1  com.ironsource.Og
+      1  com.ironsource.P
+      1  com.ironsource.P$a
+      1  com.ironsource.P0
+      1  com.ironsource.P1
+      1  com.ironsource.P2
+      1  com.ironsource.P3
+      1  com.ironsource.P3$a
+      1  com.ironsource.P4
+      1  com.ironsource.P5
+      1  com.ironsource.P6
+      1  com.ironsource.P7
+      1  com.ironsource.P8
+      1  com.ironsource.P8$a
+      1  com.ironsource.P8$b
+      1  com.ironsource.P9
+      1  com.ironsource.Pa
+      1  com.ironsource.Pa$$ExternalSyntheticLambda0
+      1  com.ironsource.Pb
+      1  com.ironsource.Pb$$ExternalSyntheticLambda0
+      1  com.ironsource.Pb$$ExternalSyntheticLambda1
+      1  com.ironsource.Pb$$ExternalSyntheticLambda10
+      1  com.ironsource.Pb$$ExternalSyntheticLambda11
+      1  com.ironsource.Pb$$ExternalSyntheticLambda12
+      1  com.ironsource.Pb$$ExternalSyntheticLambda13
+      1  com.ironsource.Pb$$ExternalSyntheticLambda14
+      1  com.ironsource.Pb$$ExternalSyntheticLambda15
+      1  com.ironsource.Pb$$ExternalSyntheticLambda16
+      1  com.ironsource.Pb$$ExternalSyntheticLambda17
+      1  com.ironsource.Pb$$ExternalSyntheticLambda18
+      1  com.ironsource.Pb$$ExternalSyntheticLambda19
+      1  com.ironsource.Pb$$ExternalSyntheticLambda2
+      1  com.ironsource.Pb$$ExternalSyntheticLambda20
+      1  com.ironsource.Pb$$ExternalSyntheticLambda21
+      1  com.ironsource.Pb$$ExternalSyntheticLambda22
+      1  com.ironsource.Pb$$ExternalSyntheticLambda3
+      1  com.ironsource.Pb$$ExternalSyntheticLambda4
+      1  com.ironsource.Pb$$ExternalSyntheticLambda5
+      1  com.ironsource.Pb$$ExternalSyntheticLambda6
+      1  com.ironsource.Pb$$ExternalSyntheticLambda7
+      1  com.ironsource.Pb$$ExternalSyntheticLambda8
+      1  com.ironsource.Pb$$ExternalSyntheticLambda9
+      1  com.ironsource.Pb$a
+      1  com.ironsource.Pc
+      1  com.ironsource.Pd
+      1  com.ironsource.Pe
+      1  com.ironsource.Pf
+      1  com.ironsource.Pg
+      1  com.ironsource.Q
+      1  com.ironsource.Q0
+      1  com.ironsource.Q1
+      1  com.ironsource.Q2
+      1  com.ironsource.Q3
+      1  com.ironsource.Q3$a
+      1  com.ironsource.Q4
+      1  com.ironsource.Q5
+      1  com.ironsource.Q5$$ExternalSyntheticLambda0
+      1  com.ironsource.Q6
+      1  com.ironsource.Q7
+      1  com.ironsource.Q7$a
+      1  com.ironsource.Q8
+      1  com.ironsource.Q8$a
+      1  com.ironsource.Q9
+      1  com.ironsource.Qa
+      1  com.ironsource.Qb
+      1  com.ironsource.Qc
+      1  com.ironsource.Qd
+      1  com.ironsource.Qd$a
+      1  com.ironsource.Qd$b
+      1  com.ironsource.Qe
+      1  com.ironsource.Qf
+      1  com.ironsource.Qg
+      1  com.ironsource.R0
+      1  com.ironsource.R1
+      1  com.ironsource.R2
+      1  com.ironsource.R2$a
+      1  com.ironsource.R2$b
+      1  com.ironsource.R3
+      1  com.ironsource.R4
+      1  com.ironsource.R5
+      1  com.ironsource.R6
+      1  com.ironsource.R6$a
+      1  com.ironsource.R7
+      1  com.ironsource.R8
+      1  com.ironsource.R8$a
+      1  com.ironsource.R9
+      1  com.ironsource.Ra
+      1  com.ironsource.Rb
+      1  com.ironsource.Rb$a
+      1  com.ironsource.Rb$a$a
+      1  com.ironsource.Rc
+      1  com.ironsource.Rd
+      1  com.ironsource.Re
+      1  com.ironsource.Rf
+      1  com.ironsource.Rg
+      1  com.ironsource.S
+      1  com.ironsource.S0
+      1  com.ironsource.S1
+      1  com.ironsource.S2
+      1  com.ironsource.S2$$ExternalSyntheticLambda0
+      1  com.ironsource.S2$a
+      1  com.ironsource.S3
+      1  com.ironsource.S3$a
+      1  com.ironsource.S4
+      1  com.ironsource.S4$a
+      1  com.ironsource.S4$b
+      1  com.ironsource.S4$c
+      1  com.ironsource.S5
+      1  com.ironsource.S5$a
+      1  com.ironsource.S6
+      1  com.ironsource.S6$a
+      1  com.ironsource.S6$b
+      1  com.ironsource.S7
+      1  com.ironsource.S7$a
+      1  com.ironsource.S8
+      1  com.ironsource.S9
+      1  com.ironsource.Sa
+      1  com.ironsource.Sb
+      1  com.ironsource.Sb$a
+      1  com.ironsource.Sc
+      1  com.ironsource.Sd
+      1  com.ironsource.Sd$a
+      1  com.ironsource.Sd$b
+      1  com.ironsource.Se
+      1  com.ironsource.Sf
+      1  com.ironsource.Sg
+      1  com.ironsource.Sg$a
+      1  com.ironsource.T
+      1  com.ironsource.T$$ExternalSyntheticLambda0
+      1  com.ironsource.T$$ExternalSyntheticLambda1
+      1  com.ironsource.T$$ExternalSyntheticLambda2
+      1  com.ironsource.T$$ExternalSyntheticLambda3
+      1  com.ironsource.T$$ExternalSyntheticLambda4
+      1  com.ironsource.T$$ExternalSyntheticLambda5
+      1  com.ironsource.T0
+      1  com.ironsource.T1
+      1  com.ironsource.T2
+      1  com.ironsource.T2$a
+      1  com.ironsource.T3
+      1  com.ironsource.T4
+      1  com.ironsource.T4$a
+      1  com.ironsource.T4$b
+      1  com.ironsource.T5
+      1  com.ironsource.T5$a
+      1  com.ironsource.T6
+      1  com.ironsource.T7
+      1  com.ironsource.T7$a
+      1  com.ironsource.T8
+      1  com.ironsource.T9
+      1  com.ironsource.Ta
+      1  com.ironsource.Ta$a
+      1  com.ironsource.Ta$b
+      1  com.ironsource.Ta$c
+      1  com.ironsource.Tb
+      1  com.ironsource.Tc
+      1  com.ironsource.Td
+      1  com.ironsource.Te
+      1  com.ironsource.Tf
+      1  com.ironsource.Tg
+      1  com.ironsource.Tg$a
+      1  com.ironsource.U
+      1  com.ironsource.U0
+      1  com.ironsource.U0$a
+      1  com.ironsource.U1
+      1  com.ironsource.U2
+      1  com.ironsource.U3
+      1  com.ironsource.U4
+      1  com.ironsource.U4$a
+      1  com.ironsource.U5
+      1  com.ironsource.U6
+      1  com.ironsource.U7
+      1  com.ironsource.U8
+      1  com.ironsource.U9
+      1  com.ironsource.Ua
+      1  com.ironsource.Ub
+      1  com.ironsource.Uc
+      1  com.ironsource.Ud
+      1  com.ironsource.Ue
+      1  com.ironsource.Ue$a
+      1  com.ironsource.Uf
+      1  com.ironsource.Ug
+      1  com.ironsource.V
+      1  com.ironsource.V$a
+      1  com.ironsource.V0
+      1  com.ironsource.V0$a
+      1  com.ironsource.V0$b
+      1  com.ironsource.V1
+      1  com.ironsource.V2
+      1  com.ironsource.V3
+      1  com.ironsource.V4
+      1  com.ironsource.V5
+      1  com.ironsource.V6
+      1  com.ironsource.V7
+      1  com.ironsource.V7$$ExternalSyntheticLambda0
+      1  com.ironsource.V7$$ExternalSyntheticLambda1
+      1  com.ironsource.V7$a
+      1  com.ironsource.V7$b
+      1  com.ironsource.V7$c
+      1  com.ironsource.V7$d
+      1  com.ironsource.V7$e
+      1  com.ironsource.V7$f
+      1  com.ironsource.V7$g
+      1  com.ironsource.V7$h
+      1  com.ironsource.V7$i
+      1  com.ironsource.V8
+      1  com.ironsource.V8$a
+      1  com.ironsource.V9
+      1  com.ironsource.V9$$ExternalSyntheticLambda0
+      1  com.ironsource.V9$$ExternalSyntheticLambda1
+      1  com.ironsource.V9$$ExternalSyntheticLambda2
+      1  com.ironsource.V9$a
+      1  com.ironsource.V9$b
+      1  com.ironsource.Va
+      1  com.ironsource.Vb
+      1  com.ironsource.Vc
+      1  com.ironsource.Vd
+      1  com.ironsource.Ve
+      1  com.ironsource.Vf
+      1  com.ironsource.Vg
+      1  com.ironsource.W
+      1  com.ironsource.W$a
+      1  com.ironsource.W$b
+      1  com.ironsource.W0
+      1  com.ironsource.W1
+      1  com.ironsource.W1$a
+      1  com.ironsource.W2
+      1  com.ironsource.W2$$ExternalSyntheticLambda0
+      1  com.ironsource.W2$$ExternalSyntheticLambda1
+      1  com.ironsource.W2$$ExternalSyntheticLambda2
+      1  com.ironsource.W2$a
+      1  com.ironsource.W3
+      1  com.ironsource.W4
+      1  com.ironsource.W5
+      1  com.ironsource.W6
+      1  com.ironsource.W7
+      1  com.ironsource.W7$a
+      1  com.ironsource.W8
+      1  com.ironsource.W9
+      1  com.ironsource.W9$a
+      1  com.ironsource.W9$b
+      1  com.ironsource.W9$c
+      1  com.ironsource.W9$d
+      1  com.ironsource.W9$e
+      1  com.ironsource.W9$f
+      1  com.ironsource.W9$g
+      1  com.ironsource.W9$h
+      1  com.ironsource.Wa
+      1  com.ironsource.Wb
+      1  com.ironsource.Wb$a
+      1  com.ironsource.Wc
+      1  com.ironsource.Wd
+      1  com.ironsource.We
+      1  com.ironsource.Wf
+      1  com.ironsource.Wg
+      1  com.ironsource.X
+      1  com.ironsource.X0
+      1  com.ironsource.X1
+      1  com.ironsource.X2
+      1  com.ironsource.X3
+      1  com.ironsource.X4
+      1  com.ironsource.X5
+      1  com.ironsource.X6
+      1  com.ironsource.X7
+      1  com.ironsource.X8
+      1  com.ironsource.X8$a
+      1  com.ironsource.X9
+      1  com.ironsource.Xa
+      1  com.ironsource.Xb
+      1  com.ironsource.Xc
+      1  com.ironsource.Xd
+      1  com.ironsource.Xe
+      1  com.ironsource.Xf
+      1  com.ironsource.Xf$a
+      1  com.ironsource.Xf$b
+      1  com.ironsource.Xf$c
+      1  com.ironsource.Xg
+      1  com.ironsource.Y
+      1  com.ironsource.Y$a
+      1  com.ironsource.Y0
+      1  com.ironsource.Y0$a
+      1  com.ironsource.Y1
+      1  com.ironsource.Y2
+      1  com.ironsource.Y3
+      1  com.ironsource.Y4
+      1  com.ironsource.Y5
+      1  com.ironsource.Y6
+      1  com.ironsource.Y7
+      1  com.ironsource.Y8
+      1  com.ironsource.Y8$$ExternalSyntheticLambda0
+      1  com.ironsource.Y8$$ExternalSyntheticLambda1
+      1  com.ironsource.Y8$$ExternalSyntheticLambda2
+      1  com.ironsource.Y8$$ExternalSyntheticLambda3
+      1  com.ironsource.Y9
+      1  com.ironsource.Y9$a
+      1  com.ironsource.Ya
+      1  com.ironsource.Yb
+      1  com.ironsource.Yc
+      1  com.ironsource.Yd
+      1  com.ironsource.Ye
+      1  com.ironsource.Ye$a
+      1  com.ironsource.Yf
+      1  com.ironsource.Yg
+      1  com.ironsource.Yg$a
+      1  com.ironsource.Yg$a$a
+      1  com.ironsource.Z
+      1  com.ironsource.Z0
+      1  com.ironsource.Z1
+      1  com.ironsource.Z1$a
+      1  com.ironsource.Z2
+      1  com.ironsource.Z3
+      1  com.ironsource.Z3$$ExternalSyntheticLambda0
+      1  com.ironsource.Z3$$ExternalSyntheticLambda1
+      1  com.ironsource.Z4
+      1  com.ironsource.Z4$a
+      1  com.ironsource.Z4$b
+      1  com.ironsource.Z4$c
+      1  com.ironsource.Z5
+      1  com.ironsource.Z5$a
+      1  com.ironsource.Z5$b
+      1  com.ironsource.Z5$c
+      1  com.ironsource.Z5$d
+      1  com.ironsource.Z6
+      1  com.ironsource.Z7
+      1  com.ironsource.Z8
+      1  com.ironsource.Z9
+      1  com.ironsource.Za
+      1  com.ironsource.Za$a
+      1  com.ironsource.Zb
+      1  com.ironsource.Zb$$ExternalSyntheticLambda0
+      1  com.ironsource.Zb$$ExternalSyntheticLambda1
+      1  com.ironsource.Zb$$ExternalSyntheticLambda2
+      1  com.ironsource.Zb$$ExternalSyntheticLambda3
+      1  com.ironsource.Zb$$ExternalSyntheticLambda4
+      1  com.ironsource.Zb$a
+      1  com.ironsource.Zc
+      1  com.ironsource.Zd
+      1  com.ironsource.Ze
+      1  com.ironsource.Zf
+      1  com.ironsource.Zg
+      1  com.ironsource.Zg$a
+      1  com.ironsource.Zg$a$a
+      1  com.ironsource.a
+      1  com.ironsource.a$a
+      1  com.ironsource.a$b
+      1  com.ironsource.a$c
+      1  com.ironsource.a0
+      1  com.ironsource.a0$a
+      1  com.ironsource.a1
+      1  com.ironsource.a1$a
+      1  com.ironsource.a1-IA
+      1  com.ironsource.a2
+      1  com.ironsource.a2$a
+      1  com.ironsource.a2$b
+      1  com.ironsource.a2$c
+      1  com.ironsource.a2$c$$ExternalSyntheticLambda0
+      1  com.ironsource.a2$c$$ExternalSyntheticLambda1
+      1  com.ironsource.a2$d
+      1  com.ironsource.a3
+      1  com.ironsource.a3$$ExternalSyntheticLambda0
+      1  com.ironsource.a3$a
+      1  com.ironsource.a4
+      1  com.ironsource.a5
+      1  com.ironsource.a6
+      1  com.ironsource.a7
+      1  com.ironsource.a7$a
+      1  com.ironsource.a8
+      1  com.ironsource.a8$a
+      1  com.ironsource.a8$b
+      1  com.ironsource.a8$c
+      1  com.ironsource.a8$d
+      1  com.ironsource.a8$e
+      1  com.ironsource.a8$f
+      1  com.ironsource.a9
+      1  com.ironsource.aa
+      1  com.ironsource.ab
+      1  com.ironsource.ab$a
+      1  com.ironsource.ac
+      1  com.ironsource.ac$a
+      1  com.ironsource.ad
+     12  com.ironsource.adapters
+    980  com.ironsource.adqualitysdk
+      1  com.ironsource.ae
+      1  com.ironsource.ae$$ExternalSyntheticLambda0
+      1  com.ironsource.ae$$ExternalSyntheticLambda1
+      1  com.ironsource.ae$$ExternalSyntheticLambda2
+      1  com.ironsource.ae$$ExternalSyntheticLambda3
+      1  com.ironsource.ae$$ExternalSyntheticLambda4
+      1  com.ironsource.ae$$ExternalSyntheticLambda5
+      1  com.ironsource.af
+      1  com.ironsource.ag
+      1  com.ironsource.ah
+      1  com.ironsource.b
+      1  com.ironsource.b0
+      1  com.ironsource.b1
+      1  com.ironsource.b2
+      1  com.ironsource.b3
+      1  com.ironsource.b4
+      1  com.ironsource.b4$a
+      1  com.ironsource.b4$b
+      1  com.ironsource.b4$c
+      1  com.ironsource.b4$d
+      1  com.ironsource.b4$e
+      1  com.ironsource.b4$f
+      1  com.ironsource.b4$g
+      1  com.ironsource.b4$h
+      1  com.ironsource.b4$i
+      1  com.ironsource.b4$j
+      1  com.ironsource.b5
+      1  com.ironsource.b7
+      1  com.ironsource.b7$a
+      1  com.ironsource.b8
+      1  com.ironsource.b8$a
+      1  com.ironsource.b8$b
+      1  com.ironsource.b9
+      1  com.ironsource.ba
+      1  com.ironsource.ba$a
+      1  com.ironsource.bb
+      1  com.ironsource.bc
+      1  com.ironsource.bd
+      1  com.ironsource.be
+      1  com.ironsource.bf
+      1  com.ironsource.bf$a
+      1  com.ironsource.bg
+      1  com.ironsource.bh
+      1  com.ironsource.c
+      1  com.ironsource.c0
+      1  com.ironsource.c1
+      1  com.ironsource.c2
+      1  com.ironsource.c3
+      1  com.ironsource.c4
+      1  com.ironsource.c5
+      1  com.ironsource.c6
+      1  com.ironsource.c7
+      1  com.ironsource.c7$a
+      1  com.ironsource.c8
+      1  com.ironsource.c8$a
+      1  com.ironsource.c8$a$a
+      1  com.ironsource.ca
+      1  com.ironsource.cb
+      1  com.ironsource.cb$$ExternalSyntheticLambda0
+      1  com.ironsource.cb$$ExternalSyntheticLambda1
+      1  com.ironsource.cb$$ExternalSyntheticLambda10
+      1  com.ironsource.cb$$ExternalSyntheticLambda11
+      1  com.ironsource.cb$$ExternalSyntheticLambda12
+      1  com.ironsource.cb$$ExternalSyntheticLambda13
+      1  com.ironsource.cb$$ExternalSyntheticLambda2
+      1  com.ironsource.cb$$ExternalSyntheticLambda3
+      1  com.ironsource.cb$$ExternalSyntheticLambda4
+      1  com.ironsource.cb$$ExternalSyntheticLambda5
+      1  com.ironsource.cb$$ExternalSyntheticLambda6
+      1  com.ironsource.cb$$ExternalSyntheticLambda7
+      1  com.ironsource.cb$$ExternalSyntheticLambda8
+      1  com.ironsource.cb$$ExternalSyntheticLambda9
+      1  com.ironsource.cb$a
+      1  com.ironsource.cb$b
+      1  com.ironsource.cb$c
+      1  com.ironsource.cb$d
+      1  com.ironsource.cc
+      1  com.ironsource.cc$$ExternalSyntheticLambda0
+      1  com.ironsource.cc$$ExternalSyntheticLambda1
+      1  com.ironsource.cd
+      1  com.ironsource.ce$$ExternalSyntheticLambda0
+      1  com.ironsource.ce$$ExternalSyntheticLambda1
+      1  com.ironsource.cf
+      1  com.ironsource.cg
+      1  com.ironsource.cg$$ExternalSyntheticLambda0
+      1  com.ironsource.cg$$ExternalSyntheticLambda1
+      1  com.ironsource.cg$$ExternalSyntheticLambda2
+      1  com.ironsource.cg$a
+      1  com.ironsource.cg$b
+      1  com.ironsource.cg$b$$ExternalSyntheticLambda0
+      1  com.ironsource.ch
+      1  com.ironsource.ch$a
+      1  com.ironsource.d
+      1  com.ironsource.d0
+      1  com.ironsource.d1
+      1  com.ironsource.d2
+      1  com.ironsource.d3
+      1  com.ironsource.d3$a
+      1  com.ironsource.d3$a$$ExternalSyntheticLambda0
+      1  com.ironsource.d3$a$$ExternalSyntheticLambda1
+      1  com.ironsource.d3$a$$ExternalSyntheticLambda2
+      1  com.ironsource.d3$a$$ExternalSyntheticLambda3
+      1  com.ironsource.d3$a$$ExternalSyntheticLambda4
+      1  com.ironsource.d3$a$$ExternalSyntheticLambda5
+      1  com.ironsource.d4
+      1  com.ironsource.d5
+      1  com.ironsource.d5$a
+      1  com.ironsource.d6
+      1  com.ironsource.d7
+      1  com.ironsource.d7$a
+      1  com.ironsource.d8
+      1  com.ironsource.d8$a
+      1  com.ironsource.d8$b
+      1  com.ironsource.d8$c
+      1  com.ironsource.d8$d
+      1  com.ironsource.d8$e
+      1  com.ironsource.d8$f
+      1  com.ironsource.d8$g
+      1  com.ironsource.d9
+      1  com.ironsource.d9$$ExternalSyntheticLambda0
+      1  com.ironsource.d9$a
+      1  com.ironsource.da
+      1  com.ironsource.db
+      1  com.ironsource.dc
+      1  com.ironsource.dd
+      1  com.ironsource.de
+      1  com.ironsource.de$$ExternalSyntheticLambda0
+      1  com.ironsource.df
+      1  com.ironsource.df$a
+      1  com.ironsource.dg
+      1  com.ironsource.dh
+      1  com.ironsource.e
+      1  com.ironsource.e0
+      1  com.ironsource.e0$a
+      1  com.ironsource.e1
+      1  com.ironsource.e2
+      1  com.ironsource.e2$a
+      1  com.ironsource.e3
+      1  com.ironsource.e3$a
+      1  com.ironsource.e3$b
+      1  com.ironsource.e3$c
+      1  com.ironsource.e3$d
+      1  com.ironsource.e4
+      1  com.ironsource.e5
+      1  com.ironsource.e6
+      1  com.ironsource.e7
+      1  com.ironsource.e8
+      1  com.ironsource.e9
+      1  com.ironsource.ea
+      1  com.ironsource.eb
+      1  com.ironsource.ec
+      1  com.ironsource.ed
+      1  com.ironsource.ee
+      1  com.ironsource.ee$$ExternalSyntheticLambda0
+      1  com.ironsource.ee$$ExternalSyntheticLambda1
+      1  com.ironsource.ef
+      1  com.ironsource.ef$a
+      1  com.ironsource.eg
+      1  com.ironsource.eh
+     29  com.ironsource.environment
+      1  com.ironsource.f
+      1  com.ironsource.f$a
+      1  com.ironsource.f0
+      1  com.ironsource.f1
+      1  com.ironsource.f1$a
+      1  com.ironsource.f2
+      1  com.ironsource.f2$a
+      1  com.ironsource.f3
+      1  com.ironsource.f4
+      1  com.ironsource.f5
+      1  com.ironsource.f6
+      1  com.ironsource.f6$a
+      1  com.ironsource.f7
+      1  com.ironsource.f7$a
+      1  com.ironsource.f8
+      1  com.ironsource.f9
+      1  com.ironsource.fa
+      1  com.ironsource.fb
+      1  com.ironsource.fb$a
+      1  com.ironsource.fc
+      1  com.ironsource.fd
+      1  com.ironsource.fe
+      1  com.ironsource.ff
+      1  com.ironsource.fg
+      1  com.ironsource.g
+      1  com.ironsource.g0
+      1  com.ironsource.g0$a
+      1  com.ironsource.g1
+      1  com.ironsource.g1$a
+      1  com.ironsource.g1$b
+      1  com.ironsource.g1$c
+      1  com.ironsource.g2
+      1  com.ironsource.g3
+      1  com.ironsource.g4
+      1  com.ironsource.g5
+      1  com.ironsource.g6
+      1  com.ironsource.g7
+      1  com.ironsource.g9
+      1  com.ironsource.ga
+      1  com.ironsource.gb
+      1  com.ironsource.gb$a
+      1  com.ironsource.gc
+      1  com.ironsource.gd
+      1  com.ironsource.ge
+      1  com.ironsource.ge$a
+      1  com.ironsource.gf
+      1  com.ironsource.gg
+      1  com.ironsource.gg$$ExternalSyntheticLambda0
+      1  com.ironsource.gg$$ExternalSyntheticLambda1
+      1  com.ironsource.gg$$ExternalSyntheticLambda2
+      1  com.ironsource.gg$$ExternalSyntheticLambda3
+      1  com.ironsource.h
+      1  com.ironsource.h0
+      1  com.ironsource.h0$$ExternalSyntheticLambda0
+      1  com.ironsource.h1
+      1  com.ironsource.h2
+      1  com.ironsource.h3$$ExternalSyntheticLambda0
+      1  com.ironsource.h3$$ExternalSyntheticLambda1
+      1  com.ironsource.h4
+      1  com.ironsource.h5
+      1  com.ironsource.h6
+      1  com.ironsource.h7
+      1  com.ironsource.h7$a
+      1  com.ironsource.h9
+      1  com.ironsource.ha
+      1  com.ironsource.hb
+      1  com.ironsource.hc
+      1  com.ironsource.hd
+      1  com.ironsource.he
+      1  com.ironsource.hf
+      1  com.ironsource.hg
+      1  com.ironsource.i
+      1  com.ironsource.i0
+      1  com.ironsource.i1
+      1  com.ironsource.i1$a
+      1  com.ironsource.i2
+      1  com.ironsource.i3
+      1  com.ironsource.i3$$ExternalSyntheticLambda0
+      1  com.ironsource.i3$$ExternalSyntheticLambda1
+      1  com.ironsource.i4
+      1  com.ironsource.i5
+      1  com.ironsource.i6
+      1  com.ironsource.i7
+      1  com.ironsource.i8
+      1  com.ironsource.i9
+      1  com.ironsource.ia
+      1  com.ironsource.ib
+      1  com.ironsource.ic
+      1  com.ironsource.id
+      1  com.ironsource.ie
+      1  com.ironsource.if
+      1  com.ironsource.ig
+      1  com.ironsource.ig$a
+      1  com.ironsource.ig$b
+      1  com.ironsource.ig$c
+      1  com.ironsource.ig$d
+      1  com.ironsource.ig$e
+      1  com.ironsource.ig$e$a
+      1  com.ironsource.j
+      1  com.ironsource.j0
+      1  com.ironsource.j1
+      1  com.ironsource.j2
+      1  com.ironsource.j2$a
+      1  com.ironsource.j3
+      1  com.ironsource.j3$$ExternalSyntheticLambda0
+      1  com.ironsource.j3$$ExternalSyntheticLambda1
+      1  com.ironsource.j4
+      1  com.ironsource.j4$a
+      1  com.ironsource.j4$a$a
+      1  com.ironsource.j4$b
+      1  com.ironsource.j4$c
+      1  com.ironsource.j4$d
+      1  com.ironsource.j5
+      1  com.ironsource.j6
+      1  com.ironsource.j8
+      1  com.ironsource.j9
+      1  com.ironsource.j9$a
+      1  com.ironsource.ja
+      1  com.ironsource.jb
+      1  com.ironsource.jc
+      1  com.ironsource.jc$$ExternalSyntheticLambda0
+      1  com.ironsource.jc$$ExternalSyntheticLambda1
+      1  com.ironsource.jd
+      1  com.ironsource.je
+      1  com.ironsource.je$a
+      1  com.ironsource.je$b
+      1  com.ironsource.je$c
+      1  com.ironsource.je$d
+      1  com.ironsource.je$e
+      1  com.ironsource.jf
+      1  com.ironsource.jg
+      1  com.ironsource.k
+      1  com.ironsource.k0
+      1  com.ironsource.k0$a
+      1  com.ironsource.k0$a$a
+      1  com.ironsource.k0$b
+      1  com.ironsource.k1
+      1  com.ironsource.k1$a
+      1  com.ironsource.k1$a$a
+      1  com.ironsource.k1$a$b
+      1  com.ironsource.k1$b
+      1  com.ironsource.k1$c
+      1  com.ironsource.k1$c$a
+      1  com.ironsource.k1$c$b
+      1  com.ironsource.k1$d
+      1  com.ironsource.k1$d$a
+      1  com.ironsource.k1$d$b
+      1  com.ironsource.k2
+      1  com.ironsource.k3
+      1  com.ironsource.k4
+      1  com.ironsource.k5
+      1  com.ironsource.k6
+      1  com.ironsource.k8
+      1  com.ironsource.k8$a
+      1  com.ironsource.k9
+      1  com.ironsource.ka
+      1  com.ironsource.kb
+      1  com.ironsource.kb$a
+      1  com.ironsource.kc
+      1  com.ironsource.kc$$ExternalSyntheticLambda0
+      1  com.ironsource.kd
+      1  com.ironsource.ke
+      1  com.ironsource.kf
+      1  com.ironsource.kg
+      1  com.ironsource.kg$a
+      1  com.ironsource.l
+      1  com.ironsource.l0
+      1  com.ironsource.l1
+      1  com.ironsource.l1$a
+      1  com.ironsource.l2
+      1  com.ironsource.l3
+      1  com.ironsource.l4
+      1  com.ironsource.l4$a
+      1  com.ironsource.l4$b
+      1  com.ironsource.l5
+      1  com.ironsource.l6
+      1  com.ironsource.l6$a
+      1  com.ironsource.l7
+      1  com.ironsource.l8
+      1  com.ironsource.l9
+      1  com.ironsource.la
+      1  com.ironsource.lb
+      1  com.ironsource.lb$a
+      1  com.ironsource.lg
+     11  com.ironsource.lifecycle
+      1  com.ironsource.m
+      1  com.ironsource.m0
+      1  com.ironsource.m1
+      1  com.ironsource.m2
+      1  com.ironsource.m4
+      1  com.ironsource.m5
+      1  com.ironsource.m6
+      1  com.ironsource.m6$$ExternalSyntheticLambda10
+      1  com.ironsource.m7
+      1  com.ironsource.m8
+      1  com.ironsource.m9
+      1  com.ironsource.mb$$ExternalSyntheticLambda0
+      1  com.ironsource.mb$$ExternalSyntheticLambda1
+      1  com.ironsource.mb$$ExternalSyntheticLambda2
+      1  com.ironsource.mb$$ExternalSyntheticLambda3
+      1  com.ironsource.mb$$ExternalSyntheticLambda4
+      1  com.ironsource.mb$$ExternalSyntheticLambda5
+      1  com.ironsource.mb$$ExternalSyntheticLambda6
+      1  com.ironsource.mb$$ExternalSyntheticLambda7
+    196  com.ironsource.mediationsdk
+      1  com.ironsource.n
+      1  com.ironsource.n1
+      1  com.ironsource.n1$a
+      1  com.ironsource.n1$b
+      1  com.ironsource.n1$c
+      1  com.ironsource.n1$d
+      1  com.ironsource.n1$e
+      1  com.ironsource.n1$f
+      1  com.ironsource.n1$g
+      1  com.ironsource.n1$h
+      1  com.ironsource.n1$i
+      1  com.ironsource.n1$j
+      1  com.ironsource.n1$k
+      1  com.ironsource.n1$l
+      1  com.ironsource.n1$m
+      1  com.ironsource.n1$n
+      1  com.ironsource.n1$o
+      1  com.ironsource.n1$p
+      1  com.ironsource.n1$q
+      1  com.ironsource.n1$r
+      1  com.ironsource.n1$s
+      1  com.ironsource.n1$t
+      1  com.ironsource.n1$u
+      1  com.ironsource.n1$v
+      1  com.ironsource.n1$w
+      1  com.ironsource.n1$x
+      1  com.ironsource.n1$y
+      1  com.ironsource.o
+      1  com.ironsource.o9$$ExternalSyntheticLambda0
+      1  com.ironsource.o9$$ExternalSyntheticLambda1
+      1  com.ironsource.p
+      1  com.ironsource.p1
+      1  com.ironsource.p1$a
+      1  com.ironsource.p2$$ExternalSyntheticLambda0
+      1  com.ironsource.p6$$ExternalSyntheticLambda0
+      1  com.ironsource.p8-IA
+      1  com.ironsource.pb$$ExternalSyntheticLambda0
+      1  com.ironsource.pb$$ExternalSyntheticLambda1
+      1  com.ironsource.pb$$ExternalSyntheticLambda2
+      1  com.ironsource.pb$$ExternalSyntheticLambda3
+      1  com.ironsource.q
+      1  com.ironsource.q9
+      1  com.ironsource.q9$a
+      1  com.ironsource.r
+      1  com.ironsource.r0
+      1  com.ironsource.r0$a
+      1  com.ironsource.r3$c$$ExternalSyntheticLambda0
+      1  com.ironsource.r4-IA
+      1  com.ironsource.r6$$ExternalSyntheticLambda0
+      1  com.ironsource.r9
+      1  com.ironsource.r9$a
+      1  com.ironsource.s
+      1  com.ironsource.s5$$ExternalSyntheticLambda0
+      1  com.ironsource.s5$$ExternalSyntheticLambda1
+      1  com.ironsource.s5$$ExternalSyntheticLambda10
+      1  com.ironsource.s5$$ExternalSyntheticLambda11
+      1  com.ironsource.s5$$ExternalSyntheticLambda2
+      1  com.ironsource.s5$$ExternalSyntheticLambda3
+      1  com.ironsource.s5$$ExternalSyntheticLambda4
+      1  com.ironsource.s5$$ExternalSyntheticLambda5
+      1  com.ironsource.s5$$ExternalSyntheticLambda6
+      1  com.ironsource.s5$$ExternalSyntheticLambda7
+      1  com.ironsource.s5$$ExternalSyntheticLambda8
+      1  com.ironsource.s5$$ExternalSyntheticLambda9
+      1  com.ironsource.s6$$ExternalSyntheticLambda0
+      1  com.ironsource.s6$$ExternalSyntheticLambda1
+    166  com.ironsource.sdk
+      1  com.ironsource.se
+      1  com.ironsource.se$a
+      1  com.ironsource.sg$$ExternalSyntheticLambda0
+      1  com.ironsource.t
+      1  com.ironsource.t$$ExternalSyntheticLambda0
+      1  com.ironsource.t$$ExternalSyntheticLambda1
+      1  com.ironsource.t$a
+      1  com.ironsource.t$b
+      1  com.ironsource.t4
+      1  com.ironsource.t4$a
+      1  com.ironsource.u
+      1  com.ironsource.u6$$ExternalSyntheticLambda0
+      1  com.ironsource.u6$$ExternalSyntheticLambda1
+      1  com.ironsource.u9
+      1  com.ironsource.u9$a
+      1  com.ironsource.ue$$ExternalSyntheticLambda0
+      1  com.ironsource.v
+      1  com.ironsource.vd$$ExternalSyntheticLambda0
+      1  com.ironsource.w
+      1  com.ironsource.w1$a$$ExternalSyntheticLambda0
+      1  com.ironsource.x
+      1  com.ironsource.x$a
+      1  com.ironsource.x1$$ExternalSyntheticLambda0
+      1  com.ironsource.x1$$ExternalSyntheticLambda1
+      1  com.ironsource.x1$$ExternalSyntheticLambda2
+      1  com.ironsource.y
+      1  com.ironsource.y8
+      1  com.ironsource.y8$a
+      1  com.ironsource.y8-IA
+      1  com.ironsource.yb$$ExternalSyntheticLambda0
+      1  com.ironsource.z
+      1  com.ironsource.z3
+      1  com.ironsource.z3$a
+      1  com.ironsource.z3$b
+   2895  com.mbridge.msdk
+   2584  com.moloco.sdk
+     16  com.rogueharbour.armourynativedevice
+      4  com.rogueharbour.potionsandspells
+    143  com.singular.sdk
+     15  com.singular.unitybridge
+      1  com.tiktok.unity
+     12  com.unity.androidnotifications
+   1204  com.unity3d.ads
+     23  com.unity3d.coherence
+     35  com.unity3d.ironsourceads
+     43  com.unity3d.mediation
+    171  com.unity3d.player
+    481  com.unity3d.services
+    584  com.vungle.ads
+      1  gatewayprotocol.v1.CampaignMetadataKtKt
+      1  gatewayprotocol.v1.CampaignMetadataOuterClass
+      1  gatewayprotocol.v1.CampaignMetadataOuterClass$1
+      1  gatewayprotocol.v1.CampaignMetadataOuterClass$CampaignAsset
+      1  gatewayprotocol.v1.CampaignMetadataOuterClass$CampaignAsset$Builder
+      1  gatewayprotocol.v1.CampaignMetadataOuterClass$CampaignAssetOrBuilder
+      1  gatewayprotocol.v1.CampaignMetadataOuterClass$CampaignMetadata
+      1  gatewayprotocol.v1.CampaignMetadataOuterClass$CampaignMetadata$Builder
+      1  gatewayprotocol.v1.CampaignMetadataOuterClass$CampaignMetadataOrBuilder
+      1  gatewayprotocol.v1.DynamicDeviceInfoKt$IosKt$Dsl$NwPathInterfacesProxy
+      1  gatewayprotocol.v1.RewardedOffersRequestOuterClass$RewardedOffersEntryPoint
+      1  gatewayprotocol.v1.RewardedOffersRequestOuterClass$RewardedOffersEntryPoint$1
+      1  gatewayprotocol.v1.RewardedOffersRequestOuterClass$RewardedOffersEntryPoint$RewardedOffersEntryPointVerifier
+      1  io.bidmachine.A
+      1  io.bidmachine.A$$ExternalSyntheticLambda0
+      1  io.bidmachine.A$a
+      1  io.bidmachine.AdContentType
+      1  io.bidmachine.AdCridThreadHandler
+      1  io.bidmachine.AdCridThreadHandler$$ExternalSyntheticLambda0
+      1  io.bidmachine.AdFormat
+      1  io.bidmachine.AdFormat$Banner
+      1  io.bidmachine.AdFormat$Banner$matcher$1
+      1  io.bidmachine.AdFormat$Companion
+      1  io.bidmachine.AdFormat$Interstitial
+      1  io.bidmachine.AdFormat$Interstitial$WhenMappings
+      1  io.bidmachine.AdFormat$Interstitial$matcher$1
+      1  io.bidmachine.AdFormat$Matcher
+      1  io.bidmachine.AdFormat$Native
+      1  io.bidmachine.AdFormat$Native$matcher$1
+      1  io.bidmachine.AdFormat$Rewarded
+      1  io.bidmachine.AdFormat$Rewarded$WhenMappings
+      1  io.bidmachine.AdFormat$Rewarded$matcher$1
+      1  io.bidmachine.AdListener
+      1  io.bidmachine.AdObjectImpl
+      1  io.bidmachine.AdObjectImpl$$ExternalSyntheticLambda0
+      1  io.bidmachine.AdObjectImpl$a
+      1  io.bidmachine.AdPlacementConfig
+      1  io.bidmachine.AdPlacementConfig$Builder
+      1  io.bidmachine.AdPlacementConfig$Companion
+      1  io.bidmachine.AdProcessCallback
+      1  io.bidmachine.AdRequest
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda0
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda1
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda10
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda11
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda12
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda13
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda2
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda3
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda4
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda5
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda6
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda7
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda8
+      1  io.bidmachine.AdRequest$$ExternalSyntheticLambda9
+      1  io.bidmachine.AdRequest$AdRequestBuilderImpl
+      1  io.bidmachine.AdRequest$AdRequestListener
+      1  io.bidmachine.AdRequest$a
+      1  io.bidmachine.AdRequest$b
+      1  io.bidmachine.AdRequest$b$$ExternalSyntheticLambda0
+      1  io.bidmachine.AdRequest$c
+      1  io.bidmachine.AdRequest$d
+      1  io.bidmachine.AdRequest$e
+      1  io.bidmachine.AdRequestParameters
+      1  io.bidmachine.AdResponse$$ExternalSyntheticLambda0
+      1  io.bidmachine.AdResponse$$ExternalSyntheticLambda1
+      1  io.bidmachine.AdResponse$$ExternalSyntheticLambda2
+      1  io.bidmachine.AdResponse$$ExternalSyntheticLambda3
+      1  io.bidmachine.AdResponse$$ExternalSyntheticLambda4
+      1  io.bidmachine.AdResponse$$ExternalSyntheticLambda5
+      1  io.bidmachine.AdResponse$$ExternalSyntheticLambda6
+      1  io.bidmachine.AdResponse$$ExternalSyntheticLambda7
+      1  io.bidmachine.AdResponseAdProcessCallback$$ExternalSyntheticLambda0
+      1  io.bidmachine.AdResponseAdProcessCallback$$ExternalSyntheticLambda1
+      1  io.bidmachine.AdResponseAdProcessCallback$$ExternalSyntheticLambda2
+      1  io.bidmachine.AdResponseAdProcessCallback$$ExternalSyntheticLambda3
+      1  io.bidmachine.AdResponseAdProcessCallback$$ExternalSyntheticLambda4
+      1  io.bidmachine.AdResponseAdProcessCallback$$ExternalSyntheticLambda5
+      1  io.bidmachine.AdResponseAdProcessCallback$$ExternalSyntheticLambda6
+      1  io.bidmachine.AdResponseAdProcessCallback$$ExternalSyntheticLambda7
+      1  io.bidmachine.AdResponseAdProcessCallback$$ExternalSyntheticLambda8
+      1  io.bidmachine.AdResponseAdProcessCallback$$ExternalSyntheticLambda9
+      1  io.bidmachine.AdResponseCacheParamsAdapter
+      1  io.bidmachine.AdResponseCacheParamsCollector
+      1  io.bidmachine.AdResponseCacheParamsCollector$Callback
+      1  io.bidmachine.AdResponseCacheParamsCollector$Companion
+      1  io.bidmachine.AdResponseCacheParamsCollector$a
+      1  io.bidmachine.AdResponseCacheParamsCollector$a$a
+      1  io.bidmachine.AdResponseCacheParamsCollector$a$b
+      1  io.bidmachine.AdResponseCacheParamsCollector$a$c
+      1  io.bidmachine.AdResponseCacheParamsCollector$b
+      1  io.bidmachine.AdView
+      1  io.bidmachine.AdView$a
+      1  io.bidmachine.AdsFormat
+      1  io.bidmachine.AdsFormat$a
+      1  io.bidmachine.AdsType
+      1  io.bidmachine.AdsType$a
+      1  io.bidmachine.AdsType$b
+      1  io.bidmachine.AdvertisingDataManager
+      1  io.bidmachine.AdvertisingDataManager$AdvertisingData
+      1  io.bidmachine.AdvertisingDataManager$a
+      1  io.bidmachine.AdvertisingDataManager$b
+      1  io.bidmachine.AdvertisingDataManager$c
+      1  io.bidmachine.AdvertisingDataManager$d
+      1  io.bidmachine.ApiRequest
+      1  io.bidmachine.ApiRequest$$ExternalSyntheticLambda0
+      1  io.bidmachine.ApiRequest$ApiAuctionDataBinder
+      1  io.bidmachine.ApiRequest$ApiDataBinder
+      1  io.bidmachine.ApiRequest$ApiEventDataBinder
+      1  io.bidmachine.ApiRequest$ApiInitDataBinder
+      1  io.bidmachine.ApiRequest$ApiResponseAuctionDataBinder
+      1  io.bidmachine.ApiRequest$ApiTrackerDataBinder
+      1  io.bidmachine.ApiRequest$Builder
+      1  io.bidmachine.ApiRequest$a
+      1  io.bidmachine.AppParams
+      1  io.bidmachine.B
+      1  io.bidmachine.B$a
+      1  io.bidmachine.BannerAdSize
+      1  io.bidmachine.BannerAdSize$Companion
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda0
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda1
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda10
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda11
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda12
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda13
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda14
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda15
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda16
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda17
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda18
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda2
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda3
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda4
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda5
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda6
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda7
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda8
+      1  io.bidmachine.BidMachine$$ExternalSyntheticLambda9
+      1  io.bidmachine.BidMachineAd$$ExternalSyntheticLambda0
+      1  io.bidmachine.BidMachineAd$c$$ExternalSyntheticLambda0
+      1  io.bidmachine.BidMachineAd$c$$ExternalSyntheticLambda1
+      1  io.bidmachine.BidMachineAd$c$$ExternalSyntheticLambda2
+      1  io.bidmachine.BidMachineAd$c$$ExternalSyntheticLambda3
+      1  io.bidmachine.BidMachineAd$c$$ExternalSyntheticLambda4
+      1  io.bidmachine.BidMachineAd$c$$ExternalSyntheticLambda5
+      1  io.bidmachine.BidMachineAd$c$$ExternalSyntheticLambda6
+      1  io.bidmachine.BidMachineAd$c$$ExternalSyntheticLambda7
+      1  io.bidmachine.BidMachineAd$c$a$$ExternalSyntheticLambda0
+      1  io.bidmachine.BidMachineAd$c$b$$ExternalSyntheticLambda0
+      1  io.bidmachine.BidMachineAd$c$c$$ExternalSyntheticLambda0
+      1  io.bidmachine.BidMachineAd$c$d$$ExternalSyntheticLambda0
+      1  io.bidmachine.BidMachineAd$c$e$$ExternalSyntheticLambda0
+      1  io.bidmachine.BidMachineAssetCacheInitializer
+      1  io.bidmachine.BidMachineExceptionHandler
+      1  io.bidmachine.BidMachineFetcher$$ExternalSyntheticLambda0
+      1  io.bidmachine.BidMachineFetcher$$ExternalSyntheticLambda1
+      1  io.bidmachine.BidMachineFetcher$$ExternalSyntheticLambda2
+      1  io.bidmachine.BidMachineInitLegacyProvider
+      1  io.bidmachine.BidMachineInitProvider
+      1  io.bidmachine.BidMachineTrackingObjectKt
+      1  io.bidmachine.BidToken
+      1  io.bidmachine.BidToken$a
+      1  io.bidmachine.BidToken$b
+      1  io.bidmachine.BidTokenCallback
+      1  io.bidmachine.BidTokenTaskManager
+      1  io.bidmachine.BlockedParams
+      1  io.bidmachine.BuildInfo
+      1  io.bidmachine.BuildInfo$$ExternalSyntheticLambda0
+      1  io.bidmachine.Constants
+      1  io.bidmachine.ContextProvider
+      1  io.bidmachine.CrashTracker
+      1  io.bidmachine.CrashTracker$a
+      1  io.bidmachine.CreativeFormat
+      1  io.bidmachine.CustomParams
+      1  io.bidmachine.DataRestrictionsImpl
+      1  io.bidmachine.Debugger
+      1  io.bidmachine.Debugger$a
+      1  io.bidmachine.Debugger$b
+      1  io.bidmachine.DeviceConnectionParams
+      1  io.bidmachine.DeviceInfo
+      1  io.bidmachine.DeviceInfo$Audio
+      1  io.bidmachine.DeviceInfo$Companion
+      1  io.bidmachine.DeviceInfo$Cpu
+      1  io.bidmachine.DeviceInfo$Cpu$Companion
+      1  io.bidmachine.DeviceInfo$Gpu
+      1  io.bidmachine.DeviceInfo$Gpu$Companion
+      1  io.bidmachine.DeviceInfo$Ram
+      1  io.bidmachine.DeviceInfo$Ram$Companion
+      1  io.bidmachine.DeviceInfo$a
+      1  io.bidmachine.DeviceInfo$b
+      1  io.bidmachine.DeviceInfo$c
+      1  io.bidmachine.DeviceInfo$d
+      1  io.bidmachine.DeviceInfo$e
+      1  io.bidmachine.DeviceInfo$f
+      1  io.bidmachine.DeviceInfo$g
+      1  io.bidmachine.DeviceInfo$h
+      1  io.bidmachine.DeviceInfo$i
+      1  io.bidmachine.DeviceInfo$j
+      1  io.bidmachine.DeviceInfo$k
+      1  io.bidmachine.DeviceInfo$l
+      1  io.bidmachine.DeviceInfoKt
+      1  io.bidmachine.DeviceInfoKt$WhenMappings
+      1  io.bidmachine.DeviceParams
+      1  io.bidmachine.DeviceParams$a
+      1  io.bidmachine.DeviceParams$b
+      1  io.bidmachine.DeviceParams$c
+      1  io.bidmachine.DeviceParams$d
+      1  io.bidmachine.DeviceParams$e
+      1  io.bidmachine.DeviceParams$f
+      1  io.bidmachine.DeviceParams$g
+      1  io.bidmachine.DeviceParams$h
+      1  io.bidmachine.DeviceParams$i
+      1  io.bidmachine.DeviceParams$j
+      1  io.bidmachine.DeviceParams$k
+      1  io.bidmachine.DeviceParams$l
+      1  io.bidmachine.EngagedClickTrackingObjectImpl
+      1  io.bidmachine.EngagedClickTrackingObjectImplKt
+      1  io.bidmachine.Executable
+      1  io.bidmachine.ExpirationHandler
+      1  io.bidmachine.ExpirationHandler$Listener
+      1  io.bidmachine.ExpirationHandler$TaskScheduler
+      1  io.bidmachine.ExpirationHandler$a
+      1  io.bidmachine.ExpirationHandler$b
+      1  io.bidmachine.ExpirationHandler$c
+      1  io.bidmachine.ExpirationListener
+      1  io.bidmachine.Framework
+      1  io.bidmachine.FullScreenAd
+      1  io.bidmachine.FullScreenAdRequest
+      1  io.bidmachine.FullScreenAdRequest$FullScreenRequestBuilder
+      1  io.bidmachine.FullScreenAdRequest$a
+      1  io.bidmachine.FullScreenAdRequest$b
+      1  io.bidmachine.FullScreenAdRequestParameters
+      1  io.bidmachine.GeneralParams
+      1  io.bidmachine.HeaderBiddingAdRequestParams
+      1  io.bidmachine.HeaderBiddingAdapter
+      1  io.bidmachine.HeaderBiddingCollectParamsCallback
+      1  io.bidmachine.ImageData
+      1  io.bidmachine.ImageDataImpl
+      1  io.bidmachine.InitializationCallback
+      1  io.bidmachine.InitializationParams
+      1  io.bidmachine.InstallInfoProvider
+      1  io.bidmachine.InstallInfoProvider$$ExternalSyntheticLambda0
+      1  io.bidmachine.InstallInfoProvider$a
+      1  io.bidmachine.InstallInfoProvider$a$a
+      1  io.bidmachine.InstallInfoProvider$a$a$$ExternalSyntheticLambda0
+      1  io.bidmachine.InternalNetworkInitializationCallback
+      1  io.bidmachine.LabelData
+      1  io.bidmachine.MediaAssetType
+      1  io.bidmachine.NetworkAdUnit
+      1  io.bidmachine.NetworkAdUnitManager
+      1  io.bidmachine.NetworkAdapter
+      1  io.bidmachine.NetworkAdapter$a
+      1  io.bidmachine.NetworkConfig
+      1  io.bidmachine.NetworkConfig$$ExternalSyntheticLambda0
+      1  io.bidmachine.NetworkConfig$a
+      1  io.bidmachine.NetworkInitializationCallback
+      1  io.bidmachine.NetworkRegistry
+      1  io.bidmachine.NetworkRegistry$$ExternalSyntheticLambda0
+      1  io.bidmachine.NetworkRegistry$$ExternalSyntheticLambda1
+      1  io.bidmachine.NetworkRegistry$$ExternalSyntheticLambda2
+      1  io.bidmachine.NetworkRegistry$a
+      1  io.bidmachine.NetworkRegistry$b
+      1  io.bidmachine.NetworkRegistry$b$$ExternalSyntheticLambda0
+      1  io.bidmachine.NetworkRegistry$b$$ExternalSyntheticLambda1
+      1  io.bidmachine.NetworkRegistry$b$a
+      1  io.bidmachine.NetworkRegistry$c
+      1  io.bidmachine.Orientation
+      1  io.bidmachine.PlatformData
+      1  io.bidmachine.PositionData
+      1  io.bidmachine.PrivacySheetData
+      1  io.bidmachine.ProtoExtConstants
+      1  io.bidmachine.ProtoExtConstants$Source
+      1  io.bidmachine.R
+      1  io.bidmachine.R$attr
+      1  io.bidmachine.R$styleable
+      1  io.bidmachine.RendererConfiguration
+      1  io.bidmachine.RendererConfiguration$Companion
+      1  io.bidmachine.RequestDataRetrieverKt
+      1  io.bidmachine.SessionAdParams
+      1  io.bidmachine.SessionManager$$ExternalSyntheticLambda0
+      1  io.bidmachine.SessionManager$$ExternalSyntheticLambda1
+      1  io.bidmachine.SessionManager$$ExternalSyntheticLambda2
+      1  io.bidmachine.SessionManager$$ExternalSyntheticLambda3
+      1  io.bidmachine.SessionManagerKtWrapper
+      1  io.bidmachine.SessionParams
+      1  io.bidmachine.SessionParamsKt
+      1  io.bidmachine.SessionParamsKt$WhenMappings
+      1  io.bidmachine.SimpleAdProcessCallback
+      1  io.bidmachine.SimpleContextProvider
+      1  io.bidmachine.TargetingInfoImpl
+      1  io.bidmachine.TargetingParams
+      1  io.bidmachine.TargetingParams$Data
+      1  io.bidmachine.TrackEventType
+      1  io.bidmachine.UnifiedAdRequestParamsImpl
+      1  io.bidmachine.UrlProvider$$ExternalSyntheticLambda0
+      1  io.bidmachine.UserAgentManager
+      1  io.bidmachine.UserAgentManager$ApplovinUserAgentSource
+      1  io.bidmachine.UserAgentManager$BidMachineUserAgentSource
+      1  io.bidmachine.UserAgentManager$FacebookUserAgentSource
+      1  io.bidmachine.UserAgentManager$GeneratedUserAgentSource
+      1  io.bidmachine.UserAgentManager$IronSourceUserAgentSource
+      1  io.bidmachine.UserAgentManager$SharedPreferenceUserAgentSource
+      1  io.bidmachine.UserAgentManager$UserAgentSource
+      1  io.bidmachine.ViewAd
+      1  io.bidmachine.ViewAdObject
+      1  io.bidmachine.ViewAdObject$MeasureMode
+      1  io.bidmachine.ViewAdObject$a
+      1  io.bidmachine.ViewAdObject$b
+      1  io.bidmachine.a
+    294  io.bidmachine.ads
+    536  io.bidmachine.analytics
+      1  io.bidmachine.b
+      1  io.bidmachine.b$a
+      1  io.bidmachine.b$b
+      1  io.bidmachine.b$b$a
+      6  io.bidmachine.banner
+      1  io.bidmachine.c
+      1  io.bidmachine.c$$ExternalSyntheticLambda0
+      1  io.bidmachine.c$$ExternalSyntheticLambda1
+      1  io.bidmachine.c$$ExternalSyntheticLambda2
+      1  io.bidmachine.c$a
+     22  io.bidmachine.core
+      1  io.bidmachine.d
+     24  io.bidmachine.displays
+      1  io.bidmachine.e$$ExternalSyntheticLambda0
+      1  io.bidmachine.f
+      1  io.bidmachine.g
+      1  io.bidmachine.h$b$$ExternalSyntheticLambda0
+      1  io.bidmachine.h$b$$ExternalSyntheticLambda1
+      1  io.bidmachine.i
+    238  io.bidmachine.iab
+    139  io.bidmachine.internal
+      7  io.bidmachine.interstitial
+      1  io.bidmachine.j
+      1  io.bidmachine.j$$ExternalSyntheticLambda0
+      1  io.bidmachine.j$$ExternalSyntheticLambda1
+      1  io.bidmachine.j$$ExternalSyntheticLambda2
+      1  io.bidmachine.j$a
+      1  io.bidmachine.j$b
+      1  io.bidmachine.k
+      1  io.bidmachine.k$a
+      1  io.bidmachine.k$b
+      1  io.bidmachine.k$c
+      1  io.bidmachine.l
+      1  io.bidmachine.m
+   2174  io.bidmachine.media3
+     12  io.bidmachine.models
+      1  io.bidmachine.n
+      1  io.bidmachine.n$$ExternalSyntheticLambda0
+      1  io.bidmachine.n$$ExternalSyntheticLambda1
+     88  io.bidmachine.nativead
+      1  io.bidmachine.o
+      1  io.bidmachine.o$$ExternalSyntheticLambda0
+      1  io.bidmachine.o$$ExternalSyntheticLambda1
+      1  io.bidmachine.o$$ExternalSyntheticLambda2
+      1  io.bidmachine.o$$ExternalSyntheticLambda3
+      1  io.bidmachine.o$$ExternalSyntheticLambda4
+      1  io.bidmachine.o$a
+      1  io.bidmachine.o$b
+      1  io.bidmachine.o$b$$ExternalSyntheticLambda0
+      1  io.bidmachine.p
+    695  io.bidmachine.protobuf
+      1  io.bidmachine.q
+      1  io.bidmachine.r
+    544  io.bidmachine.rendering
+      4  io.bidmachine.rewarded
+      1  io.bidmachine.s
+      1  io.bidmachine.s$a
+      1  io.bidmachine.t
+      1  io.bidmachine.t$$ExternalSyntheticLambda0
+      1  io.bidmachine.t$$ExternalSyntheticLambda1
+      1  io.bidmachine.t$$ExternalSyntheticLambda10
+      1  io.bidmachine.t$$ExternalSyntheticLambda2
+      1  io.bidmachine.t$$ExternalSyntheticLambda3
+      1  io.bidmachine.t$$ExternalSyntheticLambda4
+      1  io.bidmachine.t$$ExternalSyntheticLambda5
+      1  io.bidmachine.t$$ExternalSyntheticLambda6
+      1  io.bidmachine.t$$ExternalSyntheticLambda7
+      1  io.bidmachine.t$$ExternalSyntheticLambda8
+      1  io.bidmachine.t$$ExternalSyntheticLambda9
+      1  io.bidmachine.t$a
+      1  io.bidmachine.t$a$a
+      1  io.bidmachine.t$b
+      1  io.bidmachine.t$c
+      8  io.bidmachine.tracking
+      1  io.bidmachine.u$$ExternalSyntheticLambda0
+      1  io.bidmachine.u$c$$ExternalSyntheticLambda0
+     16  io.bidmachine.unified
+    275  io.bidmachine.util
+     35  io.bidmachine.utils
+      1  io.bidmachine.v
+      1  io.bidmachine.w
+      1  io.bidmachine.x
+      1  io.bidmachine.y
+      1  io.bidmachine.y$$ExternalSyntheticLambda0
+      1  io.bidmachine.y$$ExternalSyntheticLambda1
+      1  io.bidmachine.y$$ExternalSyntheticLambda2
+      1  io.bidmachine.y$$ExternalSyntheticLambda3
+      1  io.bidmachine.y$$ExternalSyntheticLambda4
+      1  io.bidmachine.z
+      8  javax.annotation.meta
+      1  kotlin.time.AdjustedTimeMark
+      1  kotlinx.coroutines.EventLoopImplBase$DelayedResumeTask
+      1  kotlinx.serialization.MetaSerializable
+
+Saved android_layer_summary.json

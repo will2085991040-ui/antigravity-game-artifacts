@@ -1,0 +1,271 @@
+=== CANDY-BUNNY-TOWER DATA AUDIT ===
+
+--- data/bunnies.json ---
+  breeds: list[16] keys=['id', 'name', 'rarity', 'fur_color_hex', 'ear_inner_hex', 'blush_hex', 'accent_hex', 'ear_style', 'icon_key', 'description'] | first=['lop_cinnamoroll', 'lop_cream', 'strawberry_cream', 'caramel_pudding', 'blueberry_mochi', 'matcha_mochi', 'sakura_cloud', 'dark_truffle']
+  rarities: dict[4] keys=['common', 'rare', 'epic', 'legendary']
+  star_weights: list[5] first=[0.38, 0.3, 0.18, 0.1, 0.04]
+  secondary_skill_pool: list[5] keys=['id', 'name', 'bonus_value', 'description', 'icon_key', 'color_hex'] | first=['jar_bonus', 'order_bonus', 'offline_bonus', 'photo_bonus', 'minigame_bonus']
+  heart_points_array: list[10] first=[0, 20, 50, 100, 200, 500]
+  heart_star_matrix: list[5] first=[[1.2, 1.3, 1.45, 1.65, 1.9, 2.2, 2.6, 3.1, 3.8, 4.8], [1.5, 1.65, 1.85, 2.1, 2.45, 2.85, 3.35, 4.0, 4.9, 6.2], [2.0, 2.2, 2.5, 2.85, 3.3, 3.85, 4.5, 5.4, 6.6, 8.2], [3.0, 3.3, 3.7, 4.2, 4.85, 5.65, 6.6, 7.9, 9.6, 12.0], [4.5, 5.0, 5.6, 6.4, 7.4, 8.6, 10.0, 12.0, 14.5, 18.0]]
+  unmatched_heart_multipliers: list[10] first=[1.0, 1.1, 1.2, 1.35, 1.5, 1.75]
+  default_names: list[30] first=['糯米团', '奶盖', '布丁', '玉桂卷', '麻薯', '泡芙']
+
+--- data/candies_mapping.json ---
+  meta: dict[4] keys=['source_game', 'target_game', 'version', 'counts']
+  core_concepts_mapping: list[7] keys=['cats_and_soup', 'candy_bunny_tower', 'notes'] | first=['', '', '', '', '', '', '']
+  currencies_mapping: list[8] keys=['id', 'cats_and_soup', 'candy_bunny_tower', 'format'] | first=['gold', 'star_candy', 'sweetness', 'decor_points', 'sugar_crystal', 'divination_ticket', 'gacha_ticket', 'arcade_ticket']
+  events_mapping: list[4] keys=['id', 'cats_and_soup', 'candy_bunny_tower', 'reward'] | first=['sugar_jar_fairy', 'star_sprite', 'little_magpie', 'cloud_balloon_bunny']
+  roles_and_systems_mapping: list[4] keys=['cats_and_soup', 'candy_bunny_tower', 'notes'] | first=['', '', '', '']
+  master_stations_mapping: list[3] keys=['unlock_order', 'floor_index', 'station_id', 'candy_bunny_tower_name', 'master_line', 'cats_and_soup_origin', 'base_candy'] | first=['', '', '']
+  ingredient_stations_mapping: list[42] keys=['ingredient_index', 'unlock_order', 'floor_index', 'station_id', 'candy_bunny_tower_name', 'cats_and_soup_origin', 'candies'] | first=['', '', '', '', '', '', '', '']
+  all_candies_index: list[129] keys=['id', 'name', 'master_line', 'station_id', 'station_name', 'cats_and_soup_dish_origin'] | first=['candy_base_hard_candy', 'candy_base_gummy', 'candy_base_chocolate', 'candy_apple_hard_candy', 'candy_apple_gummy', 'candy_apple_chocolate', 'candy_strawberry_hard_candy', 'candy_strawberry_gummy']
+
+--- data/collectibles.json ---
+  series: list[4] keys=['id', 'name', 'color_hex'] | first=['cinnamoroll_cafe', 'macaron_garden', 'caramel_bakery', 'starry_dream']
+  items: list[16] keys=['id', 'name', 'kind', 'rarity', 'series', 'bonus_mult', 'color_hex', 'accent_hex', 'icon_key', 'desc'] | first=['standee_cinnamoroll_barista', 'standee_cream_parfait', 'badge_mint_latte', 'badge_cinnamon_roll', 'standee_strawberry_princess', 'standee_peach_picnic', 'badge_macaron_tower', 'badge_cherry_soda']
+
+--- data/costumes.json ---
+  sets: list[6] keys=['id', 'name', 'piece_ids', 'set_bonus_mult', 'color_hex'] | first=['set_cinnamoroll', 'set_strawberry', 'set_caramel_baker', 'set_starlight_oracle', 'set_sakura_tea', 'set_winter_fluff']
+  pieces: list[24] keys=['id', 'name', 'slot', 'set_id', 'rarity', 'base_bonus_mult', 'level_bonus_step', 'shards_per_level', 'color_hex', 'accent_hex'] | first=['costume_cinna_hat', 'costume_cinna_outfit', 'costume_cinna_hand', 'costume_cinna_face', 'costume_berry_hat', 'costume_berry_outfit', 'costume_berry_hand', 'costume_berry_face']
+
+--- data/economy.json ---
+  big_number_suffixes: list[209] first=['', 'a', 'b', 'c', 'd', 'e']
+  base_upgrade_growth_rate: 1.134
+  recipe_upgrade_growth_rate: 1.15
+  offline_cap_seconds: 10800
+  offline_rate_factor: 0.5
+  sweetness_mult_per_point: 0.002
+  ad_double_multiplier: 2.0
+  reroll_star_candy_cost: 100
+  gacha_star_candy_cost: 150
+  furniture_shop_refresh_seconds: 21600
+  furniture_shop_daily_ad_limit: 3
+  photo_cooldown_seconds: 300
+  photo_base_reward_decor: 60
+  daily_first_photo_multiplier: 3.0
+  station_level_output_mode: 'compound'
+  recipe_bonus_per_level: 0.15
+  station_synergy_bonus_per_sibling: 0.08
+  milestone_interval: 25
+  milestone_bonus_step: 0.5
+  free_station_base_upgrade_cost: 15.0
+  station_base_upgrade_cost_ratio: 0.25
+  furniture_costume_bonus_per_item: 0.03
+  candy_feed_heart_xp: 20
+  macaron_feed_heart_xp: 100
+  max_station_level: 22000
+  max_recipe_level: 1000
+  starting_gold: 0.0
+  starting_currencies: dict[7] keys=['star_candy', 'sweetness', 'decor_points', 'sugar_crystal', 'gacha_ticket', 'divination_ticket', 'arcade_ticket']
+
+--- data/events.json ---
+  events: list[4] keys=['id', 'name', 'icon_key', 'spawn_interval_sec', 'stay_duration_sec', 'reward_type', 'reward_value', 'allow_ad_double', 'cats_and_soup_origin', 'color_hex'] | first=['sugar_jar_fairy', 'star_sprite', 'little_magpie', 'cloud_balloon_bunny']
+
+--- data/farm_craft.json ---
+  plots: list[6] keys=['plot_id', 'name', 'default_crop_id', 'unlock_floor', 'unlock_cost_decor', 'initial_state', 'is_crystal_mine', 'color_hex'] | first=['白云甘蔗糖田', '暖阳可可豆圃', '草莓蜜果花坛', '清露薄荷花廊', '彩虹糖露温室', '星光糖晶晶洞']
+  crops: list[6] keys=['crop_id', 'name', 'yield_type', 'yield_id', 'yield_amount', 'grow_seconds', 'winter_dormant', 'color_hex', 'icon_emoji'] | first=['云朵甜蔗', '香醇可可果', '红颜蜜草莓', '薄荷花瓣草', '彩虹蜜糖四叶草', '星光冰糖晶簇']
+  weather_multipliers: dict[4] keys=['sunny', 'windy', 'rainy', 'snowy']
+  crafting_skills: list[2] keys=['id', 'name', 'xp_per_level', 'bonus_per_level', 'blueprints'] | first=['tailoring', 'woodworking']
+
+--- data/furniture.json ---
+  themes: list[5] keys=['id', 'name', 'primary_hex', 'accent_hex', 'description'] | first=['cinnamoroll_mint', 'strawberry_cream', 'caramel_bakery', 'starry_violet', 'sakura_wood']
+  items: list[38] keys=['id', 'name', 'theme', 'slot', 'cost_decor', 'is_arcade_console', 'color_hex', 'accent_hex', 'icon_key', 'description'] | first=['wp_cinnamoroll_stripes', 'fl_cinnamoroll_check', 'fo_mint_espresso_cart', 'fo_cinnamoroll_cloud_bed', 'wo_mint_cafe_menu', 'wo_cinnamoroll_window', 'de_mint_latte_lamp', 'wp_strawberry_macaron']
+
+--- data/gacha.json ---
+  pity_threshold: 10
+  pity_min_rarity: 'epic'
+  pools: list[4] keys=['rarity', 'weight', 'items'] | first=['', '', '', '']
+
+--- data/quests_orders.json ---
+  chapters: list[10] keys=['id', 'chapter', 'title', 'story_line', 'tasks', 'chapter_reward'] | first=['CH01', 'CH02', 'CH03', 'CH04', 'CH05', 'CH06', 'CH07', 'CH08']
+  daily_goals: list[5] keys=['id', 'desc', 'stat_key', 'target', 'activity_points', 'rewards'] | first=['dg_produce', 'dg_upgrade', 'dg_order', 'dg_farm', 'dg_play']
+  daily_milestones: list[4] keys=['id', 'points', 'title', 'rewards'] | first=['dm_20', 'dm_50', 'dm_80', 'dm_100']
+  achievements: list[15] keys=['id', 'title', 'desc', 'stat_key', 'target', 'rewards'] | first=['ach_stations_1', 'ach_upgrades_1', 'ach_floors_1', 'ach_candies_1', 'ach_photos_1', 'ach_events_1', 'ach_orders_1', 'ach_farm_1']
+  special_order_guests: list[12] keys=['id', 'guest_name', 'guest_emoji', 'dialogue', 'preferred_line', 'reward_cash_minutes', 'reward_decor', 'duration_sec'] | first=['guest_cinna_barista', 'guest_apple_postman', 'guest_honey_violinist', 'guest_star_astronomer', 'guest_berry_dancer', 'guest_mint_skater', 'guest_peach_painter', 'guest_sakura_tea_master']
+
+--- data/seasons_events.json ---
+  seasons: list[4] keys=['id', 'name', 'theme_color_hex', 'banner_subtitle', 'premium_cost_star_candy', 'xp_per_tier', 'aura_bonus_mult', 'tiers', 'festival_shop'] | first=['spring_sakura', 'summer_ice', 'autumn_halloween', 'winter_xmas']
+  login_rewards: list[7] keys=['day', 'title', 'rewards'] | first=['', '', '', '', '', '', '']
+
+--- data/shop_offers.json ---
+  time_warps: list[3] keys=['id', 'name', 'hours', 'cost_star_candy', 'tag', 'desc'] | first=['warp_1h', 'warp_4h', 'warp_8h']
+  abundance_jar: dict[5] keys=['fill_per_candy', 'base_cap_minutes', 'floor_cap_bonus_minutes', 'economy_mult', 'ad_bonus_mult']
+  chained_offers: list[6] keys=['step', 'title', 'subtitle', 'cost_type', 'cost_amount', 'rewards'] | first=['', '', '', '', '', '']
+  caravan_shop: dict[3] keys=['refresh_seconds', 'slots_count', 'pool']
+
+--- data/stations.json ---
+  master_stations: list[3] keys=['id', 'name', 'category', 'master_line', 'unlock_order', 'floor_index', 'unlock_cost_mantissa', 'unlock_cost_exp', 'base_upgrade_cost_mantissa', 'base_upgrade_cost_exp'] | first=['master_hard_candy', 'master_gummy', 'master_chocolate']
+  ingredient_stations: list[42] keys=['id', 'name', 'category', 'master_line', 'unlock_order', 'floor_index', 'unlock_cost_mantissa', 'unlock_cost_exp', 'base_upgrade_cost_mantissa', 'base_upgrade_cost_exp'] | first=['ing_apple', 'ing_strawberry', 'ing_honey', 'ing_caramel', 'ing_mint', 'ing_lemon', 'ing_cherry', 'ing_vanilla_cream']
+  floors: list[12] keys=['floor_index', 'name', 'theme_id', 'unlock_cost_mantissa', 'unlock_cost_exp', 'wall_color_hex', 'stripe_color_hex', 'wood_color_hex', 'slots_count'] | first=['奶油薄荷糖果厅', '焦糖烘焙工坊', '草莓奶霜果园', '抹茶森系茶室', '黑糖燕麦糖坊', '热带暖阳温室', '海盐芝士甜品台', '玫瑰芋泥花园']
+
+--- data/tarot_22.json ---
+  sets: list[4] keys=['id', 'name', 'card_ids', 'set_bonus_mult', 'color_hex'] | first=['arcana_dawn', 'arcana_alchemy', 'arcana_moon', 'arcana_crown']
+  cards: list[22] keys=['id', 'number', 'roman', 'name', 'set_id', 'color_hex', 'accent_hex', 'emoji', 'owned_bonus_mult', 'blessing_text'] | first=['tarot_00', 'tarot_01', 'tarot_02', 'tarot_03', 'tarot_04', 'tarot_05', 'tarot_06', 'tarot_07']
+
+--- data/travel_special.json ---
+  special_candies: list[15] keys=['id', 'name', 'base_candy_id', 'cost_ingredients', 'cost_sugar_crystal', 'price_mult_bonus', 'color_hex', 'desc'] | first=['sp_cloud_crystal_hard', 'sp_dewdrop_aurora_gummy', 'sp_velvet_cocoa_bar', 'sp_fairy_apple_crown', 'sp_strawberry_parfait_gummy', 'sp_berry_rose_truffle', 'sp_golden_hive_drop', 'sp_caramel_custard_bear']
+  destinations: list[6] keys=['id', 'name', 'emoji', 'duration_sec', 'cost_sweetness', 'guaranteed_ingredients', 'star_candy_reward', 'postcard_titles', 'rare_bunny_chance', 'color_hex'] | first=['dest_cotton_meadow', 'dest_berry_harbor', 'dest_cocoa_volcano', 'dest_mint_glacier', 'dest_sakura_observatory', 'dest_starlight_archipelago']
+
+
+=== CANDY-BUNNY-TOWER SCRIPTS AUDIT ===
+
+--- scripts/autoload/audio_manager.gd (1484 lines) ---
+  Consts/Enums: SFX_DIR: String = "res://assets/audio/sfx/" | BGM_DIR: String = "res://assets/audio/bgm/" | AMBIENT_DIR: String = "res://assets/audio/ambient/" | VOICE_DIR: String = "res://assets/audio/voice/" | SAMPLE_RATE: int = 22050 | LOOP_SAMPLE_RATE: int = 16000 | SFX_POOL_SIZE: int = 10 | PITCH_VARIATIONS: Array[float] = [0.97, 1.0, 1.035] | AUDIO_EXTS: Array[String] = [".ogg", ".wav", ".mp3"] | BGM_CROSSFADE_SPEED: float = 0.55 | AMBIENT_FADE_SPEED: float = 0.50 | VOICE_DUCK_DB: float = -4.0 | VOICE_DUCK_DOWN_SPEED: float = 8.0 | VOICE_DUCK_UP_SPEED: float = 1.8 | SILENT_DB: float = -80.0
+  Funcs (62): _ready(), _bootstrap_soundscape(), _process(delta: float), _apply_deck_gain(player: AudioStreamPlayer, gain: float, base_db: float), _on_loop_player_finished(player: AudioStreamPlayer), _on_voice_finished(), _on_time_weather_changed(_hour: float, is_night_flag: bool, season: String, weather: String), _sync_mood_soundscape(force_bgm: bool), _pick_mood_bgm_key(season: String, is_night_flag: bool, weather: String), play_sfx(sfx_name: String, pitch_variation: bool = true), play_bgm(bgm_name: String = "cozy_main"), play_bgm_for_mood(season: String, is_night_flag: bool, weather: String), set_bgm_override(track_name: String), clear_bgm_override(), stop_bgm(), play_voice(voice_key: String), stop_voice(), has_voice(voice_key: String), set_sfx_enabled(enabled: bool), set_bgm_enabled(enabled: bool), set_ambient_enabled(enabled: bool), set_voice_enabled(enabled: bool), toggle_mute(), is_muted(), set_muted(is_muted_val: bool), _stop_all_ambient(), _update_ambient_layers(season: String, is_night_flag: bool, weather: String), _ensure_ambient_playing(player: AudioStreamPlayer, bed_key: String), _find_external_audio(dir_path: String, stems: Array[String]), _load_external_stream(path: String, enable_loop: bool), _enable_stream_loop(stream: AudioStream), _resolve_bgm_stream(track_key: String), _resolve_ambient_stream(bed_key: String), _resolve_voice_stream(voice_key: String, variant_idx: int), _pick_non_repeating_variant(key: String, allow_random: bool), _acquire_sfx_player(), _resolve_sfx_stream(sfx_name: String, variant_idx: int), _map_preset(sfx_name: String), _synthesize_cozy_bgm(mood_key: String), _mix_cyclic_rhodes_note(buf: PackedFloat32Array, total_samples: int, start_sec: float, dur_sec: float, freq: float, amp: float, sr: int), _mix_cyclic_musicbox_note(buf: PackedFloat32Array, total_samples: int, start_sec: float, dur_sec: float, freq: float, amp: float, sr: int), _synthesize_ambient_bed(bed_key: String), _synthesize_sugar_pot_asmr(), _synthesize_rain_window_asmr(), _synthesize_wood_hearth_asmr() ...(+17)
+
+--- scripts/autoload/data_registry.gd (473 lines) ---
+  Consts/Enums: DATA_DIR: String = "res://data/"
+  Funcs (27): _ready(), reload_all(), _load_json_dict(file_name: String), _merge_defaults(loaded: Dictionary, defaults: Dictionary), _rebuild_indexes(), _index_station(sdict: Dictionary), get_station_def(id: String), get_floor_def(idx: int), get_candy_def(id: String), get_breed_def(id: String), get_furniture_def(id: String), get_collectible_def(id: String), get_event_def(id: String), get_all_station_defs(), get_all_floor_defs(), get_all_breed_defs(), get_all_furniture_defs(), get_all_collectible_defs(), get_all_event_defs(), get_economy_value(key: String, default_val: Variant), _default_economy(), _default_stations(), _default_bunnies(), _default_events(), _default_furniture(), _default_gacha(), _default_collectibles()
+
+--- scripts/autoload/economy_manager.gd (569 lines) ---
+  Consts/Enums: STARTER_GOLD: float = 100.0 | MAX_SINGLE_UPGRADE_BATCH: int = 1000 | CLOCK_ROLLBACK_THRESHOLD_SEC: float = -30.0
+  Funcs (30): _ready(), reset_to_starter(), _process(delta: float), activate_buff(mult: float, duration_sec: float), set_buy_multiplier(mult: int), can_afford_gold(cost: BigNumber), spend_gold(cost: BigNumber), add_gold(amount: BigNumber), get_currency(id: String), can_afford_currency(id: String, amount: int), add_currency(id: String, amount: int), spend_currency(id: String, amount: int), get_ingredient(id: String), add_ingredient(id: String, amount: int), spend_ingredient(id: String, amount: int), get_station_output(station_inst: Dictionary), get_production_breakdown(station_inst: Dictionary), _compute_line_station_bonuses(station_id: String, master_line: String, floor_idx: int, level: int), _compute_bunny_multiplier(bunny_uid: String, station_id: String), _compute_costume_multiplier(bunny_uid: String), _get_secondary_skill_sum(bunny: Dictionary, matching_types: Array), get_station_cycle_seconds(station_inst: Dictionary), get_total_cps(), _get_station_upgrade_base_cost(station_id: String), get_station_upgrade_cost(station_inst: Dictionary, count: int = 1), get_max_affordable_upgrades(station_inst: Dictionary), get_recipe_upgrade_cost(candy_id: String), calculate_offline_earnings(offline_seconds: float), serialize(), deserialize(d: Dictionary)
+
+--- scripts/autoload/game_manager.gd (1352 lines) ---
+  Consts/Enums: FIRST_EVENT_DELAY_SEC: float = 18.0 | MAX_CONCURRENT_EVENTS: int = 3 | MAX_PHOTO_ALBUM_SIZE: int = 100 | SWEETNESS_EVERY_N_CANDIES: int = 4
+  Funcs (57): _ready(), init_new_game(silent: bool = false), ensure_starter_state(silent: bool = true), _process(delta: float), _tick_station_production(delta: float), _pick_next_candy_for_station(station_uid: String, station_id: String), register_station_position(station_uid: String, world_pos: Vector2), _get_station_world_pos(station_uid: String, st: Dictionary), _tick_timed_events(delta: float), spawn_event_now(event_id: String = ""), claim_timed_event(event_uid: String, ad_double: bool = false), get_station_build_cost(station_id: String), can_build_station(station_id: String), build_station(station_id: String, floor_index: int = -1, slot_index: int = -1), _build_station_internal(
+	station_id: String,
+	floor_index: int,
+	slot_index: int,
+	free_build: bool,
+	silent: bool,
+	forced_bunny_name: String,
+	force_skill_match: bool,
+	forced_stars: int
+), _find_open_slot(preferred_floor: int, preferred_slot: int), _find_slot_on_floor(floor_idx: int, preferred_slot: int), upgrade_station(station_uid: String), swap_stations(uid_a: String, uid_b: String), upgrade_recipe(candy_id: String), get_max_floors(), get_next_floor_cost(), unlock_next_floor(), _spawn_bunny_for_station(
+	station_uid: String,
+	station_id: String,
+	forced_name: String = "",
+	force_skill_match: bool = false,
+	forced_stars: int = -1
+), _roll_random_breed(exclude_id: String), _pick_bunny_name(), _roll_primary_skill_station(hint_station_id: String), _roll_primary_stars(rarity: String), _roll_secondary_skills(), feed_bunny_candy(bunny_uid: String), feed_bunny_macaron(bunny_uid: String), _add_bunny_heart_xp(bunny_uid: String, xp_gain: int), rename_bunny(bunny_uid: String, new_name: String), reassign_bunny(bunny_uid: String, target_station_uid: String), reroll_bunny_talent(bunny_uid: String, use_ticket: bool = true), reroll_bunny_breed(bunny_uid: String, use_ticket: bool = true), _pay_reroll_cost(use_ticket: bool), buy_furniture(furniture_id: String), refresh_furniture_shop(via_ad: bool = false), place_room_furniture(bunny_uid: String, slot: String, furniture_id: String), pull_gacha(count: int = 1), _get_pity_pools(pools: Array, pity_min_rarity: String), _is_pool_in_list(pool: Dictionary, list: Array), _find_top_gacha_pool(pools: Array), _roll_gacha_pool(pools: Array) ...(+12)
+
+--- scripts/autoload/meta_systems_manager.gd (3444 lines) ---
+  Signals: quests_updated(), orders_updated(), farm_updated(), crafting_updated(), travel_updated(), special_candies_updated(), costumes_updated(), tarot_updated(), season_updated(), caravan_updated(), offers_updated(), abundance_jar_updated()
+  Consts/Enums: DATA_DIR: String = "res://data/" | MAX_ACTIVE_ORDERS: int = 3 | MAX_POSTCARDS: int = 120 | MAX_CARAVAN_SEEN: int = 12 | DEFAULT_CARAVAN_SLOTS: int = 6 | DEFAULT_CARAVAN_REFRESH_SEC: float = 14400.0 | FARM_SPEEDUP_STAR_COST: int = 5 | TRAVEL_SPEEDUP_STAR_COST: int = 5 | DEFAULT_TAROT_EXTRA_COST: int = 25 | INGREDIENT_CN: Dictionary = { | RARITY_LABELS: Dictionary = { | RARITY_RANKS: Dictionary = { | CUMULATIVE_LIVE_STATE_KEYS: Array = [
+  Funcs (130): _ready(), _connect_signals(), reload_all_data(), reset_to_starter(), _ensure_starter_state(), _process(delta: float), get_dynamic_number(key: String), get_current_chapter_status(), claim_chapter_task(task_id: String), claim_chapter_completion(), complete_order(order_uid: String), refresh_orders(), get_order_gold_reward(order_d: Dictionary), get_daily_goals_status(), claim_daily_goal(goal_id: String), claim_daily_milestone(milestone_id: String), get_achievements_status(), claim_achievement(ach_id: String), can_craft_special_candy(id: String), craft_special_candy(id: String), start_travel(dest_id: String, bunny_uid: String), speedup_travel(trip_uid: String), claim_travel(trip_uid: String), get_weather_growth_multiplier(), is_crop_dormant_in_winter(crop_id: String), get_crop_def(crop_id: String), unlock_farm_plot(plot_id: String), plant_farm_plot(plot_id: String, crop_id: String = ""), harvest_farm_plot(plot_id: String), harvest_all_ready_plots(), speedup_farm_plot(plot_id: String), craft_blueprint(skill_id: String, blueprint_id: String), get_costume_piece_def(piece_id: String), grant_costume_piece(piece_id: String), equip_costume_piece(bunny_uid: String, piece_id: String), get_completed_costume_sets(), get_total_costume_multiplier(), buy_caravan_item(index: int), refresh_caravan_shop(free_or_ad: bool = false), get_tarot_card_def(card_id: String), get_completed_tarot_sets(), draw_tarot_card(use_free_daily: bool = true), get_tarot_multiplier(), get_gacha_odds_summary(), pull_enhanced_gacha(count: int = 1, no_duplicates: bool = false) ...(+85)
+
+--- scripts/autoload/reward_pipeline.gd (154 lines) ---
+  Consts/Enums: CURRENCY_LABELS: Dictionary = {
+  Funcs (3): grant(rewards: Array, source: String = ""), _to_big_number(v: Variant), _get_minigame_skill_bonus()
+
+--- scripts/autoload/save_manager.gd (237 lines) ---
+  Consts/Enums: SAVE_PATH: String = "user://save_v1.json" | BACKUP_PATH: String = "user://save_v1.bak.json" | SCHEMA_VERSION: int = 2 | AUTO_SAVE_INTERVAL_SEC: float = 20.0 | CHECKSUM_SALT: String = "cbt_v1_candy_bunny_tower_2026"
+  Funcs (10): _ready(), _process(delta: float), _notification(what: int), save_game(), load_game(), claim_offline_report(ad_double: bool = false), migrate_save(data: Dictionary), delete_save_and_reset(), _read_save_dict(path: String), _compute_checksum(payload_without_checksum: Dictionary)
+
+--- scripts/autoload/signal_bus.gd (50 lines) ---
+  Signals: currency_changed(currency_id: String), station_built(station_uid: String, station_id: String, floor_index: int), station_upgraded(station_uid: String, new_level: int), candy_produced(station_uid: String, candy_id: String, amount: BigNumber, w, recipe_upgraded(candy_id: String, new_level: int), bunny_spawned(bunny_uid: String), bunny_updated(bunny_uid: String), floor_unlocked(floor_index: int), event_spawned(event_instance: Dictionary), event_claimed(event_id: String, rewards: Array), event_expired(event_uid: String), room_furniture_changed(bunny_uid: String), furniture_shop_refreshed(), photo_taken(photo_meta: Dictionary), collectible_unlocked(collectible_id: String, is_duplicate: bool), time_weather_changed(hour: float, is_night: bool, season: String, weather: Strin, reward_granted(rewards: Array, source: String), focus_floor_requested(floor_index: int), open_room_requested(bunny_uid: String), open_photo_studio_requested(bunny_uid: String), toast_message(text: String), offline_report_ready(report: Dictionary), game_loaded()
+  Funcs (0): 
+
+--- scripts/autoload/stat_tracker.gd (40 lines) ---
+  Funcs (6): increment(stat_key: String, delta: float = 1.0), set_max(stat_key: String, value: float), get_stat(stat_key: String), reset(), serialize(), deserialize(d: Dictionary)
+
+--- scripts/autoload/time_weather_manager.gd (283 lines) ---
+  Consts/Enums: HOURS_PER_REAL_SECOND: float = 1.0 / 60.0 # 1 real minute = 1 game hour | DAYS_PER_SEASON: int = 3 | SIGNAL_EMIT_INTERVAL: float = 0.25 | SEASON_IDS: Array = ["spring", "summer", "autumn", "winter"] | SEASON_CNS: Array = ["春樱", "夏冰", "秋枫", "冬雪"] | WEATHER_LIST: Array = ["sunny", "windy", "rainy", "snowy"] | WEATHER_CN_MAP: Dictionary = { | DEMO_HOURS: Array = [9.5, 14.0, 18.0, 21.5, 6.0]
+  Funcs (18): _ready(), _process(delta: float), _emit_state(), _roll_weather_for_season(), is_night(), get_season_id(), get_season_cn(), get_weather_cn(), get_time_period_cn(), get_formatted_time(), get_ambient_tint(), get_window_light_intensity(), get_sunbeam_intensity(), cycle_demo_time(), cycle_demo_season(), cycle_demo_weather(), serialize(), deserialize(d: Dictionary)
+
+--- scripts/bunnies/bunny_actor.gd (525 lines) ---
+  Signals: bunny_clicked(bunny_uid: String), camera_bubble_clicked(bunny_uid: String)
+  Consts/Enums: PNG_DRAW_SIZE := Vector2(70.0, 70.0) | MOOD_LINES: Array = [
+  Funcs (23): _ready(), _ensure_name_label(), setup(p_bunny_uid: String, p_bunny_data: Dictionary = {}), refresh_appearance(), _is_high_rarity(), _rarity_accent(r: String), _on_bunny_updated(updated_uid: String), set_camera_bubble_visible(is_vis: bool), set_work_speed(speed_mult: float), play_happy_jump(show_mood: bool = true), show_mood_bubble(custom_phrase: String = ""), play_work_burst(), _spawn_hearts(count: int), get_camera_bubble_local_rect(), is_camera_bubble_hit(global_pos: Vector2), is_body_hit(global_pos: Vector2), trigger_camera_bubble_tap(), trigger_body_tap(), _process(delta: float), _draw(), _draw_mood_bubble(), _draw_procedural_bunny(body_y: float, sx: float, sy: float), _draw_camera_bubble()
+
+--- scripts/events/timed_event_node.gd (298 lines) ---
+  Signals: claim_dialog_requested(event_uid: String, event_data: Dictionary), instant_claimed(event_uid: String, rewards: Array, world_pos: Vector2)
+  Funcs (14): _ready(), _ensure_label(), setup(p_event_instance: Dictionary, p_anchor_pos: Vector2), _lookup_event_def(id: String), _default_cn_name(id: String), sync_remaining(p_remaining: float), is_hit(global_pos: Vector2), on_tapped(), _process(delta: float), _draw(), _draw_sugar_jar_fairy(), _draw_star_sprite(), _draw_little_magpie(), _draw_cloud_balloon_bunny()
+
+--- scripts/minigames/arcade_hub.gd (1874 lines) ---
+  Signals: close_requested()
+  Consts/Enums: ExtraMinigames = preload("res://scripts/minigames/extra_minigames.gd") | TAB_WHACK: int = 0 | TAB_SLICE: int = 1 | TAB_WATERSORT: int = 2 | TAB_MEMORY: int = 3 | TAB_PLINKO: int = 4 | TAB_BAKERY: int = 5 | TAB_TAROT: int = 6 | TAB_GACHA: int = 7
+  Funcs (46): _ready(), _process(delta: float), _get_meta_manager(), _load_fallback_tarot_json(), _build_ui(), _style_compact_tab_pill(btn: Button, bg: Color, active: bool), _ensure_active_tab_visible(), _stop_running_minigames(), _build_whack_tab(parent: VBoxContainer), _build_slice_tab(parent: VBoxContainer), _build_watersort_tab(parent: VBoxContainer), _build_memory_tab(parent: VBoxContainer), _build_plinko_tab(parent: VBoxContainer), _build_bakery_tab(parent: VBoxContainer), _build_divination_tab(parent: VBoxContainer), _build_gacha_tab(parent: VBoxContainer), open_with_context(subtab: int = 0, bunny_uid: String = ""), set_active_tab(idx: int), refresh_view(), _refresh_ticket_bar(), _start_whack_game(), _process_whack(delta: float), _spawn_whack_entity(), _on_whack_hole_bonked(idx: int), _update_whack_hud(), _grant_whack_rewards(), _on_slice_round_finished(sc: int, sliced_bunny: bool), _get_tarot_data_dict(), _get_owned_tarot_dict(), _is_daily_tarot_drawn(), _get_tarot_mult_value(), _refresh_tarot_section(), _preview_tarot_card(card: Dictionary, owned_cnt: int), _render_tarot_showcase(card: Dictionary, is_new: bool, blessing_text: String, set_completed: String, owned_cnt: int), _on_draw_tarot_pressed(use_free_daily: bool), _fallback_draw_tarot(use_free_daily: bool), _cycle_div_bunny(step: int), _refresh_divination_bunny(), _on_reroll_talent(use_ticket: bool), _on_reroll_breed(), _refresh_gacha_pity(), _on_gacha_pull(count: int), _render_gacha_results(results: Array), _on_show_gacha_odds_pressed(), _fetch_gacha_odds_summary() ...(+1)
+
+--- scripts/minigames/extra_minigames.gd (1612 lines) ---
+  Funcs (0): 
+
+--- scripts/photo/photo_studio.gd (1140 lines) ---
+  Signals: close_requested()
+  Consts/Enums: STAGE_SIZE: Vector2i = Vector2i(480, 600) | FRAMES: Array = [ | POSES: Array = [ | BACKDROPS: Array = [ | STICKER_DEFS: Array = [
+  Funcs (22): _ready(), _process(_delta: float), _build_ui(), open_with_context(subtab: int = 0, bunny_uid: String = ""), set_active_tab(idx: int), refresh_view(), _ensure_selected_bunny(), _cycle_bunny(step: int), _cycle_pose(), _cycle_backdrop(), _get_pose_label(pid: String), _get_backdrop_label(bid: String), _sync_stage_state(), _update_frame_buttons(), _update_sticker_buttons(), _refresh_shutter_hint(), _on_preview_gui_input(event: InputEvent), _on_shutter_pressed(), _rebuild_album_grid(), _add_album_card(meta: Dictionary), _load_user_png(path: String), _open_lightbox(tex: Texture2D, title_s: String, sub_s: String)
+
+--- scripts/room/bunny_room_view.gd (1031 lines) ---
+  Signals: close_requested(), open_arcade_requested(tab_idx: int)
+  Consts/Enums: SLOTS: Array = [
+  Funcs (22): _ready(), _process(delta: float), _build_ui(), _wire_signals(), open_with_context(subtab: int = 0, bunny_uid: String = ""), set_active_tab(idx: int), _ensure_selected_bunny(), _cycle_bunny(step: int), _update_decor_label(), _update_slot_styles(), refresh_view(), _refresh_room_diorama(), _rebuild_inventory_tray(), _update_shop_timer_label(), _on_ad_refresh_pressed(), _get_tryon_cart_total_cost(), _update_tryon_cart_bar(), _toggle_tryon_item(slot: String, fid: String, fname: String), _on_clear_tryon_cart(), _on_checkout_tryon_cart(), _rebuild_shop_grid(), _slot_cn(slot_id: String)
+
+--- scripts/stations/station_node.gd (603 lines) ---
+  Signals: station_clicked(station_uid: String), quick_upgrade_requested(station_uid: String)
+  Consts/Enums: PNG_DRAW_SIZE := Vector2(112.0, 112.0)
+  Funcs (27): _ready(), _ensure_labels(), _make_pill_label_settings(font_size: int, font_color: Color), setup(p_station_uid: String, p_station_data: Dictionary = {}), refresh_from_state(), _detect_style(), _default_style_color(style: String), _on_station_upgraded(upgraded_uid: String, _new_level: int), _sync_progress_value(), set_progress(p: float), get_candy_spawn_global_pos(), is_hit(global_pos: Vector2), on_tapped(), play_produce_pop(override_color: Color = Color.TRANSPARENT), play_upgrade_celebration(tiered_up: bool = false), _play_squash_tween(peak_in: Vector2, peak_out: Vector2), _spawn_steam(count: int, col: Color), _spawn_sparkle_burst(count: int, origin: Vector2, speed_mult: float = 1.0), _process(delta: float), _draw(), _draw_station_hud_pills(), _draw_sugar_pot(), _draw_jelly_mold(), _draw_choco_hearth(), _draw_prep_counter(), _draw_tier2_decor(), _draw_tier3_crown_and_stars()
+
+--- scripts/systems/big_number.gd (274 lines) ---
+  Consts/Enums: ALPHABET: String = "abcdefghijklmnopqrstuvwxyz" | LOG10: float = 2.302585092994046 | EPSILON: float = 1e-9
+  Funcs (22): _init(m: float = 0.0, e: int = 0), _normalize(), clone(), is_zero(), add(o: BigNumber), sub(o: BigNumber), mul(o: BigNumber), mul_float(k: float), div_float(k: float), div(o: BigNumber), pow_int(n: int), to_float(), log10_value(), compare(o: BigNumber), eq(o: BigNumber), gt(o: BigNumber), gte(o: BigNumber), lt(o: BigNumber), lte(o: BigNumber), to_dict(), to_short_string(), _to_string()
+
+--- scripts/tower/candy_tower_world.gd (1897 lines) ---
+  Signals: station_popover_opened(station_uid: String), empty_slot_selected(floor_index: int, slot_index: int), piggy_bank_clicked()
+  Consts/Enums: TOWER_WIDTH := 720.0 | FLOOR_HEIGHT := TowerFloorView.FLOOR_HEIGHT # 360.0 | GARDEN_HEIGHT := 280.0 | GARDEN_MEADOW_EXTEND := 260.0 # Extends lush mossy/snowy hills smoothly past bottom dock! | CAP_HEIGHT := 240.0 | TOP_HUD_SAFE := 155.0 | BOTTOM_HUD_SAFE := 155.0 | DRAG_THRESHOLD_PX := 14.0 | FLOOR_SCENE_PATH := "res://scenes/tower/tower_floor_view.tscn" | EVENT_SCENE_PATH := "res://scenes/events/timed_event_node.tscn" | PIGGY_CENTER := Vector2(548.0, 152.0)
+  Funcs (75): _ready(), _init_sky_decor(), _build_scene_layers(), _get_or_create_node2d(parent: Node, node_name: String, z_idx: int), _build_popover_ui(), _connect_signals(), _get_unlocked_floors(), rebuild_tower(), _instantiate_floor_view(), _update_penthouse_labels(), sync_active_events(), _spawn_event_visual(event_instance: Dictionary), _reset_initial_camera(), _get_camera_bounds(), _clamp_camera(hard: bool = false), _apply_tower_transform(), _sync_station_positions_to_gm(), focus_floor(floor_index: int), _unhandled_input(event: InputEvent), _cancel_focus_tween(), _begin_pointer(pos: Vector2), _move_pointer(pos: Vector2), _end_pointer(pos: Vector2), _dispatch_world_tap(screen_pos: Vector2), _process(delta: float), _sync_time_weather_state(), _fallback_sunbeam(h: float), _fallback_lamp_glow(h: float), _get_wind_strength(), _compute_sky_colors(h: float), _update_camera_bubble_scheduler(delta: float), _clear_all_camera_bubbles(), _collect_all_bunnies(), _draw_clean_cloud(
+	canvas: CanvasItem,
+	center: Vector2,
+	width: float,
+	height: float,
+	fill_opaque: Color,
+	outline_col: Color,
+	outline_w: float
+), _draw_sky_backdrop(), _get_meadow_colors(), _draw_ground_garden(), _draw_garden_light_overlay(), _draw_candy_piggy_bank(center: Vector2), _draw_penthouse_cap(), _get_top_hud_gold_local_pos(), spawn_candy_sale_effect(world_pos: Vector2, amount_text: String, candy_color: Color), spawn_coin_shower(world_pos: Vector2, count: int = 18), _ease_out_back(t: float), _update_effects(delta: float) ...(+30)
+
+--- scripts/tower/tower_floor_view.gd (774 lines) ---
+  Signals: empty_slot_clicked(floor_index: int, slot_index: int), station_selected(station_uid: String, station_node: StationNode), bunny_selected(bunny_uid: String, bunny_actor: BunnyActor), bunny_door_clicked(bunny_uid: String)
+  Consts/Enums: FLOOR_WIDTH := 720.0 | FLOOR_HEIGHT := 360.0 | WALL_LEFT := 48.0 | WALL_RIGHT := 672.0 | CEILING_H := 36.0 | FLOOR_DECK_Y := 316.0 | SLOT_COUNT := 4 | SLOT_CENTER_X := [136.0, 284.0, 436.0, 584.0] | STATION_POS_X := [136.0, 284.0, 436.0, 584.0] | BUNNY_OFFSET_X := -44.0 | BUNNY_POS_X := [92.0, 240.0, 392.0, 540.0] | DOOR_POS_X := [126.0, 266.0, 454.0, 594.0] | PENDANT_LAMP_X := [274.0, 456.0] | STATION_SCENE_PATH := "res://scenes/stations/station_node.tscn" | BUNNY_SCENE_PATH := "res://scenes/bunnies/bunny_actor.tscn"
+  Funcs (29): _ready(), _ensure_children(), setup(p_floor_index: int, p_floor_def: Dictionary = {}), set_lighting(p_sunbeam: float, p_lamp_glow: float, p_sky: Color, p_is_night: bool, p_wind: float = 1.0), play_focus_highlight(), sync_slots(floor_stations: Array), _instantiate_station_node(), _instantiate_bunny_actor(), get_slot_local_position(slot_index: int), get_station_node(station_uid: String), get_bunny_actor(bunny_uid: String), get_all_bunny_actors(), _get_door_rect(slot_idx: int), _get_empty_pad_rect(slot_idx: int), handle_tap(global_pos: Vector2), _process(delta: float), _load_floor_bg_texture(), _draw(), _draw_png_central_window_night_overlay(), _draw_twilight_veil(), _draw_light_overlay(), _draw_additive_sunbeam(window_cx: float, top_y: float, half_w: float, intensity: float), _draw_arched_window(rect: Rect2), _draw_fairy_wire_and_lamp_fixtures(), _draw_spiral_staircase_alcove(top_center: Vector2), _draw_bunny_room_door(rect: Rect2, slot_idx: int), _draw_empty_slot_pad(slot_idx: int), _draw_wooden_frame(), _draw_exterior_charms()
+
+--- scripts/tower/visual_helpers.gd (606 lines) ---
+  Consts/Enums: OUTLINE := Color("#6D4C3D") | OUTLINE_DARK := Color("#5C3D2E") | CREAM := Color("#FFF5E4") | CREAM_ALT := Color("#FBF3E0") | MINT_LIGHT := Color("#DCECE5") | MINT_STRIPE := Color("#CFE3DA") | PINK_SOFT := Color("#F9B8CE") | PINK_DEEP := Color("#F28FB0") | WOOD_LIGHT := Color("#D6A577") | WOOD_DARK := Color("#B88456") | STAR_YELLOW := Color("#FFE28A") | STAR_GOLD := Color("#F8C95A") | LAVENDER := Color("#D8C8F2") | LAVENDER_DEEP := Color("#A78BD9") | STICKER_WHITE := Color("#FFFFFF")
+  Funcs (0): 
+
+--- scripts/ui/build_panel.gd (653 lines) ---
+  Signals: close_requested(), focus_floor_and_close(floor_index: int)
+  Consts/Enums: LINE_LABELS := {
+  Funcs (18): _ready(), _build_ui(), _wire_signals(), _schedule_refresh(), _flush_refresh(), open_with_context(subtab: int, _ctx: String = ""), set_active_tab(idx: int), refresh_view(), _on_multiplier_selected(mult: int), _update_multiplier_styles(), _update_filter_styles(), _rebuild_build_list(), _make_section_header(text_str: String, bg: Color), _add_next_floor_banner(), _add_buildable_station_card(sdef: Dictionary, built_count: int, max_allowed: int), _add_built_station_card(st: Dictionary), _rebuild_recipe_list(), _add_recipe_card(cd: Dictionary)
+
+--- scripts/ui/bunny_panel.gd (369 lines) ---
+  Signals: close_requested(), open_divination_requested(bunny_uid: String)
+  Funcs (9): _ready(), _build_ui(), _wire_signals(), _schedule_refresh(), _flush_refresh(), open_with_context(_subtab: int = 0, _ctx: String = ""), _update_resource_strip(), refresh_view(), _add_bunny_card(uid: String, b: Dictionary)
+
+--- scripts/ui/collectibles_panel.gd (329 lines) ---
+  Signals: close_requested()
+  Funcs (5): _ready(), _build_ui(), open_with_context(subtab: int = 0, _ctx: String = ""), refresh_view(), _open_inspector(cdef: Dictionary, owned: Dictionary)
+
+--- scripts/ui/farm_travel_panel.gd (1495 lines) ---
+  Signals: close_requested()
+  Consts/Enums: TAB_DEFS: Array = [ | ING_META: Array = [
+  Funcs (36): _ready(), _process(delta: float), _meta(), _wire_signals(), _schedule_refresh(), _do_deferred_refresh(), _build_ui(), open_with_context(ctx: Variant = {}, extra_ctx: String = ""), set_active_tab(idx: int), refresh_view(), _update_top_resource_and_weather(), _build_farm_tab(meta: Node), _add_farm_plot_card(grid: GridContainer, meta: Node, pd: Dictionary, plot_defs_map: Dictionary, crops_map: Dictionary), _tick_farm_countdowns(), _build_crafting_tab(meta: Node), _add_blueprint_card(skill_id: String, cur_lv: int, bp: Dictionary), _build_special_candies_tab(meta: Node), _add_special_candy_card(meta: Node, sc: Dictionary, unlocked_map: Dictionary), _build_travel_tab(meta: Node), _add_active_trip_row(parent: VBoxContainer, trip: Dictionary, dest_by_id: Dictionary), _add_destination_card(grid: GridContainer, dd: Dictionary, sel_busy: bool), _add_postcard_tile(grid: GridContainer, pc: Dictionary, dest_by_id: Dictionary), _tick_trip_countdowns(), _get_crops_list(meta: Node), _get_crops_map(meta: Node), _get_plot_defs_map(meta: Node), _get_crafting_skill_defs(meta: Node), _get_special_candies_list(meta: Node), _get_destinations_list(meta: Node), _can_afford_materials(cost_ing: Dictionary, cost_cry: int), _format_materials_status(cost_ing: Dictionary, cost_cry: int), _ingredient_icon_name(id: String), _season_stamp_cn(s: String), _weather_stamp_cn(w: String), _make_progress_bar(val: float, max_val: float, fill_col: Color), _add_notice(msg: String)
+
+--- scripts/ui/juice_overlay.gd (758 lines) ---
+  Signals: goal_toast_clicked()
+  Consts/Enums: MAX_ACTIVE_PARTICLES: int = 64 | PILL_POP_COOLDOWN: float = 0.065
+  Funcs (30): _ready(), setup_hud_targets(
+	targets: Dictionary,
+	origin_resolver: Callable = Callable(), _input(event: InputEvent), _get_autoload(autoload_name: String), _connect_signals(), _on_game_loaded(), _on_currency_changed(_currency_id: String), sync_currency_counters(instant: bool = false), _process(delta: float), _update_currency_counters(delta: float), _apply_counter_labels(), _is_modal_open(), _on_candy_produced(station_uid: String, _candy_id: String, _amount: BigNumber, world_pos: Vector2), _on_reward_granted(rewards: Array, source: String), spawn_burst(currency_type: String, from_screen_pos: Vector2, count: int = 5), _get_target_center(key: String), _update_particles_and_rings(delta: float), _on_particle_arrived(kind: String, pos: Vector2), _pulse_target_pill(kind: String), _draw(), _trail_color_for(kind: String), _draw_currency_vector(kind: String, pos: Vector2, r: float, rot: float), _build_goal_toast_view(), _snapshot_goal_baseline(), _on_quests_or_orders_updated(), _collect_claimable_goals(), get_claimable_goal_count(), show_goal_toast(goal_name: String = ""), hide_goal_toast(), _on_goal_toast_pressed()
+
+--- scripts/ui/main_controller.gd (1486 lines) ---
+  Consts/Enums: WORLD_SCENE_PATH: String = "res://scenes/tower/candy_tower_world.tscn" | PANEL_SCENES: Dictionary = { | DOCK_ITEMS: Array = [
+  Funcs (44): _ready(), _process(delta: float), _mount_tower_world(), _build_top_hud(), _add_currency_pill(parent: HBoxContainer, kind: String, init_text: String, bg: Color, title_hint: String), _make_env_segment(label_text: String), _build_event_indicator_bar(), _build_meta_quick_ribbon(), _build_toast_banner(), _build_bottom_dock(), _mount_juice_overlay(), _mount_onboarding_guidance(), _is_modal_currently_open(), _resolve_station_screen_pos(station_uid: String, fallback_world_pos: Vector2), _resolve_onboarding_target_rect(target_key: String), _wire_signals(), _refresh_hud(instant_counters: bool = false), _refresh_meta_badge_dots(), _sync_audio_toggle_from_manager(), _on_audio_toggle_pressed(), _refresh_time_weather_pills(), _refresh_event_bubbles(), _event_icon_for(key: String), show_toast(text_msg: String), _on_reward_granted(rewards: Array, source: String), _on_cycle_season_pressed(), _on_cycle_weather_pressed(), _on_cycle_time_pressed(), _on_dock_button_pressed(dock_id: String), _set_side_hud_visible(show_hud: bool), open_panel(panel_key: String, dock_id: String = "", subtab: int = 0, context_uid: String = ""), _get_or_instantiate_panel(panel_key: String), close_modal(instant: bool = false), _update_dock_highlights(), _on_backdrop_gui_input(event: InputEvent), _on_open_room_requested(bunny_uid: String), _on_open_photo_requested(bunny_uid: String), _on_meta_navigate_requested(nav_key: String), _on_piggy_bank_pressed(), _show_piggy_bank_popup(), _check_offline_report(), _show_offline_earnings_popup(rep: Dictionary, rollback: bool, elapsed: float, gold_val: Variant), _create_popup_backdrop(), _center_control(ctrl: Control)
+
+--- scripts/ui/onboarding_guidance.gd (417 lines) ---
+  Signals: onboarding_completed()
+  Consts/Enums: STEPS: Array = [
+  Funcs (19): _ready(), setup(target_resolver: Callable = Callable(), evaluate_and_start(), _get_autoload(autoload_name: String), _should_show_onboarding(), set_suppressed(suppressed: bool), dismiss(persist: bool = true), _update_visibility(animate_in: bool), _build_banner_card(), _sync_step_ui(), _on_next_pressed(), _on_skip_pressed(), _process(delta: float), _resolve_target_rect(target_key: String), _draw(), _draw_pointer_arrow_down(tip: Vector2), _draw_pointer_arrow_up(tip: Vector2), _draw_pointer_arrow_left(tip: Vector2), _draw_sticker_polygon(pts: PackedVector2Array)
+
+--- scripts/ui/quests_orders_panel.gd (1128 lines) ---
+  Signals: close_requested(), navigate_requested(panel_key: String)
+  Consts/Enums: TAB_DEFS: Array = [ | CHAPTER_QUOTES: Array = [
+  Funcs (28): _ready(), _process(delta: float), _meta(), _wire_signals(), _schedule_refresh(), _do_deferred_refresh(), _build_ui(), open_with_context(ctx: Variant = {}, _extra_ctx: String = ""), set_active_tab(idx: int), refresh_view(), _build_chapter_tab(meta: Node), _add_chapter_task_card(meta: Node, td: Dictionary, order_num: int), _lookup_chapter_quote(meta: Node, ch_num: int), _build_orders_tab(meta: Node), _add_order_card(od: Dictionary, accent: Color), _compute_order_gold_preview(od: Dictionary, cash_mins: float), _tick_order_countdowns(), _build_daily_tab(meta: Node), _add_daily_goal_row(gd: Dictionary), _build_achievements_tab(meta: Node), _add_achievement_row(ad: Dictionary), _make_styled_progress_bar(val: float, max_val: float, fill_col: Color), _add_empty_notice(msg: String), _fmt_num(v: float), _format_rewards(rewards_v: Variant), _format_rewards_compact(rewards_v: Variant), _format_single_reward(r: Dictionary), _ingredient_cn(id: String)
+
+--- scripts/ui/ui_theme_factory.gd (673 lines) ---
+  Consts/Enums: COCOA := Color("#6D4C3D") | COCOA_DARK := Color("#5C3D2E") | COCOA_SOFT := Color("#8F6D5C") | CREAM := Color("#FFF7EA") | CREAM_ALT := Color("#FBF3E0") | CREAM_DEEP := Color("#F2E4CC") | MINT := Color("#DCECE5") | MINT_DARK := Color("#B8D9CB") | PINK := Color("#FAD4E2") | PINK_BRIGHT := Color("#F9B8CE") | PINK_DEEP := Color("#F28FB0") | CARAMEL := Color("#D6A577") | CARAMEL_DEEP := Color("#B88456") | STAR_YELLOW := Color("#FFE28A") | STAR_GOLD := Color("#F8C95A")
+  Funcs (0): 
+
+--- scripts/ui/wardrobe_season_shop_panel.gd (1430 lines) ---
+  Signals: close_requested()
+  Consts/Enums: TAB_DEFS: Array = [ | SLOT_FILTERS: Array = [ | SEASON_PILLS: Array = [
+  Funcs (28): _ready(), _process(delta: float), _meta(), _wire_signals(), _schedule_refresh(), _do_deferred_refresh(), _build_ui(), open_with_context(ctx: Variant = {}, extra_ctx: String = ""), set_active_tab(idx: int), refresh_view(), _update_wallet_strip(), _build_wardrobe_tab(meta: Node), _add_costume_piece_card(grid: GridContainer, pd: Dictionary, owned_map: Dictionary, set_names: Dictionary, sel_bunny: Dictionary), _build_season_tab(meta: Node), _add_season_tier_row(td: Dictionary, cur_lv: int, prem_on: bool, claimed_free: Dictionary, claimed_prem: Dictionary), _build_caravan_tab(meta: Node), _add_caravan_offer_card(grid: GridContainer, idx: int, od: Dictionary), _tick_caravan_timer(), _build_monetization_tab(meta: Node), _tick_abundance_jar(), _slot_cn(s: String), _slot_to_bunny_equip_key(s: String), _format_cost(cost_type: String, amt: int), _format_rewards_short(rew_v: Variant), _format_rewards_list(rew_v: Variant), _fmt_one_rew(r: Dictionary), _make_progress_bar(val: float, max_val: float, fill_col: Color), _add_notice(msg: String)

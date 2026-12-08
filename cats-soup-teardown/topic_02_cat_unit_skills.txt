@@ -1,0 +1,713 @@
+=== 02_cat_unit_skills (206 types) ===
+
+[class] AquariumCat : UnityEngine.MonoBehaviour
+  Fields: CatIndex, onAnimationEventAction
+  Methods: SetAnimationEvent(_callback), RaiseAnimationEvent(isStart), AnimEvent_CloseCatEyes(), AnimEvent_ReOpenCatEyes(), PropTool_To_Unit(speed), PropTool_To_Prop(speed), pt_A_desk01_full(val), pt_A_scratcher_full(val)
+
+[class] AsyncUnitSource : System.Object
+  Fields: source
+  Methods: GetResult(token), GetStatus(token), OnCompleted(continuation, state, token), UnsafeGetStatus(), Cysharp.Threading.Tasks.IUniTaskSource.GetResult(token)
+
+[class] Birthday3rdCarpet : .GuestObject
+  Fields: anims, headBone
+  Methods: InitObject(), SetEnableObject(), SetScale(moveRand)
+
+[class] Butterfly : UnityEngine.MonoBehaviour
+  Fields: pt_Loop, pt_End
+  Methods: Awake(), Init(), ButterflyEvent(), IsLoop(), IsEnd(), ShowParticle(end)
+
+[class] ButtonFeedCuisine : UnityEngine.MonoBehaviour
+  Fields: feedCuisine, catTypeAsset
+  Methods: UpdateCuisine(fdCuisine, param), MinusCuisine(), UpdateView()
+
+[class] CanceledUniTaskCache`1 : System.Object
+  Fields: Task
+
+[class] CardGameStarSlotData : System.Object
+  Fields: id, cardGameConfigIndex
+
+[class] CatPlayToy : System.Object
+  Fields: btn, icon
+
+[class] CatSwapSortType : System.Object
+  Fields: btn, select
+
+[class] CatalogData : System.Object
+  Fields: _assetIndex, _subType
+  Methods: UpdateData(id, subType)
+
+[class] CategoryToggle : System.Object
+  Fields: button, activeCheck
+
+[class] CtxUnit : System.Object
+  Fields: time, obj
+
+[class] DateTimeAssetStartToEnd2 : .BaseDateTimeAssetParam
+  Fields: _end2Day
+  Methods: GetEndTime(), IsActiveDate(curDate)
+
+[class] EachMagnetBoardData : System.Object
+  Fields: boardIndex, magnetList, themeID
+  Methods: UpdateData(msgData), GetMagnetData(index), RemoveMagnetData(index)
+
+[class] Entity_CatGift : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_CatType : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_Equip : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index, typeKind), FindAllByNotIndex(eventType, notIndex), Find(index)
+
+[class] Entity_EquipSet : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_EquipUp : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_Equip_Featured : UnityEngine.ScriptableObject
+  Fields: list, catGroupDatas
+  Methods: GetDatasByCatType(cat_type, excludeIndex)
+
+[class] Entity_Magnet : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_MagnetBoard : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_PetCatReward : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_ShopSouvenir : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_SouvenirPackage : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_ThemeMagnet : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_TourSouvenir : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] Entity_TravelDestination : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: IsShowByType(type, currTime), Find(index)
+
+[class] Entity_TravelItem : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: FindAllByKType(kType), Find(index)
+
+[class] Entity_TravelPictureInfo : UnityEngine.ScriptableObject
+  Fields: list
+
+[class] Entity_UnitHeart : UnityEngine.ScriptableObject
+  Fields: list
+  Methods: Find(index)
+
+[class] EquipData : System.Object
+  Fields: _assetIndex, _exp, _maxExp, _level, _type
+  Methods: UpdateData(eData), IsActive(), IsUpgrade()
+
+[class] InGame_SubGame_01_Butterfly : .InGame_SubGameBase
+  Fields: TotalTime, SpawnInterval, SpecialButterflyLifeMs, PhaseLifeMs, settingData, readyStateCountObjs, playArea, playAreaBounds, butterflyPrefab, scoreLabel, timerLabel, timerNormalColor, timerUrgentColor, transGameOver, Subgame_01_Catch, butterflyHalfSize, _gameIncludesSpecialButterfly, _specialButterflySpawned, _phase2SpawnScheduleCursor, _score, _timeLeft, _elapsed, _isPlaying, _timerCo, _spawnCo, _readyCo, _butterflyPool, _poolRoot
+  Methods: Awake(), OnDisable(), InitGame(), ReadyGame(), CoReady(), StartGame(), CoTimer(), CoSpawnLoop(), CoSpawnDelayed(delay, lifeMs, phaseIndex, phase2SpawnScheduleIndex), ResetSpecialButterflyPlan(), RollButterflyType(phaseIndex, phase2SpawnScheduleIndex), PickSpecialButterflyTypeExcludingCollected(), RentButterfly(), ReleaseButterfly(obj), GetPhaseIndex(elapsed), RollSpawnCountForPhase(phaseIndex), GetSpawnCountRangeForPhase(phaseIndex, minCount, maxCount), GetSpawnBounds(minX, maxX, minY, maxY), ClearPlayArea(), DestroyRemainingButterflies(), UpdateHud(), SetTimerVisual(urgent), OnCatchButterfly(obj), EndGame(), StopGameInternal(), ExitGame()
+
+[class] KittyRestAnimationListener : .AnimationListener
+  Fields: txtParticle, audioSource
+  Methods: Awake(), OnEvent(unit, value), OnPlaySound()
+
+[class] MagnetBoardCat : System.Object
+  Fields: Cat, SlotIndex, CatIndex, IsKitty
+
+[class] MagnetBoardData : System.Object
+  Fields: magnetList, deployCatList, themeID, themeList, boardDataVersion, boardList
+  Methods: Clear(), MigrationMagnetBoard(), GetMagnetList(index), GetMagnetBoardMax(), GetDeployedMagnetCount(), AddMagnet(index, data), RemoveMagnet(index, data), RemoveMagnetByIndex(index, magnetIndex), RemoveMagnetFromBoardAll(index), DeployCat(_catID), RemoveDeployCat(_catID), CheckDeployCat(_catID), SetBoardTheme(boardIndex, _themeID), GetTheme(index), AddTheme(_themeID), AddBoard(index), InBoardLocked(index), GetMagnetBoardData(boardIndex)
+
+[class] MagnetData : System.Object
+  Fields: index, _magnetID, _pos, _dir, _lock, _deployedTime, _boardIndex
+  Methods: UpdateData(msgData)
+
+[class] MagnetInvenData : System.Object
+  Fields: magnetID, isBoard, index, isNew
+  Methods: UpdateData(msgData)
+
+[class] MagnetTheme : System.Object
+  Fields: ThemeId, ltThemeObjs
+
+[class] MyFeedCuisine : System.Object
+  Fields: id, cuisineInstanceId, feedType, skillValue, heartValue, count, type, like
+
+[struct] Particle_StartColor_Change : System.ValueType
+  Fields: ParticleSystem, Change_StartColors
+
+[class] Pet : UnityEngine.MonoBehaviour
+  Fields: miniRoom_Diff, rangeX, minY, maxY, rotationSpeed, moveSpeed, rndRotation, type, _line_StartTrans, _line_EndTrans, m_ID, m_MoveType, curType, target, targetBody, arroundPos, line, orbits, isRoom, isKitty, _scaleDiff, renderers, targetRot, oldPosFactor, dir
+  Methods: Awake(), SetScale(scale, isKitty), SetTarget(_trans, _type, _isRoom), RefreshTargetDirectly(), MakeLine(_isRoom, hideLine), SetOrbitsPos(isRoom), SetAroundPos(), SetAroundPosRoom(), GetRandWait(), SpriteSpecialMotion(), OnBecameInvisible(), OnBecameVisible(), AddLineRenderQueue(queue), ResetPosition(), OnDestroy(), Update(), Show(), Hide(), PictureFix(isRight), HideLine(), ShowLine()
+
+[class] Pet_Ground : UnityEngine.MonoBehaviour
+  Fields: myTransform, _myAnim, pt_impact, pt_move, pt_day, pt_night, targetRot, myAgent, tex_normal, tex_alt, rndMotionRate, rndMotionDuration, runInRoomDuration, myRenderer, petDir, altTexCor, moveFieldCor, moveRootCor, pet_special_ani_duration, pet_special_wait, animFadeFactor, petType, idleRotation, targetUnit, moveOn, isNight
+  Methods: Awake(), OnDestroy(), SetTarget(_unit), SetPetDir(dir), SetTargetRoom(_body, isLeft), SetDestination(_pos), GetWorkAroundPos(), SetAltToNormal(motionAction), SetAroundPos(), SetAltTex(), SetAroundPosRoom(), CheckArriveDestination(), GetRandWait(), GetDuration(_index), OffAllEnvironmentParticle(), Update(), LateUpdate(), CheckEnvironmentParticlePlay()
+
+[class] Pet_InUI : UnityEngine.MonoBehaviour
+  Fields: myAnim, pt_impact, tex_normal, tex_alt, rndMotionRate, rndMotionDuration, myRenderer, _setAltTexCoroutine, _setAltToNormalCoroutine
+  Methods: Awake(), OnEnable(), OnDisable(), SetAltTex(), SetAltToNormal(), GetRandWait(), GetDuration(_index), StopScriptAllCoroutine()
+
+[class] RenameHelper : System.Object
+  Fields: _popupRename, _inputRename, _lbRename
+  Methods: Init(popupRename, inputRename, lbRename), ShowPopup(), HidePopup(), SubmitChangeName(), GetCdTime(), GetConfirmWarningTime(), CheckIllegalWord(txt)
+
+[class] SamplePet : UnityEngine.MonoBehaviour
+  Fields: myTransform, myAnim, pt_impact, pt_move, tex_normal, tex_alt, rndMotionRate, rndMotionDuration, runInRoomDuration, myRenderer
+  Methods: Awake(), OnEnable(), GetDuration(_index), GetRandWait(), SetAltTex(), SetAroundPosRoom()
+
+[class] SelectCatEntry : System.Object
+  Fields: CatTypeId, UnitIndex, Unit
+
+[class] SubGameButterfly : UnityEngine.MonoBehaviour
+  Fields: CatchReleaseDelayNormal, CatchReleaseDelaySpecial, wingSprites, wingTextures, leftWing, rightWing, btn, pt_catch, pt_catchSpecial, pt_special, _owner, _state, _wingSeq, _moveTween, _fadeTween, _lifeCo, _delayedMoveCo, _catchFinishCo, _tintAlphaTargets, _currentType
+  Methods: OnDestroy(), Setup(owner, lifetimeMs, move, minX, maxX, minY, maxY, butterflyType), PrepareVisualForSpawn(), ApplyButterflyType(type), SetSpecialParticleForType(type), EnableTintTextures(on), SetButtonInteractable(on), CollectAlphaFadeTargets(), FadeTintAlphaTo(endAlpha, duration, onComplete), StartWingFlutter(), CoStartMove(delay, durationSec, targetX, targetY), CoLife(lifetimeMs), OnCatch(), CoCatchFinish(delaySeconds), DespawnImmediate(), ResetForPool(), PlayCatchEffectForCurrentType(), KillTweens()
+
+[class] SubGameData_01_Butterfly : UnityEngine.ScriptableObject
+  Fields: Phase1_MinSpawnCount, Phase1_MaxSpawnCount, Phase2_MinSpawnCount, Phase2_MaxSpawnCount, Phase3_MinSpawnCount, Phase3_MaxSpawnCount
+
+[class] Tower_Unit : .Unit
+
+[class] Tower_Units : System.Object
+  Fields: Manager [prop], UserData [prop], DB [prop], Stage [prop], UnitFactory, Units, _woringUnitCoroutine, ValidCells, _validCellsRandom, InteractionPoints
+  Methods: SetModule(manager, db, towerUserData, stage), SuhuffleCells(list), Remake(), SetInteractionPoints(), StopAllUnitWorking(), OnUpdate(), IsValidInterationPoint(InteractionPoint, maxPosition, infos), MoveCat(unit, destPos, needLook, lookDirection, firstMovePos, isInteracting, checkStop, backUpPos), WorkUnit(_unitData, spawnCellX, spawnCellY), CreateUnit(_unitData, spawnCellX, spawnCellY), Teleport(unit, cellX, cellY), HideCats(hideCat), GetUnitByIndex(index), CleanUp()
+
+[class] TravelPhotoData : System.Object
+  Fields: _index, _kittyId, _kittyType, _travelDestination, _equipSlot, _posIndex, _petIndex, _petPos, _getTime, _likeTime, _createTime, _samplePos
+  Methods: OverWrite(data), UpdateData(msgData)
+
+[class] TravelRewardInfo : System.Object
+  Fields: atlas, sprName
+
+[class] TrifleServiceUnit : System.Object
+  Fields: jsMsg
+
+[class] UI_Butterfly : .UI_NpcGift
+  Methods: Awake(), OnStartUI(), ShowUI(), AfterReward(viewAds, extData), UIOn_ClickAds(), UIOn_ClickNormal(), SetText(), RefreshUI(), AddButterflyPoint()
+
+[class] UI_ButterflyCountPopup : UnityEngine.MonoBehaviour
+  Fields: btn_Minus, btn_Plus, lb_Count, lb_Cost, icon, lb_title, lb_context, useCount, _minCount, _maxCount, _isSetting, _shopAsset
+  Methods: Setting(shopAsset, shopKind, minCount, maxCount), ResetCount(minCount, maxCount), SetQuantity(count), SetCost(), Click_Count_Up(), Click_Count_Down(), Click_Count_Max(), Click_Count_Min(), OnClickOk(), OnClickCancel(), OnClose()
+
+[class] UI_ButterflyShop : UnityEngine.MonoBehaviour
+  Fields: item, scrollView, m_BottomLine, tabs, dicList, curList, haveGoods, goodsBg, maxItemCount, slotCount, column, wrapContent, shopKind, m_ScrollDefaultPos, m_ScrollDefaultSize, SizeDiff, posDiff
+  Methods: Awake(), OnStartUI(), Jump(forceJump, _shopKind), OnCloseUI(), OnTab(), SetShopKind(kind, tabChange), BuyNow(), SetSampleBody(), SetPriceText(), SetItemData(go, wrapIndex, realIndex), SetSlotData(trans, index), ShowUI(), ViewScrollBar(), SetScrollSize(), GetShopData(), JudgeMaxCount(), RefreshUI(_continue), UIOn_MiniPopup(), Open_Guide(), Open_SouvenirShop(), OnBuyNowSuccess(shopAssetIndex)
+
+[class] UI_CatChange : UnityEngine.MonoBehaviour
+  Fields: wrapContent, set_banner, item, lb_title, targetUnit, lastCatTypeIndex, paramList, unitList, max, mode, onSelect, selectedUnitIndex
+  Methods: Awake(), InitAndReadyWrapContent(), OnStartUI(), ShowUI(), SetUnit(_unit, _mode, focusCatType, _onSelect, selectUnitType), SetUnits(units, focusUnitIndex, selectedUnitIndex, _onSelect), SetItemData(go, wrapIndex, realIndex), SetUnitItemData(trans, realIndex), ChangeNow()
+
+[class] UI_CatChangeConfirm : UnityEngine.MonoBehaviour
+  Fields: isConfirm, targetUnit, dummyUnit, _catTypeParamList, _targetUnitCatTypeParam, _previewCatTypeParam, equipItems, _ConfirmPopupTrans, _TwiceConfirmPopupTrans, _switchLeftBtn, _switchRightBtn, _lb_catTypeName, selectItemIndex
+  Methods: Awake(), OnStartUI(), ShowUI(), OnCloseUI(), ShowCatPreview(), SetSortedCatTypeList(list), SetUnitAndAppearanceForAShot(unit, catType, isFindSelectItemIndex), UnEquipFromUnitDataForAShot(), SetDummyUnit(), RenewUnit(), OnClickConfirmBtn(), OnClickFinalConfirmBtn(), OnClickCancelBtn(), OnChangeCatAppearanceResponse(jsonMsg, reqJson), OnClickSwitchToBtn(dir), RefreshCatPreview(), SetPreviewCatTypeName(catType)
+
+[class] UI_CatPlay : UnityEngine.MonoBehaviour
+  Fields: catplayAnimator, catplayAnimator_Kitty, dragTarget, selectedToy, panelToyGuide, toyGuideList, selectedToyCollider, selectedToyEffect, toyRoot, toyList, intoTails, lb_Info, panelHeart, panelGauge, gauge, spr_gauge, lb_gauge, boundsSprite, paddingBounds, finalRoot, cover, pt_50, pt_100, panelCatRoot, set_playCats, panelReward, rewardIcon, lb_rewardAmount, panelRewardButtons, bt_ads, bt_normal, lb_bt_normal, spr_heart, lb_heart, mark_heart, panelFeed, fishObj, pt_txt_feed, feedStartRoot, normalSpeed, rewardType, rewardValue, gaugeCheck1, gaugeCheck2, gaugeCheck3, directionBonus, rewardAmount, m_ShowAdsButton, MAX_GAUGE, gaueValue, targetUnit, isKitty, keyDown, isDragging, gap, prevPosition, dragVelocity, dragSpeed, _curPlayState, _coResult, CatPos, mulPoint, _selectedToyIndex, _coFinalAnimation, Swipe_L, Swipe_R, Jump_L, Jump_R, Jump_F, FinalTrigger, Gauge_Normal, Gauge_70, _isMaxHeartLevel, _fishAsset, cats, _coGuide, _isSelectFav, coShowFish
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ShowUI(), SetUnit(_targetUnit), SetHeart(), RefreshGauge(), SetState(state), ClampToUIBounds(position), Update(), OnClickToy(idx), TriggerFinalAnimation(animator), PlayResult(), PlayGuide(), OnClickAds(), OnClickNormal(), RewardAds(), SetRewardButton(), AfterReward(viewAds), ShowAdsButton(), UpdateSampleBody(cat), SetCatParentTrans(isOn), GetSampleBody(), CreateNewSampleBody(isKitty), ViewCatBody_Acce_Pets(_sampleCat, _viewPet, _viewAcce, _viewHideAcce), SetFishObj(), AddFeedMissionValue(), StartFeed(viewAds), ShowFish(_moveTarget, _cheek), GetGoldReward(isMax)
+
+[class] UI_CatRateUp : .UI_RateUp
+  Fields: _lastUnit
+  Methods: InitConfig(), UIOn_Open(), RefreshSpecialUI(), SpecialClose()
+
+[class] UI_CatSwap : UnityEngine.MonoBehaviour
+  Fields: catSlot, m_WrapContent, currentUnit, icon_skill_og, icon_equip_og, btn_Select, lb_btnSelect, spr_btnSelect, tabs, empty_msg, searchInput, btnResetSearch, btnFilterOn, filterCount, btnSort, iconSort, panelSortType, btnCloseSortType, _sortTypes, _sortPanelBg, slotCount, column, _curUnit, _isKitty, _curFixedUnitId, max, units, kitty_units, _prevScrollPosition, menuTabIndex, fakeCoroutine, coUpdate, _originCatIndex, _onChangeUnit, _showSortType, _catSlots, setting
+  Methods: Awake(), OnSelectSortType(sortTypeIndex), RefreshSortTypeSelect(), RefreshIconSortScale(), RefreshSearchResetButton(), OnStartUI(), OnCloseUI(), SetUnit(unit, onChangeUnit), RefreshCurrentUnit(tex), ShowUI(_refresh), ApplySearch(list), PassesSearch(unit, search), ApplySort(list), GetMaxSkillLevel(unit), ApplyFilter(source), PassesFilter(unit, filterType), StartScroll(_isContinue), UpdateCoroutine(), SetItemData(go, wrapIndex, realIndex), SetSlotData(trans, index), OnMenuTab(), SelectUnit(), RefreshSlots(), RefreshSelectButton(), ShowSkill(set_skill, _unit), ShowHeart(_setTrans, _unit), UIOn_SkillInfo(), OnClick_Select(), OnSubmit_Search(), OnClick_Filter(), SetFilterCount()
+
+[class] UI_CatSwap_filter : UnityEngine.MonoBehaviour
+  Fields: uiToggles, clearFilter, btnYes, btnNo, beforeSelectedFilter, curSelectedFilter, returnFunc, bClickYes
+  Methods: OnStartUI(), OnCloseUI(), SetData(selectedFilter, callBack), SetUI(), OnValueChange(idx)
+
+[class] UI_DeployCat : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, labelCatCounts, labelEmptyMsg, tabs, titleTrans, lb_subTitle, _scrollView, unitCount, units, kitty_units, coUpdate, setting, fakeCoroutines, onDeployCatAction, onCloseAction, useType, lastMenuIndex, menuTabIndex
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ShowUI(_refresh), StartScroll(_isContinue), UpdateCoroutine(), SetCallback(onDeployCat, onClose, useType), OnDeployCat(_catIndex), OnCancelDeployCat(_catIndex), SetItemData(go, wrapIndex, realIndex), IsDeploy(unitData), OnMenuTab(), RefreshDeployCat()
+
+[class] UI_EnterCatTower : UnityEngine.MonoBehaviour
+  Fields: enterDoor_og, enterDoor, bt_open, doorAnim, doorInnerAnim, set_extUI, set_room, set_innerBg, set_core, isInside, showing, bAutoOpen, lb_openTips, _actionDone, _openTips
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetData(bAutoOpen, bAutoPropShop, action, openTips), GoInside(), GoOut(), OpenDoor(), CloseAction()
+
+[class] UI_EquipInven : UnityEngine.MonoBehaviour
+  Fields: Tab_Width, Tab_Width_Kitty, TabSize, item, wrapContent, lb_noItem, slide0, tabs, onkeyWrapContent, onekeyItem, slide1, slotCount, typeIndex, colume, _sampleBody_Pos, _sampleKittyBody_Pos, matTextureGrayOn, matTextureGrayOff, panelStorageBtns, btnStorages, _prevScrollPosition, _showList, _curMode, _storageIndex, ltEquipSet, curEquipIndex, tutorialAssetIndex, targetUnit, slotIndex, continueScroll, isKitty
+  Methods: Awake(), OnStartUI(), SetTutorialAssetIndex(tutorialIndex), ShowUI(moveSampleBody, focusAssetIndex), OnTab(), JudgeMaxCount(), SetPrecScrollPos(index), OnCloseUI(), SetUnit(_unit, s_Index, mode), SetSlotIndex(s_Index, noExcute), SetSizeTabs(tabs, viewCount), SetItemData(go, wrapIndex, realIndex), UIOn_PopupDetail(), UIOn_PopupDetail_Storage(), OnClickStorageButton(index), SetSizeTabs_OnlyFriend(tabs), RefreshStorageButtons(), ResetUnitListScroll(), UpdateUI(), UpdateEquipSet(), ScrollToView(), SetOneKeyEquipItemData(go, wrapIndex, realIndex), JudgeEquipSetMaxCount(update), CheckPutOnEquipSet(_equipSetAsset), sortEquipSet(a, b), CollectComplete(_equipSetAsset), OnClickOnekeyEquip()
+
+[class] UI_EquipOneKeyConfirm : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, ltEquip, targetId, equipSetId
+  Methods: Awake(), SetAssets(_targetCatId, _equipSetId, _ltEquip), OnStartUI(), SetItemData(go, wrapIndex, realIndex), OnClickYes(), OnClickNo(), OnCloseUI()
+
+[class] UI_EventTravel : UnityEngine.MonoBehaviour
+  Fields: freeBtn, adsBtn, cherryblossomCount, remainTimeLabelTotal, m_Label_Title, m_Label_Photo, m_Tex_Photo, book, panel_gameBoard, bt_Trip, txt_NotBuildKittyHome, panel_dots, panel_photo, panel_repeat, panel_album, panel_lock, panel_reward, trans_effect, panel_pieces, trans_slots, trans_round, btn_RepeatRefresh, set_purchase_daily, curSlotList, seasonTimeAsset, destination, completeReward, rollDiceCoroutine, timeFlowCoroutine, curEventData, eventIndex, isCreateDone, m_DestinationIndexs, curIndex, isFreeClick, isAdsClick, readyAdsOn, lastTargetTime, free_btn_num, ads_btn_num, isEnableToday, lock_panel, onlyUseShop, ChapterFormat, _lastDotCount, _lastTexName, remainSecond, nextTime, bt_make, bt_ads, bt_free, showGuideOn
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ShowGameButton(), SetRollCoroutine(start, index, free, extData), RollDice(index, free), ShowEffect_IfOpenDestination(rewardType, destIndex), ResetLock(), CheckRollDice(useAds), Initialize(), SetCurrentData(index, forced), GetLevelSlotList(index), SetSlotData(), GetSlotReward(), ShowUI(_continue), ChangeChapter(next), PrevChapter(), NextChapter(), ShowBook(), CheckRepeatButton(), ShowPhoto(), ShowComplete(), ShowSlotItems(), CheckForceRepeat(rewardCount), SetSlot(index), UIOn_Reward(), UIOn_ItemPopup(rewardType, rewardIndex), Refresh_Repeat(), Refresh_Repeat_Inner(), Set_EventItemCount(), RefreshUI(), GetPhotoReward(), UIOn_Make(), UIOn_Guide(), UIOn_Travel(), PurchaseDaily(), SetPurchaseButtons(), GetEventItemType(buttonIndex), SetRollButton(), CalculateNextTime(), SetFreeButtonText(), SetAdsButtonText(), ShowAdsButton(), TimeFlow(), SelectSlotGuide(), UIOn_Ads(), UIOn_Free(), RefreshMakeSetDot(), OnRewardEventPhoto(), OnRefreshRepeat(), OnReconnect()
+
+[class] UI_FatTypeCatChange : UnityEngine.MonoBehaviour
+  Fields: wrapContent, item, paramList, max, _curSelectChangeSelectTicketFatType, catType, targetUnit, callback
+  Methods: Awake(), OpenFatTypeCatChangeView(_unit, _fatType, _callback), ShowUI(), OnCloseView(), SetItemData(go, wrapIndex, realIndex), ChangeNow()
+
+[class] UI_FeedSubscribe : UnityEngine.MonoBehaviour
+  Fields: _wrapContent, item_og, bt_reward, bt_goto, rewardInfos, _bAddTouchEvent
+  Methods: Awake(), SetTouchEvent(add), OnStartUI(), OnCloseUI(), OnChangeTab(tab), SetGoto(active), ShowUI(), SetItemData(go, wrapIndex, realIndex), UIOn_MiniPopup(), UIOn_MiniPopUP(itemInfo), UIOn_GetReward(), UIOn_Goto(), OnFeedSubscribeStarted(), OnReceiveReward(), OnReportMiniGameStatus(), OnShowResultWithMinigame(), OnHideResultWithMinigame()
+
+[class] UI_FishUpgradePop : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, slotCount, colume, fishes, curFishpondId, unLockDisableInputCoroutine
+  Methods: Awake(), SetFishpond(index), OnStartUI(), ShowUI(), JudgeMaxCount(), OnCloseUI(), SetItemData(go, wrapIndex, realIndex), GetReviewList(fishpondId)
+
+[class] UI_Friend : UnityEngine.MonoBehaviour
+  Fields: wrapContent, wrapContentAddFriend, wrapContentReqFriend, tabs, tabTransforms, set_playerInfo, lb_ownCatCount, lb_mapSize, lb_workCount, bt_gotoUnits, set_userInfo, set_playerSearch, lb_referFriend, bt_refresh, lb_searchFriend, bt_cancelSearch, scrollView_add, set_friendNum, bt_getGift, lb_getCount, bt_sendGifts, lb_sendCount, list_friendItem, list_friendItem02, list_friendItem03, hasNoItemTexts, spr_bg, input_search, lb_inputSearch, slotIndex, lastSlotIndex, isEnableVisit, isFriendUnlocked, clickCount, clickTimeLimit, lastClickTime, Show_Intimacy_Pos, Hide_Intimacy_Pos, CONST_FRIEND_DATA_TYPE, CONST_ADD_FRIEND_DATA_TYPE, CONST_TEMP_USER_INFO_TYPE, CONST_REQ_FRIEND_DATA_TYPE, localPositionTemp, toggle, lb_disturbOn, Toggle_Label_Pos, toggle_Bg, toggle_Outline, toggle_Label, disturbOn, set_popupRename, _renameHelper, input_rename, lb_rename
+  Methods: Awake(), OnClick_GotoUnits(), OnClickWakeUp(go), OnStartUI(), OnCloseUI(), OnTab(), HidePage(), ShowPage(), ShowFriendPage(), UpdatePlayerInfo(), UpdateFriendList(), UpdateFriendCount(), SetItemData(go, wrapIndex, realIndex), ShowAddFriendPage(), SetAddFriendUI(normal), InitGetUerInfo(), UpdateGetUerInfo(isFind), SetItemDataWithAddFriend(go, wrapIndex, realIndex), UpdateAddFriendItem(go, playerData, type), ShowReqFriendPage(), UpdateReceiveFriend(), SetItemDataWithReqFriend(go, wrapIndex, realIndex), GetPlayerInfo(playerId, dataType), GetPlayerInfo(root), UIOn_Friend(), UIOn_Clean(), UIOn_Visit(), UIOn_Bestow(), UIOn_GetGift(), UIOn_SendGifts(), UIOn_Medal(), UIOn_PlayerInfo(), UIOn_AddFriendRequest(), UIOn_InputFocused(), MoveCursorToEnd(), UIOn_InputFocusLost(), UIOn_InputSubmit(), UIOn_InputChange(), UIOn_Refresh(), UIOn_Search(), UIOn_CancelSearch(), UIOn_AcceptFriendRequest(), UIOn_RejectFriendRequest(), CheckAllRedDot(), UpdateRedDotWithTab(tab, redDot), UpdateRedDotWithAvatarOrFrame(hasAvatar), UpdateRedDotWithMedal(hasMedal), UpdateRedDotWithGetGift(hasGift), UpdateGiftFriend(), UpdateGiftSendCount(), SetEmptyTips(index, visible), SetBtGiftsGrayState(), CheckReqFriendRedDot(), UIOn_AcceptAll(), UIOn_RejectAll(), OnActivateAvatar(), OnActivateAvatarFrame(), OnActivateMedal(), OnUpdateFriendData(hasChangeCount), OnReceiveGetFriends(), OnUpdateReqFriendData(), OnAddFriend(), OnGetUserInfoData(error), OnGetRecommendationsData(), OnUpdateCleanUserData(), OnUpdateSendGift(), OnUpdateGiftRedDot(), ScrollToView(), UIOn_DisturbToggle(), UpdateDisturbToggle(), OnChangeDisturb(), InitRenameComponent(), UIOn_ChangeName(), UIOn_PopupRenameUI(), UIOff_PopRenameUI(), OnChangeName(), ShowUnitsGuideOn()
+
+[class] UI_FurnitureShopCatalog : UnityEngine.MonoBehaviour
+  Fields: wrapContent, item, orderTrans, infoLabel, toggle, toggle_Thumb, toggle_Bg, toggle_Outline, toggle_Label, tabCount, asset_furniture, furniture_basic, slotCount, column, isBuy, coTimeFlow, showBasic, tutorial_f_Asset, furniture_TutorialView, Toggle_Label_Pos, slotIndex
+  Methods: Awake(), FindDataList(tabIndex, basic), GetDataList(), ToggleShowBasic(), SetToggle(), OnTabSub(), OnStartUI(), ShowUI(scrollContinue), SetItemData(go, wrapIndex, realIndex), BuyNow(), UIOn_MiniPopup(), CheckCatalogPurchase(count), JudgeMaxCount(), RefreshUI(), OnCloseUI(), TimeFlowRefresh(), BuyNowSuccess(furnitureId), BuyStockFurnitureSuccess(furnitureId), IsFree(furnitureId), GetBasicList(tabIndex), GetOtherList(tabIndex)
+
+[class] UI_GiftFriend : UnityEngine.MonoBehaviour
+  Fields: list_giftItem01, wrapContent, bt_getAll, lb_getCount, lb_noGifts, Show_Intimacy_Pos, Hide_Intimacy_Pos
+  Methods: Awake(), OnStartUI(), OnCloseUI(), ShowUI(isContinue), SetItemData(go, wrapIndex, realIndex), UIOn_Friend(), UIOn_GetGift(), UIOn_GetAllGift(), UpdateGiftLimit(), UpdateGiftRed(), OnUpdateAcceptGift(), OnUpdateBatchAcceptGift(), OnUpdateGiftData()
+
+[class] UI_GuideCatGift : UnityEngine.MonoBehaviour
+  Fields: Scroll_CommonItem_Count, Scroll_LimitedItem_Count, item_commonRewards_og, item_limitedReward_og, banner_Probability, probability_Grid, InactivePanel, ActivePanel, lb_title, guide_confirmBtn, guide_catGiftBtn, _commonRewards, _limitedRewards, _dropUpRewards, _wrapContent_CommonRewards, _wrapContent_LimitedRewards, _isFirstView, banner_Probability_new
+  Methods: Awake(), InitUI(), OnStartUI(), OnCloseUI(), ShowUI(guideView), SetProbability_Banner(), CheckDropUpRewards(), SetSampleBody(on, diff), SetCommonRewardScroll(go, wrapIndex, realIndex), SetCommonRewardItemData(trans, index), SetLimitedRewardItemData(go, wrapIndex, realIndex), ConfirmGuide(), ShowGuide(), UIOn_MiniPopup_CommonReward(), UIOn_MiniPopup_LimitedReward(), UIOn_MiniPopUP(asset), SetProbability_BannerNew()
+
+[class] UI_HeartInfo : UnityEngine.MonoBehaviour
+  Fields: set_current, set_next, set_maxLv, myUnit, isKitty
+  Methods: SetUnit(_unit), OnStartUI()
+
+[class] UI_KittyFriendRateUp : .UI_RateUp
+  Methods: InitConfig(), RefreshSpecialUI(), SpecialClose(), UIOn_Open()
+
+[class] UI_KittyHome : UnityEngine.MonoBehaviour
+  Fields: item, scrollView, m_BottomLine, dicItemList, curItemList, dicDestList, curDestList, root, root_sub1, root_sub2, set_ItemList, set_ItemEffect, set_Progress, set_TravelBtn, select_Panel, set_Album, bt_Share, set_Lock, bg_Lock, btn_Lock, txt_Lock, tabs, radios, radios2, maxItemCount, slotCount, column, wrapContent, btn_Info, kitty_TexList, txt_curPage, obj_changeKittyHome, ready_Panel, finish_Panel, btn_Travel, txt_Travel, panel_album_Ready, btn_Album_Ready, panel_album_lock, panel_album, panel_SideArrow, panel_listBtn, btn_likeSort, spr_likeSort, texture_deco1, texture_deco2, deco1_Texture, deco2_Texture, deco3_Texture, btn_ButterflyShop, btn_SouvenirShop, btn_MagnetBoard, obj_newMagnet, itemKind, destKind, _destIndex, menuIndex, selectMode, travelItems, selectItems, timeFlowCoroutine, destTexCoroutine, screenShotCoroutine, popupCoroutine, setAlbumImageCo, shareComplete, tabsType, tabs_radio1, tabs_radio2, land1, land2, m_ScrollDefaultPos, m_ScrollDefaultSize, SizeDiff, posDiff, loadAlbumTextureCoroutine, _bgTexture, _albumTexture, bg_Lock_DefaultColor, bg_Lock_EventColor ...(+14)
+  Methods: Awake(), InitRadios(), PrevCloseUI(), OnStartUI(), OnCloseUI(), OnTab(), OnRadio(), SetTabImage(), PrevKittyHome(), NextKittyHome(), ChangeWork(dirRight), Predicate(work), PrevAlbum(), NextAlbum(), ChangeAlbum(right), SetDestIndex(index), MergeTexture(_a, _b), GetBgTexture(destIndex, d_Asset, loadBack), GetNewAlbumTexture(pData, _endAction), SetNewAlbumImage(), SetNewAlbumImageCoroutine(), LoadAlbumTexture(pDataList), RefreshAlbumUI(deleteIdx), SetBuyButton(view, price), Add_EventDestination(), CalculateRect(widget), ReadWidget_Cor(), OnShareButton(), SetWork(_targetWork, guideId), ShowDestList(), SelectMode(), OpenItemInfo(assetIndex, tracelItemType), InitSelectItems(), CheckSelectItems(), SelectItem(), SelectItem_ByIndex(assetIndex), SetSeletItem_Inner(itemKind, assetIndex), ShowItemInfo(), SetSampleBody(), SetItemData(go, wrapIndex, realIndex), SetSlotData(trans, index), SetItemList(onlyCircle), SetProgress(complete), SetTravelButton(), TravelBtnAction(), WaitForNewDestination(isMaxPhotoCount, data, pData), CloseNewDestination(isMaxPhotoCount, data, pData), Overwrite_AlbumPopup(oldData, newData), SetDestMenu(destinationValue), ShowUI(), SetItemEffect(), GetItemData(), SetScrollSize(), GetDestData(), JudgeMaxCount(), TimeFlow(complete), SetAlbumReadyState(), SetAlbumShowState(destIndex), Open_Info(), Open_ButterflyShop(), Open_SouvenirShop(), Open_MagnetBoard(), Open_Album_Ready(), OnClick_likeSort(), OnReceiverTravelBtnAction(newPhotoIndex), CheckSelectPhoto(), CheckMaxPhotoData(), OnReceiveKittenTravel(), CheckPlatform(bShare), OnSaveButton(screenTex), SaveCoroutine(screenTex, startAction, stopAction), OnShareButtonImp(screenTex), ShareCoroutine(screenTex, startAction, stopAction), OnStartSaveButton(), OnTextureShot(uiSprite, complete), ReadWidgetTextureShot(uiSprite, complete), ShowShareButton(isLock), OnTypeTab(), UpdateTabType(), SetShareMoney() ...(+9)
+
+[class] UI_LoginName : UnityEngine.MonoBehaviour
+  Fields: lblAcountTitle, input, button_login, pop_server, bManualChooseServerMode, actionDoneChooseServer
+  Methods: Awake(), OnDestroy(), GetDefaultServer(), GetServerURL(value), StartLogin(), ManualChooseServer(actionDone), Confirm()
+
+[class] UI_MagnetBoard : UnityEngine.MonoBehaviour
+  Fields: selectMark, sprSelect, paddingSelectMark, sprBounds, paddingBounds, panelSetMenu, magnetRoot, magnetPrefab, zeroRoot, listHideUI, sprLock, uiAnchors, sprHideUI, set_title, lb_title, lb_titleSub, magnetNewMark, bt_guide, deployCatRoot, set_cats, catAniInterval, spr_bg, set_changeTheme, spr_curTheme, lb_curThemeName, icon_check, bt_select_theme, set_buy_theme, bt_buy_theme, icon_buy_lock, bt_prev_theme, bt_next_theme, ltThemeInfos, airplane_prefab, panel, introDelay, introDuration, introEase, bgs, texBoardStamp, texBoardStampRsc, bt_BoardLeft, bt_BoardRight, DeployCatDatas, selectedMagnet, deployDatas, cacheObjs, DeployCatList [prop], DeployCatPositions, _hideUICor, MoveAmount_Relative, MoveTime, _hideSide, _ui_moveTime, _currentMode, _selectThemeIdx, airplane, uiRoot, coIntro, airplaneTween, bWaitIntro, coPlayIdle, _curBoardIndex, _ownedBoardMax, _boardMax, keyDown, enableMove, gap, magnetTagPattern
+  Methods: Awake(), SetWaitIntro(isWait), OnStartUI(), OnCloseUI(), ShowMagnet(targetFocus), SetTitle(_isOn, _main, _sub), SetTitleOnOff(_isOn), SetMagnetNew(), Update(), SaveInfo(), SetSelectMagnet(_trans), SetSelectMarkPosition(), ShowSelectMark(_on), IsMagnetLocked(magnet), CaculateMagnetPos(selectPos), OnClick_BG(), OnClick_Keep(), OnClick_KeepAll(), OnClick_Lock(), OnClick_Rotate(), OnClick_Done(), OnClick_Exit(), OnClick_Inven(), OnClick_MenuHidden(), OnClick_Camera(), OnClick_ChangeTheme(), OnClick_Theme_PrevSelect(), OnClick_Theme_NextSelect(), OnClick_ThemeSelect(), OnClick_BuyTheme(), OnClick_DeployCat(), OnClick_Guide(), GetMaxNavigableBoardIndex(), IsBoardIndexLocked(index), IsCurrentBoardIndexLocked(), ApplyOpenBoardViewAfterIndexChange(), ApplyOpenBoardViewLight(), RefreshAfterBoardIndexChanged(previousBoardIndex, previousMode), OnClick_Left(), OnClick_Right(), OnDeployCat(_catIndex, _isDeploy), OnCloseDeployCat(), OnTakeScreenshotDone(), OnCloseMagnetInven(), SideUIControl(direct), SetHideUISprite(), StartSideUI(hideSide, startTime, direct), SetHideAllAnchorUI(_hideUI), SetHideAnchorUI(_index, _hideUI), ResetSlideUI(), ShowCat(), CoPlayIdle(anims), SetCatParentTrans(isOn), SetDeployCatPosition(_isOn, _index), GetSampleBody(index), CreateNewSampleBody(), UpdateSampleBody(index, cat), ViewCatBody_Acce_Pets(_sampleCat, _viewPet, _viewAcce, _viewHideAcce), CoLookAtMe(_catName), CoActionUpdate(), GetTargetCats(), GetRandomEmptyDeployData(), GetDeployInfo(findCatIndex), SetThemeUI(themeID), SetTheme(_id), CoIntroReveal(), GetFinalSize(), ApplyClip(region), SoundOnOff(isOff), SetBoardMode(), SetBoardUI(boardIndex), CheckBoardArrows(), IsMagnetTag(tag), ServerToRemoveAllRefreshUI(), ServerToLockMagnetRefreshUI(index), ServerToChangeCatRefreshUI(), OnChangeThemeComplete(), OnBuyBoardSuccess()
+
+[class] UI_MagnetInven : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, msg, tabs, magnetCountLabel, txt_title, tabDot, needSave, slotCount, colume, selectedTabIndex, _curBoardIndex, _msgLabel, PrevScrollPosition [prop], magnetInvenDatas, magnetDatas, _ui_MagnetBoard
+  Methods: Awake(), OnStartUI(), Set(curBoardIndex), GetMagnetType(id), GetMagnetRegion(id), GetMagnetMax(type), SortMagnetDatasForBoardTab(), CompareMagnetDataForBoardTab(a, b), ShowUI(_isFirst), JudgeMaxCount(), CheckReddot(), OnCloseUI(), SetItemData(go, wrapIndex, realIndex), UIOn_MagnetPopUP(), OnTab(), OnDisableTab()
+
+[class] UI_MagnetPopup : UnityEngine.MonoBehaviour
+  Fields: sprIcon, lb_title, lb_info, lb_sellInfo, lb_count, bt_sell, lb_sell, bt_deploy, bt_cancelDeploy, _closeCallback, _targetMagnetData, _targetMagnetInvenData, _magnetAsset, _curBoardIndex
+  Methods: OnStartUI(), OnCloseUI(), SetMagnet(curBoardIndex, magnetData, asset, callback), SetMagnet(curBoardIndex, magnetData, asset, callback), SetUI(asset), SellMagnet(), DeployBoard(), CancelDeploy()
+
+[class] UI_MiniPopup_Travel : UnityEngine.MonoBehaviour
+  Fields: lb_title, lb_info, grid_reward, reward_images
+  Methods: SetData(title, info, list)
+
+[class] UI_PreviewCat : UnityEngine.MonoBehaviour
+  Fields: lb_title, lb_desc, panelEventTag, trans_tags, panelBottomBox, spr_eventIcon, lb_eventTitle, panelWishState, wishOn, wishOff, panelWishlist, btn_wishlist, btn_deleteWishlist, btn_shortcut, bg_shortcut, lb_shortcut, _dummyUnit, _equip_Asset, _previewCat, _previewKittyCat, _previewCatRoot, _rewardType, _rewardValue, _purchaseLinkType, _closeCallback, Default_SampleBody_Scale
+  Methods: Awake(), CheckPreviewCat(), HidePreviewCat(), OnStartUI(), SetEquip(), OnCloseUI(), Set(rewardType, rewardValue, plType, closeCallback), SetEventTitle(rewardType, rewardValue), SetSampleCat(body, _pos, _rot, _animOn, _childRot, _worldPos, _showPet), SetWishlist(), ShowWishlistButton(isShow), OnClick_Wishlist(isAdd), OnClick_Shortcut()
+
+[class] UI_ShowCat : UnityEngine.MonoBehaviour
+  Fields: pt_impact, pt_impactEx, pt_catStar, set_skill, lb_story, tree_og, set_summon_og, set_summon, set_sky, grass, icon_skill_og, bt_skip, trees, startScale, targetScale, originBallPos, gradient, coShow, ball, curve, pt_showSkill, pt_txt_list, myUnit, unitIndexId, bg_black
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetUnit(_unit), CatScale(), Show(), TestShow(), ShowSkill(), ShowStory(), Skip(), UIOn_SkillInfo(), OnReconnect()
+
+[class] UI_SkillInfo : UnityEngine.MonoBehaviour
+  Fields: bg, btn_unit, myTransform, myUnit, leveLInfo, bt_cat, ptShine, tutorialStep, tutorialCoroutine, isTutorialMode
+  Methods: Awake(), SetSkill(_unit, _assetIndex, _level, _isGray, isTigger, forceOffActiveInfo), UIOn_Units(), OnStartUI(), OnCloseUI(), CheckTutorial(), TutorialFlow(), StopTutorialFlow(), ShowTutorialMessageStep1(), ShowTutorialMessageStep2(), UpdateLevelSkillInfo(view_ActiveInfo, starLevel, isTigger), ShowSkillInfoGuideOn()
+
+[class] UI_SouvenirShop : UnityEngine.MonoBehaviour
+  Fields: item, scrollView, tabs, dicList, curList, haveGoods, maxItemCount, slotCount, column, wrapContent, shopKind, m_ScrollDefaultPos, m_ScrollDefaultSize, SizeDiff, posDiff
+  Methods: Awake(), OnStartUI(), Jump(forceJump, _shopKind), OnCloseUI(), OnRadio(), SetTabImage(), SetShopKind(kind, tabChange), BuyNow(), SetPriceText(), SetItemData(go, wrapIndex, realIndex), SetSlotData(trans, index), ShowUI(), ViewScrollBar(), SetScrollSize(), GetShopData(), JudgeMaxCount(), RefreshUI(_continue), UIOn_MiniPopup(), Open_Guide(), Open_ButterflyShop()
+
+[class] UI_TourLevelUpgrade : UnityEngine.MonoBehaviour
+  Fields: lb_desc, tourLvAsset
+  Methods: SetData(levIndex), OnStartUI()
+
+[class] UI_TourSouvenir : UnityEngine.MonoBehaviour
+  Fields: STORY_COLUME, storyUI, storyItem, storyWrapContent, maxItemCount, storySubIconItem, dicStory, ltStoryAsset, ltStorySeason, SOUVENIR_COLUME, souvenirUI, souvenirItem, souvenirWrapContent, dicSouvenirSeason, bt_tab1, bt_tab2, popupList, tabs, ltSouvenirSeason, ltSouvenirAsset, titleHeight, goodsHeight, souvenirHeight, slotIndex, isOpenTabSouvenir, isOpenTabStory, choseSeason
+  Methods: Awake(), OnStartUI(), OnTab(), InitializeSouvenir(), InitializeStory(), InitPoplist(), ShowUI(), OnClickPoplistSelectItem(), InitStoryPoplist(), OnClickStoryPopupListSelectItem(selectText), JudgeStoryMaxCount(), SetStoryItemData(go, wrapIndex, realIndex), SetItemView(item, storyAsset), StorySort(a, b), OnClickStory(), SetSubItemData(go, wrapIndex, realIndex), OnClickStorySouvenir(), GetSubWrapContentByData(go), InitSouvenirPoplist(), OnClickSouvenirPopupListSelectItem(selectText), JudgeSouvenirMaxCount(), SetSouvenirItemData(go, wrapIndex, realIndex), SouvenirSort(a, b), SetSouvenirItem(itemView, souvenirAsset), OnClickSouvenir(), GetSeasonName(seasonId), OnCloseUI(), ResetSouvenirIsNewToLocal(), ResetStoryIsNewToLocal(), CheckRedDotNode(), RefreshStoryItemView(storyId)
+
+[class] UI_TourSouvenirDetail : UnityEngine.MonoBehaviour
+  Fields: lb_title, icon, lb_level, pro_exp, lb_exp, lb_info, icon_tourSkill, lb_tourSkillDesc, iconBg, curSouvenirId
+  Methods: setData(_souvenirId), OnStartUI()
+
+[class] UI_TourSouvenirRateUp : .UI_RateUp
+  Methods: InitConfig(), UIOn_Open(), RefreshSpecialUI(), SpecialClose()
+
+[class] UI_TourTaskCat : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, rewardItem, rewardWrapContent, spr_skillIcon, lb_skillAdd, spr_catIcon, lb_tourCatNum, bt_OneKey, bt_Ok, lb_msg, tabMark, lb_cat, lb_score, curTourAssetIndex, curTaskId, curTourTaskInfoData, assetTourTask, ltAllTaskCat, ltTaskCat, slotCount, slotIndex, TabMaskPosx, ltCatChose, ltTourReward, fakeCoroutine, setting, max, coUpdate, maxCatNum, isShowAll
+  Methods: Awake(), SetData(taskId), OnStartUI(), OnCloseUI(), InitData(), OnTab(), ShowUI(), OnTaskCatSort(a, b), RefreshCat(), OnClickSelect(), OnClickCancel(), SetItemData(go, wrapIndex, realIndex), ShowHeart(_setTrans, _unitData), UpdateCoroutine(), StartScroll(_isContinue), RefreshReward(), SetItemRewardData(go, wrapIndex, realIndex), RefreshTaskInfo(), OnClickCatSkillDesc(), OnClickStartOk(), OnClickOneKeyStartOk(), RefreshTourCatNum(), RefreshCatScroll(), CheckTutorial(), UIOn_MiniPopUP(), CheckSelectAssignCat()
+
+[class] UI_TourTaskCatSkill : UnityEngine.MonoBehaviour
+  Fields: lb_title, lb_info, spr_icon, curSkillIndex
+  Methods: SetData(skiiIndex), OnStartUI()
+
+[class] UI_TourTaskCatSkillDesc : UnityEngine.MonoBehaviour
+  Fields: lb_desc
+  Methods: OnStartUI(), OnClickGem(), OnClickAds()
+
+[class] UI_TowerCatalog : UnityEngine.MonoBehaviour
+  Fields: ScrollItemCount, TabSize, _menuType, _detailType, wrapContent, item, _mainTabs, _subTabs, _shopList, tutorial_p_Asset, ltv_Root, coroutine_CheckCoinPackage
+  Methods: Awake(), InitUI(), OnStartUI(), Set(), OnCloseUI(), OnTab(), SetMenuType(type, isNoExcute), SetSubTabIcons(), OnTabSub(), SetDetailType(detail, isNoExcute, force), SetPropData(), InitPropScroll(), FindData(type), ShowUI(refresh), SetSizeTabs(tabs, viewCount), SetPropScroll(go, wrapIndex, realIndex), SetPropItemData(trans, index), UIOn_BuyProp(), OnPropBuySuccess(), OnCheckCoinPackage(), BuyCoinPackage(), OnRefreshCoinPackageUI(), CheckCoinPackage(), StopCheckCoinPackage()
+
+[class] UI_TowerNameTitlePart : UnityEngine.MonoBehaviour
+  Fields: inputInteractiveArea, inputField, btn_rename, inputLine, oldValue
+  Methods: Awake(), SetText(content), OnClickRename(), OnSubmitInputName(), OnSelect(state), SetInputAndBtnState(isOn), SetSubTitle(layer)
+
+[class] UI_TownCatArrange : UnityEngine.MonoBehaviour
+  Fields: TabSize, item, wrapContent, tabs, fakeCoroutines, unitIndexs, scrollView, curSelectFloor, coroutine_CheckFakeCoroutines, _catCounts, _mainTabCount, setting
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetUnitIndexs(), SortUnitIndexs(x, y), SetTabIcons(), SetSizeTabs(tabs, viewCount), UpdatePortrait_Coroutine(), SetItemData(obj, wrapIndex, realIndex), OnTab(), ShowUI(_refresh), StartScroll(_isContinue), UIOn_MiniRoom(unitIndex), In_CatTower(unitIndex), Out_CatTower(unitIndex)
+
+[class] UI_TravelAlbum : UnityEngine.MonoBehaviour
+  Fields: kitty_Tex, btn_Delete, btn_Share, btn_Like, like_Sprite, screenShot, txt_title, txt_getTime, _callBack, _dataIndex, _isDeleted, _isChanged, screenShotCoroutine, _data, picBg, shareComplete, spTravelPhotoShot
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetData(callBack, dataIndex, texture, displayName), SetLikeSprite(), OnClick_Delete(), OnClick_Share(), OnClick_Like(), ReadWidget_Cor(), CalculateRect(widget), CheckPlatform(bShare), OnShareButtonImp(screenTex), SetShareShowOrHide(isVis), ShareCoroutine(screenTex, startAction, stopAction), OnWxCanvasScreenshot(type, bSave)
+
+[class] UI_TravelPhotoAgree : UnityEngine.MonoBehaviour
+  Fields: kitty_TexList, new_Tex, btn_prev, btn_next, txt_curPage, btn_confirm, _oldDatas, curKittyTexIndex, selectedIndex, _albumTexture, _btTex, _newDataIndex, loadAlbumTextureCoroutine, _callBack, closeConfirm, _displayName
+  Methods: Awake(), OnStartUI(), OnCloseUI(), Set(callBack, albumTexture, oldDatas, newData, btTex, displayName), SetOldDatas(), LoadAlbumTexture(pDataList), GetNewAlbumTexture(pData, _endAction), MergeTexture(_a, _b), SelectedTexture(index), OnClick_Prev(), OnClick_Next(), OnClick_Confirm()
+
+[class] UI_TravelPicture : UnityEngine.MonoBehaviour
+  Fields: kitty_Tex, bg_Tex, btn_Album, obj_Sprite, like_Sprite, obj_Select, txt_displayName, panel_Empty, obj_New, _dataIndex, _refresh, _isToggle
+  Methods: Awake(), SetTexture(texture, bgTexture, displayName, dataIndex, isToggle, refresh), SetEmpty(displayName, showEmtpy), OnClick_Album(), SetSelect(isSelect), CallBack_Album(isRefresh, deleteIdx), SetLikeSprite()
+
+[class] UI_UnitBuff : UnityEngine.MonoBehaviour
+  Methods: OnStartUI()
+
+[class] UI_UnitGift : UnityEngine.MonoBehaviour
+  Fields: set_adsPopup, set_select, set_complete, giftBox_og, giftBox, lb_title, bt_catGift_og, icon_complete_og, pool_complete, myTransform, localPosition_GiftBoxes, tex_giftBox, pattern, targetUnit, finish, getComplete, SpecialSlotInfo, moveSampleBodyCoroutine, getAdCatsGiftCoroutine
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetUnit(_targetUnit), GiftDrop(), MoveGiftBox(), ClickNo(), OnButtonGetReward(), SetAdsButton(), GetAdCatsGiftReq(_index, rewardData), RewardAds(extData), GetRewardAll(), GetRewardAllCoroutine(extData), ResetSpecialSlotInfo(), MoveSampleBody(), MoveSampleBody(targetPos), MoveSampleBodyCoroutine(targetPos), GetAdCatsGiftReq(rewardData1, rewardData2), GetRewardAllCoroutineReq(rewardData1, rewardData2)
+
+[class] UI_UnitGoldBox : UnityEngine.MonoBehaviour
+  Fields: set_select, giftBox_og, giftBox, anim_giftBox, bt_catGift, icon_complete_slots, myTransform, targetUnit, finish, isOpen
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetUnit(_targetUnit), GiftDrop(), MoveGiftBox(), ClickNo(), OnButtonGetReward(), OpenBox(), GetRewardCoroutine(value)
+
+[class] UI_UnitInfo : UnityEngine.MonoBehaviour
+  Fields: TabSize, fishes, set_mainview, set_equip, set_feed, set_room, set_info, set_heart, set_skill, topRight, equpParent, input_Name, lb_name, bt_item, bt_fish, bt_furniture, tabs, tabs_sub, sprite_bg, cover_fish, wrapContent_fish, wrapContent_furniture, root_scroll_furniture, bt_furnitureList, scroll_furniture, set_selectMenu_expand, f_lock_Icon, icon_skill_og, fishObj, pt_txt_feed, selectMark, bt_side, randomAnimPlay, randomAnimPlayCoroutine, heartLevelUpAnimCoroutine, onTableObj, tower_info, bt_DesignDraw, m_ScrollDefaultPos, m_ScrollDefaultSize, SizeDiff, posDiff, Furniture_TabCount, tutorial_f_Asset, furniture_TutorialView, bt_ChangeCat, bt_Bookmark, bt_Catplay, _isDonCallHideInit, ignoreEditModeUI, switcher_ShowRoom, root_out_btn, root_out_left_btn, switcher_furniture_undo, unitHeartTotalMaxExp, units, _lastFeedTime, waitSecon, bt_cat, _flashWhiteBoard, changeCat_TutorialView, tabs_feed, set_feedCuisine, bt_feedCuisine, set_skill_tour, icon_skill_tour_og, feedCuisineObj, set_taste, feedCuisineWrapContent, feedCuisines, _lastFeedCuisineTime, feedCuisine_TutorialView, tabIndex_feed, targetUnit, slotIndex, _forceTabIdx, isKitty, forceShowWhenTapMove, subIndex, set_msg ...(+45)
+  Methods: Awake(), SetUnit(_targetUnit, tabIndex, forceTabIdx), SetForceTab(), GetUnit(), OnTab(), OnTabSub(), SetTabSize(), ShowUI(), SetArrayTopRightButton(), OnStartUI(), SetupExtraCamRenderTexture(), ReleaseExtraCamRenderTexture(), SetFishData(go, wrapIndex, realIndex), ResetDicFurnitureType(type), GetFurnitureList(_index), SetFurnitureScrollSize(count), SetFurnitureData(go, wrapIndex, realIndex), ShowEquipIcon(), SendBookMarkButton(), SetBookMarkButton(), SetCatPlayButton(), CheckTutorialData(), ShowSkill(), ShowHeart(), ShowName(_unitData), ShowTypeName(), GetSampleBody(isTowerScene), OnCloseUI(), SaveUnitData(), UIOn_Equip(), ActionCoroutine(), RoomEditCoroutine(), CaculateFurniturePos(selectPos), SetSelectFurniture(_trans, _asset), ShowSelectMark(_on), ShowDepthControlMenu(_on), GetSelectMenu(), RefreshLockIcon(), SetSelectMarkPosition(_caculateBound), ChangeFurnitureData(subIndex, data, asset, curValue, defaultCheck), CheckAvailableFurnitureFilter(asset, filterIndex), PutFurniture(), PutFurniture_FromIndex(fIndex), PutFurniture_FromPopup(index), DeleteWall(), DeleteFloor(), SetEditRoot(), AskDeleteAllFurniture(), DeleteAllFurniture(), DeleteFurniture(), CheckSlotType(slotType), SetMaxFurniture(forceActive), RotateFurniture(), ShowFurnitureList(), ChangeLockFurniture(), ChangeFurniture(dirRight), NextFurniture(), PrevFurniture(), ChangeFurniturePos(target, pos), FurnitureSendFront(ignoreCommand), FurnitureSendFoward(ignoreCommand), FurnitureSendBackward(ignoreCommand), FurnitureSendBack(ignoreCommand), FurnitureSendUndo(), RefreshUndo(), ChangeUnit(dirRight), NextUnit(), PrevUnit(), UIOn_Units(), SetName(), CheckIllegalWord(txt), OnChange_InputField(), FeedRsq(), StartFeed(fishData, fishAssetIndex, skillLevelUp), FeedCoroutine(_buttonTrans, _fishAsset, _skillLevelUp, _isHeartLevelUp), ShowFish(_moveTarget, _fishAsset, _cheek, _skillLevelUp, _isHeartLevelUp), PlayHeartLevelUpAnim(_sampleBody), SetDotMarks(), MakeFishList(), CloseTrackingUI() ...(+55)
+
+[class] UI_UnitStorage : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, icon_skill_og, icon_equip_og, slotIndex, tabMark, _unitStorageWork, _gUnits, sortDir, icon_array, max, coUpdate, units, fakeCoroutine, setting, bottomSlotIndex, trans_bottom_tabs, trans_dress, trans_hobbies, hobbies_slotIndex, hobbies_tabMark, hobbies_item, hobbiesWrapContent, hobbies_icon_array, max_unit, icon_skill_tour_og, set_tourLevProgress, lb_tourLev, lb_tourLevIndex
+  Methods: Awake(), UIOn_Equip(), OnTab(), OnStartUI(), SetSortDir(), ShowUI(_refresh), StartScroll(_isContinue), OnCloseUI(), SetItemData(go, wrapIndex, realIndex), ShowSkill(set_skill, _unit), ShowHeart(_setTrans, _unit), UpdateCoroutine(), UIOn_SkillInfo(), UIOn_MiniRoom(), SelectUnit(), Spawn_UnitFromUnitStorage(), SpawnFree(), SpawnPayed(), ShowPage(), UIOn_Tab_Bottom(), UIOn_Hobbies_SortDir(), UIOn_Hobbies_Tabs(), ShowHobbiesUI(_refresh), StartScroll_Hobbies(_isContinue), SetHobbiesItemData(go, wrapIndex, realIndex), ShowSkill_Tour(set_skill, _unit), UIOn_Tour_SkillInfo(), ShowTaste(bt_taste, _unit), UIOn_Taste_Info(), ShowTourLevel(), UIOn_TourTask()
+
+[class] UI_Units : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, icon_skill_og, bt_batch, bt_batch_gray, pt_batch, _isValidCatBatch, _unitStorageWork, otherUnits, myUnit, _skillIndex, _skillWorkIndex, _skillActive, _workID, max, coUpdate, set_myUnit, fakeCoroutine, setting, start_batching_time, batching_info_popup_duration
+  Methods: Awake(), OnStartUI(), ReOpenUI(), SortOtherUnit_Inner(a, b), SetUnit(_unit), ShowMyUnit(), ShowUI(_isContinue), OnCloseUI(), SetItemData(go, wrapIndex, realIndex), ShowSkill(set_skill, _unit, myUnit), ShowHeart(_setTrans, _unit), UpdateCoroutine(), SelectUnit(), ChangeUnit(btn), ChangeUnit_Coroutine(), UpdateChangeResult(cat1, cat2), UpdateChangeResultEnumerator(cat1, cat2), OnRollButton(roll), UIOn_SkillInfo(), OnClick_StartBatchAllCats(), OnClick_StartBatchAllCatsPop(), OnAllBatchCallback(), SortOtherUnit(a, b), SetWorkIcon(icon, work), ShowUnitsGuideOn()
+
+[class] UI_UnitsEquip : UnityEngine.MonoBehaviour
+  Fields: item, wrapContent, icon_skill_og, icon_equip_og, menu_tabs, tabTrans, empty_msg, _prevScrollPosition, _focusUnit, guideCell, slotIndex, tabMark, menuTabIndex, uiType, sortDir, callback, callback_equip, icon_array, max, coUpdate, units, kitty_units, fakeCoroutine, setting, isOnTutorial, bottomSlotIndex, trans_bottom_tabs, trans_dress, trans_hobbies, hobbies_slotIndex, hobbies_tabMark, hobbies_item, hobbiesWrapContent, hobbies_icon_array, max_unit, taste_left, taste_right, skill_tour_left, skill_tour_right, icon_skill_tour_og, set_tourLevProgress, lb_tourLev, lb_tourLevIndex, tab_top_kitty, tab_bottom_cooking, trans_order_decoration, trans_order_cooking
+  Methods: Awake(), UIOn_Equip(), OnTab(), OnMenuTab(), OnStartUI(), SetUIType(_type, _focusTabIndex, _callback, _callback_equip), SetSortDir(), ShowUI(_refresh), StartScroll(_isContinue), OnCloseUI(), SetItemData(go, wrapIndex, realIndex), ShowSkill(set_skill, _unit), ShowHeart(_setTrans, _unit), SetFocusUnit_Inner(unit), SetFocusUnit(unit), UpdateCoroutine(), UIOn_SkillInfo(), UIOn_MiniRoom(), SelectUnit(), ResetScroll(), OnReconnect(), RefreshUI(), ShowUnitsEquipGuideOn(tabCheck), ShowFeedCuisinesGuideOn(tabCheck), ShowPage(), UIOn_Tab_Bottom(), UIOn_Hobbies_SortDir(), UIOn_Hobbies_Tabs(), ShowHobbiesUI(_refresh), StartScroll_Hobbies(_isContinue), SetHobbiesItemData(go, wrapIndex, realIndex), ShowSkill_Tour(set_skill, _unit), UIOn_Tour_SkillInfo(), ShowTaste(bt_taste, _unit), UIOn_Taste_Info(), ShowTourLevel(), UIOn_TourTask(), CheckTabBottomCook()
+
+[class] UI_Upgrade : UnityEngine.MonoBehaviour
+  Fields: lb_tltle, spr_icon, lb_lv, lb_info, lb_numValue, lb_numNext, lb_cost, spr_costBg, set_next, set_limit, targetWork, levelChange, bt_sound
+  Methods: Awake(), SetWork(_targetWork), OnStartUI(), OnCloseUI(), ShowUI(), RefreshUpgradeUI(tempWork, oldLv), SoundOff(), SetSoundButton()
+
+[class] UI_UserProfileNickname : UnityEngine.MonoBehaviour
+  Fields: input_nickname, lb_nickname_byteLength, bt_confirm, spr_confirm, lb_confirm, obj_nickname_limit, isSendingRequest, onConfirm
+  Methods: Awake(), OnStartUI(), OnCloseUI(), SetData(onConfirm), SetTextLength(byteLength, isValid), SetConfirmButton(isEnabled), OnChange_Nickname(), OnClick_Confirm()
+
+[class] UI_WelcomeCat : UnityEngine.MonoBehaviour
+  Fields: _btn, _bg_table, _audio, _root, _controller, _sprObj, _animator, _callback, _unit
+  Methods: Awake(), Set(cat, unit, callback), ChangeBgColor(color), OnClick_Btn(), PlayInteraction(), PlayOut(), ViewCatBody_Acce_Pets(_sampleCat, _viewPet, _viewHideAcce)
+
+[struct] UniTaskLoopRunnerEarlyUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerFixedUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerInitialization : System.ValueType
+
+[struct] UniTaskLoopRunnerLastEarlyUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastFixedUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastInitialization : System.ValueType
+
+[struct] UniTaskLoopRunnerLastPostLateUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastPreLateUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastPreUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastTimeUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastYieldEarlyUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastYieldFixedUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastYieldInitialization : System.ValueType
+
+[struct] UniTaskLoopRunnerLastYieldPostLateUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastYieldPreLateUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastYieldPreUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastYieldTimeUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerLastYieldUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerPostLateUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerPreLateUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerPreUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerTimeUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerYieldEarlyUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerYieldFixedUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerYieldInitialization : System.ValueType
+
+[struct] UniTaskLoopRunnerYieldPostLateUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerYieldPreLateUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerYieldPreUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerYieldTimeUpdate : System.ValueType
+
+[struct] UniTaskLoopRunnerYieldUpdate : System.ValueType
+
+[class] Unit : System.Object
+  Fields: _body, _renderer, _bip, _rightHand, _leftHand, _subObject, _anim, _behavior, _motionIndex, _heartLevel, _matEye, _animListener, _towerAnimListener, _agent, _path, _workingFinish, _return_ing, _work, _restWork, _moveCoroutine, _data, _headBone, _headTrans, _acceTrans, _acceTrans2, _petTrans, _petScript, _petTrans2, _petScript2, _skillFactor_normal, _asset, _eyeTex, _shadow, isOddEye, isDrawFootStep, isTwinkle, _isDummy, _shaderOffset, _startMoveCoroutine, _reloadAnimationCoroutine, _workStartCoroutine
+  Methods: OnDestroy(), SetEyeIndex(index), IsEquipItem(asset), OnOptionChanged()
+
+[class] UnitData : System.Object
+  Fields: _index, _type, _grade, _workId, _bgId, _equipSlot, _name, _furniture, _room_wall, _room_floor, _heart, _skill, _catTowerFloor, _bookMark, _bookMark_catplay, _isKitty, _tourLevel, _aquariumDeploy
+  Methods: GetPrimarySkill(), GetPrimarySkillLevel(), GetUnitHeartLevel(), GetUnitValidWorkIndex(), UpdateData(catJsonObj, update, proxy), UpdateEquipData(jsonData, update, proxy), UpdateSkillsData(jsonData, update), UpdateRoomData(jsonData), IsKitty(), SetKitty(isKitty), isUpEquip(), IsMainSkillActive(), CheckPutOn(equipIndex), CheckTourLevelSumLimit(feeCuisineId, like)
+
+[class] UnitFactory : UnityEngine.MonoBehaviour
+  Fields: units, kitties, controller, _outlineWidth, CatNameFormat, KittyNameFormat, CatShadowFormat, KittyShadowFormat
+  Methods: SetUnit(_unitData), GetUnit(_unitData), Set_CatTowerDummyUnit(_unitData, _unit), Set_CatTowerCats(), SetUnit(_unitData, _work, _unitAdd, lazycoroutine), StartMoveAndWork(_unit, _direct), ReturnWorkCoroutine(_unit, _direct), ReturnWork(_unit, _direct), CheckUnitIsNull(_unit), GetReloadAnimation(_unit, _direct), WorkStart(_unit), WorkStart_Coroutine(_work), SpawnBody(_unit, mul, isKitty), SpawnShadow(_unit, isKitty), ApplyOption(), SpawnCat(_unit, _isAdd, _instance, mul, _loadEquipOrigin), SpawnKitty(_unit, _instance, mul), GetInstanceCatBody(isKitty, isSampleBody), Twinkle(_unit), LoadEquipAll(_unit, _loadEquipOrigin), LoadEquip(_unit, _slot, _equipAssetIndex, _loadEquipOrigin), SetRendererInHeadOrAcce(trans, alphaFactor, shaderOffset), SetAppearance(_unit, _asset, slotIndex, hidePetAndAcce), SetAccessoryMoveType(_unit, hideAcce, distance, slotIndex), GetAccessoryMoveType(hideAcce), SetAccessory(_unit, _asset, slotIndex, assetIndex, hidePetAndAcce), RideSetting(_unit, distance, moveType, slot), SetEquip(_unit, _asset, slotIndex, _isChange, _otherCheck, _loadEquipOrigin), OnSetEquip(_unit, _asset, slotIndex, _isChange, _otherCheck, _loadEquipOrigin), SetEquipSimply(_unit, _asset, slotIndex, _isChange), ChangeEquip(_unit, _assetIndex, slotIndex, _otherCheck), UnEquipAll(_unit), IsEmptyBuildPlace(_unit), Delete_Unit(unitIndex), SetKitty(_unitData, _work), StartMoveAndPlay(_unit), ReturnHouseCoroutine(_unit, _direct), ChoiceKittyBehavior(_kitty, prevBehavior, bPlay), PlayKittyBehavior(behavior, prevBehavior, _kitty), CheckStart_Coroutine(_work), ReturnHouse(_kitty, _direct), GetReadyAnimation(_kitty, _direct), Kitty_ExitHouse(_kitty), KittyGotoButterflyCoroutine(_unit, trans, _direct), KittyGotoButterfly(_kitty, trans, _direct), KittyStopAndHide(_unit), StartMoveAndWorkForWelcomeEvent(unit), OnReconnect(), ResetUnitsData(), GetUnitByIndex(index), GetKittiesByIndex(index), ResetKittysData(), FindUnitData(_unit, _asset)
+
+[class] UnitTourSkill : System.Object
+  Fields: TOUR_SKILL_1, TOUR_SKILL_2, TOUR_SKILL_3, TOUR_SKILL_4, TOUR_SKILL_5, TOUR_SKILL_6, TOUR_SKILL_7
+
+[class] UnitySourceGeneratedAssemblyMonoScriptTypes_v1 : System.Object
+  Methods: Get()
+
+[class] ValentineCarpet : .GuestObject
+  Fields: anims, headBone
+  Methods: InitObject(), SetEnableObject(), SetScale(moveRand)
+
+[class] WaitForStart : UnityEngine.CustomYieldInstruction
+  Fields: t
+
+[class] WaitUntilValueChangedUnityObjectPromise`2 : System.Object
+  Fields: pool, nextNode, target, targetAsUnityObject, currentValue, monitorFunction, equalityComparer, cancellationToken, cancellationTokenRegistration, cancelImmediately, core
+  Methods: Create(target, monitorFunction, equalityComparer, timing, cancellationToken, cancelImmediately, token), GetResult(token), Cysharp.Threading.Tasks.IUniTaskSource.GetResult(token), GetStatus(token), UnsafeGetStatus(), OnCompleted(continuation, state, token), MoveNext(), TryReturn()
+
+[class] WrapContent_DeployCat : UnityEngine.MonoBehaviour
+  Fields: button_Portrait, texture_Portrait, trans_deployCheck, trans_bookMark, trans_catplay, label_CatName, label_CatTypeName, favorability_Fill, button_Select, label_Select, button_Cancel, label_Cancel, sprite_WrapContentBG, buttonHelper, unitIndex, ParentUI [prop]
+  Methods: SetParentUI(parent), Update_Content(unitData, isDeploy), OnClick_SelectCatDeploy(), OnClick_CancelCatDeploy()
+
+[class] WrapContent_TownCatArrange : UnityEngine.MonoBehaviour
+  Fields: parent, button_Portrait, texture_Portrait, trans_bookMark, trans_catplay, label_CatName, favorability_Fill, button_Select, label_Select, button_Cancel, label_Cancel, sprite_CurFloorIcon, label_DiffFloor, sprite_WrapContentBG, curUnitIndex
+  Methods: Awake(), UIOn_MiniRoom(), ButtonEvent_Select(), ButtonEvent_Cancel(), Change_ButtonCancel(unitData), Change_ButtonSelect(), SetUp_Parent(townCatArrangeUI), Update_Content(unitData), IsValidClick(), GetUnitIndex()
+
+[class] _Concat : Cysharp.Threading.Tasks.MoveNextSource
+  Fields: MoveNextCoreDelegate, first, second, cancellationToken, iteratingState, enumerator, awaiter, Current [prop]
+  Methods: MoveNextAsync(), StartIterate(), MoveNextCore(state), RunSecondAfterDisposeAsync(), DisposeAsync()
+
+[class] _ToUniTaskAsyncEnumerable : System.Object
+  Fields: source, cancellationToken, enumerator
+  Methods: MoveNextAsync(), DisposeAsync()
+
+[class] _ToUniTaskAsyncEnumerableTask : System.Object
+  Fields: source, cancellationToken, current, called
+  Methods: MoveNextAsync(), DisposeAsync()
+
+[class] _ToUniTaskAsyncEnumerableUniTask : System.Object
+  Fields: source, cancellationToken, current, called
+  Methods: MoveNextAsync(), DisposeAsync()
+
+[class] bt_catSwap : UnityEngine.MonoBehaviour
+  Fields: _portrait, _panelBookmark, _panelSelected, _panelCurFixedSelected, _btn, _catIndex
+  Methods: Set(unit, selectedUnit, fixedUnitId), SetSelect(curUnitIndex)
+
+[class] bt_equipIcon : UnityEngine.MonoBehaviour
+  Fields: bg, icon, obj_slotInfo, obj_slotInfo_list
+  Methods: Set(data, slotIndex)
+
+[class] defCatCallType : System.Object
+  Fields: Normal, FreeStorage, NormalStorage
+
+[class] defCatSkillType : System.Object
+  Fields: MAIN, SUB
+
+[class] defFriendUITab : System.Object
+  Fields: Info, AddFriend, ReqFriend, FriendList
+
+[class] defNotificationID : System.Object
+  Fields: DailyNotice
+
+[struct] sCatInfoButtonUI : System.ValueType
+  Fields: RootButton, RootButtonHelper, MainSprite, SubSprite
+
+[class] CnS.NPCCatCountSpawnCondition : CnS.NPCSpawnCondition
+  Fields: minCatCount
+  Methods: Evaluate(context)
+
+[class] CnS.UI_ShowKittyCat : UnityEngine.MonoBehaviour
+  Fields: summon_prefab, bg_black, curve, lb_kitty_name, lb_kitty_desc, ball, originBallPos, set_summon, set_sky, endCallbackAction, kittyTypes, currentSelectIndex, IsSummoning [prop]
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitializeShowKittyCat(_endCallback), ShowUI(), ShowFallingStar(), Close(), SetSelectKittyNameInfo(selectedIndex), OnClick_Select(), OnClick_PrevKitty(), OnClick_NetxKitty(), OnClick_Black()
+
+[class] CnS.UI_ShowSelectCat : UnityEngine.MonoBehaviour
+  Fields: set_title, summon_prefab, bg_black, curve, lb_name, lb_desc, lb_info, panel_btSide, panelBottomDesc, bt_list, ball, originBallPos, set_summon, set_sky, endCallbackAction, selectEntries, selectMode, currentSelectIndex, changeCatType, IsSummoning [prop], skipNextResetFromList
+  Methods: Awake(), OnStartUI(), OnCloseUI(), InitializeShowCat(_endCallback), InitializeShowCat(currentCatType, _endCallback), InitializeShowCatByUnits(units, _endCallback), BuildLimitedCatTypeEntries(), BuildUnitEntries(units), EnsureSelectEntries(), ApplyEntriesToSummon(), ShowUI(), ShowFallingStar(), Close(), SetSelectNameInfo(selectedIndex), GetSelectedResult(), OnClick_Select(), OnClick_Prev(), OnClick_Netx(), OnClick_Black(), OnClick_List()
+
+[class] CnS.UI_UnitInfo_MyRoom : UnityEngine.MonoBehaviour
+  Fields: tr_guide_btn, slotList, OnSelectSlotAction, OnCloseAction
+  Methods: Awake(), OnStartUI(), OnCloseUI(), Setting(onSelectSlot, onClose), RefreshSlot(), LoadingAllSlot(), OnSlotSelect(isEmpty, slotNumber), OnClick_Guide()
+
+[class] CnS.UI_UnitInfo_PresetRoom : UnityEngine.MonoBehaviour
+  Fields: slotList, lb_title, lb_title_sub, txt_save_msg, bt_side, OnCloseAction, currentStorageType, ltFillTrans, maxPage, curPage, slotNum
+  Methods: Awake(), OnStartUI(), OnCloseUI(), OnPresetRoomSaveSuccess(), OnReconnect(), Setting(storageType, onClose), RefreshSlot(), OnSlotSelect(isEmpty, _roomData), CheckPage(), OnClick_Guide(), NextPage(), PrevPage()
+
+[class] CnS.UI_UnitInfo_ShowRoom : UnityEngine.MonoBehaviour
+  Fields: tr_recommend, tr_guide_btn, tr_effect_light, ltRecommendslot, bt_side, OnCloseAction, ltRecommendFillTrans, maxPage, curPage, tex_page, ltRecommendMagazine, popupList, selectIndex, selectProductIndex, poplistIndex, ltPastMagazineTime, tab_Recommend, tab_RandomDaily, trnNotRecommend, btn_save, bt_DesignQuickSave, ltRandomDailySlot, ltRandomDailyFillTrans, ltRandomDailyData, tr_randomDaily, item_MagazineEveryWeekReward, WrapContentWeekReward, lb_weekLike, pro_WeekLike, bt_top1, bt_top2, lb_topNum, likeTopEffect1, likeTopEffect2, set_topHeart1, set_topHeart2, bt_refresh, notRandomDaily, catTrans, catIcon, txt_cat_name, txt_room_code, txt_favorite_count, refreshEffect1, refreshEffect2, playEffectCoroutine, playLikeTopEffectCoroutine, playLikeTopEffectCoroutine1, SoltWeekRewardCount, ltWeekLikeReward, isClickRefreshEditRecommend, resetClickRefreshCoroutine, curShowRoomTab, likeNoneColor, likeNoneBorderColor, likeActiveColor, likeActiveBorderColor
+  Methods: Awake(), OnStartUI(), OnCloseUI(), Setting(onClose), LightOnOff(isOn), RefreshRecommend(), RefreshRecommendSlot(), RefreshCat(presetData), RefreshQuickSaveState(_productId), OnSlotSelect(isEmpty, data), CheckPage(), OnClick_CopyRoomCode(), RefreshRandomDaily(), RefreshRandomDailySlot(), RefreshRandomDailyEffect(), PlayEffectComplete(), RefreshWeekLikeReward(), RefreshWeekLikeCount(), SetWeekLikeRewardItemData(go, wrapIndex, realIndex), OnGetEveryWeekRewardItem(), UIOn_MiniPopUP(rewardType, rewardValue), GetWeekLikeSuccess(), OnClickTop(), RefreshTopLike(isServer), StopPlayLikeTopEffect(), StopPlayLikeTopEffect1(), PlayLikeTopEffect(sp_Complete, setTopHeart), OnClickRefreshEveryDayCherryPick(), ResetClickRefresh(), StopResetClickRefreshCoroutine(), OnRefreshRandomProductsToServer(), RefreshTopNum(), RefreshRecommendTab(isServer), RefreshMagazineTimePopuplist(), OnPopupListSelectItem(), OnClick_Guide(), OnClick_Exit(), NextPage(), PrevPage(), OnClick_Find(), OnClick_OpenRandomDaily(), OnClick_OpenRecommend(), CheckTab(isServer), SetTabTransform(tabTrans, isGray), OnClick_SaveRoomStorage()
+
+[class] CnS.UnitPlacementData : System.Object
+  Fields: assignments
+  Methods: CheckUnitReplacementRedDot(), Check_RedDot_All_Unit_In_Storage(), Check_RedDot_Match_Done_UnitSkill(unit), Check_RedDot_Match_Done_WorkSkill(unit), StartAllBatchCats(onEndBatch), Swap_All_Cat(onEndBatch), Swap_All_Cat_LastSave(onEndBatch), GetTargetWorks(), GetSortedUnitDatas(), AssignBestFitUnits(works, sortedDatas, usedUnits, usedDatas, noAssignedWorks, assignments), AssignFallbackUnits(noAssignedWorks, remainingDatas, usedUnits, usedDatas, assignments), AssignStorageUnits(units, storageWork, remainingDatas, assignments), CommitAssignments(), Check_Match_Done_WorkSkill(unitData), Check_Match_Done_UnitSkill(unitData)
+
+[class] CnS.UnitSummon_Cat : UnityEngine.MonoBehaviour
+  Fields: tr_sky, tr_planet, tr_ball, pt_ball, tr_slots, DummyUnitIndexBase, curRotateIndex, curCenterEntryIndex, cat_01, sampleCat_01, cat_02, sampleCat_02, cat_03, sampleCat_03, selectMode, entries, IsRotating [prop]
+  Methods: Awake(), OnEnable(), OnDisable(), OnInitializeSetCat(), SetEntries(newEntries, mode), BuildDefaultCatTypeEntries(), ResetCatParent(index, parent), GetEntry(index), GetEntryCatTypeId(index), ShowCat(index), HideCat(index), HideAllCat(), SetCenterByCatTypeId(newId), SetCenterByUnitIndex(newId), ApplyPlanetRotation(), ApplySlotLayoutAndVisibility(), OnPrevCat(), OnNextCat(), RefreshAllCatTypesAndSamples(), GetRefreshUnitByIndex(catIndex, prevSlotCat, centerSlotCat, nextSlotCat, prevEntryIndex, centerEntryIndex, nextEntryIndex), GetDummyUnit(catIndex), ViewCatBodyAccePets(sampleBody), ChangeRenderQ(), ChangeRenderQ(sampleBody), ChangeRenderQ(target, onlyActive)
+
+[class] CnS.UnitSummon_Kitty : UnityEngine.MonoBehaviour
+  Fields: tr_sky, tr_planet, tr_ball, pt_ball, tr_slots, curRotateIndex, kitty_01, sampleKitty_01, kitty_02, sampleKitty_02, kitty_03, sampleKitty_03, kittyTypes, IsRotating [prop]
+  Methods: Awake(), OnEnable(), OnDisable(), OnInitializeSetKittyCat(), ResetKittyCatParent(index, parent), GetKittyType(index), ShowKittyCat(index), HideKittyCat(index), HideAllKittyCat(), OnPrevKitty(), OnNextKitty()
+
+[class] Engine.ButterflyShopManager : 
+  Fields: _lockTime, canEvent, _lockButterflyShowTime
+  Methods: OnInit(), OnDispose(), InitButterfly(msgData), UpdateButterfly(msgData), SendBuyNow(shopAssetIndex, num), OnReceiveButterflyByGoods(repJson, reqJson), SendButterflyEvent(ads), OnReceiveButterflyEvent(repJson, reqJson), GetTravelPoint(responseJson), AddSpecialItem(type, value), IsFirstLockShowButterfly(), OnEnterGame()
+
+[class] Engine.CRetryHttpGetUnit : System.Object
+  Fields: url, retryTip, loadType, bys
+
+[class] Engine.CatManager : 
+  Methods: OnInit(), OnDispose(), OnInitUnit(msgData), OnUpdateUnit(msgData), ChangeCat(workId, cat1, targetWorkId, cat2), ReqPushChangeChat(jsonMsg, reqJson), ChangeCatName(catId, name, isKitty), ReqChangeCatName(jsonMsg, reqJson), SummonNewCat(workId), ReqSummonNewCat(jsonMsg, reqJson), FeedCat(catId, fishId, fishAssetIndex, skillLevelUp), ReqFeedCat(jsonMsg, reqJson), RandomFindCat(catId, type), ReqRandomFindCat(jsonMsg, reqJson), UnlockRandomFindSkill(), ReqUnlockRandomFindSkill(jsonMsg, reqJson), RandomFindSkill(catId, type), ReqRandomFindSkill(jsonMsg, reqJson), FindOtherShape(type, catId, extData), ReqFindOtherShape(jsonMsg, reqJson), InitUnit(msgData), UpdateUnit(jsonData), UpdateUnitData(unitData, worKId, firstUnit), UpdateFindSkill(msgJsonObj, update), SummonTravelCat(type), SummonTravelCatSync(jsonMsg, reqJson), SendMarkCat(catId, mark), OnReceiveMarkCat(jsonMsg, reqJson), SendFindSkill(catId, type, skill), OnReceiveFindSkill(jsonMsg, reqJson), GetFurnitureCount(furnitureIndex, lstUnitData, asset), GetFurnitureCountByUnitData(furnitureIndex), OnReceiveCatTypeChange(msgData, reqData), CheckCatRateUp(), OnReceiveFeedCuisine(responseJson, requestJson), SendFeedCuisine(catId, cuisineInstanceId), CheckTourLevelUp(requestParam), SendSwapAllCat(lt), OnReceiveSwapAllCat(responseJson, requestJson), OnReconnect(), UpdateCatPlay(jsonData), SendChangePlaySwitch(catId, playSwitch), ChangePlaySwitchCallBack(responseJson, requestJson), SendPlayWithCat(catId, type, extData), SendPlayWithCatCallBack(responseJson, requestJson), BuildChangeCatTypePool(currentCatTypeIndex), GetNextMonthSeasonEventIndex()
+
+[class] Engine.EquipManager : 
+  Methods: OnInit(), OnDispose(), OnInitEquip(roleData), AddEquipData(equipData), OnUpdateEquip(roleData), SendUpEquip(equipId, catId, index), SendUnEquip(equipId, catId, index), SendUpgradeEquip(equipId), ReceiveUpOrUnEquip(jsonMsg, reqJson), ChangeEquip(catId, equipId, slotIndex), SendOpenTreasure(openType, extData), ReceiveEquipUpgrade(jsonMsg, reqJson), ReceiveOpenTreasure(jsonMsg, reqJson), AddNewRndEquip(resultEquips), UnEquipAndRefreshBody(catUnit), ReceiveUnEquipAndRefreshBody(jsonMsg, reqJson), RefreshEquipUI(), SendEquipSet(equipSetIndex, catId), ReceiveEquipSet(jsonMsg, reqJson), SendEquipOneKey(catId, newEquipSlot), ReceiveEquipOneKey(jsonMsg, reqJson), GetEquipDataByIndex(index), GetEquipDataByLevel(lv), GetEquipDataByExp(exp), GetEquipDataByExpOrLv(exp, lv), OnReconnect()
+
+[class] Engine.FriendComparer : System.Object
+  Methods: Compare(x, y)
+
+[class] Engine.FriendData : Engine.PlayerInfo
+  Fields: lastLogin [prop], lastLogout [prop], state [prop], openTower [prop], intimacy [prop]
+  Methods: UpdateData(jsonObject, update)
+
+[class] Engine.FriendManager : 
+  Fields: _friendComparer, _visitRecordComparer, _giftIntimaciesComparer, ltTempMakeFriendId, TempFindUserInfo, ltTempGiftResult [prop], tempTotalCoin [prop], dictCanPettedCat [prop]
+  Methods: OnInit(), OnDispose(), OnMsgFriendUpdate(resMsg), UpdateData(responseData, update), UpdateFriendData(responseData, update), SortFriendData(), UpdateReqFriendData(responseData, update), OnReceiveReqFriendData(responseData, requestData), OnReceiveGetFriends(responseJson, requestJson), OnReceiveDelFriend(responseJson, requestJson), ToastMakeError(code), OnReceiveAddFriend(responseJson, requestJson), OnReceiveAcceptFriend(responseJson, requestJson), OnReceiveAcceptAllFriend(responseJson, requestJson), OnReceiveGetUserInfo(responseJson, requestJson), CheckLocalGetUserInfo(txt), OnReceiveRecommendations(responseJson, requestJson), OnReceiveQueryFriendInfo(responseJson, requestJson), OnReceiveLike(responseJson, requestJson), OnReceiveVisitTower(responseJson, requestJson), VisitTower(responseJson, requestJson, randomTower), ClearTowerData(), UpdateLayerData(responseData, update), UpdateLeftWallData(responseData, update), UpdateRightWallData(responseData, update), UpdateFloorData(responseData, update), UpdateCarpetData(responseData, update), UpdateObjectInfo(dataArray, coord, update), GetObjectInfoData(coord, assetIndex, unitIndex), AddObjectInfo(info, bOrder), UpdateShowLayer(responseData, update), OnReceiveGetVisitRecord(responseJson, requestJson), OnReceiveGetMonthLikeRank(responseJson, requestJson), OnReceiveGetTotalLikeRank(responseJson, requestJson), UpdateCleanUserData(responseData, update), OnReceiveCleanTower(responseJson, requestJson), OnReceivePettingCat(responseJson, requestJson), UpdateInteractionData(responseData, update), UpdateGiftData(responseData, update), OnReceiveSendGift(responseJson, requestJson), GetCoin(responseJson), OnReceiveAcceptGift(responseJson, requestJson), OnReceiveBatchAcceptGift(responseJson, requestJson), OnReceiveChangeDisturb(responseJson, requestJson), OnReceiveRandomTower(responseJson, requestJson), OnReceiveSendGifts(responseJson, requestJson), SendGetFriendsRequest(), SendDelFriendRequest(playerId), SendAddFriendRequest(playerId), SendGetReqFriendsRequest(), SendAcceptFriendRequest(playerId), SendRejectFriendRequest(playerId), SendAcceptAllFriendRequest(), SendRejectAllFriendRequest(), SendGetUserInfoRequest(strSearch), SendGetRecommendations(), SendFriendLike(playerId), SendGetVisitRecord(), SendVisitTower(playerId, playerName, callType, bReconnect), SendQueryFriendInfo(), SendGetMonthLikeRank(), SendGetTotalLikeRank(), SendCleanTower(playerId), SendPettingCat(playerId, layer, catId), SendGift(playerId, playeName), SendAcceptGift(index), SendBatchAcceptGift(), SendChangeDisturb(state), SendRandomTower(), SendGifts(), FindFriendDataById(playerId), FindReqFriendDataById(playerId), FindAddFriendDataById(playerId), FindVisitRecordDataById(playerId, visitTime), FindClearUserDataById(playerId), FindInteractionDataById(playerId), GetAllRankData(total), FindRankDataById(playerId, total), HasLikeCountLimit(), HasLikeState() ...(+17)
+
+[class] Engine.HeartBeat : System.Object
+  Methods: Clear(), Deserialize(json, instance), Serialize(instance)
+
+[class] Engine.HeartBeatRecv : System.Object
+  Methods: MsgID(), Process(), Read(mRecv), GetFrame()
+
+[class] Engine.HeartBeatSend : System.Object
+  Fields: _instance, msg
+  Methods: MsgID(), Build(data), Send(send), GetPackageMode()
+
+[class] Engine.KittyCatManager : 
+  Fields: showMsg
+  Methods: OnInit(), OnDispose(), OnInitData(msgData), InitUnit(msgData), OnUpdateData(msgData), UpdateUnitData(msgData), UpdateTravelKitty(msgData), UpdatePhotoData(msgData, isUpdate), KittenTravel(catId, travelItems), OnReceiveKittenTravel(responseData, requestData), QueryTravelResult(kittyId), OnReceiveQueryTravelResult(responseData, requestData), ConfirmTravelResult(newTravelId, oldTravelId), OnReceiveConfirmTravelResult(responseData, requestData), SendDelWaitTravelResult(index), OnReceiveDelWaitTravelResult(responseData, requestData), StopTravel(catId), OnReceiveStopTravel(responseData, requestData), SendNewKitten(workId, kittyType, useShowKittySummon), OnReceiveNewKitten(responseData, requestData), SendLikeTravelResult(id, type), OnReceiveLikeTravelResult(responseData, requestData), SendDeleteTravelResult(id), OnReceiveDeleteTravelResult(responseData, requestData), SendFindKittyOtherShape(type, catId, extData), ReqFindKittyOtherShape(jsonMsg, reqJson), CheckRedDotKittyHome(), SwitchSample(), CheckKittyHomeSample(), KittyHomeSample(input), CheckKittyFriendRateUp(), OnReconnect(), DeleteTravelResultData(responseData), DeleteTravelResultData(delTravelDataId), GetWaitTravelPhotoData(), GeTravelPhotoData(index), GotoKittyHome(guideId)
+
+[class] Engine.MagnetManager : 
+  Methods: OnInit(), OnDispose(), OnInitData(msgData), OnUpdateData(msgData, isUpdate), RefreshMagnetInvenDataRelation(boardIndex), SendMagnetSell(index), OnReceiveMagnetSell(repJsonObject, reqJsonObject), SendMagnetLock(boardIndex, index, lockState), OnReceiveMagnetLock(repJsonObject, reqJsonObject), SendMagnetSetPos(boardIndex, index, posX, posY, posZ), OnReceiveMagnetSetPos(repJsonObject, reqJsonObject), SendMagnetSetDir(boardIndex, index, dir), OnReceiveMagnetSetDir(repJsonObject, reqJsonObject), SendMagnetRemove(boardIndex, index), OnReceiveMagnetRemove(repJsonObject, reqJsonObject), SendMagnetRemoveAll(boardIndex), OnReceiveMagnetRemoveAll(repJsonObject, reqJsonObject), SendMagnetChangeCat(index, type), OnReceiveMagnetChangeCat(repJsonObject, reqJsonObject), SendSetMagnet(broardIndex, index, posX, posY, posZ, dir), OnReceiveSetMagnet(repJsonObject, reqJsonObject), SendMagnetBuyTheme(boardIndex, themeId), OnReceiveMagnetBuyTheme(responseJson, requestJson), SendMagnetChangeTheme(boardIndex, themeId), OnReceiveMagnetChangeTheme(responseJson, requestJson), SendMagnetBuyBoard(boardIndex), OnReceiveMagnetBoardBuy(responseJson, requestJson), SendMagnetChangeIsNew(boardIndex, magnetId), OnReceiveMagnetChangeIsNew(responseJson, requestJson), GetMagnetInvenData(index)
+
+[class] Engine.NotificationManager : 
+  Fields: NOTIF_ID_PREFIX, bGranted
+  Methods: OnInit(), OnDispose(), OnApplicationPause(paused), CheckAuthorization(callback), RemoveScheduledNotifications(), RemoveDeliveredNotifications(), RemoveAllNotifications(), SendNotification(title, body, hours, minutes, seconds, repeats, identifier), SendNotification(title, body, timeInterval, repeats, identifier), SendNotification(title, body, targetTime, identifier)
+
+[class] Engine.RedDotNode_CatGift : Engine.RedDotNode
+  Fields: InitRedDotAct [prop], SaveRedDotAct [prop], CheckRedDotAct [prop], UpdateRedDotAct [prop], hasCatGift, hasCatGiftNew
+  Methods: OnLoadLocalData(), OnUpdateUIRedDot(), OnSaveLocalData(), OnCheckRedCount()
+
+[class] Engine.RedDotNode_CuriosShopEquip : Engine.RedDotNode
+  Fields: InitRedDotAct [prop], SaveRedDotAct [prop], CheckRedDotAct [prop], curiosShopEquipGods
+  Methods: OnLoadLocalData(), OnSaveLocalData(), OnCheckCuriosShopEquipRedCount()
+
+[class] Engine.RedDotNode_FishpondUpgrade : Engine.RedDotNode
+  Fields: CheckRedDotAct [prop]
+  Methods: OnCheckRedCount()
+
+[class] Engine.RedDotNode_Friend : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop]
+  Methods: DoUpdateRedDotUI()
+
+[class] Engine.RedDotNode_GetGiftFriend : Engine.RedDotNode
+  Fields: CheckRedDotAct [prop]
+  Methods: OnCheckRedDot()
+
+[class] Engine.RedDotNode_ReqFriend : Engine.RedDotNode
+  Fields: CheckRedDotAct [prop]
+  Methods: OnCheckRedDot()
+
+[class] Engine.RedDotNode_TTEventsFeedSubscribe : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop], CheckRedDotAct [prop]
+  Methods: OnCheckRedDot()
+
+[class] Engine.RedDotNode_TourTaskCat : Engine.RedDotNode
+  Fields: CheckRedDotAct [prop]
+  Methods: OnCheckRedDot()
+
+[class] Engine.RedDotNode_TourTaskSouvenir : Engine.RedDotNode
+  Fields: UpdateRedDotAct [prop], CheckRedDotAct [prop]
+  Methods: OnCheckRedDot(), OnUpdateUIRedDot()
+
+[class] Engine.ReqFriendData : Engine.FriendData
+  Fields: time [prop]
+  Methods: UpdateData(jsonObject, update)
+
+[class] Engine.SeasonEventCatGiftManager : 
+  Methods: OnInit(), OnDispose(), UpdateEventCatGifts(repJson, bUpdate), OnReceiveEventCatGiftsData(repJson), OnUpdateEventCatGifts(repJson)
+
+[class] Engine.SeasonEventTravelManager : 
+  Fields: flopTask, dic_levelSlots [prop]
+  Methods: OnInit(), OnDispose(), OnInitData(msgJson), OnUpdateData(msgJson), UpdateEventDestination(responseData, bUpdate), UpdateEventTravel(responseData, bUpdate), InitSlotData(seasonIndex), UpdateSlotData(level, a, b), UpdateSlotInfoData(level, eventIndex), OnReceiveRewardEventTravelSlot(responseJson, requestJson), OnReceiveRewardEventPhoto(responseJson, requestJson), OnReceiveRefreshRepeat(responseJson, requestJson), OnReceiveAddEventDestination(responseJson, requestJson), SendRewardEventTravelSlot(level, index, type, extData), SendRewardEventPhoto(index, destinationIndex), SendRefreshRepeat(), SendAddEventDestination(index)
+
+[class] Engine.SocketHeartBeat : System.Object
+  Fields: context, msg, bStart, interval, timeOut, remainTime, curTimeOutTimes, disconnectRemainTime, willDisconnect, logHeart, ctrlLastHeartBeatTime [prop], dataLastHeartBeatTime [prop]
+  Methods: Init(interval, timeOut), Start(), Stop(), OnUpdate(deltaSeconds), OnTimeout(), SendTimelyHeartBeat(), SendHeartBeat(), OnHeartBeatRecv(time), IsPassReconnectHeartbeatTime()
+
+[class] Engine.SouvenirShopManager : 
+  Methods: OnInit(), OnDispose(), InitSouvenirShopData(msgData), OnUpdateSouvenirShopData(msgData), SendExchangeGood(index), OnReceiveExchangeGood(jsonMsg, reqJson)
+
+[class] Engine.SwapCatData : System.Object
+  Fields: workId, catId
+
+[class] Engine.TourSortyOrSouvenirManager : 
+  Fields: ltNewActiveStory
+  Methods: OnInit(), OnDispose(), OnReceiveTourTaskGet(jsonMsg, reqJson), CheckNeedUpdateAbility(), OnTourSouvenirUpdate(msgJson), GetTourSouvenir(id), GetSouvenirExp(id), GetSouvenirLevel(id), IsActiveSouvenir(index), GetTourSouvenirs(), IsStoryActive(_stroyAsset), IsStorySouvenirActive(_stroyAsset), GetWeatherIcon(weatherId), GetSeasonId(), GetSouvenirMaxExp(_level), IsHaveSouvenir(), ChcekActiveSouvenirRateUp(), ResetSouvenirIsNew(), UpdateSouvenirIsNewToLocal(), SaveSouvenirIsNewToLocal(), IsSouvenirNew(), CheckStoryIsNew(souvenirIndex), InitStoryIsNewToLocal(), ResetStoryIsNewToLocal(), CheckStoryIsNewByStoryIndex(storyIndex), IsStoryNew(), SaveStoryIsNewToLocal(), GetStoryBySouvenirIndex(souvenirIndex)
+
+[class] Engine.TourSouvenirData : System.Object
+  Fields: id, exp, level, isNew, isUpdateAbility
+  Methods: Update(msgJson), IsActive()
+
+[class] Engine.TourTaskCatViewData : System.Object
+  Fields: catId, score, tourSkill, catType, isTouring
+  Methods: Update(_unitData, tourTaskSkill)
+
+[class] Engine.TravelKittyData : System.Object
+  Fields: _kittyId, _startTime, _item, _itemValue, _endTime
+  Methods: GetEndTime(), UpdateData(kitty)
+
+[class] Engine.UpgradeType : System.Object
+  Fields: type, addLv
+
+[class] Engine.UpgradeWrapper : System.Object
+  Fields: _id, upgradeData, _price, _type
+  Methods: UpdateData(id, upLvType, addLv, price), Reset(), GetSendUpgradeLevelData(bAddLv)

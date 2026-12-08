@@ -1,0 +1,6 @@
+<manifest android:versionCode="2032" android:splitTypes="base__abi" package="com.rogueharbour.potionsandspells" split="config.arm64_v8a">
+  <application android:hasCode="false" android:extractNativeLibs="true">
+    <meta-data android:name="com.android.vending.derived.apk.id" android:value="4" />
+  </application>
+  <uses-sdk android:minSdkVersion="32" />
+</manifest>

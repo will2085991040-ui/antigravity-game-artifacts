@@ -1,0 +1,1889 @@
+
+======================================================================
+CLASS UI_Tower
+======================================================================
+--- Fields (35) ---
+  instance
+  exitBtnTrans
+  extraRoot
+  extra_propRoot
+  extra_Bg
+  _propName
+  subMenuCallBack
+  subMenuFunc
+  _mainMenuPanels
+  set_titleTrans
+  _title
+  _subTitle
+  _elevatorBox
+  _curFloorText
+  _elevatorCircle
+  _elevatorWrapContent
+  _topBar
+  _prop_Storage
+  _prop_Shop
+  _tower_Expand
+  _tower_Cat
+  _all_Keep
+  Expand_R_Diff
+  Expand_L_Diff
+  Shrink_R_Diff
+  Shrink_L_Diff
+  bt_expandCellArea
+  bt_shrinkCellArea
+  _townEx
+  _coTryOpenPropShop
+  _propShopInputLocked
+  SPR_SPRITE_NAME_SHOW = 'icon_showLayer01'
+  SPR_SPRITE_NAME_CLOSE = 'icon_showLayerClose'
+  SPR_SPRITE_NAME_OPEN = 'icon_showLayerOpen'
+  towerMagazinePhotoTransform
+--- Methods (69) ---
+  Awake()
+  Start()
+  OnDestroy()
+  MainUIOff(off, topBarOff)
+  StartTryOpenPropShopIfReady()
+  TryOpenPropShopIfReady()
+  ReleasePropShopInputLockIfHeld()
+  ExitBtnView(view)
+  InitUI()
+  FocusOn_ExtraCamOn()
+  FocusOn_ExtraCamOff()
+  FocusOnCoroutine(_on, _unit)
+  RefreshUnitCountUI()
+  SetExtraObject(asset)
+  OnSetExtraObject(asset)
+  UpdatePatternTexture(tex)
+  SetPropName(assetIndex)
+  SetSubTitle(layer)
+  SetSubMenuIcon(index, atlas, spriteName, changeColor, color, imgSize)
+  SetSubMenuIcon(index, spriteName)
+  SetSubMenuIcon(index, spriteName, imgSize)
+  SetSubMenuIcon(index, atlas, spriteName, color)
+  SetSubMenuIcon(index, atlas, spriteName)
+  SetSubMenuIcon(index, spriteName, color)
+  DummyFunction()
+  ShowSubRoot()
+  ShowSubMenuOn(_worldPos, _callBack1, _callBack2, _callBack3, _callBack4)
+  UpdateSubMenuPos(_worldPos)
+  OnSubMenuButton1()
+  OnSubMenuButton2()
+  OnSubMenuButton3()
+  OnSubMenuButton4()
+  OnExit_Tower()
+  ExitTower()
+  ChangeViewElevatorBox()
+  ElevatorBoxOff()
+  ViewElevatorBox(view)
+  SelectFloor_Scroll()
+  SelectFloor(floor)
+  UpdateElevatorBox(mode)
+  SetElevatorData(go, wrapIndex, realIndex)
+  UIOn_ExpandTower()
+  UIOn_PropShop()
+  UIOn_PropStorage()
+  UIOn_Screenshot()
+  UIOn_CatArrange()
+  ViewTitle(viewTitle)
+  SubMenuOffAction()
+  FinishTutorial_Inner(index)
+  InitTutorial()
+  CheckTutorial_Inner(_index)
+  UIOn_AllKeep()
+  UIOn_ExpandCellArea()
+  UIOn_ShrinkCellArea()
+  SetFloorText(layer)
+  ShowLoading()
+  CatTowerEnter(visitMode, visitId, visitName, callType, openTips)
+  OnReadyUI()
+  OnReadyData()
+  OnRemakeByTowerStage()
+  OnUpdateLikeData()
+  OnUpdateCleanTower()
+  OnUpdatePettingCat()
+  UpdateCleanTowerIcon()
+  UpdatePettingCatIcon()
+  OnChangeShowLayer()
+  OpenTowerMagazinePhotoUI()
+  CloseTowerMagazinePhotoUI()
+  IsTowerMagazinePhoto()
+
+======================================================================
+CLASS Tower_Control
+======================================================================
+--- Fields (36) ---
+  Manager [prop]
+  UserData [prop]
+  DB [prop]
+  Stage [prop]
+  speed
+  hit_position
+  originCamPos
+  targetCamPos
+  mainCam
+  camTrans
+  keyDown
+  screenRatio
+  startCamSize
+  minCamSize
+  maxCamSize
+  limitSize
+  startControl
+  inputPos_s
+  ray
+  castHit
+  dragOn
+  isOverUI
+  objectTouch
+  moveMode
+  multiTouch
+  arrangementMode
+  dragObject
+  _touchObjCoord
+  _touchObjPos
+  inputPos
+  escapeOn
+  _lastCastHitTrans
+  lastCamPos
+  lookAtMode
+  coLookAtCam
+  selectWork
+--- Methods (29) ---
+  SetModule(manager, db, towerUserData, stage)
+  Remake()
+  StartCam()
+  OnUpdate()
+  MoveSelectObject(checkLastCell)
+  ObjectTouchOn(coord, roundPos)
+  ObjectTouchOff()
+  SetMaxCamSize()
+  SetLimitCamSize(areaLevel, check)
+  GetCamLocalPos()
+  GetCamlPos()
+  SetCursorOff()
+  SetCursorOn(_pos)
+  SetArrangementMode(_on)
+  SetMoveMode(_on)
+  CancelSelect(_force)
+  SetTargetCamPos(_pos)
+  MoveModeOn()
+  MoveModeOff()
+  LeftMouseDrag(_inputPos, moveCam)
+  SetCamParentPos()
+  CheckTargetCamPos()
+  IsLookAtMode()
+  LookAtModeOff()
+  LookAtModeOn(_target, _finishCB)
+  LookAtCamCoroutine(_target, _finishCB)
+  SetCatVolume(_vol)
+  KeepBuild()
+  CleanUp()
+
+======================================================================
+CLASS Tower_Manager
+======================================================================
+--- Fields (45) ---
+  IsEnterFadeRunning
+  IsAutoPropShopRequested
+  s_instance
+  Props
+  Stage
+  Control
+  T_Units
+  DB
+  UserData
+  MyAudio
+  navMeshBuilder
+  UnitFactory
+  Cat_Origin
+  CatController
+  GridTemplete
+  StructRoot
+  TileRoot
+  TileSide_Root
+  OutBound_Root
+  BG_FurnitureRoot
+  CP_FurnitureRoot
+  LW_FurnitureRoot
+  RW_FurnitureRoot
+  F_DotRoot
+  LW_DotRoot
+  RW_DotRoot
+  MainCam_BgCanvas
+  MainCam_Bg
+  Grids
+  SideGrids
+  GridsCollider
+  _cor_navMesh
+  targetTrans
+  targetInfo
+  tempTrans
+  tempInfo
+  ExistSlots
+  CheckSlots
+  Select_Prop_Mat
+  InsideWater_Mat
+  CurrentLayer [prop]
+  m_CheckValidList
+  s_Bottom_Btn_Default
+  s_Bottom_Btn_Storage
+  originInfo
+--- Methods (54) ---
+  IsCatTowerIntroTutorialIndex(index)
+  Awake()
+  Start()
+  DelayRefreshNavMesh()
+  Update()
+  LateUpdate()
+  RefreshNavMesh()
+  SetExistField(coord, objectHeight, ignoreInfo)
+  FindEnablePos(coord, objectInfo)
+  Calculate_DefaultPos(coord, objectSize)
+  ChangeRotation(isTemp)
+  ArrangementTemp()
+  ReadyArrangementProp(assetIndex)
+  ReadyArrangementProp(asset)
+  ReadyArrangementProp(asset, pos)
+  CompareFloorCount(objectInfo)
+  SetBackground(asset)
+  LoadTextureDelegate(tex)
+  GetPropRoot(gridCoord)
+  FindNearPos(coord, objectSize, lastPos)
+  ReadyArrangementProp_Inner(gridCoord, asset, lastPos)
+  CancelReadyBuild(combineDot)
+  CheckArrangePropColor(modeIndex, trans, objInfo)
+  GetObjectType(objectInfo)
+  SetArrangementMode(setModeOn, moveMode)
+  EqualTrans(moveMode, trans)
+  Change_WallSide(moveMode)
+  TargetCoord(moveMode)
+  RefreshTempTrans(roundPos)
+  RefreshTargetTrans(roundPos)
+  Apply_ArrangementTarget(objInfo, dataInfo)
+  CheckPropQuantity(lastInfo)
+  Cancel_ArrangementTarget(dataInfo)
+  StoreTarget(dataInfo)
+  AskStoreAll()
+  StoreAllObject()
+  TargetMoveMode(objInfo)
+  IsSelectObject()
+  SetTargetTrans(gridCoord, roundPos)
+  CurrentLayerUserData()
+  ChangeLayer(floor)
+  Append_Cell(layer)
+  Append_Layer(layer)
+  Append_CatCount(layer)
+  In_CatCount(layer)
+  In_CatTower(layer, unitIndex)
+  Out_CatTower(unitIndex)
+  Play_CatMeow(index)
+  RemakeCoord(coord)
+  Modify_ShowCelCellArea(level)
+  Restart()
+  GetShowLayer()
+  CalcObjectCount(list, layer)
+  GetTowerObjectCount(layer)
+
+======================================================================
+CLASS Tower_Stage
+======================================================================
+--- Fields (24) ---
+  Manager [prop]
+  UserData [prop]
+  DB [prop]
+  _gridState
+  SelectCell_Pos [prop]
+  SelectInfo [prop]
+  _oneLineCellCount
+  EndFloorX [prop]
+  EndFloorY [prop]
+  EndLeftWallX [prop]
+  EndRightWallX [prop]
+  EndWallY [prop]
+  UnitFactory
+  Units
+  _currentFrameRay
+  GroundCollDiff = 0.7
+  _groundCollider
+  OutBoundCount = 3
+  _validFloorCell
+  _heightFloorCell
+  pool_grid
+  keyDown
+  _checkInfo
+  m_LastWallIndex
+--- Methods (27) ---
+  SetModule(manager, db, towerUserData)
+  InitStructRoot()
+  ForEachGrid(gridCoord, callback)
+  RoundPos(coord, localPos)
+  RoundPos(localPos)
+  GlobalPosToRoundPos(coord, globalPos, targetCoord)
+  GamePosition(coord, x, y, forceEdgeMode, cellSize)
+  RemoveOldData()
+  Remake()
+  SetValidFloorCell()
+  SetHeightFloorCell(height, checkDots)
+  GetGridDisplayCondition(objectInfo, targetPos, check)
+  GetGridDisplayCondition(x, y)
+  GetGridColor(condition)
+  GetGridType(condition)
+  CheckGridCollision(x, y, isActive)
+  ShowStructChild(cIndex, show)
+  DisplayGrid(isShow, gridCoord)
+  UpdateGrid()
+  OnUpdate()
+  CheckEnablePos(info, targetPos)
+  CanArrangement(objectInfo)
+  MakeStruct(mode)
+  MakeGrid()
+  FullMakeFloorEdge(layerUserData, bForce)
+  ChangeFloorEdge(layerUserData)
+  CleanUp()
+
+======================================================================
+CLASS Tower_Units
+======================================================================
+--- Fields (10) ---
+  Manager [prop]
+  UserData [prop]
+  DB [prop]
+  Stage [prop]
+  UnitFactory
+  Units
+  _woringUnitCoroutine
+  ValidCells
+  _validCellsRandom
+  InteractionPoints
+--- Methods (14) ---
+  SetModule(manager, db, towerUserData, stage)
+  SuhuffleCells(list)
+  Remake()
+  SetInteractionPoints()
+  StopAllUnitWorking()
+  OnUpdate()
+  IsValidInterationPoint(InteractionPoint, maxPosition, infos)
+  MoveCat(unit, destPos, needLook, lookDirection, firstMovePos, isInteracting, checkStop, backUpPos)
+  WorkUnit(_unitData, spawnCellX, spawnCellY)
+  CreateUnit(_unitData, spawnCellX, spawnCellY)
+  Teleport(unit, cellX, cellY)
+  HideCats(hideCat)
+  GetUnitByIndex(index)
+  CleanUp()
+
+======================================================================
+CLASS UI_Aquarium
+======================================================================
+--- Fields (120) ---
+  set_title
+  lb_title_main
+  fish_og
+  set_aqua_og
+  set_msg
+  tr_drag_guide
+  tr_pinch_guide
+  uiAnchors
+  bt_guide
+  set_catParent
+  controller_aqua_cat
+  controller_aqua_kitty
+  set_changeTheme
+  spr_curTheme
+  lb_curThemeName
+  icon_check
+  bt_select_theme
+  set_buy_theme
+  bt_buy_theme
+  icon_buy_lock
+  bt_prev_theme
+  bt_next_theme
+  bt_fishInven
+  bt_changeTheme
+  bt_deployCat
+  bt_hideUI
+  spr_hideUI
+  set_hide_group_left
+  set_hide_group_right
+  spr_bg
+  aquariumSfxSource
+  aquariumCatSfxSource
+  aquariumSfxSound
+  set_focus_guide
+  focusFishOrthographicSize
+  focusZoomOutDuration
+  panelFocusControl
+  lb_focusFishName
+  bt_cancelFocus
+  bt_toInvenFocus
+  bt_toInvenAll
+  bt_openInven
+  m_ExtraCamBackgroundColor
+  CurrentAquaMenu [prop]
+  CurrentTutorial [prop]
+  SelectThemeIndex [prop]
+  DeployCatDic [prop]
+  DeployKittyCatDic [prop]
+  aquaThemaControl
+  focusTarget
+  fishePlanes
+  set_aqua
+  parent_fish
+  MAXSHOWFISH = 10
+  pool_plane
+  pt_bubbleTrans
+  pt_bubble
+  bubbleTargetFish
+  fish_limitX
+  RefMaxCameraSize = 2.0
+  RefFishLimitX = 2.5
+  RefFishSpawnYMin = -0.5
+  RefFishSpawnYMax = 1.0
+  RefFishWanderDeltaYMin = -0.5
+  RefFishWanderDeltaYMax = 0.8
+  RefFishWanderClampMinY = -0.6
+  RefFishWanderClampMaxY = 1.0
+  RefJellyBaseYAbs = 0.4
+  _fishSpawnYMin
+  _fishSpawnYMax
+  _fishWanderDeltaYMin
+  _fishWanderDeltaYMax
+  _fishWanderClampMinY
+  _fishWanderClampMaxY
+  _jellyBaseYAbs
+  liveFishType
+  offFishType
+  _hideUICor
+  MoveAmount_Relative = 0.43
+  MoveTime = 0.4
+  _hideSide
+  _ui_moveTime
+  _aquaPointerDownPos
+  _aquaPointerDownMenu
+  _aquaTapBeganInNoneMenu
+  _aquaDragExceededForTap
+  AquaDragCancelTapPixels = 24.0
+  SprName_HideMenu = 'bt_menuhidden'
+  SprName_ViewMenu = 'bt_menuview'
+  showFishCount
+  extraCamSize_original
+  groundPivot
+  minCameraSize
+  maxCameraSize
+  AquariumExtraCamLocalZ = -3.0
+  _startIntroZoom
+  extraIntroCameraSize
+  camZoomSpeed
+  threshold
+  prevCameraSize
+  zoomCoroutine
+  limit_x
+  lastInputTime
+  autoHideTime
+  _boundsRefMinCenterX
+  _boundsRefMaxCenterX
+  _boundsRefMaxCenterY
+  _aquariumPinchSuppressPan
+  coFocusFish
+  coFocusFinish
+  dragSpeed
+  smoothTime
+  zoomSensitivity
+  PinchZoomRelativeToWheel = 0.2
+  minBounds
+  maxBounds
+  dragOrigin
+  targetPosition
+  removeFishTarget
+  _pandingRemoveFishAll
+--- Methods (78) ---
+  Awake()
+  RecalcFishLimitsByMaxCameraSize()
+  RefreshAquariumCameraBounds()
+  SyncFishData()
+  OnStartUI()
+  CheckInvenReddot()
+  OnCloseUI()
+  Update()
+  CoActionUpdate()
+  CoPlayAquariumSound()
+  CoLookAtMe(_catName)
+  CoFocusFish()
+  CoFocusFinish()
+  ShowUI()
+  CheckTutorial()
+  CreateNewSampleBody(cat_index, isKitty)
+  GetSampleBody(cat_index, isKitty)
+  UpdateSampleBody(cat_index, cat, isKitty)
+  SetDeployCats()
+  SetTitle(_isOn, _main, _sub)
+  GetRndPos()
+  GetRndFish(_fish, _data, _reset)
+  ShowFish()
+  GetRndData()
+  ReturnFish(_fish)
+  ReturnPlane(_fish)
+  SetAquariumTitleOnOff(_isOn)
+  SetAquariumThemeUI(_themeID)
+  SideUIControl(direct)
+  SetHideUISprite()
+  StartSideUI(hideSide, startTime, direct)
+  SetHideAllAnchorUI(_hideUI)
+  SetHideAnchorUI(_index, _hideUI)
+  OnDeployCat(_catIndex, _isDeploy)
+  CheckInput()
+  UpdateFocusGuideScreenPosition()
+  CameraMove()
+  ResizeDeployCat()
+  CoIntroZoomIn()
+  CameraMouseZoom(increase)
+  CameraTouchZoom(increase)
+  TryGetWorldPointOnZPlane(cam, screenPos, planeZ, worldPoint)
+  ViewCatBody_Acce_Pets(_sampleCat, _viewPet, _viewAcce, _viewHideAcce)
+  SetAllDeployCatPosition(_isOn)
+  SetDeployCatPosition(_isOn, cat_index, _isKitty)
+  OnClick_BG()
+  UIOn_AquaInven()
+  UIOn_FishInven(targetIndex)
+  OnClick_FishInven()
+  OnClick_MenuHidden()
+  OnClick_ChangeTheme()
+  OnClick_DeployCat()
+  OnClick_Camera()
+  UIOn_Fishing()
+  OnClick_Exit()
+  OnClick_Theme_PrevSelect()
+  OnClick_Theme_NextSelect()
+  OnClick_Skin_SelectDone()
+  OnClick_Skin_Buy()
+  OnTakeScreenshotDone()
+  OnCloseAquaInven()
+  OnCloseFishInven()
+  OnCloseDeployCat()
+  OnAnimationEvent(isStartAnimation, catIndex)
+  OnClick_Guide()
+  OnClick_FocusCancel()
+  RemoveFishData()
+  RemoveFishDataAll()
+  OnBuyThemeComplete()
+  OnChangeThemeComplete()
+  IsShowDeployCat()
+  OnClick_ToInvenFocus()
+  OnClick_ToInvenAll()
+  OnClick_OpenInven(targetIndex)
+  SetFocus(isOn)
+  CheckTutorialValue()
+  OffTutorial()
+  SetHideAllUIFalse()
+
+======================================================================
+CLASS UI_BasketBall
+======================================================================
+--- Fields (56) ---
+  m_LayerBall
+  m_forceDir
+  bt_start
+  m_ImageNumbers
+  bt_vibration
+  m_ShootPosArray
+  m_Multiply_Angle
+  m_ShootPos
+  m_Balls
+  set_ball
+  ready
+  machine_og
+  machine
+  m_Ball
+  myWork
+  lb_waitMsg
+  set_wifi
+  set_guide
+  set_rewardIcons
+  lb_adsBtn
+  m_Spr_Times
+  m_Spr_Scores
+  m_RewardIcons
+  m_RewardIconBgs
+  m_RewardAmounts
+  m_RewardArrows
+  m_RewardScores
+  m_Value_Times
+  m_Value_Scores
+  _start
+  c_ExtraCamRate = 0.66
+  s_MaxDiff
+  s_MaxMagnitude
+  s_MinMagnitude
+  s_DiffMagnitude
+  c_LimitAngle = 65.0
+  isTutorial
+  vibration
+  basketball_subPanel
+  buy_auto_basketball_btn
+  buy_auto_basketball_bg
+  buy_auto_basketball_icon
+  auto_basketball_btn
+  auto_basketball_bg
+  auto_basketball_icon
+  auto_basketball_box
+  bgColor
+  m_CheckAsset
+  init
+  set_bait
+  coinCount
+  corGame
+  m_PlayTime
+  m_Score
+  m_rewardIndex
+  coTimeFlow
+--- Methods (44) ---
+  Awake()
+  Start()
+  OnStartUI()
+  OnCloseUI()
+  SetVibrationIcon()
+  OnClickVibration()
+  Vibrate()
+  ShowGuideMessage(_pos, _msgIndex)
+  SetRewardInfo()
+  SetRewardColor(play)
+  GetAngle(deltaPos)
+  Shoot(deltaPos)
+  AddBall(ball)
+  AddScore()
+  CheckScore()
+  DragPanel()
+  DragOut()
+  Wait_ServerCheck()
+  Init_Balls()
+  Init_Ball(ball, enable)
+  ShowTimeUI()
+  UpdateBaitCount()
+  ShowUI()
+  GameStart()
+  DoBasketBallGame()
+  DoBasketBallResult()
+  SetAdsButton()
+  TimeFlow()
+  SetAdsButton(_bt, enableBtn)
+  RewardAds(extData)
+  SetStartButton(view)
+  AddExtraGame()
+  Set_ReadyView(init, time)
+  Set_Spr_Colors(sprs, c)
+  Set_TimeSprites(time)
+  Set_ScoreSprites(score)
+  Set_IntForSprite(value, sprs, ints)
+  SetAutoBasketballUI()
+  SetAutoBasketball()
+  BuyAutoBasketball()
+  RefreshUI()
+  OnPlayBasketballResult(success)
+  OnAddBasketballTimesResult()
+  OnReconnect()
+
+======================================================================
+CLASS UI_Crane
+======================================================================
+--- Fields (46) ---
+  ball_og
+  balls
+  set_ball
+  ready
+  bt_get
+  bt_right
+  bt_left
+  bt_earnAds
+  machine_og
+  machine
+  crane
+  line
+  ef_glass
+  myWork
+  lb_waitMsg
+  set_wifi
+  lb_adsBtn
+  lb_adsCount
+  _eventMode
+  _start
+  lb_EventTime
+  crane_subPanel
+  buy_auto_crane_btn
+  buy_auto_crane_bg
+  buy_auto_crane_icon
+  auto_crane_btn
+  auto_crane_bg
+  auto_crane_icon
+  auto_crane_box
+  eventTimeFlowCoroutine
+  remainSecond
+  nextTime
+  coTimeFlow
+  set_bait
+  coinCount
+  speed
+  coCraneMove
+  moveDown
+  ef_show
+  set_item
+  removeIndex
+  cacheBalls
+  coUpdateBalls
+  coRefreshBalls
+  bClickMoveLeft
+  bClickMoveRight
+--- Methods (50) ---
+  Awake()
+  Start()
+  OnStartUI()
+  EventTimeFlow()
+  ForceSpawnBall()
+  StartCrane()
+  OnCloseUI()
+  TimeFlow()
+  ShowTimeUI()
+  ShowUI()
+  GlassOn()
+  ReadyCrane()
+  CheckRespawnBall(maxBall)
+  RemoveBalls()
+  RespawnBalls(maxBall)
+  SpawnBall(maxBall)
+  CraneMoveLeft()
+  CraneMoveRight()
+  MoveCoroutine(_speed)
+  CraneMoveDown()
+  CraneMoveStartCoroutine()
+  SetAdsButton()
+  ShowBall(_index, _targetPos, _trans)
+  TestPos()
+  SetAdsButtonInfo(_bt, enableBtn)
+  RewardAds(extData)
+  AddExtraCrane()
+  SetEventMode(active)
+  SetAutoCraneUI()
+  SetAutoCrane()
+  BuyAutoCrane()
+  RefreshUI()
+  SendCraneResult()
+  OnCraneUpdate(bEvent)
+  OnCraneResult(bEvent)
+  OnCraneResultFaild(bEvent)
+  OnAddExtraCapsuleCount()
+  OnAddEventCraneCount()
+  UpdateBallsCoroutine()
+  ShowAdsCount()
+  ReRefreshBalls()
+  RefreshBallsCoroutine()
+  IsCanAddCount()
+  IsViewAdsButton()
+  SetTouchEnable(enable)
+  CmdRefreshBalls()
+  SetAdsButtonActive(bt_ads)
+  CheckRefreshRedDot()
+  OnReconnect()
+  ShowPlayCraneGuideOn()
+
+======================================================================
+CLASS UI_Fishing
+======================================================================
+--- Fields (36) ---
+  MAXFISH = 4
+  bt_catch
+  quill_og
+  fish_og
+  bt_earnAds
+  bt_fishInven
+  set_quill
+  fishes
+  waitCatching
+  targetFish
+  quillPos
+  biteCount
+  biteSpeed
+  impact
+  existFeed
+  set_fishPlane
+  bt_box
+  line
+  pt_waterSplash
+  myWork
+  lb_waitMsg
+  sprFish
+  bt_vibration
+  lb_adsCount
+  preFishIndex
+  loadFishComplete
+  set_guide
+  isTutorial
+  set_wifi
+  vibration
+  coTimeFlow
+  anim_quill
+  set_bait
+  baitCount
+  FishSize
+  bt_aqua
+--- Methods (31) ---
+  Awake()
+  OnStartUI()
+  FishingStart()
+  SetVibrationIcon()
+  OnClickVibration()
+  TimeFlow()
+  ShowTimeUI()
+  QuillStart()
+  FishMoveStart()
+  OnCloseUI()
+  Init()
+  ShowUI()
+  SetAdsButton(_bt)
+  LateUpdate()
+  OnClickRaise()
+  ShowFishPlane(_on, asset)
+  ShowGuideMessage(_pos, _msgIndex)
+  Vibrate()
+  Reload(_firstStart, fishIndex)
+  PutFish(_trans, _targetPos)
+  OnClickFishInven()
+  RewardAds(extData)
+  AddExtraBait()
+  UIOn_Aqua()
+  UIOn_RewardGuide()
+  SyncResult(success, call)
+  OnFishingResult(success, fishIndex)
+  OnAddExtraFishingCount()
+  ShowAdsCount()
+  UIOn_RuleFishTime()
+  OnReconnect()
+
+======================================================================
+CLASS UI_Fishpond
+======================================================================
+--- Fields (66) ---
+  MAXFISH = 4
+  bt_catch
+  bt_box
+  quill_og
+  fish_og
+  bt_earnAds
+  bt_fishInven
+  set_quill
+  fishes
+  waitCatching
+  targetFish
+  quillPos
+  biteCount
+  biteSpeed
+  impact
+  existFeed
+  set_fishPlane
+  line
+  pt_waterSplash
+  myWork
+  lb_waitMsg
+  sprFish
+  bt_vibration
+  lb_adsCount
+  lb_baitNum
+  fishing_subPanel
+  buy_auto_fishing_btn
+  buy_auto_fishing_bg
+  buy_auto_fishing_icon
+  auto_fishing_btn
+  auto_fishing_bg
+  auto_fishing_icon
+  auto_fishing_box
+  isPurchasing
+  preFishIndex
+  preUseBaitId
+  loadFishComplete
+  pt_catchSpecial
+  set_guide
+  isTutorial
+  set_wifi
+  vibration
+  coTimeFlow
+  anim_quill
+  set_bait
+  baitCount
+  FishSize
+  bt_aqua
+  fishpondProgress
+  fishpondIcon
+  fishpondReward1
+  fishpondReward2
+  fishpondReward3
+  bt_autoFish
+  bt_bait
+  bt_fishShop
+  fish_tag
+  fishpondLevBottom
+  lb_fishCoin
+  bt_fishPicture
+  fishDouble_tag
+  lb_title
+  moveProgressCoroutine
+  levelTrans
+  isAutoFish
+  cur_OldExp
+--- Methods (62) ---
+  Awake()
+  OnStartUI()
+  CheckInvenReddot()
+  FishingStart()
+  SetVibrationIcon()
+  OnClickVibration()
+  TimeFlow()
+  ShowTimeUI()
+  QuillStart()
+  FishMoveStart()
+  OnCloseUI()
+  Init()
+  ShowUI()
+  SetAdsButton(_bt)
+  LateUpdate()
+  OnClickRaise()
+  ShowFishPlane(_on, asset)
+  ShowGuideMessage(_pos, _msgIndex)
+  Vibrate()
+  Reload(_firstStart, fishIndex)
+  PutFish(_trans, _targetPos)
+  OnClickFishInven()
+  RewardAds(extData)
+  CheckFakeAdShow(extData)
+  AddExtraBait()
+  UIOn_Aqua()
+  UIOn_RewardGuide()
+  SetAutoFishingUI()
+  SetAutoFishing()
+  BuyAutoFishing()
+  RefreshUI()
+  ShowFishEffect()
+  UIOn_RuleFishTime()
+  SyncResult(success, call)
+  ShowAdsCount()
+  IsValidFishingCount()
+  OnFishingResult(success, fishIndex)
+  OnAddExtraFishingCount()
+  OnReconnect()
+  InitProgress()
+  RefreshFishpondTitle(level)
+  UIOn_OpenFishPicture()
+  RefreshAutoFishIcon()
+  RefreshFishCoin()
+  RefreshBait()
+  RefreshFishpondLevel()
+  RefreshFishpondProgress(oldExp, isUpdate)
+  MoveProgress(oldExp, newExp)
+  ChangeExp(exp, maxExp)
+  RefreshFishpondUpgradeEffect()
+  RefreshFishpondStageReward()
+  SetFishpondReward(trns, assetFish)
+  OnClickAutoFish()
+  OnClickFishpond()
+  SetAutoFish()
+  UIOn_OpenFishShop()
+  UIOn_OpenFishBaitChose()
+  OnClickStageReward()
+  UIOn_StageRewardPopUP(rewardType, rewardValue)
+  RefreshFishPictureRedDot()
+  RefreshFishBaitRedDot()
+  RefreshFishShopRedDot()
+
+======================================================================
+CLASS UI_FurnitureShop
+======================================================================
+--- Fields (21) ---
+  itemPrefab
+  itemRoot
+  refreshButton
+  dialogueLabel
+  remainTimeLabel
+  refreshPopup
+  shopList
+  myWork
+  timeFlowCoroutine
+  coTimeFlow
+  bt_ads
+  lb_num
+  furniture_TutorialView
+  isRefreshTimeFlow
+  getRefreshFurnitureTimeCoroutine
+  firstVisit
+  readyAdsOn
+  remainSecond
+  nextTime
+  ltv_Root
+  coroutine_CheckCoinPackage
+--- Methods (30) ---
+  Awake()
+  OnStartUI()
+  ShowUI(_buy)
+  ShowFurniture()
+  BuyNow()
+  UIOn_MiniPopup()
+  SetDialogue(_state)
+  OnClickCurrentValueInit()
+  RefreshPopupSetting()
+  OnClickRefresh()
+  OnClickAds()
+  OnClickCoin()
+  OnClickBlack()
+  UIOn_Catalog()
+  UIOn_Sell()
+  UIOn_Guide()
+  OnRefreshUI(_buy)
+  OnCloseUI()
+  TimeFlowRefresh()
+  CalculateRefreshCount()
+  CalculateRefreshTime()
+  ShowAdsButton()
+  TimeFlow()
+  GetRefreshFurnitureTime()
+  OnCheckCoinPackage()
+  BuyCoinPackage()
+  RefreshUI()
+  CheckCoinPackage()
+  StopCheckCoinPackage()
+  OnReconnect()
+
+======================================================================
+CLASS UI_Gacha
+======================================================================
+--- Fields (19) ---
+  set_buttons
+  set_item
+  obj
+  set_cardCount
+  bt_ads
+  bt_gem
+  set_ability
+  lb_num
+  myWork
+  boxAnim
+  coTimeFlow
+  btn_CheckPropability
+  panel_propability
+  set_tutorial
+  set_itemAll
+  isFirstFreeGachaFlow
+  remainSecond
+  nextTime
+  coroutineShowNewItem
+--- Methods (24) ---
+  Awake()
+  OnStartUI()
+  View_CheckPropability()
+  IsFreeGachaEquipState()
+  UpdateProbabilityPanelVisibility(isFreeOn)
+  ShowAdsButton()
+  ShowGemButton()
+  OnCloseUI()
+  OpenURL_GachaInfo()
+  RewardAds(extData)
+  RewardAdsDisplay(oldDatas, newDatas, addCount)
+  OpenBox_Ads()
+  OpenBox_AdsDisplay(oldDatas, newDatas, addCount)
+  OpenBox_Gem()
+  OpenBox_GemDisplay(oldDatas, newDatas, addCount)
+  ShowNewItem(_oldDatas, _newDatas, _addCount)
+  MoveItem(_oldData, _newData)
+  ShowItemAll(_datas, _addCount)
+  SetTutorialPanelActive(active)
+  CalculateNextTime()
+  TimeFlow()
+  RefreshTreasure()
+  IsFree()
+  UIOn_RuleGacha()
+
+======================================================================
+CLASS UI_KittyHome
+======================================================================
+--- Fields (94) ---
+  item
+  scrollView
+  m_BottomLine
+  dicItemList
+  curItemList
+  dicDestList
+  curDestList
+  root
+  root_sub1
+  root_sub2
+  set_ItemList
+  set_ItemEffect
+  set_Progress
+  set_TravelBtn
+  select_Panel
+  set_Album
+  bt_Share
+  set_Lock
+  bg_Lock
+  btn_Lock
+  txt_Lock
+  tabs
+  radios
+  radios2
+  maxItemCount
+  slotCount = 6
+  column = 3
+  wrapContent
+  btn_Info
+  kitty_TexList
+  txt_curPage
+  obj_changeKittyHome
+  ready_Panel
+  finish_Panel
+  btn_Travel
+  txt_Travel
+  panel_album_Ready
+  btn_Album_Ready
+  panel_album_lock
+  panel_album
+  panel_SideArrow
+  panel_listBtn
+  btn_likeSort
+  spr_likeSort
+  texture_deco1
+  texture_deco2
+  deco1_Texture
+  deco2_Texture
+  deco3_Texture
+  btn_ButterflyShop
+  btn_SouvenirShop
+  btn_MagnetBoard
+  obj_newMagnet
+  itemKind
+  destKind
+  _destIndex
+  menuIndex
+  selectMode
+  travelItems
+  selectItems
+  timeFlowCoroutine
+  destTexCoroutine
+  screenShotCoroutine
+  popupCoroutine
+  setAlbumImageCo
+  shareComplete
+  tabsType
+  tabs_radio1
+  tabs_radio2
+  land1
+  land2
+  m_ScrollDefaultPos
+  m_ScrollDefaultSize
+  SizeDiff = 80.0
+  posDiff
+  loadAlbumTextureCoroutine
+  _bgTexture
+  _albumTexture
+  bg_Lock_DefaultColor
+  bg_Lock_EventColor
+  curKittyTexIndex
+  isSortLike
+  isSortDesc
+  _uiCamera
+  closeOtherUI
+  targetWork
+  workId
+  _guideId
+  _tutorialItemKind
+  itemList
+  _newPhoto
+  bt_Save
+  slotIndex
+  lb_ShareMoney
+--- Methods (89) ---
+  Awake()
+  InitRadios()
+  PrevCloseUI()
+  OnStartUI()
+  OnCloseUI()
+  OnTab()
+  OnRadio()
+  SetTabImage()
+  PrevKittyHome()
+  NextKittyHome()
+  ChangeWork(dirRight)
+  Predicate(work)
+  PrevAlbum()
+  NextAlbum()
+  ChangeAlbum(right)
+  SetDestIndex(index)
+  MergeTexture(_a, _b)
+  GetBgTexture(destIndex, d_Asset, loadBack)
+  GetNewAlbumTexture(pData, _endAction)
+  SetNewAlbumImage()
+  SetNewAlbumImageCoroutine()
+  LoadAlbumTexture(pDataList)
+  RefreshAlbumUI(deleteIdx)
+  SetBuyButton(view, price)
+  Add_EventDestination()
+  CalculateRect(widget)
+  ReadWidget_Cor()
+  OnShareButton()
+  SetWork(_targetWork, guideId)
+  ShowDestList()
+  SelectMode()
+  OpenItemInfo(assetIndex, tracelItemType)
+  InitSelectItems()
+  CheckSelectItems()
+  SelectItem()
+  SelectItem_ByIndex(assetIndex)
+  SetSeletItem_Inner(itemKind, assetIndex)
+  ShowItemInfo()
+  SetSampleBody()
+  SetItemData(go, wrapIndex, realIndex)
+  SetSlotData(trans, index)
+  SetItemList(onlyCircle)
+  SetProgress(complete)
+  SetTravelButton()
+  TravelBtnAction()
+  WaitForNewDestination(isMaxPhotoCount, data, pData)
+  CloseNewDestination(isMaxPhotoCount, data, pData)
+  Overwrite_AlbumPopup(oldData, newData)
+  SetDestMenu(destinationValue)
+  ShowUI()
+  SetItemEffect()
+  GetItemData()
+  SetScrollSize()
+  GetDestData()
+  JudgeMaxCount()
+  TimeFlow(complete)
+  SetAlbumReadyState()
+  SetAlbumShowState(destIndex)
+  Open_Info()
+  Open_ButterflyShop()
+  Open_SouvenirShop()
+  Open_MagnetBoard()
+  Open_Album_Ready()
+  OnClick_likeSort()
+  OnReceiverTravelBtnAction(newPhotoIndex)
+  CheckSelectPhoto()
+  CheckMaxPhotoData()
+  OnReceiveKittenTravel()
+  CheckPlatform(bShare)
+  OnSaveButton(screenTex)
+  SaveCoroutine(screenTex, startAction, stopAction)
+  OnShareButtonImp(screenTex)
+  ShareCoroutine(screenTex, startAction, stopAction)
+  OnStartSaveButton()
+  OnTextureShot(uiSprite, complete)
+  ReadWidgetTextureShot(uiSprite, complete)
+  ShowShareButton(isLock)
+  OnTypeTab()
+  UpdateTabType()
+  SetShareMoney()
+  SetShareShowOrHide(isVis)
+  OnReceiverTravelStopTravel()
+  OnDestroy()
+  OnReconnect()
+  KittyHomeSample(input)
+  GetTorialItemKind()
+  OnUnlockTravelMap()
+  OnReceiverNewObjectMagnet()
+  OnReceiveConfirmTravelResult(pData, replaceId)
+
+======================================================================
+CLASS UI_Observatory
+======================================================================
+--- Fields (78) ---
+  observatory_og
+  observatory
+  bt_open
+  doorAnim
+  set_bts
+  m_lb_bts_title
+  m_lb_bts_info
+  m_switch_bg_group
+  m_lb_bts_infoSkill
+  m_obj_cat_info_prev
+  m_cat_info_btn_prevUI
+  m_obj_cat_info_next
+  m_cat_info_btn_nextUI
+  m_obj_prev_next_menu_slot_root
+  m_obj_subSide_root
+  m_fatTypeCatChangeView
+  set_extUI
+  bt_select
+  m_obj_cat_arrow1
+  m_obj_cat_arrow2
+  set_room
+  set_innerBg
+  set_planeRoot
+  set_core
+  ball
+  pt_txt_list
+  pt_colume
+  pt_dash
+  pt_whiteOut
+  pt_homing
+  pt_catColor
+  pt_explode
+  pt_explodeEx
+  mainStar
+  pt_catStar
+  spr_innerBg
+  spr_core
+  spr_sky
+  msg_outDoor
+  set_beam
+  myUnit
+  myWork
+  lb_catType
+  bt_skip
+  set_skill
+  icon_skill_og
+  pt_showSkill
+  skillPrice
+  curSelectLimitedChangeTicketType
+  curSelectChangeSelectTicketFatType
+  lb_num
+  bt_ads
+  ltv_Root
+  set_extUI_In
+  inside_bell
+  isShowNext
+  UnitButtonCount = 3
+  ObservatoryBoardKind = 3
+  set_observatory_boards
+  btn_CheckPropability
+  btn_guide
+  set_dot
+  _menu_index_list
+  _cur_menu_slot_index
+  MAX_SUB_MENU_SLOT_INDEX [prop]
+  _cur_sub_menu_slot_index
+  coWaitForGuideFinish
+  isInside
+  coRotateBall
+  showing
+  coConvertStart
+  coShakeBg
+  rotateSpeed
+  isOpenSelectLimitedCat
+  readyAdsOn
+  remainSecond
+  nextTime
+  coTimeFlow
+--- Methods (72) ---
+  Awake()
+  OnStartUI()
+  WaitForGuideFinish()
+  OnCloseUI()
+  View_CheckPropability()
+  UpdateMenuSlot()
+  NextSlot()
+  PrevSlot()
+  NextSubSlot()
+  PrevSubSlot()
+  SetCatIcon(bt, catType)
+  SetSkillIcon(bt, skillIndex, level)
+  Show_Random_Search()
+  Show_AnotherAppearance_Search()
+  Show_Kitty_AnotherAppearance_Search()
+  Show_AnotherSkill_Search()
+  Show_SelectCat_Change()
+  Show_LimitCat_Change(_main_menu_index, _sub_menu_index)
+  SetCatInfoPrev(_effectOn)
+  SetCatInfoNext(_view_iconCat, _view_iconSkill, _catType)
+  SetBtsDots(_main_menu_index)
+  ShowUI(_effectOn)
+  CheckLTVPackage()
+  BuyLTVPackage()
+  RefreshUI()
+  ShowNewSkillParticle(_existSpecial)
+  UIOn_MiniPopup()
+  UIOn_SkillInfo()
+  SetUnit(_unit)
+  ShowUnit()
+  OpenDoor()
+  OpenDoorImmediate()
+  FinishTutorial()
+  GoInside(isImmediate)
+  CloseAction()
+  IsDirection()
+  GoOut()
+  UIOn_SelectCat()
+  ConvertStart()
+  ShakeBg(_duration, _dy, _wave)
+  ConvertFinish()
+  Skip()
+  RotateBall(_trans)
+  CheckPopupMsg(checkSkill, checkAppearance)
+  ChangeNewCat()
+  ChangeNewCat_Inner()
+  Confirm_AllChange()
+  Confirm_AllChange_Inner(data)
+  ChangeNewLook()
+  ChangeNewLookAds()
+  ChangeNewLook_Check(useAds)
+  ChangeNewLook_Inner(useAds)
+  RewardAds_NewLook(popupMsg)
+  ConfirmNewLook(_isAds, type)
+  ChangeNewSkill()
+  ChangeNewSkill_Inner()
+  ChangeSkillShopIndex()
+  Confirm_NewSkill()
+  Confirm_NewSkill_Inner(unitData)
+  OpenURL_GachaInfo()
+  CalculateNextTime()
+  ShowSkill()
+  ShowAdsButton()
+  TimeFlow()
+  OnClick_Guide()
+  ReqChangeNewSkill()
+  UIOn_SelectCat_Inside()
+  OnEnable()
+  OnDisable()
+  UIOn_RuleObservatory()
+  FinishGuideObservatory()
+  UseSelectChangeRefresh(catType)
+
+======================================================================
+CLASS UI_Telescope
+======================================================================
+--- Fields (40) ---
+  m_Animation
+  bg_black
+  m_lbRemainTitle
+  m_lbRemainCount
+  m_lbRemainTime
+  m_btnTelescope_One
+  m_lbUseTelescope_One
+  m_lbUseTelescope_One_free
+  m_sprUseTelescope_One
+  m_btnTelescope_Five
+  m_lbUseTelescope_Five
+  m_sprUseTelescope_Five
+  set_purchase_daily
+  btn_CheckPropability
+  _myWork
+  _lb_Limit
+  NEED_OBSERV_LENS_01 = 1
+  NEED_OBSERV_LENS_02 = 5
+  timeFlowCoroutine
+  _telescopeSeason
+  telexcopeGetStartCoroutine
+  _telescopeState
+  _currentTelescopeSeason
+  _currentTelescopeSeasonQuarter
+  text_time
+  weightedRandomSelector
+  TICKET_CAT_LIMIT = 15010000
+  TICKET_CAT_SELECT = 1406
+  FOOD_MACAROON = 24
+  FOOD_TART = 7107
+  TICKET_CAT_SPECIAL = 1402
+  FOOD_CAKE = 7106
+  FOOD_PUDDING = 23
+  TALE = 80000000
+  TICKET_CAT_NORMAL = 1401
+  TICKET_GOLD_6 = 1103
+  TICKET_RECIPE_6 = 1203
+  TICKET_GOLD_3 = 1102
+  TICKET_RECIPE_3 = 1202
+  groupRewardListDic
+--- Methods (28) ---
+  Awake()
+  OnStartUI()
+  OnCloseUI()
+  ShowUI()
+  RefreshLensCount()
+  RefreshUI()
+  MakeTaleRewards(_quarter, _forceUpdateSelector)
+  UpdateTaleReward(_removeRewardType, _removeRewardValue)
+  UpdateWeightedRandomSelector(_isForceUpdate)
+  CoTelescopeGetStart(rewards)
+  GetTelescopeReward(forceTale)
+  IsExistTaleChecker(_rewardType, _rewardValue)
+  SetPurchaseButtons()
+  GetEventItemType(buttonIndex)
+  TimeFlow()
+  View_CheckPropability()
+  OnClick_ShowGuide()
+  OnClick_ShowFairytaleItemList()
+  OnClick_UseTelescope_One()
+  OnClick_UseTelescope_Five()
+  BeginCoTelescopeGet(rewards)
+  OnClick_ShowProbability()
+  OnClick_PurchaseDailry()
+  PurchaseDaily(asset)
+  OnAnimationCallback_TelescopeOpen_Start()
+  OnAnimationCallback_TelescopeOpen_End()
+  OnAnimationCallback_TelescopeGet_Start()
+  OnAnimationCallback_TelescopeGet_End()
+
+======================================================================
+CLASS UI_TravelAlbum
+======================================================================
+--- Fields (17) ---
+  kitty_Tex
+  btn_Delete
+  btn_Share
+  btn_Like
+  like_Sprite
+  screenShot
+  txt_title
+  txt_getTime
+  _callBack
+  _dataIndex
+  _isDeleted
+  _isChanged
+  screenShotCoroutine
+  _data
+  picBg
+  shareComplete
+  spTravelPhotoShot
+--- Methods (15) ---
+  Awake()
+  OnStartUI()
+  OnCloseUI()
+  SetData(callBack, dataIndex, texture, displayName)
+  SetLikeSprite()
+  OnClick_Delete()
+  OnClick_Share()
+  OnClick_Like()
+  ReadWidget_Cor()
+  CalculateRect(widget)
+  CheckPlatform(bShare)
+  OnShareButtonImp(screenTex)
+  SetShareShowOrHide(isVis)
+  ShareCoroutine(screenTex, startAction, stopAction)
+  OnWxCanvasScreenshot(type, bSave)
+
+======================================================================
+CLASS UI_Collection
+======================================================================
+--- Fields (6) ---
+  item
+  wrapContent
+  slotIndex
+  dicAssetCollection
+  tabs
+  bt_icon
+--- Methods (8) ---
+  Awake()
+  OnStartUI()
+  CheckNewCollection()
+  OnTab()
+  ShowUI(_isContinue)
+  OnCloseUI()
+  SetItemData(go, wrapIndex, realIndex)
+  UIOnMiniPopup()
+
+======================================================================
+CLASS UI_Quest
+======================================================================
+--- Fields (23) ---
+  item
+  wrapContent
+  set_banner
+  scratchCardManager
+  SlotCount = 9
+  slotIndex
+  _curMissions
+  _curQuests
+  coTimeFlow
+  tabs
+  checkAchieveIndex
+  maxQuestCount
+  maxMissionCount
+  lb_month
+  lb_day
+  set_dailyReward
+  bt_dailyReward
+  receiveDailyReward
+  set_lock
+  set_guide
+  roundPos
+  checkOn
+  lb_remainTime
+--- Methods (24) ---
+  Awake()
+  OnDestroy()
+  OnStartUI()
+  OnTab()
+  SetSampleBody()
+  CheckTab()
+  CheckTabsAll()
+  ShowUI(_isContinue)
+  ViewScrollBar()
+  Sort(a, b)
+  Sort(a, b)
+  OnEraseProgress(progress)
+  ShowMoneyParticle()
+  DisableScratch()
+  JudgeEnableScratch()
+  SetDailyReward()
+  OnCloseUI()
+  SetPos(_pos)
+  OpenDailyRewardComplete()
+  SetItemData(go, wrapIndex, realIndex)
+  GetReward()
+  TimeFlow()
+  UIOn_MiniPopUP(asset)
+  RefreshUI()
+
+======================================================================
+CLASS UI_CatPlay
+======================================================================
+--- Fields (78) ---
+  catplayAnimator
+  catplayAnimator_Kitty
+  dragTarget
+  selectedToy
+  panelToyGuide
+  toyGuideList
+  selectedToyCollider
+  selectedToyEffect
+  toyRoot
+  toyList
+  intoTails
+  lb_Info
+  panelHeart
+  panelGauge
+  gauge
+  spr_gauge
+  lb_gauge
+  boundsSprite
+  paddingBounds
+  finalRoot
+  cover
+  pt_50
+  pt_100
+  panelCatRoot
+  set_playCats
+  panelReward
+  rewardIcon
+  lb_rewardAmount
+  panelRewardButtons
+  bt_ads
+  bt_normal
+  lb_bt_normal
+  spr_heart
+  lb_heart
+  mark_heart
+  panelFeed
+  fishObj
+  pt_txt_feed
+  feedStartRoot
+  normalSpeed
+  rewardType
+  rewardValue
+  gaugeCheck1
+  gaugeCheck2
+  gaugeCheck3
+  directionBonus
+  rewardAmount
+  m_ShowAdsButton
+  MAX_GAUGE = 100.0
+  gaueValue
+  targetUnit
+  isKitty
+  keyDown
+  isDragging
+  gap
+  prevPosition
+  dragVelocity
+  dragSpeed
+  _curPlayState
+  _coResult
+  CatPos
+  mulPoint
+  _selectedToyIndex
+  _coFinalAnimation
+  Swipe_L = 'swipe_L'
+  Swipe_R = 'swipe_R'
+  Jump_L = 'jump_L'
+  Jump_R = 'jump_R'
+  Jump_F = 'jump_F'
+  FinalTrigger = 'final'
+  Gauge_Normal
+  Gauge_70
+  _isMaxHeartLevel
+  _fishAsset
+  cats
+  _coGuide
+  _isSelectFav
+  coShowFish
+--- Methods (30) ---
+  Awake()
+  OnStartUI()
+  OnCloseUI()
+  ShowUI()
+  SetUnit(_targetUnit)
+  SetHeart()
+  RefreshGauge()
+  SetState(state)
+  ClampToUIBounds(position)
+  Update()
+  OnClickToy(idx)
+  TriggerFinalAnimation(animator)
+  PlayResult()
+  PlayGuide()
+  OnClickAds()
+  OnClickNormal()
+  RewardAds()
+  SetRewardButton()
+  AfterReward(viewAds)
+  ShowAdsButton()
+  UpdateSampleBody(cat)
+  SetCatParentTrans(isOn)
+  GetSampleBody()
+  CreateNewSampleBody(isKitty)
+  ViewCatBody_Acce_Pets(_sampleCat, _viewPet, _viewAcce, _viewHideAcce)
+  SetFishObj()
+  AddFeedMissionValue()
+  StartFeed(viewAds)
+  ShowFish(_moveTarget, _cheek)
+  GetGoldReward(isMax)
+
+======================================================================
+CLASS UI_FittingRoom
+======================================================================
+--- Fields (76) ---
+  btn_Apply
+  btn_Guide
+  tutorialFinger
+  item
+  wrapContent
+  panelNoList
+  slotCount = 5
+  column = 3
+  mainTabs
+  mainTabPanel
+  mainTabBg
+  searchInput
+  btnResetSearch
+  btnFilter
+  filterCount
+  btnSort
+  iconSort
+  btnCloseSortType
+  panelSortType
+  _sortTypes
+  set_name
+  lb_name
+  lb_catType
+  set_left
+  equipSlot
+  equipParent
+  equipSlotGrid
+  btn_Bookmark
+  set_right
+  btn_Recommend
+  btn_ChangeCat
+  btn_TouchCat
+  _dragArea
+  lightObjs
+  btn_random
+  btn_HideUI
+  spr_HideUI
+  btn_ScreenShot
+  _inactivedWhenOnScreenShot
+  _validTransforWhenScreenOn
+  sprite_bg
+  cam_size
+  cam_x
+  cam_y
+  cam_width
+  cam_height
+  _equipDragRotateSpeed
+  _fittingroomCatRoot
+  _fittingroomCat
+  _fittingroomKittyCat
+  _coAction
+  _lastMouseX
+  _randomAniName
+  _isShowUI
+  _coHideUI
+  MoveTime = 0.4
+  _ui_moveTime
+  _lastRecommedIndex
+  _datas
+  _showSortType
+  MainFilterCountExceptAll = 9
+  _targetUnit
+  _dummyUnit
+  _isKitty
+  _originEquipSlot
+  CurrentTutorial [prop]
+  _btnResetEquip
+  _fittingRoomSignRes
+  _coLightOn
+  _coTutorialFinger
+  alreadyEquip
+  Default_SampleBody_Scale
+  _coCatAnim
+  _isDonCallHideInit
+  startPosesA
+  startPosesB
+--- Methods (65) ---
+  Awake()
+  Awake_List()
+  Awake_Equip()
+  OnStartUI()
+  CoLightOn()
+  CheckTutorial()
+  CoTutorialFinger()
+  OnCloseUI()
+  Set()
+  SetUnit()
+  Start_List()
+  Start_Equip()
+  CopyUnitDataForDummy(src)
+  OnClick_Apply()
+  ProcessEquip(tryUneuipSlot, tryEquipSlot)
+  CheckOtherEquip(equipData)
+  RefreshData()
+  IsMatchMainFilter(asset, filter)
+  CustomSort()
+  ShowUI()
+  SetItemData(go, wrapIndex, realIndex)
+  SyncMainTabsSelectionFromFilter()
+  OnMainFilter(index)
+  OnSubmit_Search()
+  OnClick_Filter()
+  OnClick_Sort()
+  OnValueChange_Sort(idx)
+  SetFilterCount()
+  SetSortType()
+  RefreshIconSortScale()
+  OnClick_PopupDetail(assetIndex)
+  RefreshListKeepingScrollPosition()
+  RefreshSearchResetButton()
+  IsPointerOverDragArea(inputPos)
+  ActionCoroutine()
+  CheckFittingRoomCat()
+  HideFittingRoomCat()
+  SetSampleCat(body, _pos, _rot, _animOn, _childRot, _worldPos, _showPet)
+  RefreshSampleCat(isTargetToo)
+  RefreshEquipUI()
+  SetName()
+  SetBookMarkButton()
+  ShowEquipIcon()
+  OnClick_Bookmark()
+  OnClick_Equip()
+  OnClick_ChangeCat()
+  ChangeTargetUnit(unit)
+  OnClick_Recommand()
+  ValidTwoAcce(acce1, acce2)
+  CoCatAnim(isRandom)
+  OnClick_EquipReset()
+  OnClick_TouchCat()
+  OnCatDragTutorialProgress()
+  OnClick_UIHide()
+  OnClick_ScreenShot()
+  OnUI_ScreenshotClose()
+  ScreenshotCloseAsync()
+  SaveUnitData()
+  SetHideUISprite()
+  SideUIControl(direct)
+  StartHideUI(hideSide, startTime, direct)
+  OnClick_Random()
+  PreLoadEquip(_unit, isTargetToo)
+  TryRefreshSampleCat(isTargetToo)
+  ProcessEquipSuccess(catId)

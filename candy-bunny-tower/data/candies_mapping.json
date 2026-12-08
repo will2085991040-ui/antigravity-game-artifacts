@@ -1,0 +1,3331 @@
+{
+  "meta": {
+    "source_game": "Cats & Soup (猫咪和汤)",
+    "target_game": "Candy Bunny Tower (兔兔们的糖果屋)",
+    "version": "4.0.0",
+    "counts": {
+      "master_stations": 3,
+      "ingredient_stations": 63,
+      "total_stations": 66,
+      "total_candies": 192,
+      "total_floors": 18,
+      "rest_stations": 59,
+      "bunny_breeds": 50,
+      "fish_species": 60,
+      "pets_friends": 32,
+      "costume_pieces": 48,
+      "costume_sets": 12
+    }
+  },
+  "core_concepts_mapping": [
+    {
+      "cats_and_soup": "Forest Clearing (森林空地)",
+      "candy_bunny_tower": "18-Floor Vertical Candy Tower (18层竖版糖果小屋)",
+      "notes": "纵向展开的温馨甜品树屋结构，支持逐层解锁与电梯/镜头跳转，承载66座生产工坊与59座休息设施"
+    },
+    {
+      "cats_and_soup": "Cats (猫咪 50+品种)",
+      "candy_bunny_tower": "Candy Bunnies (50种绘本风兔兔)",
+      "notes": "每建造新生产站自带一只可爱兔兔，覆盖常见18/稀有15/史诗11/传说6，支持星级×爱心双维成长"
+    },
+    {
+      "cats_and_soup": "Soup / Juice / Stir-Fry (煮汤/榨汁/翻炒 + 63原料)",
+      "candy_bunny_tower": "Hard Candy / Gummy / Chocolate (熬糖锅/果冻模具/巧克力炉 + 63原料)",
+      "notes": "三大主糖果生产线×63原料站=66工坊、192道独特糖果，1:1完整对齐"
+    },
+    {
+      "cats_and_soup": "Rest Facilities (59座休息设施 -> 菜谱点)",
+      "candy_bunny_tower": "59 Candy-Bunny Rest Facilities (59座治愈休息设施 -> 甜蜜值)",
+      "notes": "全塔18层分布59座休息设施，兔兔活态巡游休息并产出甜蜜值用于升级糖果配方，夜晚1.5倍加成"
+    },
+    {
+      "cats_and_soup": "Fishing Pond & Aquarium (钓鱼池与水族馆)",
+      "candy_bunny_tower": "Candy Koi Pond & Sweet Crystal Aquarium (60种糖果鱼与水晶水族馆)",
+      "notes": "10种剪影60种原创糖果鱼，投喂提升兔兔爱心等级，入驻水族馆解锁永久糖果售价+甜蜜值双倍增"
+    },
+    {
+      "cats_and_soup": "Friends / Pets (萌宠伙伴双槽位)",
+      "candy_bunny_tower": "32 Collectible Mini-Pet Companions (32只地面/飞行迷你萌宠)",
+      "notes": "覆盖地面与飞行双形态，好感5心解锁第2萌宠槽位，全图跟随兔兔巡游并激活全局被动"
+    },
+    {
+      "cats_and_soup": "Treasure Chest & Wardrobe (装扮换装)",
+      "candy_bunny_tower": "48 Wearable Costume Pieces / 12 Sets (48件12套4槽位换装)",
+      "notes": "覆盖帽/衣/手持/面饰4槽位与12套完整主题套装，拥有即生效全局加成+碎片升星"
+    },
+    {
+      "cats_and_soup": "Cat's Mini-Room (猫咪迷你屋)",
+      "candy_bunny_tower": "Bunny Dormitory Room (兔兔小屋与糖果复古游戏机)",
+      "notes": "5槽位自由装扮 + 放置糖果复古游戏机畅玩6合1内置小游戏与糖果抓娃娃机"
+    },
+    {
+      "cats_and_soup": "Observatory (天文台 5重随模式)",
+      "candy_bunny_tower": "Starlight Candy Observatory (5模式星光占卜天文台)",
+      "notes": "支持品种+技能重随、仅换品种、锁词条换技能、指定品种券与限定季节池"
+    },
+    {
+      "cats_and_soup": "Collection & Tarot (收藏图鉴)",
+      "candy_bunny_tower": "Standee, Badge & 22 Major Arcana Tarot (16立牌吧唧+22张大阿卡纳塔罗)",
+      "notes": "收集亚克力立牌、闪耀吧唧与22张完整塔罗牌获得全局永久倍率加成"
+    },
+    {
+      "cats_and_soup": "Camera Snapshot (快捷拍照)",
+      "candy_bunny_tower": "Day/Night/Season Polaroid Studio (昼夜四季拍立得影棚)",
+      "notes": "结合四时昼夜天气变化，每日首拍享3倍装饰点奖励"
+    }
+  ],
+  "currencies_mapping": [
+    {
+      "id": "gold",
+      "cats_and_soup": "Gold (金币)",
+      "candy_bunny_tower": "糖果金币",
+      "format": "BigNumber (a..z..aa..gz)"
+    },
+    {
+      "id": "star_candy",
+      "cats_and_soup": "Gems (宝石)",
+      "candy_bunny_tower": "星星糖",
+      "format": "Integer"
+    },
+    {
+      "id": "sweetness",
+      "cats_and_soup": "Recipe Points (食谱点)",
+      "candy_bunny_tower": "甜蜜值/甜度点",
+      "format": "BigNumber"
+    },
+    {
+      "id": "decor_points",
+      "cats_and_soup": "Furniture Coins (家具币)",
+      "candy_bunny_tower": "装饰点",
+      "format": "Integer"
+    },
+    {
+      "id": "sugar_crystal",
+      "cats_and_soup": "Stamp / Event Token (邮票/活动币)",
+      "candy_bunny_tower": "糖晶",
+      "format": "Integer"
+    },
+    {
+      "id": "divination_ticket",
+      "cats_and_soup": "Observatory Ticket (天文台券)",
+      "candy_bunny_tower": "占卜券",
+      "format": "Integer"
+    },
+    {
+      "id": "gacha_ticket",
+      "cats_and_soup": "Treasure Chest Ticket (宝箱券)",
+      "candy_bunny_tower": "扭蛋券",
+      "format": "Integer"
+    },
+    {
+      "id": "arcade_ticket",
+      "cats_and_soup": "Claw Machine / Fishing Attempt (娃娃机/钓鱼次数)",
+      "candy_bunny_tower": "街机券",
+      "format": "Integer"
+    }
+  ],
+  "events_mapping": [
+    {
+      "id": "sugar_jar_fairy",
+      "cats_and_soup": "Jar Fairy (罐子仙子)",
+      "candy_bunny_tower": "糖罐仙子",
+      "reward": "1小时金币产量（支持广告双倍）"
+    },
+    {
+      "id": "star_sprite",
+      "cats_and_soup": "Frog Prince (青蛙王子)",
+      "candy_bunny_tower": "星星精灵 / 雨天糖露蛙",
+      "reward": "甜蜜值爆发奖励（雨天额外触发，支持广告双倍）"
+    },
+    {
+      "id": "little_magpie",
+      "cats_and_soup": "Cat's Gift / Owl (猫咪礼物/猫头鹰)",
+      "candy_bunny_tower": "小小喜鹊 / 兔兔三选一礼盒",
+      "reward": "星星糖与三选一惊喜礼盒（支持广告全拿）"
+    },
+    {
+      "id": "cloud_balloon_bunny",
+      "cats_and_soup": "Hot Air Balloon (热气球)",
+      "candy_bunny_tower": "云朵气球兔",
+      "reward": "快速连点掉落大量糖果金币"
+    }
+  ],
+  "roles_and_systems_mapping": [
+    {
+      "cats_and_soup": "Cat Star Skill (1★–5★)",
+      "candy_bunny_tower": "兔兔主专精技能 (1★–5★)",
+      "notes": "匹配对应站点触发完整 5×10 星级×爱心矩阵倍率"
+    },
+    {
+      "cats_and_soup": "6 Global Sub-skills (Jar/Offline/Order/Photo/Balloon/Frog)",
+      "candy_bunny_tower": "7种副词条 (jar_bonus/order_bonus/offline_bonus/photo_bonus/minigame_bonus/balloon_bonus/rain_sprite_bonus)",
+      "notes": "全局生效的功能增益，完整覆盖6大原版副词条+街机加成"
+    },
+    {
+      "cats_and_soup": "Fish & Star Macarons (喂鱼与星星马卡龙)",
+      "candy_bunny_tower": "60种糖果鱼、糖果 (+20 XP) 与马卡龙 (+100 XP)",
+      "notes": "提升兔兔爱心等级（1♥–10♥），5♥解锁第2萌宠槽、7♥解锁第2饰品槽"
+    },
+    {
+      "cats_and_soup": "Furniture Shop (家具店刷新)",
+      "candy_bunny_tower": "兔兔家具屋 (每6小时刷新 + 每日3次广告刷新 + 展厅购物车)",
+      "notes": "覆盖5大主题、5种槽位与糖果复古游戏机"
+    }
+  ],
+  "master_stations_mapping": [
+    {
+      "unlock_order": 1,
+      "floor_index": 1,
+      "station_id": "master_hard_candy",
+      "candy_bunny_tower_name": "熬糖锅",
+      "master_line": "hard_candy",
+      "cats_and_soup_origin": "Soup (煮汤)",
+      "base_candy": {
+        "id": "candy_base_hard_candy",
+        "name": "原味冰糖",
+        "color_hex": "#FFF1C9"
+      }
+    },
+    {
+      "unlock_order": 4,
+      "floor_index": 1,
+      "station_id": "master_gummy",
+      "candy_bunny_tower_name": "果冻模具",
+      "master_line": "gummy",
+      "cats_and_soup_origin": "Juice (榨汁)",
+      "base_candy": {
+        "id": "candy_base_gummy",
+        "name": "原味水滴冻",
+        "color_hex": "#CFF5E7"
+      }
+    },
+    {
+      "unlock_order": 8,
+      "floor_index": 2,
+      "station_id": "master_chocolate",
+      "candy_bunny_tower_name": "巧克力炉",
+      "master_line": "chocolate",
+      "cats_and_soup_origin": "Stir-Fry (翻炒)",
+      "base_candy": {
+        "id": "candy_base_chocolate",
+        "name": "原味生巧",
+        "color_hex": "#8C5A3C"
+      }
+    }
+  ],
+  "ingredient_stations_mapping": [
+    {
+      "ingredient_index": 1,
+      "unlock_order": 2,
+      "floor_index": 1,
+      "station_id": "ing_apple",
+      "candy_bunny_tower_name": "苹果站",
+      "cats_and_soup_origin": "Carrot (胡萝卜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_apple_hard_candy",
+          "name": "焦糖苹果棒棒糖",
+          "color_hex": "#F9A1B1"
+        },
+        "gummy": {
+          "id": "candy_apple_gummy",
+          "name": "苹果脆心软糖",
+          "color_hex": "#FBD0D6"
+        },
+        "chocolate": {
+          "id": "candy_apple_chocolate",
+          "name": "苹果肉桂夹心巧",
+          "color_hex": "#B86B5E"
+        }
+      }
+    },
+    {
+      "ingredient_index": 2,
+      "unlock_order": 3,
+      "floor_index": 1,
+      "station_id": "ing_strawberry",
+      "candy_bunny_tower_name": "草莓站",
+      "cats_and_soup_origin": "Cabbage (卷心菜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_strawberry_hard_candy",
+          "name": "草莓牛奶硬糖",
+          "color_hex": "#F9B8CE"
+        },
+        "gummy": {
+          "id": "candy_strawberry_gummy",
+          "name": "草莓爆浆果冻",
+          "color_hex": "#F48FB1"
+        },
+        "chocolate": {
+          "id": "candy_strawberry_chocolate",
+          "name": "草莓白巧松露",
+          "color_hex": "#E6A8B8"
+        }
+      }
+    },
+    {
+      "ingredient_index": 3,
+      "unlock_order": 5,
+      "floor_index": 2,
+      "station_id": "ing_honey",
+      "candy_bunny_tower_name": "蜂蜜站",
+      "cats_and_soup_origin": "Corn (玉米)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_honey_hard_candy",
+          "name": "琥珀蜂蜜润喉糖",
+          "color_hex": "#FFDA79"
+        },
+        "gummy": {
+          "id": "candy_honey_gummy",
+          "name": "蜂蜜柠檬QQ冻",
+          "color_hex": "#FFEAA7"
+        },
+        "chocolate": {
+          "id": "candy_honey_chocolate",
+          "name": "蜂蜜蜂巢脆巧",
+          "color_hex": "#C9964C"
+        }
+      }
+    },
+    {
+      "ingredient_index": 4,
+      "unlock_order": 6,
+      "floor_index": 2,
+      "station_id": "ing_caramel",
+      "candy_bunny_tower_name": "焦糖站",
+      "cats_and_soup_origin": "Acorn (橡子)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_caramel_hard_candy",
+          "name": "海盐太妃硬糖",
+          "color_hex": "#DDA874"
+        },
+        "gummy": {
+          "id": "candy_caramel_gummy",
+          "name": "焦糖布丁软糖",
+          "color_hex": "#E9C496"
+        },
+        "chocolate": {
+          "id": "candy_caramel_chocolate",
+          "name": "焦糖流心生巧",
+          "color_hex": "#9E6B43"
+        }
+      }
+    },
+    {
+      "ingredient_index": 5,
+      "unlock_order": 7,
+      "floor_index": 2,
+      "station_id": "ing_mint",
+      "candy_bunny_tower_name": "薄荷站",
+      "cats_and_soup_origin": "Broccoli (西兰花)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_mint_hard_candy",
+          "name": "清凉薄荷水晶糖",
+          "color_hex": "#B8EBD6"
+        },
+        "gummy": {
+          "id": "candy_mint_gummy",
+          "name": "薄荷苏打水滴冻",
+          "color_hex": "#CEF3E4"
+        },
+        "chocolate": {
+          "id": "candy_mint_chocolate",
+          "name": "薄荷黑巧薄片",
+          "color_hex": "#6B8F80"
+        }
+      }
+    },
+    {
+      "ingredient_index": 6,
+      "unlock_order": 9,
+      "floor_index": 3,
+      "station_id": "ing_lemon",
+      "candy_bunny_tower_name": "柠檬站",
+      "cats_and_soup_origin": "Lemon (柠檬)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_lemon_hard_candy",
+          "name": "酸甜柠檬维C糖",
+          "color_hex": "#FFF099"
+        },
+        "gummy": {
+          "id": "candy_lemon_gummy",
+          "name": "蜂蜜柠檬软糖",
+          "color_hex": "#FFF6BA"
+        },
+        "chocolate": {
+          "id": "candy_lemon_chocolate",
+          "name": "柠檬白巧贝壳",
+          "color_hex": "#E8D98A"
+        }
+      }
+    },
+    {
+      "ingredient_index": 7,
+      "unlock_order": 10,
+      "floor_index": 3,
+      "station_id": "ing_cherry",
+      "candy_bunny_tower_name": "樱桃站",
+      "cats_and_soup_origin": "Honey (蜂蜜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_cherry_hard_candy",
+          "name": "樱桃红宝石棒棒糖",
+          "color_hex": "#EC7D95"
+        },
+        "gummy": {
+          "id": "candy_cherry_gummy",
+          "name": "樱桃酒心果冻",
+          "color_hex": "#F3A3B5"
+        },
+        "chocolate": {
+          "id": "candy_cherry_chocolate",
+          "name": "黑森林樱桃松露",
+          "color_hex": "#8A4652"
+        }
+      }
+    },
+    {
+      "ingredient_index": 8,
+      "unlock_order": 11,
+      "floor_index": 3,
+      "station_id": "ing_vanilla_cream",
+      "candy_bunny_tower_name": "香草奶油站",
+      "cats_and_soup_origin": "Wheat (小麦)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_vanilla_cream_hard_candy",
+          "name": "香草牛奶太妃糖",
+          "color_hex": "#FFF4DA"
+        },
+        "gummy": {
+          "id": "candy_vanilla_cream_gummy",
+          "name": "香草奶冻布丁",
+          "color_hex": "#FFF8E8"
+        },
+        "chocolate": {
+          "id": "candy_vanilla_cream_chocolate",
+          "name": "香草白巧方块",
+          "color_hex": "#EBDDC0"
+        }
+      }
+    },
+    {
+      "ingredient_index": 9,
+      "unlock_order": 12,
+      "floor_index": 3,
+      "station_id": "ing_peach",
+      "candy_bunny_tower_name": "蜜桃站",
+      "cats_and_soup_origin": "Radish (白萝卜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_peach_hard_candy",
+          "name": "白桃乌龙水果糖",
+          "color_hex": "#FFC5B4"
+        },
+        "gummy": {
+          "id": "candy_peach_gummy",
+          "name": "水蜜桃汁QQ冻",
+          "color_hex": "#FFD8CC"
+        },
+        "chocolate": {
+          "id": "candy_peach_chocolate",
+          "name": "蜜桃粉巧夹心",
+          "color_hex": "#DC9B8C"
+        }
+      }
+    },
+    {
+      "ingredient_index": 10,
+      "unlock_order": 13,
+      "floor_index": 4,
+      "station_id": "ing_blueberry",
+      "candy_bunny_tower_name": "蓝莓站",
+      "cats_and_soup_origin": "Pumpkin (南瓜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_blueberry_hard_candy",
+          "name": "蓝莓酸奶硬糖",
+          "color_hex": "#A9BCEB"
+        },
+        "gummy": {
+          "id": "candy_blueberry_gummy",
+          "name": "蓝莓爆珠软糖",
+          "color_hex": "#C1CFF2"
+        },
+        "chocolate": {
+          "id": "candy_blueberry_chocolate",
+          "name": "蓝莓黑巧豆",
+          "color_hex": "#6D7AA6"
+        }
+      }
+    },
+    {
+      "ingredient_index": 11,
+      "unlock_order": 14,
+      "floor_index": 4,
+      "station_id": "ing_matcha",
+      "candy_bunny_tower_name": "抹茶站",
+      "cats_and_soup_origin": "Mushrooms (蘑菇)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_matcha_hard_candy",
+          "name": "宇治抹茶牛奶糖",
+          "color_hex": "#B0D9A1"
+        },
+        "gummy": {
+          "id": "candy_matcha_gummy",
+          "name": "抹茶红豆水信玄冻",
+          "color_hex": "#C8E6BC"
+        },
+        "chocolate": {
+          "id": "candy_matcha_chocolate",
+          "name": "宇治抹茶生巧",
+          "color_hex": "#759B69"
+        }
+      }
+    },
+    {
+      "ingredient_index": 12,
+      "unlock_order": 15,
+      "floor_index": 4,
+      "station_id": "ing_hazelnut",
+      "candy_bunny_tower_name": "榛果站",
+      "cats_and_soup_origin": "Celery (芹菜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_hazelnut_hard_candy",
+          "name": "焦糖榛果脆糖",
+          "color_hex": "#D1A579"
+        },
+        "gummy": {
+          "id": "candy_hazelnut_gummy",
+          "name": "榛果奶香软糖",
+          "color_hex": "#E2C19E"
+        },
+        "chocolate": {
+          "id": "candy_hazelnut_chocolate",
+          "name": "费列罗榛果松露",
+          "color_hex": "#8B5E3C"
+        }
+      }
+    },
+    {
+      "ingredient_index": 13,
+      "unlock_order": 16,
+      "floor_index": 4,
+      "station_id": "ing_grape",
+      "candy_bunny_tower_name": "葡萄站",
+      "cats_and_soup_origin": "Lotus Root (莲藕)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_grape_hard_candy",
+          "name": "巨峰葡萄果汁糖",
+          "color_hex": "#CCAEEB"
+        },
+        "gummy": {
+          "id": "candy_grape_gummy",
+          "name": "剥皮葡萄QQ糖",
+          "color_hex": "#DEC8F5"
+        },
+        "chocolate": {
+          "id": "candy_grape_chocolate",
+          "name": "葡萄干黑巧块",
+          "color_hex": "#7F609E"
+        }
+      }
+    },
+    {
+      "ingredient_index": 14,
+      "unlock_order": 17,
+      "floor_index": 5,
+      "station_id": "ing_lychee",
+      "candy_bunny_tower_name": "荔枝站",
+      "cats_and_soup_origin": "Grapes (葡萄)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_lychee_hard_candy",
+          "name": "冰爽荔枝水晶糖",
+          "color_hex": "#FCE4E9"
+        },
+        "gummy": {
+          "id": "candy_lychee_gummy",
+          "name": "荔枝玫瑰冻冻",
+          "color_hex": "#F8C8D4"
+        },
+        "chocolate": {
+          "id": "candy_lychee_chocolate",
+          "name": "荔枝白巧珍珠",
+          "color_hex": "#E6CFD5"
+        }
+      }
+    },
+    {
+      "ingredient_index": 15,
+      "unlock_order": 18,
+      "floor_index": 5,
+      "station_id": "ing_brown_sugar",
+      "candy_bunny_tower_name": "甘蔗黑糖站",
+      "cats_and_soup_origin": "Sugarcane (甘蔗)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_brown_sugar_hard_candy",
+          "name": "古法黑糖姜暖糖",
+          "color_hex": "#B58360"
+        },
+        "gummy": {
+          "id": "candy_brown_sugar_gummy",
+          "name": "黑糖珍珠QQ冻",
+          "color_hex": "#C99C7C"
+        },
+        "chocolate": {
+          "id": "candy_brown_sugar_chocolate",
+          "name": "黑糖厚乳巧克力",
+          "color_hex": "#784F36"
+        }
+      }
+    },
+    {
+      "ingredient_index": 16,
+      "unlock_order": 19,
+      "floor_index": 5,
+      "station_id": "ing_raspberry",
+      "candy_bunny_tower_name": "树莓站",
+      "cats_and_soup_origin": "Strawberry (草莓)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_raspberry_hard_candy",
+          "name": "覆盆子酸甜硬糖",
+          "color_hex": "#EC82A6"
+        },
+        "gummy": {
+          "id": "candy_raspberry_gummy",
+          "name": "树莓果酱夹心冻",
+          "color_hex": "#F4A4C0"
+        },
+        "chocolate": {
+          "id": "candy_raspberry_chocolate",
+          "name": "树莓粉红宝石巧",
+          "color_hex": "#BA5B7C"
+        }
+      }
+    },
+    {
+      "ingredient_index": 17,
+      "unlock_order": 20,
+      "floor_index": 5,
+      "station_id": "ing_oat_milk",
+      "candy_bunny_tower_name": "燕麦奶站",
+      "cats_and_soup_origin": "Oats (燕麦)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_oat_milk_hard_candy",
+          "name": "烤燕麦牛奶硬糖",
+          "color_hex": "#EFE2D1"
+        },
+        "gummy": {
+          "id": "candy_oat_milk_gummy",
+          "name": "燕麦拿铁奶冻",
+          "color_hex": "#F6EDE0"
+        },
+        "chocolate": {
+          "id": "candy_oat_milk_chocolate",
+          "name": "燕麦脆脆牛奶巧",
+          "color_hex": "#BFA488"
+        }
+      }
+    },
+    {
+      "ingredient_index": 18,
+      "unlock_order": 21,
+      "floor_index": 6,
+      "station_id": "ing_cinnamon",
+      "candy_bunny_tower_name": "肉桂站",
+      "cats_and_soup_origin": "Garlic (大蒜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_cinnamon_hard_candy",
+          "name": "肉桂苹果暖心糖",
+          "color_hex": "#D19471"
+        },
+        "gummy": {
+          "id": "candy_cinnamon_gummy",
+          "name": "肉桂蜂蜜软糖",
+          "color_hex": "#E3B091"
+        },
+        "chocolate": {
+          "id": "candy_cinnamon_chocolate",
+          "name": "肉桂香料黑巧",
+          "color_hex": "#8A563C"
+        }
+      }
+    },
+    {
+      "ingredient_index": 19,
+      "unlock_order": 22,
+      "floor_index": 6,
+      "station_id": "ing_pineapple",
+      "candy_bunny_tower_name": "凤梨站",
+      "cats_and_soup_origin": "Pineapple (菠萝)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_pineapple_hard_candy",
+          "name": "金钻凤梨水果糖",
+          "color_hex": "#FFE57A"
+        },
+        "gummy": {
+          "id": "candy_pineapple_gummy",
+          "name": "凤梨百香果冻",
+          "color_hex": "#FFF0A6"
+        },
+        "chocolate": {
+          "id": "candy_pineapple_chocolate",
+          "name": "凤梨椰香白巧",
+          "color_hex": "#E6CA67"
+        }
+      }
+    },
+    {
+      "ingredient_index": 20,
+      "unlock_order": 23,
+      "floor_index": 6,
+      "station_id": "ing_mango",
+      "candy_bunny_tower_name": "芒果站",
+      "cats_and_soup_origin": "Papaya (木瓜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_mango_hard_candy",
+          "name": "芒果冰沙硬糖",
+          "color_hex": "#FFCB70"
+        },
+        "gummy": {
+          "id": "candy_mango_gummy",
+          "name": "爆汁芒果布丁冻",
+          "color_hex": "#FFDD99"
+        },
+        "chocolate": {
+          "id": "candy_mango_chocolate",
+          "name": "芒果百香果夹心巧",
+          "color_hex": "#D99A44"
+        }
+      }
+    },
+    {
+      "ingredient_index": 21,
+      "unlock_order": 24,
+      "floor_index": 6,
+      "station_id": "ing_black_sesame",
+      "candy_bunny_tower_name": "黑芝麻站",
+      "cats_and_soup_origin": "Sesame (芝麻)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_black_sesame_hard_candy",
+          "name": "炒香黑芝麻酥糖",
+          "color_hex": "#9E9AA4"
+        },
+        "gummy": {
+          "id": "candy_black_sesame_gummy",
+          "name": "黑芝麻流心麻薯冻",
+          "color_hex": "#B8B4BE"
+        },
+        "chocolate": {
+          "id": "candy_black_sesame_chocolate",
+          "name": "黑芝麻厚切生巧",
+          "color_hex": "#5B5661"
+        }
+      }
+    },
+    {
+      "ingredient_index": 22,
+      "unlock_order": 25,
+      "floor_index": 7,
+      "station_id": "ing_seasalt_cheese",
+      "candy_bunny_tower_name": "海盐芝士站",
+      "cats_and_soup_origin": "Cheese (芝士)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_seasalt_cheese_hard_candy",
+          "name": "海盐芝士奶盖糖",
+          "color_hex": "#C8E6F4"
+        },
+        "gummy": {
+          "id": "candy_seasalt_cheese_gummy",
+          "name": "芝士布蕾软糖",
+          "color_hex": "#FFF0BA"
+        },
+        "chocolate": {
+          "id": "candy_seasalt_cheese_chocolate",
+          "name": "海盐芝士白巧块",
+          "color_hex": "#A9C8D9"
+        }
+      }
+    },
+    {
+      "ingredient_index": 23,
+      "unlock_order": 26,
+      "floor_index": 7,
+      "station_id": "ing_green_apple",
+      "candy_bunny_tower_name": "青苹果站",
+      "cats_and_soup_origin": "Apples (苹果)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_green_apple_hard_candy",
+          "name": "青苹果酸爽气泡糖",
+          "color_hex": "#C2EA9B"
+        },
+        "gummy": {
+          "id": "candy_green_apple_gummy",
+          "name": "青苹果脆脆软糖",
+          "color_hex": "#D6F2B8"
+        },
+        "chocolate": {
+          "id": "candy_green_apple_chocolate",
+          "name": "青苹果抹茶白巧",
+          "color_hex": "#8DB86A"
+        }
+      }
+    },
+    {
+      "ingredient_index": 24,
+      "unlock_order": 27,
+      "floor_index": 7,
+      "station_id": "ing_red_bean_mochi",
+      "candy_bunny_tower_name": "红豆麻薯站",
+      "cats_and_soup_origin": "Red Beans (红豆)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_red_bean_mochi_hard_candy",
+          "name": "红豆抹茶牛奶糖",
+          "color_hex": "#D48B95"
+        },
+        "gummy": {
+          "id": "candy_red_bean_mochi_gummy",
+          "name": "红豆雪媚娘软冻",
+          "color_hex": "#E8B7BD"
+        },
+        "chocolate": {
+          "id": "candy_red_bean_mochi_chocolate",
+          "name": "红豆糯米夹心巧",
+          "color_hex": "#8F5059"
+        }
+      }
+    },
+    {
+      "ingredient_index": 25,
+      "unlock_order": 28,
+      "floor_index": 7,
+      "station_id": "ing_mangosteen",
+      "candy_bunny_tower_name": "山竹站",
+      "cats_and_soup_origin": "Mangosteen (山竹)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_mangosteen_hard_candy",
+          "name": "蜜甜山竹冰晶糖",
+          "color_hex": "#EEDCF7"
+        },
+        "gummy": {
+          "id": "candy_mangosteen_gummy",
+          "name": "山竹果肉水滴冻",
+          "color_hex": "#F7EEFC"
+        },
+        "chocolate": {
+          "id": "candy_mangosteen_chocolate",
+          "name": "山竹丝滑白巧",
+          "color_hex": "#9F76B5"
+        }
+      }
+    },
+    {
+      "ingredient_index": 26,
+      "unlock_order": 29,
+      "floor_index": 8,
+      "station_id": "ing_pistachio",
+      "candy_bunny_tower_name": "开心果站",
+      "cats_and_soup_origin": "Asparagus (芦笋)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_pistachio_hard_candy",
+          "name": "盐焗开心果牛轧糖",
+          "color_hex": "#C2E0AC"
+        },
+        "gummy": {
+          "id": "candy_pistachio_gummy",
+          "name": "开心果奶冻软糖",
+          "color_hex": "#D5EBBE"
+        },
+        "chocolate": {
+          "id": "candy_pistachio_chocolate",
+          "name": "迪拜开心果脆巧",
+          "color_hex": "#84A86C"
+        }
+      }
+    },
+    {
+      "ingredient_index": 27,
+      "unlock_order": 30,
+      "floor_index": 8,
+      "station_id": "ing_taro_purple_yam",
+      "candy_bunny_tower_name": "紫薯芋泥站",
+      "cats_and_soup_origin": "Potatoes (土豆)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_taro_purple_yam_hard_candy",
+          "name": "香芋牛奶硬糖",
+          "color_hex": "#D6C0ED"
+        },
+        "gummy": {
+          "id": "candy_taro_purple_yam_gummy",
+          "name": "芋泥波波QQ冻",
+          "color_hex": "#E5D6F5"
+        },
+        "chocolate": {
+          "id": "candy_taro_purple_yam_chocolate",
+          "name": "紫薯芋泥松露巧",
+          "color_hex": "#977AB5"
+        }
+      }
+    },
+    {
+      "ingredient_index": 28,
+      "unlock_order": 31,
+      "floor_index": 8,
+      "station_id": "ing_coconut",
+      "candy_bunny_tower_name": "椰子站",
+      "cats_and_soup_origin": "Avocado (牛油果)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_coconut_hard_candy",
+          "name": "海南烤椰子酥糖",
+          "color_hex": "#F7F2EA"
+        },
+        "gummy": {
+          "id": "candy_coconut_gummy",
+          "name": "椰奶冻冻方块",
+          "color_hex": "#FCF9F4"
+        },
+        "chocolate": {
+          "id": "candy_coconut_chocolate",
+          "name": "椰蓉脆心白巧",
+          "color_hex": "#DFD4C3"
+        }
+      }
+    },
+    {
+      "ingredient_index": 29,
+      "unlock_order": 32,
+      "floor_index": 8,
+      "station_id": "ing_rose_petal",
+      "candy_bunny_tower_name": "玫瑰花瓣站",
+      "cats_and_soup_origin": "Onion (洋葱)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_rose_petal_hard_candy",
+          "name": "玫瑰荔枝花瓣糖",
+          "color_hex": "#F6B0C4"
+        },
+        "gummy": {
+          "id": "candy_rose_petal_gummy",
+          "name": "玫瑰露水晶软冻",
+          "color_hex": "#FACCD9"
+        },
+        "chocolate": {
+          "id": "candy_rose_petal_chocolate",
+          "name": "玫瑰丝绒黑巧",
+          "color_hex": "#A85E74"
+        }
+      }
+    },
+    {
+      "ingredient_index": 30,
+      "unlock_order": 33,
+      "floor_index": 9,
+      "station_id": "ing_peanut_brittle",
+      "candy_bunny_tower_name": "花生酥站",
+      "cats_and_soup_origin": "Peanut (花生)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_peanut_brittle_hard_candy",
+          "name": "焦糖花生牛轧硬糖",
+          "color_hex": "#EAC797"
+        },
+        "gummy": {
+          "id": "candy_peanut_brittle_gummy",
+          "name": "花生酱夹心软糖",
+          "color_hex": "#F2D8B3"
+        },
+        "chocolate": {
+          "id": "candy_peanut_brittle_chocolate",
+          "name": "花生脆脆牛奶巧",
+          "color_hex": "#B08452"
+        }
+      }
+    },
+    {
+      "ingredient_index": 31,
+      "unlock_order": 34,
+      "floor_index": 9,
+      "station_id": "ing_sakura",
+      "candy_bunny_tower_name": "樱花站",
+      "cats_and_soup_origin": "Tomatoes (番茄)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_sakura_hard_candy",
+          "name": "樱花盐渍水晶糖",
+          "color_hex": "#FFD1E2"
+        },
+        "gummy": {
+          "id": "candy_sakura_gummy",
+          "name": "樱花水信玄果冻",
+          "color_hex": "#FFE3EE"
+        },
+        "chocolate": {
+          "id": "candy_sakura_chocolate",
+          "name": "樱花草莓粉巧",
+          "color_hex": "#E39EB8"
+        }
+      }
+    },
+    {
+      "ingredient_index": 32,
+      "unlock_order": 35,
+      "floor_index": 9,
+      "station_id": "ing_osmanthus",
+      "candy_bunny_tower_name": "桂花站",
+      "cats_and_soup_origin": "Olives (橄榄)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_osmanthus_hard_candy",
+          "name": "金桂蜜酿冰糖",
+          "color_hex": "#FFE9A8"
+        },
+        "gummy": {
+          "id": "candy_osmanthus_gummy",
+          "name": "桂花酒酿QQ冻",
+          "color_hex": "#FFF2C9"
+        },
+        "chocolate": {
+          "id": "candy_osmanthus_chocolate",
+          "name": "桂花龙井生巧",
+          "color_hex": "#C9A55A"
+        }
+      }
+    },
+    {
+      "ingredient_index": 33,
+      "unlock_order": 36,
+      "floor_index": 9,
+      "station_id": "ing_yuzu",
+      "candy_bunny_tower_name": "柚子站",
+      "cats_and_soup_origin": "Beets (甜菜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_yuzu_hard_candy",
+          "name": "蜂蜜柚子清润糖",
+          "color_hex": "#FFEC99"
+        },
+        "gummy": {
+          "id": "candy_yuzu_gummy",
+          "name": "黄金柚子果粒冻",
+          "color_hex": "#FFF4BD"
+        },
+        "chocolate": {
+          "id": "candy_yuzu_chocolate",
+          "name": "柚子柑橘黑巧",
+          "color_hex": "#B89A48"
+        }
+      }
+    },
+    {
+      "ingredient_index": 34,
+      "unlock_order": 37,
+      "floor_index": 10,
+      "station_id": "ing_orange",
+      "candy_bunny_tower_name": "香橙站",
+      "cats_and_soup_origin": "Oranges (橙子)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_orange_hard_candy",
+          "name": "血橙维C水果糖",
+          "color_hex": "#FFBD7D"
+        },
+        "gummy": {
+          "id": "candy_orange_gummy",
+          "name": "鲜橙果肉软糖",
+          "color_hex": "#FFD4A6"
+        },
+        "chocolate": {
+          "id": "candy_orange_chocolate",
+          "name": "糖渍橙皮黑巧",
+          "color_hex": "#B5733C"
+        }
+      }
+    },
+    {
+      "ingredient_index": 35,
+      "unlock_order": 38,
+      "floor_index": 10,
+      "station_id": "ing_almond",
+      "candy_bunny_tower_name": "杏仁巴旦木站",
+      "cats_and_soup_origin": "Sunflower Seeds (葵花籽)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_almond_hard_candy",
+          "name": "琥珀焦糖巴旦木糖",
+          "color_hex": "#E5C4A0"
+        },
+        "gummy": {
+          "id": "candy_almond_gummy",
+          "name": "杏仁豆腐软冻",
+          "color_hex": "#F4E5D2"
+        },
+        "chocolate": {
+          "id": "candy_almond_chocolate",
+          "name": "整颗巴旦木脆巧",
+          "color_hex": "#9E7752"
+        }
+      }
+    },
+    {
+      "ingredient_index": 36,
+      "unlock_order": 39,
+      "floor_index": 10,
+      "station_id": "ing_starfruit",
+      "candy_bunny_tower_name": "杨桃星星站",
+      "cats_and_soup_origin": "Starfruit (杨桃)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_starfruit_hard_candy",
+          "name": "杨桃星形水晶糖",
+          "color_hex": "#FAEC96"
+        },
+        "gummy": {
+          "id": "candy_starfruit_gummy",
+          "name": "星星杨桃果冻",
+          "color_hex": "#FCF3BA"
+        },
+        "chocolate": {
+          "id": "candy_starfruit_chocolate",
+          "name": "星光杨桃白巧",
+          "color_hex": "#D9C662"
+        }
+      }
+    },
+    {
+      "ingredient_index": 37,
+      "unlock_order": 40,
+      "floor_index": 11,
+      "station_id": "ing_rum_raisin",
+      "candy_bunny_tower_name": "朗姆葡萄站",
+      "cats_and_soup_origin": "Bamboo Shoot (竹笋)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_rum_raisin_hard_candy",
+          "name": "朗姆焦糖太妃糖",
+          "color_hex": "#C497BF"
+        },
+        "gummy": {
+          "id": "candy_rum_raisin_gummy",
+          "name": "朗姆酒心葡萄冻",
+          "color_hex": "#D9B7D5"
+        },
+        "chocolate": {
+          "id": "candy_rum_raisin_chocolate",
+          "name": "朗姆葡萄干生巧",
+          "color_hex": "#7A4F75"
+        }
+      }
+    },
+    {
+      "ingredient_index": 38,
+      "unlock_order": 41,
+      "floor_index": 11,
+      "station_id": "ing_lavender",
+      "candy_bunny_tower_name": "薰衣草站",
+      "cats_and_soup_origin": "Basil (罗勒)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_lavender_hard_candy",
+          "name": "普罗旺斯薰衣草糖",
+          "color_hex": "#D1C2F2"
+        },
+        "gummy": {
+          "id": "candy_lavender_gummy",
+          "name": "薰衣草蓝莓星空冻",
+          "color_hex": "#E2D8F8"
+        },
+        "chocolate": {
+          "id": "candy_lavender_chocolate",
+          "name": "薰衣草伯爵黑巧",
+          "color_hex": "#8570B3"
+        }
+      }
+    },
+    {
+      "ingredient_index": 39,
+      "unlock_order": 42,
+      "floor_index": 11,
+      "station_id": "ing_watermelon",
+      "candy_bunny_tower_name": "西瓜站",
+      "cats_and_soup_origin": "Watermelon (西瓜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_watermelon_hard_candy",
+          "name": "冰镇西瓜气泡硬糖",
+          "color_hex": "#FC9CA8"
+        },
+        "gummy": {
+          "id": "candy_watermelon_gummy",
+          "name": "西瓜双层QQ糖",
+          "color_hex": "#BFE8B7"
+        },
+        "chocolate": {
+          "id": "candy_watermelon_chocolate",
+          "name": "西瓜薄荷跳跳巧",
+          "color_hex": "#C2606E"
+        }
+      }
+    },
+    {
+      "ingredient_index": 40,
+      "unlock_order": 43,
+      "floor_index": 12,
+      "station_id": "ing_mulberry",
+      "candy_bunny_tower_name": "桑葚紫莓站",
+      "cats_and_soup_origin": "Eggplant (茄子)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_mulberry_hard_candy",
+          "name": "紫莓桑葚果味硬糖",
+          "color_hex": "#AF8BC7"
+        },
+        "gummy": {
+          "id": "candy_mulberry_gummy",
+          "name": "桑葚爆浆果冻",
+          "color_hex": "#C8ACDB"
+        },
+        "chocolate": {
+          "id": "candy_mulberry_chocolate",
+          "name": "桑葚红酒黑巧",
+          "color_hex": "#66467D"
+        }
+      }
+    },
+    {
+      "ingredient_index": 41,
+      "unlock_order": 44,
+      "floor_index": 12,
+      "station_id": "ing_popping_cola",
+      "candy_bunny_tower_name": "跳跳可乐站",
+      "cats_and_soup_origin": "Tabasco Peppers (塔巴斯科辣椒)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_poppcola_hard_candy",
+          "name": "复古跳跳可乐硬糖",
+          "color_hex": "#D18D74"
+        },
+        "gummy": {
+          "id": "candy_poppcola_gummy",
+          "name": "可乐瓶气泡QQ糖",
+          "color_hex": "#E0AA94"
+        },
+        "chocolate": {
+          "id": "candy_poppcola_chocolate",
+          "name": "跳跳糖可乐黑巧",
+          "color_hex": "#7D4735"
+        }
+      }
+    },
+    {
+      "ingredient_index": 42,
+      "unlock_order": 45,
+      "floor_index": 12,
+      "station_id": "ing_pomegranate",
+      "candy_bunny_tower_name": "红石榴宝石站",
+      "cats_and_soup_origin": "Pomegranate (石榴)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_pomegranate_hard_candy",
+          "name": "红石榴星钻水晶糖",
+          "color_hex": "#EC7C94"
+        },
+        "gummy": {
+          "id": "candy_pomegranate_gummy",
+          "name": "石榴籽爆珠冻冻",
+          "color_hex": "#F4A3B5"
+        },
+        "chocolate": {
+          "id": "candy_pomegranate_chocolate",
+          "name": "红宝石石榴松露巧",
+          "color_hex": "#963E52"
+        }
+      }
+    },
+    {
+      "ingredient_index": 43,
+      "unlock_order": 46,
+      "floor_index": 13,
+      "station_id": "ing_sweet_potato",
+      "candy_bunny_tower_name": "烤蜜薯糖站",
+      "cats_and_soup_origin": "Sweet Potato (红薯)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_sweet_potato_hard_candy",
+          "name": "焦糖烤蜜薯硬糖",
+          "color_hex": "#EBB683"
+        },
+        "gummy": {
+          "id": "candy_sweet_potato_gummy",
+          "name": "蜜薯流心麻薯冻",
+          "color_hex": "#F5CFA6"
+        },
+        "chocolate": {
+          "id": "candy_sweet_potato_chocolate",
+          "name": "焦香蜜薯松露巧",
+          "color_hex": "#A66A3E"
+        }
+      }
+    },
+    {
+      "ingredient_index": 44,
+      "unlock_order": 47,
+      "floor_index": 13,
+      "station_id": "ing_gingerbread",
+      "candy_bunny_tower_name": "姜饼蜂蜜站",
+      "cats_and_soup_origin": "Ginseng (人参)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_gingerbread_hard_candy",
+          "name": "暖冬姜饼蜂蜜糖",
+          "color_hex": "#DAA477"
+        },
+        "gummy": {
+          "id": "candy_gingerbread_gummy",
+          "name": "姜汁红糖QQ冻",
+          "color_hex": "#E8BC96"
+        },
+        "chocolate": {
+          "id": "candy_gingerbread_chocolate",
+          "name": "肉桂姜饼脆心巧",
+          "color_hex": "#8F5A38"
+        }
+      }
+    },
+    {
+      "ingredient_index": 45,
+      "unlock_order": 48,
+      "floor_index": 13,
+      "station_id": "ing_espresso_mocha",
+      "candy_bunny_tower_name": "手冲摩卡站",
+      "cats_and_soup_origin": "Coffee Beans (咖啡豆)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_espresso_mocha_hard_candy",
+          "name": "丝滑摩卡咖啡糖",
+          "color_hex": "#AE846B"
+        },
+        "gummy": {
+          "id": "candy_espresso_mocha_gummy",
+          "name": "浓缩拿铁咖啡冻",
+          "color_hex": "#C7A48F"
+        },
+        "chocolate": {
+          "id": "candy_espresso_mocha_chocolate",
+          "name": "特浓摩卡可可生巧",
+          "color_hex": "#5E3E2E"
+        }
+      }
+    },
+    {
+      "ingredient_index": 46,
+      "unlock_order": 49,
+      "floor_index": 13,
+      "station_id": "ing_buckwheat_tea",
+      "candy_bunny_tower_name": "焦香荞麦茶站",
+      "cats_and_soup_origin": "Buckwheat (荞麦)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_buckwheat_tea_hard_candy",
+          "name": "焙香荞麦麦芽糖",
+          "color_hex": "#E6CEA9"
+        },
+        "gummy": {
+          "id": "candy_buckwheat_tea_gummy",
+          "name": "黄金荞麦茶奶冻",
+          "color_hex": "#F2E0C2"
+        },
+        "chocolate": {
+          "id": "candy_buckwheat_tea_chocolate",
+          "name": "荞麦脆米牛奶巧",
+          "color_hex": "#A8875E"
+        }
+      }
+    },
+    {
+      "ingredient_index": 47,
+      "unlock_order": 50,
+      "floor_index": 14,
+      "station_id": "ing_fig",
+      "candy_bunny_tower_name": "蜜酿无花果站",
+      "cats_and_soup_origin": "Fig (无花果)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_fig_hard_candy",
+          "name": "蜜酿无花果水晶糖",
+          "color_hex": "#DB9EB5"
+        },
+        "gummy": {
+          "id": "candy_fig_gummy",
+          "name": "红心无花果软冻",
+          "color_hex": "#EBBFD0"
+        },
+        "chocolate": {
+          "id": "candy_fig_chocolate",
+          "name": "无花果红酒黑巧",
+          "color_hex": "#8B4E66"
+        }
+      }
+    },
+    {
+      "ingredient_index": 48,
+      "unlock_order": 51,
+      "floor_index": 14,
+      "station_id": "ing_apricot",
+      "candy_bunny_tower_name": "金杏果酱站",
+      "cats_and_soup_origin": "Peach / Apricot (油桃/杏)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_apricot_hard_candy",
+          "name": "阳光金杏酸甜糖",
+          "color_hex": "#FFC48D"
+        },
+        "gummy": {
+          "id": "candy_apricot_gummy",
+          "name": "杏子果酱爆浆冻",
+          "color_hex": "#FFD9B3"
+        },
+        "chocolate": {
+          "id": "candy_apricot_chocolate",
+          "name": "蜜杏杏仁白巧块",
+          "color_hex": "#D4884A"
+        }
+      }
+    },
+    {
+      "ingredient_index": 49,
+      "unlock_order": 52,
+      "floor_index": 14,
+      "station_id": "ing_banana_split",
+      "candy_bunny_tower_name": "焦糖香蕉站",
+      "cats_and_soup_origin": "Banana (香蕉)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_banana_split_hard_candy",
+          "name": "香蕉牛奶太妃糖",
+          "color_hex": "#FDE892"
+        },
+        "gummy": {
+          "id": "candy_banana_split_gummy",
+          "name": "香蕉布丁QQ软糖",
+          "color_hex": "#FFF1B8"
+        },
+        "chocolate": {
+          "id": "candy_banana_split_chocolate",
+          "name": "焦糖香蕉脆皮巧",
+          "color_hex": "#C9A148"
+        }
+      }
+    },
+    {
+      "ingredient_index": 50,
+      "unlock_order": 53,
+      "floor_index": 14,
+      "station_id": "ing_dragonfruit",
+      "candy_bunny_tower_name": "火龙果红心站",
+      "cats_and_soup_origin": "Dragon Fruit (火龙果)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_dragonfruit_hard_candy",
+          "name": "红心火龙果冰晶糖",
+          "color_hex": "#F48EB6"
+        },
+        "gummy": {
+          "id": "candy_dragonfruit_gummy",
+          "name": "火龙果椰奶冻冻",
+          "color_hex": "#F9B8D1"
+        },
+        "chocolate": {
+          "id": "candy_dragonfruit_chocolate",
+          "name": "玫红火龙果粉巧",
+          "color_hex": "#B84C78"
+        }
+      }
+    },
+    {
+      "ingredient_index": 51,
+      "unlock_order": 54,
+      "floor_index": 15,
+      "station_id": "ing_walnut_praline",
+      "candy_bunny_tower_name": "核桃帕林糖站",
+      "cats_and_soup_origin": "Walnut Crack (砸核桃)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_walnut_praline_hard_candy",
+          "name": "法式核桃帕林硬糖",
+          "color_hex": "#CCA078"
+        },
+        "gummy": {
+          "id": "candy_walnut_praline_gummy",
+          "name": "琥珀核桃奶酪冻",
+          "color_hex": "#E0BE9F"
+        },
+        "chocolate": {
+          "id": "candy_walnut_praline_chocolate",
+          "name": "焦糖核桃仁黑巧",
+          "color_hex": "#7D5434"
+        }
+      }
+    },
+    {
+      "ingredient_index": 52,
+      "unlock_order": 55,
+      "floor_index": 15,
+      "station_id": "ing_cucumber_lime",
+      "candy_bunny_tower_name": "青瓜青柠站",
+      "cats_and_soup_origin": "Cucumber Peeling (削黄瓜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_cucumber_lime_hard_candy",
+          "name": "青瓜青柠冰爽糖",
+          "color_hex": "#B8E8C3"
+        },
+        "gummy": {
+          "id": "candy_cucumber_lime_gummy",
+          "name": "青柠苏打水滴冻",
+          "color_hex": "#D2F2D9"
+        },
+        "chocolate": {
+          "id": "candy_cucumber_lime_chocolate",
+          "name": "青柠薄荷白巧片",
+          "color_hex": "#6FA37C"
+        }
+      }
+    },
+    {
+      "ingredient_index": 53,
+      "unlock_order": 56,
+      "floor_index": 15,
+      "station_id": "ing_chestnut_montblanc",
+      "candy_bunny_tower_name": "栗子蒙布朗站",
+      "cats_and_soup_origin": "Chickpeas (鹰嘴豆)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_chestnut_montblanc_hard_candy",
+          "name": "糖炒板栗酥心糖",
+          "color_hex": "#CFA37D"
+        },
+        "gummy": {
+          "id": "candy_chestnut_montblanc_gummy",
+          "name": "蒙布朗栗蓉软冻",
+          "color_hex": "#E3C1A3"
+        },
+        "chocolate": {
+          "id": "candy_chestnut_montblanc_chocolate",
+          "name": "法式栗子奶油松露",
+          "color_hex": "#825838"
+        }
+      }
+    },
+    {
+      "ingredient_index": 54,
+      "unlock_order": 57,
+      "floor_index": 15,
+      "station_id": "ing_ruby_cocoa",
+      "candy_bunny_tower_name": "红宝石可可站",
+      "cats_and_soup_origin": "Cacao (可可豆)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_ruby_cocoa_hard_candy",
+          "name": "红宝石可可琉璃糖",
+          "color_hex": "#DE8B9F"
+        },
+        "gummy": {
+          "id": "candy_ruby_cocoa_gummy",
+          "name": "莓果可可奶冻",
+          "color_hex": "#EBB3C1"
+        },
+        "chocolate": {
+          "id": "candy_ruby_cocoa_chocolate",
+          "name": "厄瓜多尔红宝生巧",
+          "color_hex": "#944256"
+        }
+      }
+    },
+    {
+      "ingredient_index": 55,
+      "unlock_order": 58,
+      "floor_index": 16,
+      "station_id": "ing_snow_pear",
+      "candy_bunny_tower_name": "秋月雪梨站",
+      "cats_and_soup_origin": "Pear (梨子)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_snow_pear_hard_candy",
+          "name": "冰糖秋月雪梨糖",
+          "color_hex": "#F7EEBC"
+        },
+        "gummy": {
+          "id": "candy_snow_pear_gummy",
+          "name": "川贝雪梨水晶冻",
+          "color_hex": "#FAF4D4"
+        },
+        "chocolate": {
+          "id": "candy_snow_pear_chocolate",
+          "name": "雪梨桂花白巧块",
+          "color_hex": "#CDBB70"
+        }
+      }
+    },
+    {
+      "ingredient_index": 56,
+      "unlock_order": 59,
+      "floor_index": 16,
+      "station_id": "ing_madagascar_vanilla",
+      "candy_bunny_tower_name": "马达加斯加香草站",
+      "cats_and_soup_origin": "Vanilla Bean (香草荚)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_madagascar_vanilla_hard_candy",
+          "name": "海盐香草荚硬糖",
+          "color_hex": "#FAF0DC"
+        },
+        "gummy": {
+          "id": "candy_madagascar_vanilla_gummy",
+          "name": "波本香草籽奶冻",
+          "color_hex": "#FDF7EA"
+        },
+        "chocolate": {
+          "id": "candy_madagascar_vanilla_chocolate",
+          "name": "香草荚白巧松露",
+          "color_hex": "#D6C198"
+        }
+      }
+    },
+    {
+      "ingredient_index": 57,
+      "unlock_order": 60,
+      "floor_index": 16,
+      "station_id": "ing_violet_sugar",
+      "candy_bunny_tower_name": "星霜紫罗兰站",
+      "cats_and_soup_origin": "Violet (紫罗兰)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_violet_sugar_hard_candy",
+          "name": "法式糖渍紫罗兰",
+          "color_hex": "#D0B8F0"
+        },
+        "gummy": {
+          "id": "candy_violet_sugar_gummy",
+          "name": "紫罗兰露水晶冻",
+          "color_hex": "#E3D4F7"
+        },
+        "chocolate": {
+          "id": "candy_violet_sugar_chocolate",
+          "name": "紫罗兰蓝莓白巧",
+          "color_hex": "#8A6BB8"
+        }
+      }
+    },
+    {
+      "ingredient_index": 58,
+      "unlock_order": 61,
+      "floor_index": 17,
+      "station_id": "ing_musk_melon",
+      "candy_bunny_tower_name": "蜜汁哈密瓜站",
+      "cats_and_soup_origin": "Melon (哈密瓜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_musk_melon_hard_candy",
+          "name": "静冈哈密瓜硬糖",
+          "color_hex": "#C7EBB3"
+        },
+        "gummy": {
+          "id": "candy_musk_melon_gummy",
+          "name": "蜜瓜爆汁果冻",
+          "color_hex": "#DCF4CE"
+        },
+        "chocolate": {
+          "id": "candy_musk_melon_chocolate",
+          "name": "哈密瓜奶霜白巧",
+          "color_hex": "#85B36E"
+        }
+      }
+    },
+    {
+      "ingredient_index": 59,
+      "unlock_order": 62,
+      "floor_index": 17,
+      "station_id": "ing_earl_grey",
+      "candy_bunny_tower_name": "伯爵红茶站",
+      "cats_and_soup_origin": "Leek (大葱)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_earl_grey_hard_candy",
+          "name": "佛手柑伯爵茶糖",
+          "color_hex": "#D4AE8A"
+        },
+        "gummy": {
+          "id": "candy_earl_grey_gummy",
+          "name": "伯爵奶茶波波冻",
+          "color_hex": "#E6CBB0"
+        },
+        "chocolate": {
+          "id": "candy_earl_grey_chocolate",
+          "name": "伯爵红茶丝绒巧",
+          "color_hex": "#875D3B"
+        }
+      }
+    },
+    {
+      "ingredient_index": 60,
+      "unlock_order": 63,
+      "floor_index": 17,
+      "station_id": "ing_cloud_berry",
+      "candy_bunny_tower_name": "云端极光莓站",
+      "cats_and_soup_origin": "Sky Apple (天空苹果)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_cloud_berry_hard_candy",
+          "name": "极光云莓玻璃糖",
+          "color_hex": "#BBE1F8"
+        },
+        "gummy": {
+          "id": "candy_cloud_berry_gummy",
+          "name": "天空果冻星云块",
+          "color_hex": "#D9EFFC"
+        },
+        "chocolate": {
+          "id": "candy_cloud_berry_chocolate",
+          "name": "云端蓝莓银河巧",
+          "color_hex": "#6A9EC2"
+        }
+      }
+    },
+    {
+      "ingredient_index": 61,
+      "unlock_order": 64,
+      "floor_index": 18,
+      "station_id": "ing_golden_kiwi",
+      "candy_bunny_tower_name": "黄金奇异果站",
+      "cats_and_soup_origin": "Kiwi (猕猴桃)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_golden_kiwi_hard_candy",
+          "name": "黄金奇异果维C糖",
+          "color_hex": "#E1E890"
+        },
+        "gummy": {
+          "id": "candy_golden_kiwi_gummy",
+          "name": "奇异果籽爆珠冻",
+          "color_hex": "#EEF2B8"
+        },
+        "chocolate": {
+          "id": "candy_golden_kiwi_chocolate",
+          "name": "奇异果青柠白巧",
+          "color_hex": "#9FA846"
+        }
+      }
+    },
+    {
+      "ingredient_index": 62,
+      "unlock_order": 65,
+      "floor_index": 18,
+      "station_id": "ing_macadamia",
+      "candy_bunny_tower_name": "夏威夷果奶油站",
+      "cats_and_soup_origin": "Classic Walnut (经典核桃)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_macadamia_hard_candy",
+          "name": "海盐夏威夷果牛轧",
+          "color_hex": "#F6E5CC"
+        },
+        "gummy": {
+          "id": "candy_macadamia_gummy",
+          "name": "夏威夷果奶霜冻",
+          "color_hex": "#FAF0DF"
+        },
+        "chocolate": {
+          "id": "candy_macadamia_chocolate",
+          "name": "整颗夏威夷果巧",
+          "color_hex": "#C2A178"
+        }
+      }
+    },
+    {
+      "ingredient_index": 63,
+      "unlock_order": 66,
+      "floor_index": 18,
+      "station_id": "ing_starlight_honeydew",
+      "candy_bunny_tower_name": "星夜露水糖站",
+      "cats_and_soup_origin": "Classic Cucumber (经典青瓜)",
+      "candies": {
+        "hard_candy": {
+          "id": "candy_starlight_honeydew_hard_candy",
+          "name": "星穹露水水晶糖",
+          "color_hex": "#D0F0F5"
+        },
+        "gummy": {
+          "id": "candy_starlight_honeydew_gummy",
+          "name": "流星蜜露星辰冻",
+          "color_hex": "#E5F7FA"
+        },
+        "chocolate": {
+          "id": "candy_starlight_honeydew_chocolate",
+          "name": "星夜金箔皇家巧",
+          "color_hex": "#78AEB8"
+        }
+      }
+    }
+  ],
+  "all_candies_index": [
+    {
+      "id": "candy_base_hard_candy",
+      "name": "原味冰糖",
+      "master_line": "hard_candy",
+      "station_id": "master_hard_candy",
+      "station_name": "熬糖锅",
+      "cats_and_soup_dish_origin": "Soup (煮汤) Base Dish"
+    },
+    {
+      "id": "candy_base_gummy",
+      "name": "原味水滴冻",
+      "master_line": "gummy",
+      "station_id": "master_gummy",
+      "station_name": "果冻模具",
+      "cats_and_soup_dish_origin": "Juice (榨汁) Base Dish"
+    },
+    {
+      "id": "candy_base_chocolate",
+      "name": "原味生巧",
+      "master_line": "chocolate",
+      "station_id": "master_chocolate",
+      "station_name": "巧克力炉",
+      "cats_and_soup_dish_origin": "Stir-Fry (翻炒) Base Dish"
+    },
+    {
+      "id": "candy_apple_hard_candy",
+      "name": "焦糖苹果棒棒糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_apple",
+      "station_name": "苹果站",
+      "cats_and_soup_dish_origin": "Carrot Soup"
+    },
+    {
+      "id": "candy_apple_gummy",
+      "name": "苹果脆心软糖",
+      "master_line": "gummy",
+      "station_id": "ing_apple",
+      "station_name": "苹果站",
+      "cats_and_soup_dish_origin": "Carrot Juice"
+    },
+    {
+      "id": "candy_apple_chocolate",
+      "name": "苹果肉桂夹心巧",
+      "master_line": "chocolate",
+      "station_id": "ing_apple",
+      "station_name": "苹果站",
+      "cats_and_soup_dish_origin": "Carrot Stir-Fry"
+    },
+    {
+      "id": "candy_strawberry_hard_candy",
+      "name": "草莓牛奶硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_strawberry",
+      "station_name": "草莓站",
+      "cats_and_soup_dish_origin": "Cabbage Soup"
+    },
+    {
+      "id": "candy_strawberry_gummy",
+      "name": "草莓爆浆果冻",
+      "master_line": "gummy",
+      "station_id": "ing_strawberry",
+      "station_name": "草莓站",
+      "cats_and_soup_dish_origin": "Cabbage Juice"
+    },
+    {
+      "id": "candy_strawberry_chocolate",
+      "name": "草莓白巧松露",
+      "master_line": "chocolate",
+      "station_id": "ing_strawberry",
+      "station_name": "草莓站",
+      "cats_and_soup_dish_origin": "Cabbage Stir-Fry"
+    },
+    {
+      "id": "candy_honey_hard_candy",
+      "name": "琥珀蜂蜜润喉糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_honey",
+      "station_name": "蜂蜜站",
+      "cats_and_soup_dish_origin": "Corn Soup"
+    },
+    {
+      "id": "candy_honey_gummy",
+      "name": "蜂蜜柠檬QQ冻",
+      "master_line": "gummy",
+      "station_id": "ing_honey",
+      "station_name": "蜂蜜站",
+      "cats_and_soup_dish_origin": "Corn Juice"
+    },
+    {
+      "id": "candy_honey_chocolate",
+      "name": "蜂蜜蜂巢脆巧",
+      "master_line": "chocolate",
+      "station_id": "ing_honey",
+      "station_name": "蜂蜜站",
+      "cats_and_soup_dish_origin": "Corn Stir-Fry"
+    },
+    {
+      "id": "candy_caramel_hard_candy",
+      "name": "海盐太妃硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_caramel",
+      "station_name": "焦糖站",
+      "cats_and_soup_dish_origin": "Acorn Soup"
+    },
+    {
+      "id": "candy_caramel_gummy",
+      "name": "焦糖布丁软糖",
+      "master_line": "gummy",
+      "station_id": "ing_caramel",
+      "station_name": "焦糖站",
+      "cats_and_soup_dish_origin": "Acorn Juice"
+    },
+    {
+      "id": "candy_caramel_chocolate",
+      "name": "焦糖流心生巧",
+      "master_line": "chocolate",
+      "station_id": "ing_caramel",
+      "station_name": "焦糖站",
+      "cats_and_soup_dish_origin": "Acorn Stir-Fry"
+    },
+    {
+      "id": "candy_mint_hard_candy",
+      "name": "清凉薄荷水晶糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_mint",
+      "station_name": "薄荷站",
+      "cats_and_soup_dish_origin": "Broccoli Soup"
+    },
+    {
+      "id": "candy_mint_gummy",
+      "name": "薄荷苏打水滴冻",
+      "master_line": "gummy",
+      "station_id": "ing_mint",
+      "station_name": "薄荷站",
+      "cats_and_soup_dish_origin": "Broccoli Juice"
+    },
+    {
+      "id": "candy_mint_chocolate",
+      "name": "薄荷黑巧薄片",
+      "master_line": "chocolate",
+      "station_id": "ing_mint",
+      "station_name": "薄荷站",
+      "cats_and_soup_dish_origin": "Broccoli Stir-Fry"
+    },
+    {
+      "id": "candy_lemon_hard_candy",
+      "name": "酸甜柠檬维C糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_lemon",
+      "station_name": "柠檬站",
+      "cats_and_soup_dish_origin": "Lemon Soup"
+    },
+    {
+      "id": "candy_lemon_gummy",
+      "name": "蜂蜜柠檬软糖",
+      "master_line": "gummy",
+      "station_id": "ing_lemon",
+      "station_name": "柠檬站",
+      "cats_and_soup_dish_origin": "Lemon Juice"
+    },
+    {
+      "id": "candy_lemon_chocolate",
+      "name": "柠檬白巧贝壳",
+      "master_line": "chocolate",
+      "station_id": "ing_lemon",
+      "station_name": "柠檬站",
+      "cats_and_soup_dish_origin": "Lemon Stir-Fry"
+    },
+    {
+      "id": "candy_cherry_hard_candy",
+      "name": "樱桃红宝石棒棒糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_cherry",
+      "station_name": "樱桃站",
+      "cats_and_soup_dish_origin": "Honey Soup"
+    },
+    {
+      "id": "candy_cherry_gummy",
+      "name": "樱桃酒心果冻",
+      "master_line": "gummy",
+      "station_id": "ing_cherry",
+      "station_name": "樱桃站",
+      "cats_and_soup_dish_origin": "Honey Juice"
+    },
+    {
+      "id": "candy_cherry_chocolate",
+      "name": "黑森林樱桃松露",
+      "master_line": "chocolate",
+      "station_id": "ing_cherry",
+      "station_name": "樱桃站",
+      "cats_and_soup_dish_origin": "Honey Stir-Fry"
+    },
+    {
+      "id": "candy_vanilla_cream_hard_candy",
+      "name": "香草牛奶太妃糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_vanilla_cream",
+      "station_name": "香草奶油站",
+      "cats_and_soup_dish_origin": "Wheat Soup"
+    },
+    {
+      "id": "candy_vanilla_cream_gummy",
+      "name": "香草奶冻布丁",
+      "master_line": "gummy",
+      "station_id": "ing_vanilla_cream",
+      "station_name": "香草奶油站",
+      "cats_and_soup_dish_origin": "Wheat Juice"
+    },
+    {
+      "id": "candy_vanilla_cream_chocolate",
+      "name": "香草白巧方块",
+      "master_line": "chocolate",
+      "station_id": "ing_vanilla_cream",
+      "station_name": "香草奶油站",
+      "cats_and_soup_dish_origin": "Wheat Stir-Fry"
+    },
+    {
+      "id": "candy_peach_hard_candy",
+      "name": "白桃乌龙水果糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_peach",
+      "station_name": "蜜桃站",
+      "cats_and_soup_dish_origin": "Radish Soup"
+    },
+    {
+      "id": "candy_peach_gummy",
+      "name": "水蜜桃汁QQ冻",
+      "master_line": "gummy",
+      "station_id": "ing_peach",
+      "station_name": "蜜桃站",
+      "cats_and_soup_dish_origin": "Radish Juice"
+    },
+    {
+      "id": "candy_peach_chocolate",
+      "name": "蜜桃粉巧夹心",
+      "master_line": "chocolate",
+      "station_id": "ing_peach",
+      "station_name": "蜜桃站",
+      "cats_and_soup_dish_origin": "Radish Stir-Fry"
+    },
+    {
+      "id": "candy_blueberry_hard_candy",
+      "name": "蓝莓酸奶硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_blueberry",
+      "station_name": "蓝莓站",
+      "cats_and_soup_dish_origin": "Pumpkin Soup"
+    },
+    {
+      "id": "candy_blueberry_gummy",
+      "name": "蓝莓爆珠软糖",
+      "master_line": "gummy",
+      "station_id": "ing_blueberry",
+      "station_name": "蓝莓站",
+      "cats_and_soup_dish_origin": "Pumpkin Juice"
+    },
+    {
+      "id": "candy_blueberry_chocolate",
+      "name": "蓝莓黑巧豆",
+      "master_line": "chocolate",
+      "station_id": "ing_blueberry",
+      "station_name": "蓝莓站",
+      "cats_and_soup_dish_origin": "Pumpkin Stir-Fry"
+    },
+    {
+      "id": "candy_matcha_hard_candy",
+      "name": "宇治抹茶牛奶糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_matcha",
+      "station_name": "抹茶站",
+      "cats_and_soup_dish_origin": "Mushrooms Soup"
+    },
+    {
+      "id": "candy_matcha_gummy",
+      "name": "抹茶红豆水信玄冻",
+      "master_line": "gummy",
+      "station_id": "ing_matcha",
+      "station_name": "抹茶站",
+      "cats_and_soup_dish_origin": "Mushrooms Juice"
+    },
+    {
+      "id": "candy_matcha_chocolate",
+      "name": "宇治抹茶生巧",
+      "master_line": "chocolate",
+      "station_id": "ing_matcha",
+      "station_name": "抹茶站",
+      "cats_and_soup_dish_origin": "Mushrooms Stir-Fry"
+    },
+    {
+      "id": "candy_hazelnut_hard_candy",
+      "name": "焦糖榛果脆糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_hazelnut",
+      "station_name": "榛果站",
+      "cats_and_soup_dish_origin": "Celery Soup"
+    },
+    {
+      "id": "candy_hazelnut_gummy",
+      "name": "榛果奶香软糖",
+      "master_line": "gummy",
+      "station_id": "ing_hazelnut",
+      "station_name": "榛果站",
+      "cats_and_soup_dish_origin": "Celery Juice"
+    },
+    {
+      "id": "candy_hazelnut_chocolate",
+      "name": "费列罗榛果松露",
+      "master_line": "chocolate",
+      "station_id": "ing_hazelnut",
+      "station_name": "榛果站",
+      "cats_and_soup_dish_origin": "Celery Stir-Fry"
+    },
+    {
+      "id": "candy_grape_hard_candy",
+      "name": "巨峰葡萄果汁糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_grape",
+      "station_name": "葡萄站",
+      "cats_and_soup_dish_origin": "Lotus Root Soup"
+    },
+    {
+      "id": "candy_grape_gummy",
+      "name": "剥皮葡萄QQ糖",
+      "master_line": "gummy",
+      "station_id": "ing_grape",
+      "station_name": "葡萄站",
+      "cats_and_soup_dish_origin": "Lotus Root Juice"
+    },
+    {
+      "id": "candy_grape_chocolate",
+      "name": "葡萄干黑巧块",
+      "master_line": "chocolate",
+      "station_id": "ing_grape",
+      "station_name": "葡萄站",
+      "cats_and_soup_dish_origin": "Lotus Root Stir-Fry"
+    },
+    {
+      "id": "candy_lychee_hard_candy",
+      "name": "冰爽荔枝水晶糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_lychee",
+      "station_name": "荔枝站",
+      "cats_and_soup_dish_origin": "Grapes Soup"
+    },
+    {
+      "id": "candy_lychee_gummy",
+      "name": "荔枝玫瑰冻冻",
+      "master_line": "gummy",
+      "station_id": "ing_lychee",
+      "station_name": "荔枝站",
+      "cats_and_soup_dish_origin": "Grapes Juice"
+    },
+    {
+      "id": "candy_lychee_chocolate",
+      "name": "荔枝白巧珍珠",
+      "master_line": "chocolate",
+      "station_id": "ing_lychee",
+      "station_name": "荔枝站",
+      "cats_and_soup_dish_origin": "Grapes Stir-Fry"
+    },
+    {
+      "id": "candy_brown_sugar_hard_candy",
+      "name": "古法黑糖姜暖糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_brown_sugar",
+      "station_name": "甘蔗黑糖站",
+      "cats_and_soup_dish_origin": "Sugarcane Soup"
+    },
+    {
+      "id": "candy_brown_sugar_gummy",
+      "name": "黑糖珍珠QQ冻",
+      "master_line": "gummy",
+      "station_id": "ing_brown_sugar",
+      "station_name": "甘蔗黑糖站",
+      "cats_and_soup_dish_origin": "Sugarcane Juice"
+    },
+    {
+      "id": "candy_brown_sugar_chocolate",
+      "name": "黑糖厚乳巧克力",
+      "master_line": "chocolate",
+      "station_id": "ing_brown_sugar",
+      "station_name": "甘蔗黑糖站",
+      "cats_and_soup_dish_origin": "Sugarcane Stir-Fry"
+    },
+    {
+      "id": "candy_raspberry_hard_candy",
+      "name": "覆盆子酸甜硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_raspberry",
+      "station_name": "树莓站",
+      "cats_and_soup_dish_origin": "Strawberry Soup"
+    },
+    {
+      "id": "candy_raspberry_gummy",
+      "name": "树莓果酱夹心冻",
+      "master_line": "gummy",
+      "station_id": "ing_raspberry",
+      "station_name": "树莓站",
+      "cats_and_soup_dish_origin": "Strawberry Juice"
+    },
+    {
+      "id": "candy_raspberry_chocolate",
+      "name": "树莓粉红宝石巧",
+      "master_line": "chocolate",
+      "station_id": "ing_raspberry",
+      "station_name": "树莓站",
+      "cats_and_soup_dish_origin": "Strawberry Stir-Fry"
+    },
+    {
+      "id": "candy_oat_milk_hard_candy",
+      "name": "烤燕麦牛奶硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_oat_milk",
+      "station_name": "燕麦奶站",
+      "cats_and_soup_dish_origin": "Oats Soup"
+    },
+    {
+      "id": "candy_oat_milk_gummy",
+      "name": "燕麦拿铁奶冻",
+      "master_line": "gummy",
+      "station_id": "ing_oat_milk",
+      "station_name": "燕麦奶站",
+      "cats_and_soup_dish_origin": "Oats Juice"
+    },
+    {
+      "id": "candy_oat_milk_chocolate",
+      "name": "燕麦脆脆牛奶巧",
+      "master_line": "chocolate",
+      "station_id": "ing_oat_milk",
+      "station_name": "燕麦奶站",
+      "cats_and_soup_dish_origin": "Oats Stir-Fry"
+    },
+    {
+      "id": "candy_cinnamon_hard_candy",
+      "name": "肉桂苹果暖心糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_cinnamon",
+      "station_name": "肉桂站",
+      "cats_and_soup_dish_origin": "Garlic Soup"
+    },
+    {
+      "id": "candy_cinnamon_gummy",
+      "name": "肉桂蜂蜜软糖",
+      "master_line": "gummy",
+      "station_id": "ing_cinnamon",
+      "station_name": "肉桂站",
+      "cats_and_soup_dish_origin": "Garlic Juice"
+    },
+    {
+      "id": "candy_cinnamon_chocolate",
+      "name": "肉桂香料黑巧",
+      "master_line": "chocolate",
+      "station_id": "ing_cinnamon",
+      "station_name": "肉桂站",
+      "cats_and_soup_dish_origin": "Garlic Stir-Fry"
+    },
+    {
+      "id": "candy_pineapple_hard_candy",
+      "name": "金钻凤梨水果糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_pineapple",
+      "station_name": "凤梨站",
+      "cats_and_soup_dish_origin": "Pineapple Soup"
+    },
+    {
+      "id": "candy_pineapple_gummy",
+      "name": "凤梨百香果冻",
+      "master_line": "gummy",
+      "station_id": "ing_pineapple",
+      "station_name": "凤梨站",
+      "cats_and_soup_dish_origin": "Pineapple Juice"
+    },
+    {
+      "id": "candy_pineapple_chocolate",
+      "name": "凤梨椰香白巧",
+      "master_line": "chocolate",
+      "station_id": "ing_pineapple",
+      "station_name": "凤梨站",
+      "cats_and_soup_dish_origin": "Pineapple Stir-Fry"
+    },
+    {
+      "id": "candy_mango_hard_candy",
+      "name": "芒果冰沙硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_mango",
+      "station_name": "芒果站",
+      "cats_and_soup_dish_origin": "Papaya Soup"
+    },
+    {
+      "id": "candy_mango_gummy",
+      "name": "爆汁芒果布丁冻",
+      "master_line": "gummy",
+      "station_id": "ing_mango",
+      "station_name": "芒果站",
+      "cats_and_soup_dish_origin": "Papaya Juice"
+    },
+    {
+      "id": "candy_mango_chocolate",
+      "name": "芒果百香果夹心巧",
+      "master_line": "chocolate",
+      "station_id": "ing_mango",
+      "station_name": "芒果站",
+      "cats_and_soup_dish_origin": "Papaya Stir-Fry"
+    },
+    {
+      "id": "candy_black_sesame_hard_candy",
+      "name": "炒香黑芝麻酥糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_black_sesame",
+      "station_name": "黑芝麻站",
+      "cats_and_soup_dish_origin": "Sesame Soup"
+    },
+    {
+      "id": "candy_black_sesame_gummy",
+      "name": "黑芝麻流心麻薯冻",
+      "master_line": "gummy",
+      "station_id": "ing_black_sesame",
+      "station_name": "黑芝麻站",
+      "cats_and_soup_dish_origin": "Sesame Juice"
+    },
+    {
+      "id": "candy_black_sesame_chocolate",
+      "name": "黑芝麻厚切生巧",
+      "master_line": "chocolate",
+      "station_id": "ing_black_sesame",
+      "station_name": "黑芝麻站",
+      "cats_and_soup_dish_origin": "Sesame Stir-Fry"
+    },
+    {
+      "id": "candy_seasalt_cheese_hard_candy",
+      "name": "海盐芝士奶盖糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_seasalt_cheese",
+      "station_name": "海盐芝士站",
+      "cats_and_soup_dish_origin": "Cheese Soup"
+    },
+    {
+      "id": "candy_seasalt_cheese_gummy",
+      "name": "芝士布蕾软糖",
+      "master_line": "gummy",
+      "station_id": "ing_seasalt_cheese",
+      "station_name": "海盐芝士站",
+      "cats_and_soup_dish_origin": "Cheese Juice"
+    },
+    {
+      "id": "candy_seasalt_cheese_chocolate",
+      "name": "海盐芝士白巧块",
+      "master_line": "chocolate",
+      "station_id": "ing_seasalt_cheese",
+      "station_name": "海盐芝士站",
+      "cats_and_soup_dish_origin": "Cheese Stir-Fry"
+    },
+    {
+      "id": "candy_green_apple_hard_candy",
+      "name": "青苹果酸爽气泡糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_green_apple",
+      "station_name": "青苹果站",
+      "cats_and_soup_dish_origin": "Apples Soup"
+    },
+    {
+      "id": "candy_green_apple_gummy",
+      "name": "青苹果脆脆软糖",
+      "master_line": "gummy",
+      "station_id": "ing_green_apple",
+      "station_name": "青苹果站",
+      "cats_and_soup_dish_origin": "Apples Juice"
+    },
+    {
+      "id": "candy_green_apple_chocolate",
+      "name": "青苹果抹茶白巧",
+      "master_line": "chocolate",
+      "station_id": "ing_green_apple",
+      "station_name": "青苹果站",
+      "cats_and_soup_dish_origin": "Apples Stir-Fry"
+    },
+    {
+      "id": "candy_red_bean_mochi_hard_candy",
+      "name": "红豆抹茶牛奶糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_red_bean_mochi",
+      "station_name": "红豆麻薯站",
+      "cats_and_soup_dish_origin": "Red Beans Soup"
+    },
+    {
+      "id": "candy_red_bean_mochi_gummy",
+      "name": "红豆雪媚娘软冻",
+      "master_line": "gummy",
+      "station_id": "ing_red_bean_mochi",
+      "station_name": "红豆麻薯站",
+      "cats_and_soup_dish_origin": "Red Beans Juice"
+    },
+    {
+      "id": "candy_red_bean_mochi_chocolate",
+      "name": "红豆糯米夹心巧",
+      "master_line": "chocolate",
+      "station_id": "ing_red_bean_mochi",
+      "station_name": "红豆麻薯站",
+      "cats_and_soup_dish_origin": "Red Beans Stir-Fry"
+    },
+    {
+      "id": "candy_mangosteen_hard_candy",
+      "name": "蜜甜山竹冰晶糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_mangosteen",
+      "station_name": "山竹站",
+      "cats_and_soup_dish_origin": "Mangosteen Soup"
+    },
+    {
+      "id": "candy_mangosteen_gummy",
+      "name": "山竹果肉水滴冻",
+      "master_line": "gummy",
+      "station_id": "ing_mangosteen",
+      "station_name": "山竹站",
+      "cats_and_soup_dish_origin": "Mangosteen Juice"
+    },
+    {
+      "id": "candy_mangosteen_chocolate",
+      "name": "山竹丝滑白巧",
+      "master_line": "chocolate",
+      "station_id": "ing_mangosteen",
+      "station_name": "山竹站",
+      "cats_and_soup_dish_origin": "Mangosteen Stir-Fry"
+    },
+    {
+      "id": "candy_pistachio_hard_candy",
+      "name": "盐焗开心果牛轧糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_pistachio",
+      "station_name": "开心果站",
+      "cats_and_soup_dish_origin": "Asparagus Soup"
+    },
+    {
+      "id": "candy_pistachio_gummy",
+      "name": "开心果奶冻软糖",
+      "master_line": "gummy",
+      "station_id": "ing_pistachio",
+      "station_name": "开心果站",
+      "cats_and_soup_dish_origin": "Asparagus Juice"
+    },
+    {
+      "id": "candy_pistachio_chocolate",
+      "name": "迪拜开心果脆巧",
+      "master_line": "chocolate",
+      "station_id": "ing_pistachio",
+      "station_name": "开心果站",
+      "cats_and_soup_dish_origin": "Asparagus Stir-Fry"
+    },
+    {
+      "id": "candy_taro_purple_yam_hard_candy",
+      "name": "香芋牛奶硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_taro_purple_yam",
+      "station_name": "紫薯芋泥站",
+      "cats_and_soup_dish_origin": "Potatoes Soup"
+    },
+    {
+      "id": "candy_taro_purple_yam_gummy",
+      "name": "芋泥波波QQ冻",
+      "master_line": "gummy",
+      "station_id": "ing_taro_purple_yam",
+      "station_name": "紫薯芋泥站",
+      "cats_and_soup_dish_origin": "Potatoes Juice"
+    },
+    {
+      "id": "candy_taro_purple_yam_chocolate",
+      "name": "紫薯芋泥松露巧",
+      "master_line": "chocolate",
+      "station_id": "ing_taro_purple_yam",
+      "station_name": "紫薯芋泥站",
+      "cats_and_soup_dish_origin": "Potatoes Stir-Fry"
+    },
+    {
+      "id": "candy_coconut_hard_candy",
+      "name": "海南烤椰子酥糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_coconut",
+      "station_name": "椰子站",
+      "cats_and_soup_dish_origin": "Avocado Soup"
+    },
+    {
+      "id": "candy_coconut_gummy",
+      "name": "椰奶冻冻方块",
+      "master_line": "gummy",
+      "station_id": "ing_coconut",
+      "station_name": "椰子站",
+      "cats_and_soup_dish_origin": "Avocado Juice"
+    },
+    {
+      "id": "candy_coconut_chocolate",
+      "name": "椰蓉脆心白巧",
+      "master_line": "chocolate",
+      "station_id": "ing_coconut",
+      "station_name": "椰子站",
+      "cats_and_soup_dish_origin": "Avocado Stir-Fry"
+    },
+    {
+      "id": "candy_rose_petal_hard_candy",
+      "name": "玫瑰荔枝花瓣糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_rose_petal",
+      "station_name": "玫瑰花瓣站",
+      "cats_and_soup_dish_origin": "Onion Soup"
+    },
+    {
+      "id": "candy_rose_petal_gummy",
+      "name": "玫瑰露水晶软冻",
+      "master_line": "gummy",
+      "station_id": "ing_rose_petal",
+      "station_name": "玫瑰花瓣站",
+      "cats_and_soup_dish_origin": "Onion Juice"
+    },
+    {
+      "id": "candy_rose_petal_chocolate",
+      "name": "玫瑰丝绒黑巧",
+      "master_line": "chocolate",
+      "station_id": "ing_rose_petal",
+      "station_name": "玫瑰花瓣站",
+      "cats_and_soup_dish_origin": "Onion Stir-Fry"
+    },
+    {
+      "id": "candy_peanut_brittle_hard_candy",
+      "name": "焦糖花生牛轧硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_peanut_brittle",
+      "station_name": "花生酥站",
+      "cats_and_soup_dish_origin": "Peanut Soup"
+    },
+    {
+      "id": "candy_peanut_brittle_gummy",
+      "name": "花生酱夹心软糖",
+      "master_line": "gummy",
+      "station_id": "ing_peanut_brittle",
+      "station_name": "花生酥站",
+      "cats_and_soup_dish_origin": "Peanut Juice"
+    },
+    {
+      "id": "candy_peanut_brittle_chocolate",
+      "name": "花生脆脆牛奶巧",
+      "master_line": "chocolate",
+      "station_id": "ing_peanut_brittle",
+      "station_name": "花生酥站",
+      "cats_and_soup_dish_origin": "Peanut Stir-Fry"
+    },
+    {
+      "id": "candy_sakura_hard_candy",
+      "name": "樱花盐渍水晶糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_sakura",
+      "station_name": "樱花站",
+      "cats_and_soup_dish_origin": "Tomatoes Soup"
+    },
+    {
+      "id": "candy_sakura_gummy",
+      "name": "樱花水信玄果冻",
+      "master_line": "gummy",
+      "station_id": "ing_sakura",
+      "station_name": "樱花站",
+      "cats_and_soup_dish_origin": "Tomatoes Juice"
+    },
+    {
+      "id": "candy_sakura_chocolate",
+      "name": "樱花草莓粉巧",
+      "master_line": "chocolate",
+      "station_id": "ing_sakura",
+      "station_name": "樱花站",
+      "cats_and_soup_dish_origin": "Tomatoes Stir-Fry"
+    },
+    {
+      "id": "candy_osmanthus_hard_candy",
+      "name": "金桂蜜酿冰糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_osmanthus",
+      "station_name": "桂花站",
+      "cats_and_soup_dish_origin": "Olives Soup"
+    },
+    {
+      "id": "candy_osmanthus_gummy",
+      "name": "桂花酒酿QQ冻",
+      "master_line": "gummy",
+      "station_id": "ing_osmanthus",
+      "station_name": "桂花站",
+      "cats_and_soup_dish_origin": "Olives Juice"
+    },
+    {
+      "id": "candy_osmanthus_chocolate",
+      "name": "桂花龙井生巧",
+      "master_line": "chocolate",
+      "station_id": "ing_osmanthus",
+      "station_name": "桂花站",
+      "cats_and_soup_dish_origin": "Olives Stir-Fry"
+    },
+    {
+      "id": "candy_yuzu_hard_candy",
+      "name": "蜂蜜柚子清润糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_yuzu",
+      "station_name": "柚子站",
+      "cats_and_soup_dish_origin": "Beets Soup"
+    },
+    {
+      "id": "candy_yuzu_gummy",
+      "name": "黄金柚子果粒冻",
+      "master_line": "gummy",
+      "station_id": "ing_yuzu",
+      "station_name": "柚子站",
+      "cats_and_soup_dish_origin": "Beets Juice"
+    },
+    {
+      "id": "candy_yuzu_chocolate",
+      "name": "柚子柑橘黑巧",
+      "master_line": "chocolate",
+      "station_id": "ing_yuzu",
+      "station_name": "柚子站",
+      "cats_and_soup_dish_origin": "Beets Stir-Fry"
+    },
+    {
+      "id": "candy_orange_hard_candy",
+      "name": "血橙维C水果糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_orange",
+      "station_name": "香橙站",
+      "cats_and_soup_dish_origin": "Oranges Soup"
+    },
+    {
+      "id": "candy_orange_gummy",
+      "name": "鲜橙果肉软糖",
+      "master_line": "gummy",
+      "station_id": "ing_orange",
+      "station_name": "香橙站",
+      "cats_and_soup_dish_origin": "Oranges Juice"
+    },
+    {
+      "id": "candy_orange_chocolate",
+      "name": "糖渍橙皮黑巧",
+      "master_line": "chocolate",
+      "station_id": "ing_orange",
+      "station_name": "香橙站",
+      "cats_and_soup_dish_origin": "Oranges Stir-Fry"
+    },
+    {
+      "id": "candy_almond_hard_candy",
+      "name": "琥珀焦糖巴旦木糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_almond",
+      "station_name": "杏仁巴旦木站",
+      "cats_and_soup_dish_origin": "Sunflower Seeds Soup"
+    },
+    {
+      "id": "candy_almond_gummy",
+      "name": "杏仁豆腐软冻",
+      "master_line": "gummy",
+      "station_id": "ing_almond",
+      "station_name": "杏仁巴旦木站",
+      "cats_and_soup_dish_origin": "Sunflower Seeds Juice"
+    },
+    {
+      "id": "candy_almond_chocolate",
+      "name": "整颗巴旦木脆巧",
+      "master_line": "chocolate",
+      "station_id": "ing_almond",
+      "station_name": "杏仁巴旦木站",
+      "cats_and_soup_dish_origin": "Sunflower Seeds Stir-Fry"
+    },
+    {
+      "id": "candy_starfruit_hard_candy",
+      "name": "杨桃星形水晶糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_starfruit",
+      "station_name": "杨桃星星站",
+      "cats_and_soup_dish_origin": "Starfruit Soup"
+    },
+    {
+      "id": "candy_starfruit_gummy",
+      "name": "星星杨桃果冻",
+      "master_line": "gummy",
+      "station_id": "ing_starfruit",
+      "station_name": "杨桃星星站",
+      "cats_and_soup_dish_origin": "Starfruit Juice"
+    },
+    {
+      "id": "candy_starfruit_chocolate",
+      "name": "星光杨桃白巧",
+      "master_line": "chocolate",
+      "station_id": "ing_starfruit",
+      "station_name": "杨桃星星站",
+      "cats_and_soup_dish_origin": "Starfruit Stir-Fry"
+    },
+    {
+      "id": "candy_rum_raisin_hard_candy",
+      "name": "朗姆焦糖太妃糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_rum_raisin",
+      "station_name": "朗姆葡萄站",
+      "cats_and_soup_dish_origin": "Bamboo Shoot Soup"
+    },
+    {
+      "id": "candy_rum_raisin_gummy",
+      "name": "朗姆酒心葡萄冻",
+      "master_line": "gummy",
+      "station_id": "ing_rum_raisin",
+      "station_name": "朗姆葡萄站",
+      "cats_and_soup_dish_origin": "Bamboo Shoot Juice"
+    },
+    {
+      "id": "candy_rum_raisin_chocolate",
+      "name": "朗姆葡萄干生巧",
+      "master_line": "chocolate",
+      "station_id": "ing_rum_raisin",
+      "station_name": "朗姆葡萄站",
+      "cats_and_soup_dish_origin": "Bamboo Shoot Stir-Fry"
+    },
+    {
+      "id": "candy_lavender_hard_candy",
+      "name": "普罗旺斯薰衣草糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_lavender",
+      "station_name": "薰衣草站",
+      "cats_and_soup_dish_origin": "Basil Soup"
+    },
+    {
+      "id": "candy_lavender_gummy",
+      "name": "薰衣草蓝莓星空冻",
+      "master_line": "gummy",
+      "station_id": "ing_lavender",
+      "station_name": "薰衣草站",
+      "cats_and_soup_dish_origin": "Basil Juice"
+    },
+    {
+      "id": "candy_lavender_chocolate",
+      "name": "薰衣草伯爵黑巧",
+      "master_line": "chocolate",
+      "station_id": "ing_lavender",
+      "station_name": "薰衣草站",
+      "cats_and_soup_dish_origin": "Basil Stir-Fry"
+    },
+    {
+      "id": "candy_watermelon_hard_candy",
+      "name": "冰镇西瓜气泡硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_watermelon",
+      "station_name": "西瓜站",
+      "cats_and_soup_dish_origin": "Watermelon Soup"
+    },
+    {
+      "id": "candy_watermelon_gummy",
+      "name": "西瓜双层QQ糖",
+      "master_line": "gummy",
+      "station_id": "ing_watermelon",
+      "station_name": "西瓜站",
+      "cats_and_soup_dish_origin": "Watermelon Juice"
+    },
+    {
+      "id": "candy_watermelon_chocolate",
+      "name": "西瓜薄荷跳跳巧",
+      "master_line": "chocolate",
+      "station_id": "ing_watermelon",
+      "station_name": "西瓜站",
+      "cats_and_soup_dish_origin": "Watermelon Stir-Fry"
+    },
+    {
+      "id": "candy_mulberry_hard_candy",
+      "name": "紫莓桑葚果味硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_mulberry",
+      "station_name": "桑葚紫莓站",
+      "cats_and_soup_dish_origin": "Eggplant Soup"
+    },
+    {
+      "id": "candy_mulberry_gummy",
+      "name": "桑葚爆浆果冻",
+      "master_line": "gummy",
+      "station_id": "ing_mulberry",
+      "station_name": "桑葚紫莓站",
+      "cats_and_soup_dish_origin": "Eggplant Juice"
+    },
+    {
+      "id": "candy_mulberry_chocolate",
+      "name": "桑葚红酒黑巧",
+      "master_line": "chocolate",
+      "station_id": "ing_mulberry",
+      "station_name": "桑葚紫莓站",
+      "cats_and_soup_dish_origin": "Eggplant Stir-Fry"
+    },
+    {
+      "id": "candy_poppcola_hard_candy",
+      "name": "复古跳跳可乐硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_popping_cola",
+      "station_name": "跳跳可乐站",
+      "cats_and_soup_dish_origin": "Tabasco Peppers Soup"
+    },
+    {
+      "id": "candy_poppcola_gummy",
+      "name": "可乐瓶气泡QQ糖",
+      "master_line": "gummy",
+      "station_id": "ing_popping_cola",
+      "station_name": "跳跳可乐站",
+      "cats_and_soup_dish_origin": "Tabasco Peppers Juice"
+    },
+    {
+      "id": "candy_poppcola_chocolate",
+      "name": "跳跳糖可乐黑巧",
+      "master_line": "chocolate",
+      "station_id": "ing_popping_cola",
+      "station_name": "跳跳可乐站",
+      "cats_and_soup_dish_origin": "Tabasco Peppers Stir-Fry"
+    },
+    {
+      "id": "candy_pomegranate_hard_candy",
+      "name": "红石榴星钻水晶糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_pomegranate",
+      "station_name": "红石榴宝石站",
+      "cats_and_soup_dish_origin": "Pomegranate Soup"
+    },
+    {
+      "id": "candy_pomegranate_gummy",
+      "name": "石榴籽爆珠冻冻",
+      "master_line": "gummy",
+      "station_id": "ing_pomegranate",
+      "station_name": "红石榴宝石站",
+      "cats_and_soup_dish_origin": "Pomegranate Juice"
+    },
+    {
+      "id": "candy_pomegranate_chocolate",
+      "name": "红宝石石榴松露巧",
+      "master_line": "chocolate",
+      "station_id": "ing_pomegranate",
+      "station_name": "红石榴宝石站",
+      "cats_and_soup_dish_origin": "Pomegranate Stir-Fry"
+    },
+    {
+      "id": "candy_sweet_potato_hard_candy",
+      "name": "焦糖烤蜜薯硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_sweet_potato",
+      "station_name": "烤蜜薯糖站",
+      "cats_and_soup_dish_origin": "Sweet Potato Soup"
+    },
+    {
+      "id": "candy_sweet_potato_gummy",
+      "name": "蜜薯流心麻薯冻",
+      "master_line": "gummy",
+      "station_id": "ing_sweet_potato",
+      "station_name": "烤蜜薯糖站",
+      "cats_and_soup_dish_origin": "Sweet Potato Juice"
+    },
+    {
+      "id": "candy_sweet_potato_chocolate",
+      "name": "焦香蜜薯松露巧",
+      "master_line": "chocolate",
+      "station_id": "ing_sweet_potato",
+      "station_name": "烤蜜薯糖站",
+      "cats_and_soup_dish_origin": "Sweet Potato Stir-Fry"
+    },
+    {
+      "id": "candy_gingerbread_hard_candy",
+      "name": "暖冬姜饼蜂蜜糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_gingerbread",
+      "station_name": "姜饼蜂蜜站",
+      "cats_and_soup_dish_origin": "Ginseng Soup"
+    },
+    {
+      "id": "candy_gingerbread_gummy",
+      "name": "姜汁红糖QQ冻",
+      "master_line": "gummy",
+      "station_id": "ing_gingerbread",
+      "station_name": "姜饼蜂蜜站",
+      "cats_and_soup_dish_origin": "Ginseng Juice"
+    },
+    {
+      "id": "candy_gingerbread_chocolate",
+      "name": "肉桂姜饼脆心巧",
+      "master_line": "chocolate",
+      "station_id": "ing_gingerbread",
+      "station_name": "姜饼蜂蜜站",
+      "cats_and_soup_dish_origin": "Ginseng Stir-Fry"
+    },
+    {
+      "id": "candy_espresso_mocha_hard_candy",
+      "name": "丝滑摩卡咖啡糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_espresso_mocha",
+      "station_name": "手冲摩卡站",
+      "cats_and_soup_dish_origin": "Coffee Beans Soup"
+    },
+    {
+      "id": "candy_espresso_mocha_gummy",
+      "name": "浓缩拿铁咖啡冻",
+      "master_line": "gummy",
+      "station_id": "ing_espresso_mocha",
+      "station_name": "手冲摩卡站",
+      "cats_and_soup_dish_origin": "Coffee Beans Juice"
+    },
+    {
+      "id": "candy_espresso_mocha_chocolate",
+      "name": "特浓摩卡可可生巧",
+      "master_line": "chocolate",
+      "station_id": "ing_espresso_mocha",
+      "station_name": "手冲摩卡站",
+      "cats_and_soup_dish_origin": "Coffee Beans Stir-Fry"
+    },
+    {
+      "id": "candy_buckwheat_tea_hard_candy",
+      "name": "焙香荞麦麦芽糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_buckwheat_tea",
+      "station_name": "焦香荞麦茶站",
+      "cats_and_soup_dish_origin": "Buckwheat Soup"
+    },
+    {
+      "id": "candy_buckwheat_tea_gummy",
+      "name": "黄金荞麦茶奶冻",
+      "master_line": "gummy",
+      "station_id": "ing_buckwheat_tea",
+      "station_name": "焦香荞麦茶站",
+      "cats_and_soup_dish_origin": "Buckwheat Juice"
+    },
+    {
+      "id": "candy_buckwheat_tea_chocolate",
+      "name": "荞麦脆米牛奶巧",
+      "master_line": "chocolate",
+      "station_id": "ing_buckwheat_tea",
+      "station_name": "焦香荞麦茶站",
+      "cats_and_soup_dish_origin": "Buckwheat Stir-Fry"
+    },
+    {
+      "id": "candy_fig_hard_candy",
+      "name": "蜜酿无花果水晶糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_fig",
+      "station_name": "蜜酿无花果站",
+      "cats_and_soup_dish_origin": "Fig Soup"
+    },
+    {
+      "id": "candy_fig_gummy",
+      "name": "红心无花果软冻",
+      "master_line": "gummy",
+      "station_id": "ing_fig",
+      "station_name": "蜜酿无花果站",
+      "cats_and_soup_dish_origin": "Fig Juice"
+    },
+    {
+      "id": "candy_fig_chocolate",
+      "name": "无花果红酒黑巧",
+      "master_line": "chocolate",
+      "station_id": "ing_fig",
+      "station_name": "蜜酿无花果站",
+      "cats_and_soup_dish_origin": "Fig Stir-Fry"
+    },
+    {
+      "id": "candy_apricot_hard_candy",
+      "name": "阳光金杏酸甜糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_apricot",
+      "station_name": "金杏果酱站",
+      "cats_and_soup_dish_origin": "Peach / Apricot Soup"
+    },
+    {
+      "id": "candy_apricot_gummy",
+      "name": "杏子果酱爆浆冻",
+      "master_line": "gummy",
+      "station_id": "ing_apricot",
+      "station_name": "金杏果酱站",
+      "cats_and_soup_dish_origin": "Peach / Apricot Juice"
+    },
+    {
+      "id": "candy_apricot_chocolate",
+      "name": "蜜杏杏仁白巧块",
+      "master_line": "chocolate",
+      "station_id": "ing_apricot",
+      "station_name": "金杏果酱站",
+      "cats_and_soup_dish_origin": "Peach / Apricot Stir-Fry"
+    },
+    {
+      "id": "candy_banana_split_hard_candy",
+      "name": "香蕉牛奶太妃糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_banana_split",
+      "station_name": "焦糖香蕉站",
+      "cats_and_soup_dish_origin": "Banana Soup"
+    },
+    {
+      "id": "candy_banana_split_gummy",
+      "name": "香蕉布丁QQ软糖",
+      "master_line": "gummy",
+      "station_id": "ing_banana_split",
+      "station_name": "焦糖香蕉站",
+      "cats_and_soup_dish_origin": "Banana Juice"
+    },
+    {
+      "id": "candy_banana_split_chocolate",
+      "name": "焦糖香蕉脆皮巧",
+      "master_line": "chocolate",
+      "station_id": "ing_banana_split",
+      "station_name": "焦糖香蕉站",
+      "cats_and_soup_dish_origin": "Banana Stir-Fry"
+    },
+    {
+      "id": "candy_dragonfruit_hard_candy",
+      "name": "红心火龙果冰晶糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_dragonfruit",
+      "station_name": "火龙果红心站",
+      "cats_and_soup_dish_origin": "Dragon Fruit Soup"
+    },
+    {
+      "id": "candy_dragonfruit_gummy",
+      "name": "火龙果椰奶冻冻",
+      "master_line": "gummy",
+      "station_id": "ing_dragonfruit",
+      "station_name": "火龙果红心站",
+      "cats_and_soup_dish_origin": "Dragon Fruit Juice"
+    },
+    {
+      "id": "candy_dragonfruit_chocolate",
+      "name": "玫红火龙果粉巧",
+      "master_line": "chocolate",
+      "station_id": "ing_dragonfruit",
+      "station_name": "火龙果红心站",
+      "cats_and_soup_dish_origin": "Dragon Fruit Stir-Fry"
+    },
+    {
+      "id": "candy_walnut_praline_hard_candy",
+      "name": "法式核桃帕林硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_walnut_praline",
+      "station_name": "核桃帕林糖站",
+      "cats_and_soup_dish_origin": "Walnut Crack Soup"
+    },
+    {
+      "id": "candy_walnut_praline_gummy",
+      "name": "琥珀核桃奶酪冻",
+      "master_line": "gummy",
+      "station_id": "ing_walnut_praline",
+      "station_name": "核桃帕林糖站",
+      "cats_and_soup_dish_origin": "Walnut Crack Juice"
+    },
+    {
+      "id": "candy_walnut_praline_chocolate",
+      "name": "焦糖核桃仁黑巧",
+      "master_line": "chocolate",
+      "station_id": "ing_walnut_praline",
+      "station_name": "核桃帕林糖站",
+      "cats_and_soup_dish_origin": "Walnut Crack Stir-Fry"
+    },
+    {
+      "id": "candy_cucumber_lime_hard_candy",
+      "name": "青瓜青柠冰爽糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_cucumber_lime",
+      "station_name": "青瓜青柠站",
+      "cats_and_soup_dish_origin": "Cucumber Peeling Soup"
+    },
+    {
+      "id": "candy_cucumber_lime_gummy",
+      "name": "青柠苏打水滴冻",
+      "master_line": "gummy",
+      "station_id": "ing_cucumber_lime",
+      "station_name": "青瓜青柠站",
+      "cats_and_soup_dish_origin": "Cucumber Peeling Juice"
+    },
+    {
+      "id": "candy_cucumber_lime_chocolate",
+      "name": "青柠薄荷白巧片",
+      "master_line": "chocolate",
+      "station_id": "ing_cucumber_lime",
+      "station_name": "青瓜青柠站",
+      "cats_and_soup_dish_origin": "Cucumber Peeling Stir-Fry"
+    },
+    {
+      "id": "candy_chestnut_montblanc_hard_candy",
+      "name": "糖炒板栗酥心糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_chestnut_montblanc",
+      "station_name": "栗子蒙布朗站",
+      "cats_and_soup_dish_origin": "Chickpeas Soup"
+    },
+    {
+      "id": "candy_chestnut_montblanc_gummy",
+      "name": "蒙布朗栗蓉软冻",
+      "master_line": "gummy",
+      "station_id": "ing_chestnut_montblanc",
+      "station_name": "栗子蒙布朗站",
+      "cats_and_soup_dish_origin": "Chickpeas Juice"
+    },
+    {
+      "id": "candy_chestnut_montblanc_chocolate",
+      "name": "法式栗子奶油松露",
+      "master_line": "chocolate",
+      "station_id": "ing_chestnut_montblanc",
+      "station_name": "栗子蒙布朗站",
+      "cats_and_soup_dish_origin": "Chickpeas Stir-Fry"
+    },
+    {
+      "id": "candy_ruby_cocoa_hard_candy",
+      "name": "红宝石可可琉璃糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_ruby_cocoa",
+      "station_name": "红宝石可可站",
+      "cats_and_soup_dish_origin": "Cacao Soup"
+    },
+    {
+      "id": "candy_ruby_cocoa_gummy",
+      "name": "莓果可可奶冻",
+      "master_line": "gummy",
+      "station_id": "ing_ruby_cocoa",
+      "station_name": "红宝石可可站",
+      "cats_and_soup_dish_origin": "Cacao Juice"
+    },
+    {
+      "id": "candy_ruby_cocoa_chocolate",
+      "name": "厄瓜多尔红宝生巧",
+      "master_line": "chocolate",
+      "station_id": "ing_ruby_cocoa",
+      "station_name": "红宝石可可站",
+      "cats_and_soup_dish_origin": "Cacao Stir-Fry"
+    },
+    {
+      "id": "candy_snow_pear_hard_candy",
+      "name": "冰糖秋月雪梨糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_snow_pear",
+      "station_name": "秋月雪梨站",
+      "cats_and_soup_dish_origin": "Pear Soup"
+    },
+    {
+      "id": "candy_snow_pear_gummy",
+      "name": "川贝雪梨水晶冻",
+      "master_line": "gummy",
+      "station_id": "ing_snow_pear",
+      "station_name": "秋月雪梨站",
+      "cats_and_soup_dish_origin": "Pear Juice"
+    },
+    {
+      "id": "candy_snow_pear_chocolate",
+      "name": "雪梨桂花白巧块",
+      "master_line": "chocolate",
+      "station_id": "ing_snow_pear",
+      "station_name": "秋月雪梨站",
+      "cats_and_soup_dish_origin": "Pear Stir-Fry"
+    },
+    {
+      "id": "candy_madagascar_vanilla_hard_candy",
+      "name": "海盐香草荚硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_madagascar_vanilla",
+      "station_name": "马达加斯加香草站",
+      "cats_and_soup_dish_origin": "Vanilla Bean Soup"
+    },
+    {
+      "id": "candy_madagascar_vanilla_gummy",
+      "name": "波本香草籽奶冻",
+      "master_line": "gummy",
+      "station_id": "ing_madagascar_vanilla",
+      "station_name": "马达加斯加香草站",
+      "cats_and_soup_dish_origin": "Vanilla Bean Juice"
+    },
+    {
+      "id": "candy_madagascar_vanilla_chocolate",
+      "name": "香草荚白巧松露",
+      "master_line": "chocolate",
+      "station_id": "ing_madagascar_vanilla",
+      "station_name": "马达加斯加香草站",
+      "cats_and_soup_dish_origin": "Vanilla Bean Stir-Fry"
+    },
+    {
+      "id": "candy_violet_sugar_hard_candy",
+      "name": "法式糖渍紫罗兰",
+      "master_line": "hard_candy",
+      "station_id": "ing_violet_sugar",
+      "station_name": "星霜紫罗兰站",
+      "cats_and_soup_dish_origin": "Violet Soup"
+    },
+    {
+      "id": "candy_violet_sugar_gummy",
+      "name": "紫罗兰露水晶冻",
+      "master_line": "gummy",
+      "station_id": "ing_violet_sugar",
+      "station_name": "星霜紫罗兰站",
+      "cats_and_soup_dish_origin": "Violet Juice"
+    },
+    {
+      "id": "candy_violet_sugar_chocolate",
+      "name": "紫罗兰蓝莓白巧",
+      "master_line": "chocolate",
+      "station_id": "ing_violet_sugar",
+      "station_name": "星霜紫罗兰站",
+      "cats_and_soup_dish_origin": "Violet Stir-Fry"
+    },
+    {
+      "id": "candy_musk_melon_hard_candy",
+      "name": "静冈哈密瓜硬糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_musk_melon",
+      "station_name": "蜜汁哈密瓜站",
+      "cats_and_soup_dish_origin": "Melon Soup"
+    },
+    {
+      "id": "candy_musk_melon_gummy",
+      "name": "蜜瓜爆汁果冻",
+      "master_line": "gummy",
+      "station_id": "ing_musk_melon",
+      "station_name": "蜜汁哈密瓜站",
+      "cats_and_soup_dish_origin": "Melon Juice"
+    },
+    {
+      "id": "candy_musk_melon_chocolate",
+      "name": "哈密瓜奶霜白巧",
+      "master_line": "chocolate",
+      "station_id": "ing_musk_melon",
+      "station_name": "蜜汁哈密瓜站",
+      "cats_and_soup_dish_origin": "Melon Stir-Fry"
+    },
+    {
+      "id": "candy_earl_grey_hard_candy",
+      "name": "佛手柑伯爵茶糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_earl_grey",
+      "station_name": "伯爵红茶站",
+      "cats_and_soup_dish_origin": "Leek Soup"
+    },
+    {
+      "id": "candy_earl_grey_gummy",
+      "name": "伯爵奶茶波波冻",
+      "master_line": "gummy",
+      "station_id": "ing_earl_grey",
+      "station_name": "伯爵红茶站",
+      "cats_and_soup_dish_origin": "Leek Juice"
+    },
+    {
+      "id": "candy_earl_grey_chocolate",
+      "name": "伯爵红茶丝绒巧",
+      "master_line": "chocolate",
+      "station_id": "ing_earl_grey",
+      "station_name": "伯爵红茶站",
+      "cats_and_soup_dish_origin": "Leek Stir-Fry"
+    },
+    {
+      "id": "candy_cloud_berry_hard_candy",
+      "name": "极光云莓玻璃糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_cloud_berry",
+      "station_name": "云端极光莓站",
+      "cats_and_soup_dish_origin": "Sky Apple Soup"
+    },
+    {
+      "id": "candy_cloud_berry_gummy",
+      "name": "天空果冻星云块",
+      "master_line": "gummy",
+      "station_id": "ing_cloud_berry",
+      "station_name": "云端极光莓站",
+      "cats_and_soup_dish_origin": "Sky Apple Juice"
+    },
+    {
+      "id": "candy_cloud_berry_chocolate",
+      "name": "云端蓝莓银河巧",
+      "master_line": "chocolate",
+      "station_id": "ing_cloud_berry",
+      "station_name": "云端极光莓站",
+      "cats_and_soup_dish_origin": "Sky Apple Stir-Fry"
+    },
+    {
+      "id": "candy_golden_kiwi_hard_candy",
+      "name": "黄金奇异果维C糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_golden_kiwi",
+      "station_name": "黄金奇异果站",
+      "cats_and_soup_dish_origin": "Kiwi Soup"
+    },
+    {
+      "id": "candy_golden_kiwi_gummy",
+      "name": "奇异果籽爆珠冻",
+      "master_line": "gummy",
+      "station_id": "ing_golden_kiwi",
+      "station_name": "黄金奇异果站",
+      "cats_and_soup_dish_origin": "Kiwi Juice"
+    },
+    {
+      "id": "candy_golden_kiwi_chocolate",
+      "name": "奇异果青柠白巧",
+      "master_line": "chocolate",
+      "station_id": "ing_golden_kiwi",
+      "station_name": "黄金奇异果站",
+      "cats_and_soup_dish_origin": "Kiwi Stir-Fry"
+    },
+    {
+      "id": "candy_macadamia_hard_candy",
+      "name": "海盐夏威夷果牛轧",
+      "master_line": "hard_candy",
+      "station_id": "ing_macadamia",
+      "station_name": "夏威夷果奶油站",
+      "cats_and_soup_dish_origin": "Classic Walnut Soup"
+    },
+    {
+      "id": "candy_macadamia_gummy",
+      "name": "夏威夷果奶霜冻",
+      "master_line": "gummy",
+      "station_id": "ing_macadamia",
+      "station_name": "夏威夷果奶油站",
+      "cats_and_soup_dish_origin": "Classic Walnut Juice"
+    },
+    {
+      "id": "candy_macadamia_chocolate",
+      "name": "整颗夏威夷果巧",
+      "master_line": "chocolate",
+      "station_id": "ing_macadamia",
+      "station_name": "夏威夷果奶油站",
+      "cats_and_soup_dish_origin": "Classic Walnut Stir-Fry"
+    },
+    {
+      "id": "candy_starlight_honeydew_hard_candy",
+      "name": "星穹露水水晶糖",
+      "master_line": "hard_candy",
+      "station_id": "ing_starlight_honeydew",
+      "station_name": "星夜露水糖站",
+      "cats_and_soup_dish_origin": "Classic Cucumber Soup"
+    },
+    {
+      "id": "candy_starlight_honeydew_gummy",
+      "name": "流星蜜露星辰冻",
+      "master_line": "gummy",
+      "station_id": "ing_starlight_honeydew",
+      "station_name": "星夜露水糖站",
+      "cats_and_soup_dish_origin": "Classic Cucumber Juice"
+    },
+    {
+      "id": "candy_starlight_honeydew_chocolate",
+      "name": "星夜金箔皇家巧",
+      "master_line": "chocolate",
+      "station_id": "ing_starlight_honeydew",
+      "station_name": "星夜露水糖站",
+      "cats_and_soup_dish_origin": "Classic Cucumber Stir-Fry"
+    }
+  ]
+}

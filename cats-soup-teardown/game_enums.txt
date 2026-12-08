@@ -1,0 +1,4025 @@
+=== ALL GAME-LAYER ENUMS (288) ===
+
+enum AbilityKind (119 values):
+  스프
+  당근
+  양배추
+  주스
+  옥수수
+  도토리
+  브로콜리
+  구이
+  레몬
+  벌꿀
+  밀
+  무
+  호박
+  버섯
+  셀러리
+  연근
+  포도
+  사과
+  오이
+  석류
+  마늘
+  가지
+  야자_그늘
+  트랜폴린
+  튤립
+  의자
+  빨간폭죽
+  해먹
+  인디언텐트
+  온천
+  그림그리기
+  버스킹
+  회전목마
+  포장마차
+  그네의자
+  소풍
+  기차
+  바캉스
+  써커스
+  오락실
+  레시피1
+  레시피2
+  레시피3
+  레시피4
+  레시피5
+  레시피6
+  레시피7
+  레시피8
+  레시피9
+  레시피10
+  레시피11
+  레시피12
+  레시피13
+  레시피14
+  레시피15
+  레시피101
+  레시피102
+  레시피103
+  레시피104
+  레시피105
+  레시피106
+  레시피107
+  레시피108
+  레시피109
+  레시피110
+  레시피111
+  레시피112
+  레시피113
+  레시피114
+  레시피115
+  레시피201
+  레시피202
+  레시피203
+  레시피204
+  레시피205
+  레시피206
+  레시피207
+  레시피208
+  레시피209
+  레시피210
+  레시피211
+  레시피213
+  레시피214
+  레시피215
+  사진찍기_보상_증가
+  항아리_요정_골드_획득량
+  열기구_골드_획득량
+  특별주문_보상_증가
+  오프라인_보상_시간_증가
+  두꺼비_보상_증가
+  그냥_귀여움
+  스킬_스프
+  스킬_당근
+  스킬_양배추
+  스킬_주스
+  스킬_옥수수
+  스킬_도토리
+  스킬_브로콜리
+  스킬_볶음
+  스킬_레몬
+  스킬_벌꿀
+  스킬_밀
+  스킬_무
+  스킬_호박
+  스킬_버섯
+  스킬_셀러리
+  스킬_연근
+  스킬_포도
+  스킬_사과__순무
+  스킬_오이
+  스킬_석류
+  스킬_마늘
+  스킬_가지
+  보조스킬_사진찍기_보상_증가
+  보조스킬_항아리_요정_골드_획득량
+  보조스킬_열기구_골드_획득량
+  보조스킬_특별주문_보상_증가
+  보조스킬_오프라인_보상_시간_증가
+  보조스킬_두꺼비_보상_증가
+
+enum AbilityTypeKind (5 values):
+  요리_재료
+  레시피
+  이름과_동일한_효과
+  고양이_스킬
+  고양이_보조스킬
+
+enum AccePositionKind (11 values):
+  Default
+  이름_정해야함_A
+  풍선
+  이름_정해야함_B
+  이름_정해야함_C
+  장난감총
+  튜브
+  날개__로켓
+  킥보드
+  빗자루
+  망토
+
+enum AnimOption (4 values):
+  None
+  DisableTouch
+  FixHead
+  ReturnIdle
+
+enum AnimationType (23 values):
+  None
+  Move
+  LocalMove
+  Rotate
+  LocalRotate
+  Scale
+  Color
+  Fade
+  Text
+  PunchPosition
+  PunchRotation
+  PunchScale
+  ShakePosition
+  ShakeRotation
+  ShakeScale
+  CameraAspect
+  CameraBackgroundColor
+  CameraFieldOfView
+  CameraOrthoSize
+  CameraPixelRect
+  CameraRect
+  UIWidthHeight
+  FillAmount
+
+enum AppendState (3 values):
+  Invaild
+  Enable
+  Complete
+
+enum ArrowAnchor (8 values):
+  BottomCenter
+  BottomLeft
+  BottomRight
+  TopCenter
+  TopLeft
+  TopRight
+  Left
+  Right
+
+enum BGMKind (57 values):
+  field_07
+  field_08
+  menu_02
+  menu_03
+  field_05
+  shop_02
+  shop_03
+  field_02
+  field_03
+  The_Journey_Begins
+  Jingle_Bell
+  Joy_To_The_World
+  The_First_Noel
+  We_Wish_You_a_Merry_Christmas
+  field_09_catsSong
+  field_10_springBgm2
+  event_04
+  valentine24_01
+  easter24_01
+  wedding24_01
+  santorini24_01
+  ocean24_01
+  birthday3rd_01
+  field_07_orchestra
+  menu_02_orchestra
+  normal_01
+  normal_02
+  normal_03
+  normal_04
+  normal_05
+  normal_06
+  normal_07
+  normal_08
+  normal_09
+  normal_10
+  field_07_bossanova
+  menu_03_latin
+  field_08_waltz
+  halloween24_01
+  winter24_01
+  christmas24_01
+  christmas24_02
+  normal_11
+  normal_12
+  normal_13
+  normal_14
+  normal_15
+  normal_16
+  normal_17
+  normal_18
+  normal_19
+  normal_20
+  menu_03_christmas24
+  undersea25_1
+  undersea25_2
+  undersea25_3
+  jazz25_1
+
+enum BILLBOARD_TYPE (3 values):
+  BILLBOARD_VERTICAL
+  BILLBOARD_HORIZONTAL
+  BILLBOARD_NORM
+
+enum BalloonSkinKind (24 values):
+  기본_열기구
+  야옹이_열기구
+  공주_열기구
+  크리스마스_열기구
+  딸기_초코_아이스크림_열기구
+  비밀의화원_열기구
+  트로피컬_바닐라_열기구
+  별_2주년_열기구
+  잭_오_랜턴_열기구
+  곰돌이_열기구
+  커다란_눈꽃_열기구
+  로맨틱_하트_열기구
+  모펀_카페_열기구
+  가든_로즈_부케_열기구
+  진주조개_열기구
+  여름_유리병_열기구
+  스프링클_컵케이크
+  핑크_크리스마스_열기구
+  벚꽃_가득_열기구
+  해파리_구름_열기구
+  재즈_4주년_열기구
+  크리스마스_과자_스킨
+  꽃_왕국_스킨
+  시노몬롤_스킨
+
+enum BingoRewardType (4 values):
+  None
+  Cell
+  Line
+  ResetBoard
+
+enum ButterflyState (3 values):
+  Flying
+  Catching
+  Expiring
+
+enum ButterflyType (4 values):
+  Normal
+  Collect1
+  Collect2
+  Collect3
+
+enum ButtonState (3 values):
+  Default
+  Down
+  Up
+
+enum CapacityIncreaseMode (3 values):
+  TweenersAndSequences
+  TweenersOnly
+  SequencesOnly
+
+enum CatSwapFilter (7 values):
+  All
+  NormalCat
+  LimitCat
+  BookMark
+  Equipped
+  UnEquipped
+  CNT
+
+enum CatTower_Rot (3 values):
+  None
+  Left
+  Right
+
+enum CatTypeKind (114 values):
+  노르웨이숲
+  제페니즈_밥테일
+  랙돌
+  러시안블루
+  맹크스
+  메인쿤
+  라팜
+  이집션마우
+  버만
+  버미즈
+  벵갈
+  봄베이
+  브리티시_숏헤어
+  시베리아
+  샴
+  샤트룩스
+  셀커크_렉스
+  하바나_브라운
+  스핑크스
+  터키시반
+  아메리칸_쇼트헤어
+  아비시니안
+  코랫
+  터키시_앙고라
+  페르시안
+  라가머핀
+  히말라얀
+  벚꽃
+  삼색
+  치즈태비
+  턱시도
+  스모키_페르시안
+  아비시니안_티티
+  카우
+  고등어태비
+  스노우_슈
+  할로우_숏헤어
+  오시캣
+  개나리_페르시안
+  소말리
+  스노우_벵갈
+  구름털_랙돌
+  발리네즈
+  데본_렉스
+  퍼플_숏헤어
+  싱가푸라
+  엑조틱_숏헤어
+  미도리_랙돌
+  아기_터키시_앙고라
+  아메리칸_컬
+  드래곤_리
+  밤하늘_숏헤어
+  오드아이_터키시반
+  밀크
+  코니시_렉스
+  아메리칸_밥테일
+  새벽봄_앙고라
+  화이트_벵갈
+  소망별_숏헤어
+  픽시_밥
+  무지개_숏헤어
+  사바나캣
+  트와일라잇_앙고라
+  토이거
+  칼라베라_앙고라
+  버밀라
+  온햇살_숏헤어
+  메콩_밥테일
+  먼치킨
+  토끼풀_앙고라
+  수팔락
+  별빛_은하쿤
+  반짝달_하늘쿤
+  바다꽃_아비시니안
+  오로라_페르시안
+  아라비안_마우
+  저녁놀_태비
+  폴덱스
+  요크_초콜릿
+  아기_스모키_페르시안
+  아기_아비니시안_믹스
+  아기_러시안블루
+  아기_메인쿤
+  아기_라팜
+  아기_봄베이
+  아기_치즈태비
+  아기_스노우슈
+  아기_새벽봄_앙고라
+  슈가파우더_메인쿤
+  눈꽃_마카롱_페르시안
+  아기_고등어태비
+  아기_오드아이_터키시반
+  아기_밀크
+  라일락_태비
+  피터볼드
+  아기_벚꽃_숏헤어
+  아기_개나리_페르시안
+  네바_마스커레이드
+  스카이룬_페르시안
+  SHUANG_MEI
+  SUNSET
+  STRAWBERRY
+  MINT
+  SUMMER_PERSIAN
+  CRYSTAL
+  SKY
+  SUCCULENT
+  SHORTHAI
+  GRAPESODA
+  SMALLSTEAMEDBUN
+  COCOA
+  JELLY
+  EGYPTIAN
+  엘리멘탈_파이어
+
+enum CellViewPositionEnum (2 values):
+  Before
+  After
+
+enum ChangeMode (3 values):
+  Directly
+  Select
+  SelectUnit
+
+enum ChapterMissionType (13 values):
+  SellFood
+  Gacha
+  Equip
+  Feed
+  Balloon
+  ViewAds
+  CaptureMission
+  Jar
+  Crane
+  Fishing
+  Miniroom
+  BasketBall
+  EventAll
+
+enum CollectionKind (67 values):
+  솜사탕
+  누군가의_가족
+  여우와_호랑이
+  캣인_블랙
+  날씬하고_독특한
+  빅브라더
+  푸른달
+  봉제인형
+  검은별_삼총사
+  곱슬곱슬
+  모두의친구
+  거리의_방랑자
+  키티포포_친구들
+  작은물고기
+  중형물고기
+  대형물고기
+  전설의물고기_A
+  전설의물고기_B
+  전설의물고기_C
+  잡동사니
+  도서관
+  공주님의_소품
+  마녀의실험실
+  피크닉
+  식물원
+  RPG_여관
+  입형의집
+  모던스타일
+  해피버스데이
+  캠핑라이프
+  할로윈
+  메리_크리스마스_A
+  럭셔리_라이프
+  조선의_왕실
+  일찍_일어나는_새
+  블랙_팬더
+  화성_갈꺼야
+  헤어_디자이너
+  물놀이
+  서부로_가는길
+  파일럿
+  쉐프
+  해적왕
+  멋쟁이
+  대마법사
+  바람따라구름따라
+  비가오는날
+  디스이즈_스파르타
+  동굴탐험
+  슈퍼히어로
+  메리_크리스마스_B
+  독특한취미
+  온천_매니아
+  천사와악마
+  별구경_가는_날
+  만국_공통어
+  광합성이_필요해
+  움직이면_쏜다
+  먹으면_안_돼
+  한국의_전통의상
+  놀이공원_온_기분
+  가면무도회
+  모자야_간식이야
+  렛츠파티
+  곰_두_마리
+  즐겨요_바캉스
+  바다가_고향이래
+
+enum ConditionType (3 values):
+  BalloonTouch
+  ScreenshopReward
+  SellFood
+
+enum Coord (2 values):
+  Floor
+  Wall
+
+enum DailyGoldEventType (4 values):
+  SpecialScreenShot
+  SpecialBalloon
+  SpeicalGoldBox
+  ShowWishlist
+
+enum DailyRewardKind (18 values):
+  gem_A
+  gem_B
+  gem_C
+  gold_A
+  gold_B
+  gold_C
+  energy_A
+  energy_B
+  energy_C
+  coin_A
+  coin_B
+  coin_C
+  fish_A
+  fish_B
+  fish_C
+  fish_D
+  fish_E
+  fish_F
+
+enum DayNightMode (3 values):
+  Day
+  Night
+  TimeFlow
+
+enum DecoType (7 values):
+  None
+  Skin
+  Lamp
+  Flag
+  Timer
+  EventWork
+  MagicWork
+
+enum DiceRewardType (4 values):
+  None
+  Board
+  Complete
+  Repeat
+
+enum DiscColorMode (4 values):
+  Single
+  Radial
+  Angular
+  Bilinear
+
+enum DrawType (2 values):
+  Shape
+  Text
+
+enum EN_OS_TYPE (24 values):
+  NONE
+  Windows
+  Windows_Editor
+  OSX
+  OSX_Editor
+  Linux
+  Linux_Editor
+  Android
+  IOS
+  WebGL
+  WebGL_WX_NONE
+  WebGL_WX_Windows
+  WebGL_WX_Mac
+  WebGL_WX_Android
+  WebGL_WX_IOS
+  WebGL_WX_DevTools
+  WebGL_WX_HarmonyOS
+  WebGL_WX_HarmonyOS_PC
+  WebGL_TT_NONE
+  WebGL_TT_Android
+  WebGL_TT_IOS
+  WebGL_TT_DevTools
+  WebGL_TT_HarmonyOS
+  WebGL_TT_Windows
+
+enum EN_PRESS_TYPE (3 values):
+  NONE
+  FOOD
+  WORK
+
+enum Edge (4 values):
+  Top
+  Bottom
+  Left
+  Right
+
+enum EquipKind (291 values):
+  none
+  파란_조끼
+  쉐프
+  메이드
+  빨간조끼
+  펜더
+  파란줄무늬
+  개구리
+  검은줄무늬
+  로브
+  가을신사
+  목욕가운
+  가죽점퍼
+  갑옷
+  보안관
+  해변
+  트레이닝
+  사우루스
+  산타
+  우주복
+  사슴
+  테라맨
+  방랑자
+  작업복
+  깃털
+  오리엔탈
+  미이라
+  별지기옷
+  꿀벌
+  색동한복
+  쾌자
+  곤룡포
+  음악대
+  마법사_C
+  무도회정장
+  봄_원피스
+  블레이저_교복
+  세일러복
+  이스터_조끼
+  멜빵바지
+  달구나사우르스
+  유아_멜빵치마
+  유치원생
+  노랑원피스
+  곰돌이
+  파티_주인공
+  잠옷
+  프로게이머
+  해적
+  하와이안_셔츠
+  하와이안_원피스
+  수영복
+  수박
+  우비
+  후드집업
+  검은_하와이안_셔츠
+  트레이닝복
+  마린
+  은방울꽃
+  종업원
+  _1주년_옷
+  가을세라복
+  스웨터_청바지
+  사신_로브
+  악마_후드_티
+  낚시왕의_옷
+  트렌치코트
+  장군의_제복
+  별_요정의_코트
+  겨울_원피스
+  스누피_크리스마스_스웨터
+  우드스탁_스웨터
+  루시의_노란_원피스
+  마시의_겨울_재킷
+  패퍼민트_패티의_초록셔츠
+  찰리_브라운의_티셔츠
+  따뜻한_스웨터
+  색동_치마_저고리
+  보부상의_옷
+  암행어사의_두루마기
+  사또의_구군복
+  강시의_관복
+  봄_파스텔_진
+  발렌타인_메이드_복
+  버섯
+  쉐프_B
+  개구리_B
+  신사
+  마법사
+  밀집모자
+  팬더
+  헤어밴드
+  모험가
+  스노쿨링
+  투구
+  야구모자
+  싼타
+  아프로펌
+  안전모
+  병아리
+  사우루스_B
+  치킨
+  토끼
+  양머리
+  단발머리
+  사슴_B
+  후드
+  뚜러뻥
+  헬멧
+  방랑자_B
+  천사
+  해바라기
+  경찰
+  꽃
+  테라맨_B
+  할로윈
+  해피버스데이
+  새
+  왕관
+  썬캡
+  새싹
+  사자
+  종이봉투
+  으랏차차
+  제이슨
+  별지기
+  꿀벌_B
+  족두리
+  복건
+  익선관
+  음악대_B
+  마법사_B
+  무도회_가면
+  이런_식빵
+  체리토핑
+  아이스크림_콘
+  도넛_목_배게
+  봄_머리띠
+  이스터_모자
+  달다구리사우르스
+  캡모자
+  유치원생_B
+  꽃봉오리
+  곰돌이_B
+  _20M_왕관
+  수면모자
+  헤드셋
+  해적_B
+  꽃수영모
+  수박_B
+  우비_B
+  마린_B
+  곰돌이리본
+  나비
+  은방울꽃_모자
+  딸기
+  종업원_모자
+  _1주년_모자
+  크로아상
+  사신_후드
+  악마_모자
+  낚시왕의_모자
+  단풍잎_한_조각
+  장군의_군모
+  별_요정의_모자
+  _30M_왕관
+  에그프라이
+  겨울_털모자
+  스누피_크리스마스_겨울모자
+  루시의_모자
+  마시의_겨울_모자
+  패퍼민트_패티의_머리칼
+  찰리_브라운의_머리칼
+  머리_위_털실
+  겨울_남바위
+  보부상의_패랭이
+  암행어사의_갓
+  사또의_전립
+  붕어빵
+  강시의_관모
+  봄_헬리콥터_캡
+  발렌타인_메이드_캡
+  뿔테_안경
+  조로마스크
+  고글
+  코주부
+  돼지코
+  마스크
+  닭부리
+  괴도
+  장난감총
+  박쥐_날개
+  반달_안경
+  하트
+  썬글라스
+  로켓
+  입체안경
+  튜브
+  마법구슬
+  뉴타입
+  드론
+  삐에로
+  페어리1
+  풍선1
+  나만믿어
+  꽃_B
+  요정날개
+  킥보드
+  빗자루
+  드라큘라
+  박쥐
+  호박풍선
+  별지기망토
+  꿀벌_날개
+  복주머니
+  부자_되세요
+  리본
+  사랑에_빠졌어
+  하트_풍선
+  냥젤리_풍선
+  트럼펫
+  묘약
+  마법책
+  체리_케이프
+  코끼리나팔
+  치명적인_매력
+  나비_넥타이
+  파티_안경
+  해적_망토
+  _8_bit_선글라스
+  꽃목걸이
+  물안경
+  우산
+  셔터쉐이드_안경
+  킥보드_초록색
+  킥보드_하늘색
+  나비_날개
+  위습
+  네잎클로버
+  솜사탕구름
+  사신의_낫
+  낚시왕의_낚싯대
+  외로운_가을낙엽
+  장군의_망토
+  별_요정의_목도리
+  겨울_케이프
+  둥둥_풍선
+  겨울_한복_목도리
+  보부상의_봇짐
+  강시의_볼점
+  하트_마법봉
+  고슴도치
+  당근토끼
+  호랑이
+  물범_혹은_튀김
+  나는_배달부
+  고양이로봇
+  멍식빵
+  햄푸딩
+  벚꽃사슴
+  달걀아리
+  소다_해파리
+  바다달팽이
+  우무문어
+  네모벌
+  아기곰
+  적시바
+  흑시바
+  메론빵_거북이
+  라쿤
+  민트_라쿤
+  친칠라
+  민들레사자
+  딸기양
+  유니콘
+  시고르자브종
+  흡혈박쥐
+  보랏빛_임프
+  별의_위습
+  키위
+  얼음펭귄
+  산타_스누피_인형
+  우드스탁_인형
+  흑토끼
+  연분홍_까치
+  아기_맹꽁이
+  백호랑이
+  고래빵
+  고양이로봇_복각
+  벚꽃사슴_복각
+  적시바_복각
+
+enum EquipTypeKind (4 values):
+  hat
+  cloth
+  accessory
+  friends
+
+enum EquippedFilter (4 values):
+  All
+  Equipped
+  UnEquipped
+  CNT
+
+enum EventGroupType (1 values):
+  EventDailyDay
+
+enum EventPassMissionType (15 values):
+  Login
+  SellFood50
+  SellFood150
+  SellFood200
+  Miniroom
+  Equip
+  CaptureMission
+  Fishing
+  Crane
+  Balloon
+  Feed
+  Jar
+  ViewAds
+  BasketBall
+  EventAllClear
+
+enum EventTypeEnableKind (3 values):
+  NoUse
+  False
+  True
+
+enum EventTypeFurnitureKind (5 values):
+  NoUse
+  Normal
+  Event_DailyEnable
+  Event_DailyDisable
+  Purchase
+
+enum ExposePeriodKind (6 values):
+  Always
+  Never
+  Possession
+  Event
+  Shop_Package
+  Period
+
+enum Filter (17 values):
+  All
+  EQUIP
+  FURNITURE
+  TOWER_PROP
+  THEME
+  SKIN
+  GEM
+  COIN
+  TICKET_CHANGE
+  NORMAL_TICKET
+  FOOD
+  TRAVEL
+  FISHING
+  EVENTPLACE
+  PACKAGE
+  MUSIC
+  CNT
+
+enum FishKind (19 values):
+  피라미
+  붕어
+  정어리
+  잉어
+  살치
+  넙치
+  송어
+  도미
+  방어
+  투명_은어
+  범_가자미
+  앵무고기
+  피라루크
+  황금_돌돔
+  리걸탱
+  황다랑어
+  타이거피쉬
+  철갑상어
+  푸딩
+
+enum FishTypeKind (2 values):
+  Default
+  catFood
+
+enum FittingRoomTutorialFlag (5 values):
+  Tutorial_None
+  Tutorial_MainFilter
+  Tutorial_Recommend
+  Tutorial_CatTouch
+  Tutorial_Reset
+
+enum FoodKind (47 values):
+  None
+  묽은_스프
+  당근
+  양배추
+  옥수수
+  도토리
+  브로콜리
+  레몬
+  벌꿀
+  밀
+  무
+  호박
+  버섯
+  셀러리
+  연근
+  포도
+  싱거운_쥬스
+  당근_B
+  양배추_B
+  옥수수_B
+  도토리_B
+  브로콜리_B
+  레몬_B
+  벌꿀_B
+  밀_B
+  무_B
+  호박_B
+  버섯_B
+  셀러리_B
+  연근_B
+  포도_B
+  알수없는_구이
+  당근_C
+  양배추_C
+  옥수수_C
+  도토리_C
+  브로콜리_C
+  레몬_C
+  벌꿀_C
+  밀_C
+  무_C
+  호박_C
+  버섯_C
+  셀러리_C
+  연근_C
+  포도_C
+  이벤트아이템
+
+enum FoodTypeKind (4 values):
+  None
+  Soup
+  Juice
+  Fry
+
+enum ForestStorageType (3 values):
+  Theme
+  Balloon
+  Guest
+
+enum ForestStorageType (3 values):
+  Theme
+  Balloon
+  Guest
+
+enum FragOutputPrecision (3 values):
+  fixed4
+  half4
+  float4
+
+enum FurnitureKind (256 values):
+  unselect_floor0
+  unselect_wall0
+  unselect_floor1
+  unselect_floor2
+  unselect_wall1
+  unselect_wall2
+  unselect_wall3
+  unselect_wall4
+  unselect_wall5
+  unselect_wall6
+  unselect_carpet0
+  unselect_carpet1
+  unselect_pot0
+  unselect_pot1
+  unselect_desk0
+  unselect_bed0
+  unselect_sofa0
+  unselect_chair0
+  unselect_shelf0
+  unselect_bookshelf0
+  unselect_window0
+  unselect_cactus0
+  unselect_fireplace0
+  unselect_chest0
+  unselect_chair1
+  unselect_table0
+  unselect_light0
+  unselect_toy0
+  unselect_shelf1
+  unselect_candle0
+  unselect_sofa1
+  unselect_balloon0
+  unselect_acce0
+  unselect_acce1
+  unselect_box_wood0
+  unselect_desk_wood0
+  unselect_scroll0
+  unselect_bottle0
+  unselect_bowl0
+  unselect_wall7
+  unselect_wall8
+  unselect_floor3
+  unselect_drum0
+  unselect_sun0
+  unselect_vendingMachine0
+  unselect_floor4
+  unselect_cup0
+  unselect_broom0
+  unselect_axe0
+  unselect_book0
+  unselect_caldron0
+  unselect_firewood0
+  unselect_firewood1
+  unselect_food0
+  unselect_hat0
+  unselect_orb0
+  unselect_pocket0
+  unselect_potion0
+  unselect_potion1
+  unselect_potion2
+  unselect_sandClock0
+  unselect_scroll1
+  unselect_shelf2
+  unselect_bookshelf1
+  unselect_coral0
+  unselect_stand0
+  unselect_umbrella0
+  unselect_drum1
+  unselect_bench0
+  unselect_campFire0
+  unselect_plant0
+  unselect_bbq0
+  unselect_guitar0
+  unselect_doll0
+  unselect_doll1
+  unselect_doll2
+  unselect_picnicBag0
+  unselect_carpet2
+  unselect_acce2
+  unselect_cake0
+  unselect_chest1
+  unselect_fishBowl0
+  unselect_bottle1
+  unselect_pot2
+  unselect_pot3
+  할로윈_cart0
+  할로윈_picture0
+  할로윈_chair2
+  할로윈_clock0
+  할로윈_window1
+  할로윈_doll3
+  할로윈_deco0
+  할로윈_deco1
+  할로윈_fireplace1
+  할로윈_sofa2
+  할로윈_deco2
+  할로윈_toy1
+  할로윈_cake1
+  할로윈_deco3
+  크리스마스_tree0
+  크리스마스_deco4
+  크리스마스_food1
+  크리스마스_food2
+  크리스마스_deco5
+  크리스마스_cup1
+  크리스마스_chair3
+  크리스마스_deco6
+  럭셔리_핑크_저택_bed1
+  럭셔리_핑크_저택_dessert0
+  럭셔리_핑크_저택_sofa3
+  럭셔리_핑크_저택_cushion0
+  럭셔리_핑크_저택_flower0
+  럭셔리_핑크_저택_table1
+  럭셔리_핑크_저택_teapot0
+  럭셔리_핑크_저택_window2
+  크리스마스_deco7
+  크리스마스_deco8
+  크리스마스_deco9
+  크리스마스_deco10
+  럭셔리_핑크_저택_deco11
+  럭셔리_핑크_저택_table2
+  럭셔리_핑크_저택_wine0
+  럭셔리_핑크_저택_wall9
+  럭셔리_핑크_저택_floor7
+  럭셔리_핑크_저택_carpet3
+  럭셔리_핑크_저택_floor8
+  동양풍_cabinet0
+  동양풍_candlestand0
+  동양풍_cup2
+  동양풍_lamp0
+  동양풍_sitcushion0
+  동양풍_snack0
+  동양풍_table3
+  동양풍_door0
+  동양풍_bedding0
+  동양풍_byeongpung0
+  동양풍_cushion1
+  동양풍_cushion2
+  동양풍_flower1
+  동양풍_shelf3
+  동양풍_vase0
+  동양풍_book1
+  동양풍_brushhook0
+  동양풍_byeoru0
+  동양풍_frame0
+  동양풍_lamp1
+  동양풍_royalseat0
+  동양풍_floor9
+  동양풍_wall10
+  우주_bed2
+  우주_chair4
+  우주_chair5
+  우주_deco12
+  우주_deco13
+  우주_deco14
+  우주_deco15
+  우주_deco16
+  우주_deco17
+  우주_deco18
+  우주_plant1
+  우주_robot0
+  우주_spaceship0
+  우주_table4
+  우주_window3
+  우주_wall11
+  우주_floor10
+  우주_wall12
+  카페테마1_deco19
+  카페테마1_deco20
+  카페테마1_deco21
+  카페테마1_deco22
+  카페테마1_deco23
+  카페테마1_food3
+  카페테마1_shelf4
+  카페테마1_desk1
+  카페테마1_desk2
+  카페테마1_picture1
+  카페테마1_wall13
+  카페테마1_floor11
+  봄_소풍_balloon1
+  봄_소풍_balloon2
+  봄_소풍_bike0
+  봄_소풍_board0
+  봄_소풍_cheese0
+  봄_소풍_food4
+  봄_소풍_kttle0
+  봄_소풍_lunchBox0
+  봄_소풍_carpet4
+  봄_소풍_milkTea0
+  봄_소풍_picnicBag1
+  봄_소풍_wall14
+  봄_소풍_floor12
+  작업대_desk_workbench
+  부활절_easter_basket0
+  부활절_easter_egg1
+  부활절_easter_egg2
+  부활절_easter_entrance
+  부활절_fence0
+  부활절_road0
+  부활절_stool0
+  부활절_table5
+  부활절_tree1
+  부활절_wall15
+  부활절_floor13
+  어린이날_balloon3
+  어린이날_cup3
+  어린이날_deco24
+  어린이날_deco25
+  어린이날_frame1
+  어린이날_sofa4
+  어린이날_table6
+  어린이날_tent0
+  어린이날_train0
+  어린이날_wall16
+  어린이날_floor14
+  장미정원_wall17
+  장미정원_floor15
+  장미정원_rose_deco1
+  장미정원_rose_deco2
+  장미정원_rose_bed1
+  장미정원_rose_fence1
+  장미정원_rose_entrance1
+  _20m이벤트가구_20m_balloon
+  _20m이벤트가구_20m_bubble
+  _20m이벤트가구_20m_cake
+  _20m이벤트가구_20m_cake_candle
+  _20m이벤트가구_20m_rainbow1
+  _20m이벤트가구_20m_table
+  게이머_clock1
+  게이머_computer0
+  게이머_desk3
+  게이머_headset0
+  게이머_joystick0
+  게이머_keyboard0
+  게이머_light1
+  게이머_mic0
+  게이머_moniter0
+  게이머_neon0
+  게이머_on_air0
+  게이머_shelf5
+  게이머_silver0
+  게이머_trophy0
+  게이머_wall18
+  게이머_floor16
+  해변_sandcastle0
+  해변_bird0
+  해변_carpet5
+  해변_crab0
+  해변_parasol0
+  해변_starfish0
+  해변_toy_bottle0
+  해변_tree2
+  해변_watermelon_piece0
+  해변_watermelon0
+  해변_wall19
+  해변_floor17
+
+enum FurnitureShortTypeKind (6 values):
+  바닥
+  벽지
+  카펫
+  창문_벽장식_장난감
+  가구_레저_음식
+  장식품_잡동사니_음식_조명
+
+enum FurnitureThemeKind (16 values):
+  Invalid
+  unselect
+  할로윈
+  크리스마스
+  럭셔리_핑크_저택
+  동양풍
+  우주
+  카페테마1
+  봄_소풍
+  작업대
+  부활절
+  어린이날
+  장미정원
+  _20m이벤트가구
+  게이머
+  해변
+
+enum FurnitureTypeKind (12 values):
+  바닥
+  벽지
+  카펫
+  가구
+  장식품
+  장난감
+  벽장식
+  창문
+  조명
+  잡동사니
+  레저
+  음식
+
+enum GUIDE_CLOSE_TYPE (2 values):
+  NONE
+  EVENT_WISH_POOL
+
+enum GachaRewardType (4 values):
+  None
+  Normal
+  Proceed
+  Repeat
+
+enum GridCoord (9 values):
+  Invalid
+  Floor
+  Carpet
+  LeftWall
+  RightWall
+  Dot_Floor
+  Dot_LeftWall
+  Dot_RightWall
+  End
+
+enum GridDisplayCondition (4 values):
+  Valid
+  Invalid
+  Working
+  Empty
+
+enum GuestKind (3 values):
+  sled
+  airplane
+  valentinecarpet
+
+enum HideEarType (4 values):
+  None
+  Both
+  Left
+  Right
+
+enum HideTailType (2 values):
+  Show
+  Hide
+
+enum HowAquireKind (14 values):
+  Always
+  Lv
+  PlayPoint
+  Gem
+  Event
+  Package
+  CatGift
+  MonthlyPass
+  Recommend
+  Event_Season_Daily
+  Coin
+  StampRally
+  Event_Dayily_Day
+  Sub_Game
+
+enum ImpactType (3 values):
+  None
+  Animate
+  Particle
+
+enum InitKind (35 values):
+  InitOfflineTime
+  InitGold
+  InitEnergy
+  InitGem
+  InitCoin
+  MINGACHACOUNT
+  MAXGACHACOUNT
+  BALLOONTOUCH
+  Income_Jini
+  Income_Balloon
+  Income_SpecialOrder
+  Income_Frog
+  Income_ScreenShot
+  CheckTimeSize
+  DayTimeLength
+  CriticalCookFactor
+  OfflineAdsFactor
+  DoubleSpeedFactor
+  CriticalCookRate
+  NightEnergyFactor
+  SwanDiscountFactor
+  ExpandFactor
+  SaleFactor
+  TreasureOpen_Ads
+  TreasureOpen_Gem
+  FIXGACHACOUNT
+  DailyFakeAdsLimit
+  Sloth0
+  Sloth1
+  Sloth2
+  Sloth3
+  Income_Snail
+  CatGift_Chance
+  CatGift_Amount
+  SkillOptionPrice
+
+enum InvenMode (2 values):
+  Normal
+  Storage
+
+enum InvenTab (3 values):
+  Normal
+  Memorial
+  Board
+
+enum IteratingState (3 values):
+  IteratingFirst
+  IteratingSecond
+  Complete
+
+enum IteratingState (3 values):
+  Empty
+  Iterating
+  Completed
+
+enum Kakao_Status (6 values):
+  None
+  Unavaliable_Period
+  NoRemain_Quantity
+  NotCompleteMission
+  CanReceive
+  AlreadyReceive
+
+enum KittyBehavior (4 values):
+  Home
+  Play
+  Rest
+  CNT
+
+enum KittyState (6 values):
+  None
+  Stay_WorkPlace
+  InOut_WorkPlace
+  Move_Field
+  Ready_Butterfly
+  Work_Butterfly
+
+enum LOG_LEVEL (4 values):
+  INFO
+  WARNING
+  ERROR
+  EXCEPTION
+
+enum LampSkinKind (11 values):
+  기본램프
+  할로윈1
+  크리스마스1
+  발렌타인1
+  벚꽃1
+  이스터1
+  이스터2
+  어린이날1
+  유튜브40만
+  조개램프
+  꽃망울램프
+
+enum LineColorMode (2 values):
+  Single
+  Double
+
+enum ListMode (3 values):
+  None
+  PlayList
+  HaveList
+
+enum ListMode (3 values):
+  None
+  Common
+  Other
+
+enum ListPositionEnum (2 values):
+  First
+  Last
+
+enum LoadEquipOrigin (2 values):
+  Normal
+  Origin_Tower_Init
+
+enum LocalAAQuality (3 values):
+  Off
+  Medium
+  High
+
+enum LoginState (7 values):
+  NONE
+  LoginHttpServer
+  LoginHttpServerDone
+  LoginLobbyServer
+  LoginLobbyServerDone
+  LoginSuccess
+  LoginQueryDataSuccess
+
+enum LoopJumpDirectionEnum (3 values):
+  Closest
+  Up
+  Down
+
+enum MagnetBoardMode (4 values):
+  None
+  Camera
+  Theme
+  Board
+
+enum MainFilter (11 values):
+  All
+  Head
+  Body
+  Acce_Face
+  Acce_Waist
+  Acce_Back
+  Acce_Tail
+  Acce_Vehicle
+  Acce_Etc
+  Friend
+  CNT
+
+enum MedalProgressStatus (3 values):
+  NoComplete
+  CanReceive
+  HaveReceive
+
+enum MenuType (4 values):
+  None
+  Expand_Area
+  Add_CatArrange
+  Expand_Layer
+
+enum MenuType (4 values):
+  None
+  Level
+  Deco
+  Sound
+
+enum MergeSourceState (3 values):
+  Pending
+  Running
+  Completed
+
+enum ModeSelect (9 values):
+  None
+  MaterialColor
+  MeshChange
+  Effect_StartColor
+  Effect_ColorGradient
+  Object_Actives
+  Transform_ChangeParent
+  Effect_ChangeTexture
+  Tools_RightHand
+
+enum Mode__Mesh_Change (2 values):
+  MeshFilter
+  SkinnedMeshRenderer
+
+enum Mode__Mesh_Change_Material (3 values):
+  None
+  SingleMaterial
+  MultipleMaterial
+
+enum MoleGrade (2 values):
+  Basic
+  Special
+
+enum MoleState (5 values):
+  Idle
+  Up
+  SpecialOneHit
+  Hiding
+  Catching
+
+enum MoleType (4 values):
+  Normal
+  Collect1
+  Collect2
+  Collect3
+
+enum MsgMode (3 values):
+  None
+  FishToAquarium
+  AquariumToFish
+
+enum NEW_SEASON_QUEST_REWARD_STATUS (3 values):
+  None
+  Receive
+  Received
+
+enum NewContent_Type (3 values):
+  Work
+  Map
+  Unit
+
+enum OwnedFilter (4 values):
+  All
+  Owned
+  NotOwned
+  CNT
+
+enum PackageKind (60 values):
+  보석_50
+  보석_100
+  보석_500
+  보석_700
+  보석_300
+  보석_1000
+  보석_2000
+  보석_3000
+  보석_4000
+  보석_6000
+  보석_10000
+  가구코인_300
+  가구코인_500
+  골드_1시간
+  골드_3시간
+  골드티켓1시간_x5
+  골드티켓3시간_x5
+  골드티켓6시간_x5
+  에너지_1시간
+  에너지_3시간
+  에너지티켓1시간_x5
+  에너지티켓3시간_x5
+  에너지티켓6시간_x5
+  보물상자티켓_노말_x_5
+  보물상자티켓_골드_x_3
+  재료_360
+  재료_100
+  재료_50
+  재료_20
+  푸딩_1
+  푸딩_3
+  푸딩_5
+  푸딩_20
+  호랑이
+  내가왕이다_코스튬
+  내가왕이다_가구
+  고양이로봇
+  고양이로봇_우주가구
+  크리스마스_가구
+  새해_설날_의상_남아
+  새해_설날_의상_여아
+  새해_가구
+  벚꽃사슴
+  달걀아리
+  소다해파리
+  프로게이머_코스튬
+  프로게이머_가구
+  시바개귀여워_패키지
+  메론빵거북이
+  여행을떠나요_손님
+  여행을떠나요_코스튬
+  우무문어_패키지
+  요정의나무
+  거대거북이
+  유령
+  얼음조각
+  _3색소스
+  유튜브_구독자_15만_달성
+  유튜브_구독자_40만_장비
+  유튜브_구독자_40만_램프
+
+enum PictureBookType (8 values):
+  None
+  CatType
+  Equip
+  Furniture
+  TowerProp
+  WorkSkin
+  TimerSkin
+  End
+
+enum PlayState (5 values):
+  Select
+  Play
+  Result
+  Finish
+  Feed
+
+enum PopType (8 values):
+  Shop
+  WishPool
+  Event
+  WishCardGame
+  TourTask
+  MissionYear
+  MontlyPass
+  DayGift
+
+enum ProbabilityModelDesc (5 values):
+  Gacha
+  Fish
+  Observatory
+  MagazineEdit
+  Telescope
+
+enum PropActionType (3 values):
+  none
+  chair
+  desk
+
+enum PropDetailType (17 values):
+  None
+  Table
+  Shelf
+  Chair
+  Bed
+  Appliances
+  Kitchenware
+  Wall_Decoration
+  Etc
+  Floor
+  Wallpaper
+  Carpet
+  Partition
+  Pattern
+  Illustration
+  Dot_Floor
+  Dot_Wall
+
+enum PropMenuType (6 values):
+  None
+  Furniture
+  Decoration
+  Interior
+  Background
+  Tile_Dot
+
+enum PropTheme (54 values):
+  Normal
+  Antique
+  Modern
+  Botanic
+  Vampire
+  _30M
+  Winter22
+  xmasSnoopy
+  Snoopy
+  Vd23
+  log23
+  flower23
+  marine23
+  beach23
+  SecondAnniv
+  halloween23
+  provence23
+  christmas23
+  western24
+  spring24
+  wedding24
+  modern24
+  santorini24
+  morocco24
+  dot_normal
+  birthday3rd
+  autumn24
+  halloween24
+  winter24
+  christmas24
+  newyear25
+  valentine25
+  blossom25
+  forestlibrary25
+  nightamusement25
+  fleamarket25
+  fairyforest25
+  undersea25
+  hanselgrethel25
+  camping25
+  tropical25
+  jazz25
+  halloween25
+  autumn25
+  christmas25
+  newyear26
+  elvesShoemaker26
+  valentine26
+  blossom26
+  sanrio26
+  thumbelinya26
+  present26
+  skyisland26
+  undersea26
+
+enum PropType (9 values):
+  None
+  Floor
+  Wallpaper
+  Furniture_floor
+  Furniture_wall
+  Furniture_carpet
+  Background
+  Dot_Floor
+  Dot_Wall
+
+enum QuadColorMode (4 values):
+  Single
+  Horizontal
+  Vertical
+  PerCorner
+
+enum QuadInterpolationQuality (4 values):
+  Low
+  Medium
+  High2D
+  High
+
+enum RectangleCornerRadiusMode (2 values):
+  Uniform
+  PerCorner
+
+enum RectangleType (4 values):
+  HardSolid
+  RoundedSolid
+  HardBorder
+  RoundedBorder
+
+enum ReflexState (3 values):
+  Unknown
+  Reflex
+  Convex
+
+enum Request_Type (3 values):
+  Complete_Mission
+  Reward
+  Report
+
+enum ResultCode_400 (9 values):
+  None
+  TARGET_NOT_FOUND
+  UNAVAILABLE_PERIOD
+  INVALID_REQUEST
+  IMPATIENT_REQUEST
+  INVALID_APP_AUTHORIZATION
+  INVALID_CALCULATION_VALUE
+  RECORD_NOT_FOUND
+  AUTHENTICATION_NOT_FOUND
+
+enum ResultCode_500 (3 values):
+  UNKOWN_INTERNAL_SERVER_ERROR
+  UNEXPECTED_API_CALL_ERROR
+  UNKNOWN_INTERNAL_SERVER_ERROR
+
+enum RewardType (5 values):
+  Share
+  Result
+  Link1
+  Link2
+  Link3
+
+enum Root_ResultStatus (7 values):
+  Success
+  CommonError
+  UNAUTHORIZED
+  UNDEFINED_ROUTE
+  NOT_ACCEPTABLE
+  ConnectError
+  SERVICE_UNAVAILABLE
+
+enum SafeModeReportType (4 values):
+  Unset
+  TargetOrFieldMissing
+  Callback
+  StartupFailure
+
+enum ScrollDirectionEnum (2 values):
+  Vertical
+  Horizontal
+
+enum ScrollbarVisibilityEnum (3 values):
+  OnlyIfNeeded
+  Always
+  Never
+
+enum SeasonEventKind (9 values):
+  Halloween_1
+  X_mas_1
+  NewYear_1
+  Valentine_1
+  cherryBlossoms_1
+  EasterDay_1
+  children_1
+  download20m
+  summer
+
+enum SeasonEventTimeKind (9 values):
+  halloween
+  xmas
+  newyear
+  valentine
+  blossom
+  easter
+  children
+  download20m
+  summer
+
+enum SelectMode (2 values):
+  CatTypeId
+  UnitIndex
+
+enum SettingsLocation (3 values):
+  AssetsDirectory
+  DOTweenDirectory
+  DemigiantDirectory
+
+enum ShareSaveBtnPosMode (2 values):
+  AutoFit
+  Fixed
+
+enum ShopAdsKind (5 values):
+  None
+  Equip
+  Skin
+  Etc
+  Item
+
+enum ShopKind (67 values):
+  뽑기
+  고양이변경_
+  고양이스킬변경
+  외형_변경
+  가구점_새로고침
+  우산
+  두더지
+  요정의나무
+  백조
+  펭귄낚시꾼패키지
+  거대거북이
+  유령
+  비기너패스
+  얼음_조각
+  _3색_소스
+  월정액
+  월정액_B
+  잼30
+  잼200
+  잼1000
+  잼4500
+  잼12000
+  잼25000
+  골드1
+  골드2
+  골드3
+  에너지1
+  에너지2
+  에너지3
+  가구코인
+  가구코인_B
+  가구코인_C
+  가구
+  가구_B
+  가구_C
+  친구_호랑이패키지
+  내가_왕이다패키지
+  고양이_로봇_패키지
+  벚꽃사슴_패키지
+  재료_지원_일일_패키지
+  달걀아리_패키지
+  시바개귀여워_패키지
+  프로게이머_패키지
+  마술봉
+  메론빵거북_패키지
+  여행을_떠나요
+  재료_지원_패키지1_
+  재료_지원_패키지2
+  재료_지원_패키지3
+  우무문어_패키지
+  일일미션패스
+  야옹이_스킨_패키지
+  딸기_스킨_패키지
+  씽씽이_패키지
+  야옹이_열기구_패키지
+  나무늘보_레벨1
+  나무늘보_레벨2
+  나무늘보_레벨3
+  일일패키지
+  일일미션패스2
+  이벤트패스
+  광고제거_7일권
+  광고제거_30일권
+  광고제거_180일권
+  환영패키지_광고제거_7일권
+  스프패스
+  New_EventPass
+
+enum ShopTypeKind (6 values):
+  ShopTypeKind_1
+  ShopTypeKind0
+  ShopTypeKind1
+  ShopTypeKind2
+  ShopTypeKind3
+  ShopTypeKind4
+
+enum SignSkinKind (2 values):
+  기본팻말
+  연습용팻말
+
+enum SlotType (2 values):
+  Start
+  End
+
+enum SortType (10 values):
+  Normal
+  Name_Asc
+  Name_Desc
+  TypeName_Asc
+  TypeName_Desc
+  SkillLevel_Asc
+  SkillLevel_Desc
+  Heart_Asc
+  Heart_Desc
+  CNT
+
+enum SortType (4 values):
+  Normal
+  Level_Asc
+  Level_Desc
+  CNT
+
+enum StampType (2 values):
+  Normal
+  Lock
+
+enum State (3 values):
+  None
+  Loading
+  Loaded
+
+enum State (6 values):
+  Ready
+  Start
+  Move
+  Wait
+  End
+  Result
+
+enum State (4 values):
+  None
+  RequirePrepend
+  RequireAppend
+  Completed
+
+enum StorageType (5 values):
+  Item
+  Furniture
+  TowerProp
+  Work
+  Forest
+
+enum Success_Status (7 values):
+  None
+  CONFIRMED
+  SENT
+  REGISTERED
+  FAILED
+  FLOPPED
+  NOT_ENOUGH_BUDGET
+
+enum Surprise_Category (5 values):
+  Equip
+  Furniture
+  Etc
+  Ticket
+  Feed
+
+enum Surprise_Season (6 values):
+  None
+  Unknown
+  Spring
+  Summer
+  Autumn
+  Winter
+
+enum Surprise_Time (3 values):
+  Unknown
+  Lunch
+  Dinner
+
+enum TargetType (16 values):
+  Unset
+  Camera
+  CanvasGroup
+  Image
+  Light
+  RectTransform
+  Renderer
+  SpriteRenderer
+  Rigidbody
+  Rigidbody2D
+  Text
+  Transform
+  tk2dBaseSprite
+  tk2dTextMesh
+  TextMeshPro
+  TextMeshProUGUI
+
+enum TimerSkinKind (13 values):
+  기본타이머
+  야옹이타이머
+  달콤딸기타이머
+  마녀고양이타이머
+  호박타이머
+  타이머_12월
+  스누피_타이머
+  흑토끼_타이머
+  비밀의_화원_타이머
+  마린테마_타이머
+  이주년_타이머
+  악마_박쥐_타이머
+  스노위_씨_타이머
+
+enum TowerObjInfo_Type (3 values):
+  None
+  Temp_Add
+  Arrange_Obj
+
+enum TransportState (3 values):
+  readHead
+  readBody
+  closed
+
+enum Travel_DestType (9 values):
+  None
+  Asia
+  Europe
+  America
+  Africa
+  Etc
+  SeasonEvent
+  GuGong
+  SeaFloor
+
+enum Travel_ItemType (3 values):
+  Snack
+  Essential
+  Transport_Ticket
+
+enum Travel_PetSide (3 values):
+  None
+  Left
+  Right
+
+enum Travel_SnackType (4 values):
+  None
+  Sereals
+  Meat
+  Fish
+
+enum TriangleColorMode (2 values):
+  Single
+  PerCorner
+
+enum TutorialStep (3 values):
+  None
+  Step1_WaitTap
+  Step2_Interact
+
+enum TutorialStep (3 values):
+  None
+  Step1_WaitSelectEdit
+  Step2_Share
+
+enum TutorialStep (3 values):
+  None
+  Step1_WaitTap
+  Step2_Interact
+
+enum TweenType (34 values):
+  immediate
+  linear
+  spring
+  easeInQuad
+  easeOutQuad
+  easeInOutQuad
+  easeInCubic
+  easeOutCubic
+  easeInOutCubic
+  easeInQuart
+  easeOutQuart
+  easeInOutQuart
+  easeInQuint
+  easeOutQuint
+  easeInOutQuint
+  easeInSine
+  easeOutSine
+  easeInOutSine
+  easeInExpo
+  easeOutExpo
+  easeInOutExpo
+  easeInCirc
+  easeOutCirc
+  easeInOutCirc
+  easeInBounce
+  easeOutBounce
+  easeInOutBounce
+  easeInBack
+  easeOutBack
+  easeInOutBack
+  easeInElastic
+  easeOutElastic
+  easeInOutElastic
+  custom
+
+enum TweenType (33 values):
+  immediate
+  linear
+  spring
+  easeInQuad
+  easeOutQuad
+  easeInOutQuad
+  easeInCubic
+  easeOutCubic
+  easeInOutCubic
+  easeInQuart
+  easeOutQuart
+  easeInOutQuart
+  easeInQuint
+  easeOutQuint
+  easeInOutQuint
+  easeInSine
+  easeOutSine
+  easeInOutSine
+  easeInExpo
+  easeOutExpo
+  easeInOutExpo
+  easeInCirc
+  easeOutCirc
+  easeInOutCirc
+  easeInBounce
+  easeOutBounce
+  easeInOutBounce
+  easeInBack
+  easeOutBack
+  easeInOutBack
+  easeInElastic
+  easeOutElastic
+  easeInOutElastic
+
+enum UI_QuickOpen (3 values):
+  NoWork
+  SessionEventPopup
+  ShopPopup
+
+enum UnitHobbiesSortType (2 values):
+  Taste
+  Skill
+
+enum UnitSortType (5 values):
+  Type
+  Skill
+  Grade
+  Heart
+  ID
+
+enum Unit_BodyParts (8 values):
+  Spine0
+  Spine1
+  Spine2
+  Tail
+  Tail_Root
+  Left_Hand
+  Right_Hand
+  Head
+
+enum Unit_Hand (5 values):
+  None
+  Hand_Right
+  Hand_Left
+  End
+  Sub_Object
+
+enum UnlockConditionType (3 values):
+  None
+  CatCount
+  SeasonEvent
+
+enum UpgradeLevelType (3 values):
+  LEVEL_ADD_1
+  LEVEL_ADD_10
+  LEVEL_ADD_100
+
+enum UpgradeRateType (5 values):
+  Level
+  Level100
+  Level1000
+  LevelMax
+  CNT
+
+enum UseType (2 values):
+  Aquarium
+  MagnetBoard
+
+enum ViewTextType (3 values):
+  none
+  free
+  detail
+
+enum WeatherMode (3 values):
+  Windy
+  Rainy
+  TimeFlow
+
+enum WishlistType (7 values):
+  Costume
+  KittyCostume
+  Furniture
+  TowerProp
+  Work
+  Forest
+  None
+
+enum WorkKind (59 values):
+  None
+  스프끓이기
+  당근썰기
+  나무그늘
+  _보물상자
+  양배추
+  _복항아리
+  트랜폴린
+  쥬스만들기
+  _게시판
+  옥수수까기
+  _낚시터
+  튤립
+  _열기구
+  도토리
+  _뽑기
+  의자
+  브로콜리
+  바비큐
+  빨간폭죽
+  레몬즙
+  해먹
+  벌꿀모으기
+  인디언텐트
+  밀빻기
+  온천
+  무썰기
+  그림그리기
+  호박채썰기
+  버스킹
+  버섯자르기
+  회전목마
+  셀러리_썰기
+  포장마차
+  수족관
+  그네의자
+  연근썰기
+  소풍
+  포도즙짜기
+  기차
+  바캉스
+  오이썰기
+  캣휠
+  석류짜기
+  써커스
+  마늘빻기_절구_
+  오락실
+  가지썰기_작두_
+  광고_관리인_나무늘보
+  이벤트
+  _유료_요정의_나무
+  _유료_거대_거북이_창고
+  _유료_지하실유령
+  허브_진열대
+  _유료_얼음_동굴
+  _유료_새콤달콤_분수대
+  요리책_도서관
+  천문대
+  가구점
+
+enum WorkSFXOnOffState (3 values):
+  NotHas
+  Off
+  On
+
+enum WorkSkinKind (121 values):
+  기본시설
+  야옹이_스프
+  야옹이_주스
+  야옹이_볶음
+  딸기_스프
+  딸기_주스
+  딸기_볶음
+  일주년_스프
+  일주년_주스
+  일주년_볶음
+  나무그늘_메이플
+  할로윈_스프
+  할로윈_주스
+  할로윈_볶음
+  나무그늘_할로윈
+  광고관리소_양할머니
+  크리스마스_트램폴린
+  스누피_스프
+  스누피_주스
+  스누피_볶음
+  흑토끼_스프
+  흑토끼_주스
+  흑토끼_볶음
+  편안한의자_라탄그네
+  들꽃_해바라기
+  해먹_캠핑
+  빨간폭죽_생선축제
+  비밀의화원_스프
+  비밀의화원_주스
+  비밀의화원_볶음
+  티피_텐트
+  온천_청기와한옥
+  광고관리소_빅캣
+  그림그리기_꽃정물화
+  마린테마_스프
+  마린테마_주스
+  마린테마_볶음
+  버스킹_해변콘서트
+  회전목마_달려라오리
+  그네의자_마린
+  이주년_스프
+  이주년_주스
+  이주년_볶음
+  소풍_케이크파티
+  포장마차_탕후루
+  아기고양이의집_호박침대
+  기차_모형_유령_기차
+  악마_박쥐_스프
+  악마_박쥐_쥬스
+  악마_박쥐_볶음
+  해먹_오렌지_나무
+  아기고양이의집_크리스마스쿠션
+  스노위_스프
+  스노위_쥬스
+  스노위_볶음
+  트램폴린_폴짝폴짝개구리
+  들꽃_민들레동산
+  초코도넛_스프
+  초코도넛_쥬스
+  초코도넛_볶음
+  아기고양이의집_하트타르트
+  들꽃_튤립풍차
+  부활절_스프
+  부활절_쥬스
+  부활절_볶음
+  아기고양이의집_부활절
+  편안한의자_다락방도서관
+  캣휠_달팽이놀이터
+  자동차타기_당근레이서
+  아기고양이의집_럭셔리유모차
+  바캉스_산토리니
+  진주조개_스프
+  진주조개_쥬스
+  진주조개_볶음
+  아기고양이의집_거대한조개
+  TV보기_열대야
+  체리케이크_스프
+  체리케이크_쥬스
+  체리케이크_볶음
+  삼주년_빨간폭죽
+  아기고양이의집_생일케이크
+  거대한버섯_캠핑용텐트
+  버스킹_황금들판
+  캠프파이어_으스스한캠핑장
+  물레방아_초겨울
+  천체망원경_크리스마스
+  아기고양이의집_크리스마스선물
+  광고관리소_겨울의양할머니
+  핑크_크리스마스_스프
+  핑크_크리스마스_쥬스
+  핑크_크리스마스_볶음
+  그네의자_청기와
+  헬스장_악마의유혹
+  벚꽃_한송이_스프
+  벚꽃_한송이_쥬스
+  벚꽃_한송이_볶음
+  광고관리소_봄날의예술가
+  티타임_우아한꽃놀이
+  아기고양이의집_꽃밭의작은요정
+  노래방_달걀_속_멜로디
+  피냐타_오렌지빛_행운
+  해파리_스프
+  해파리_쥬스
+  해파리_볶음
+  광고관리소_해파리
+  흔들목마_산호초와해마
+  아기고양이의집_푸른해파리
+  디스크자키_푸른마법
+  티타임_보라빛정원
+  디저트_열대과일
+  아기고양이의집_빅밴드
+  뮤직플레이_코지턴테이블
+  팀파니_재즈잇업
+  재즈노트_스프
+  재즈노트_쥬스
+  재즈노트_볶음
+  으스스한_호박_가드닝
+  나무그늘_팬더
+  뚱뚱상어_스프
+  뚱뚱상어_쥬스
+  뚱뚱상어_볶음
+
+enum WorkStorageType (4 values):
+  WorkSkin
+  Lamp
+  TimerSkin
+  EventPlace
+
+enum WorkStorageType (4 values):
+  WorkSkin
+  Lamp
+  TimerSkin
+  EventPlace
+
+enum defAbilitySubIndex (6 values):
+  Picture
+  Jar
+  Balloon
+  SpecialOrder
+  OfflineTime
+  Frog
+
+enum defAccountFlags (10 values):
+  Create_Role
+  Wx_Subscribe
+  Treasure_Free_Count
+  OMNI_CHECKED
+  INVITE_REWARD
+  TOWER_PROP_FREE
+  STOCK_FURNITURE_FREE
+  Jar_Free_Count
+  Cook_Free_Speed_Up
+  Collabo_Banner
+
+enum defAchieveIndex (36 values):
+  SellFood
+  Build
+  BuildLvUp
+  RecipeUnlock
+  Feed
+  Gacha
+  Jar
+  Fishing
+  Balloon
+  Crane
+  Expand
+  SoupUpgrade
+  JuiceUpgrade
+  FryUpgrade
+  SpecialOrder
+  CaptureMission
+  Frog
+  CatTower_Floor
+  CatTower_Expand
+  CatTower_CatCount
+  TowerProp_Kinds
+  Travel_DestCount
+  Cat_Heart
+  BasketBall_PlayScore
+  Costume_Upgrade
+  Butterfly_Reward
+  DailyMissionPass_Reward
+  Fishing_SpecialBait
+  Buy_WanderingShop
+  Buy_ButterflyShop
+  Buy_SouvenirShop
+  Buy_FurnitureShop
+  Own_CostumeFriend
+  Own_Theme
+  Own_Lamp
+  End
+
+enum defBuffIndex (3 values):
+  nightBuff
+  umbrella
+  swan
+
+enum defClickPathways (8 values):
+  PayGround
+  PayGroundGoto
+  InstantEventGoods
+  SpecialGoods
+  GemGoods
+  ItemGoods
+  Experience
+  CuriosShop
+
+enum defEventBtnType (1 values):
+  NewSeason
+
+enum defFishIndex (2 values):
+  Pudding
+  Macaron
+
+enum defFishType (7 values):
+  Fish
+  Pudding
+  Macaron
+  Candy
+  SpecialFish
+  Item
+  Milkshake
+
+enum defFuncSwitch (19 values):
+  Notice
+  Gameservice
+  Cdkey
+  Association
+  Friendcircle
+  Questionnaire
+  Reservation
+  Activity
+  Watermark
+  NewSeasonSign
+  FriendRecommend
+  SkipAds
+  Share
+  MonthlyPass
+  GemShop
+  AccountMigration
+  OfficialImport
+  CollaboEntrance
+  CollaboRedirect
+
+enum defGuestType (10 values):
+  Sled
+  Airplane
+  Valentinecarpet
+  Birthday3rdCarpet
+  Xmas24Balloon
+  HuangPaPa
+  FlyerPaPa
+  DreamsWhales
+  CaiShenMiao
+  AiLiSi
+
+enum defGuideBook (13 values):
+  Adventure
+  Telescope
+  Travel
+  FittingRoom
+  Profile
+  ShowRoom
+  Wishlist
+  Aquarium
+  MagnetBoard
+  StampShop
+  Observatory
+  Storage
+  CatPlay
+
+enum defImageWayType (12 values):
+  Normal
+  FullScreen
+  MiniRoom
+  KittyCat
+  Recommend
+  EventPalaceStamp
+  ShareToGameCenter
+  InviteReward
+  MagazineSavePhoto
+  FlowerPicture
+  EventChristmas
+  EventNewYear
+
+enum defLoadType (2 values):
+  Top
+  Cell
+
+enum defMagnetType (3 values):
+  Normal
+  Region
+  Memorial
+
+enum defMissionIndex (11 values):
+  SellFood
+  CaptureMission
+  Feed
+  Gacha
+  Jar
+  Fishing
+  Balloon
+  Crane
+  BasketBall
+  SellFood10
+  AllClear
+
+enum defMissionType (29 values):
+  SellFood
+  Build
+  BuildLvUp
+  RecipeUnlock
+  Feed
+  Equip
+  Jar
+  Fishing
+  Balloon
+  Crane
+  Expand
+  SoupUpgrade
+  JuiceUpgrade
+  FryUpgrade
+  SpecialOrder
+  CaptureMission
+  Frog
+  DailyLogin
+  MiniRoom
+  WearEquip
+  Snail
+  BasketBall
+  MissionAll
+  NewSeasonEventQuestAll
+  NewSeasonEventQuestCount
+  CatTower_Floor
+  CatTower_Expand
+  CatTower_CatCount
+  TowerProp_Kinds
+
+enum defNewSeasonEventQuestType (28 values):
+  SellFood
+  Build
+  BuildLvUp
+  RecipeUnlock
+  Feed
+  Equip
+  Jar
+  Fishing
+  Balloon
+  Crane
+  Expand
+  SoupUpgrade
+  JuiceUpgrade
+  FryUpgrade
+  SpecialOrder
+  CaptureMission
+  Frog
+  DailyLogin
+  MiniRoom
+  WearEquip
+  Snail
+  MissionAll
+  NewSeasonEventQuestAll
+  NewSeasonEventQuestCount
+  CatTower_Floor
+  CatTower_Expand
+  CatTower_CatCount
+  TowerProp_Kinds
+
+enum defPathway (40 values):
+  None
+  ShopAds
+  MailAds
+  JiniADS
+  Gacha
+  DoubleSpeed
+  Crane
+  Fishing
+  Beginner
+  Frog
+  Snail
+  UnitGift
+  Observatory
+  FurnitureShop
+  EventDownload20M
+  EventDailySeason
+  EventDiceBoard
+  EventBingoBoard
+  EventCrane
+  NewSeasonEventAds
+  NewEventDailySeason
+  NewSeasonEventQuest
+  Herb
+  MagicLibrary
+  OfflineGold
+  Semester23
+  EventPassMission
+  Butterfly
+  SnailNew
+  NewEventPalaceDaily
+  SurpriseShopGold
+  TourTaskAdsRefresh
+  TourTaskBuySpiritAds
+  EventTravel
+  BasketBall
+  SpecialThemeBat
+  BlockGame
+  CatPlay
+  ObservatoryKittyAnotherAppearance
+  SubGame
+
+enum defPurchaseLinkType (7 values):
+  PopupStore
+  TradeShop
+  Shop
+  MonthlyPass
+  SeasonEventShop
+  FurnitureShop
+  None
+
+enum defPurchaseSource (32 values):
+  Shop
+  CuriosShop
+  MonthlyPass
+  NodeShop
+  EventSeasonPass
+  DicBoard
+  ChapterMission
+  BingoBorad
+  TicketAds
+  Observatory
+  JarPacks
+  TicketAdsPacks
+  EventBeginner
+  EventXmax
+  NewChapterMission
+  StepGacha
+  EventDaily
+  NewEventDaily
+  FurnitureShop
+  NewSeasonEventQuest
+  EventCherryBlossom
+  EventEaster
+  InstanceEvent
+  FurnitureShopCoinPackage
+  LTVFirstPayShop
+  HolidayShop
+  TourPassPackage
+  NewEventDailyLogin
+  GemBox
+  ExperienceShop
+  TowerMagazineShop
+  ShopPackSell
+
+enum defQuestType (2 values):
+  Achieve
+  Daily
+
+enum defRestitutionStatus (3 values):
+  NotStarted
+  CompletedNotClaimed
+  Claimed
+
+enum defReturnMissionIndex (70 values):
+  SellFood
+  Build
+  BuildLvUp
+  RecipeUnlock
+  Feed
+  Gacha
+  Jar
+  Fishing
+  Balloon
+  Crane
+  Expand
+  SoupUpgrade
+  JuiceUpgrade
+  FryUpgrade
+  SpecialOrder
+  CaptureMission
+  Frog
+  Login
+  Miniroom
+  Equip
+  Snail
+  CatNewLook
+  ViewAds
+  NewTravelDestination
+  Costume_Upgrade
+  BasketBall
+  CaptureOnlyMission
+  UnitGift
+  KittyTravel
+  Butterfly
+  PresetSave
+  MyRoomSave
+  Telescope
+  AddWishlist
+  Adventure
+  Profile
+  FittingRoom
+  Observatory
+  BuyBgm
+  SettingBgm
+  CatPlay
+  AddFurniture
+  TouchKittyHouse
+  IncreaseHeartLevel
+  CatDeploy_Aquarium
+  Fishing_SpecialBait
+  Feed_Macaron
+  Buy_WanderingShop
+  Observatory_Kitty
+  ViewSurpriseShop
+  UseGem
+  ViewShowRoom
+  Buy_ButterflyShop
+  Capture_Landscape
+  Use_GoldTicket
+  Use_RecipeTicket
+  MagnetReward
+  ViewStorage
+  ChangeCatName_SelectedCat
+  ProfileNickname
+  ProfileIcon
+  ProfileFrame
+  ViewSouvenirShop
+  MagnetBoard
+  Equip_SelectedCat
+  Feed_SelectedCat
+  CatPlay_SelectedCat
+  HeartLevel_SelectedCat
+  DailyMissionAllClear
+  AllClear
+
+enum defRewardStatus (3 values):
+  NotStarted
+  CompletedNotClaimed
+  Claimed
+
+enum defSeasonMissionIndex (10 values):
+  Login
+  SellFood50
+  SellFood150
+  SellFood200
+  Miniroom
+  Equip
+  Snail
+  Fishing
+  Jar
+  EventAllClear
+
+enum defShopType (11 values):
+  Normal
+  Ticket
+  FreeAd
+  PeriodGoods
+  TimeExperience
+  CuriosItem
+  HolidayItem
+  HolidayItem_7day
+  HolidayShop
+  TowerMagazineShop
+  ShopPack
+
+enum defThemeInfo (12 values):
+  ShopIcon
+  ShopPrefab
+  MoneyName
+  FrogIconName
+  MoneyPoint
+  MoneyRewardType
+  CreatureIconName
+  Guest
+  GuestIndex
+  GuestShowRate
+  HiddenGuestIconName
+  FrogSpriteName
+
+enum defWXAdState (4 values):
+  Init
+  Loading
+  Idle
+  Error
+
+enum defWeatherType (4 values):
+  None
+  Windy
+  Rainy
+  Max
+
+enum defWebLink (6 values):
+  Observatory
+  Telescope
+  SurpriseShop
+  Gacha
+  MagicRecipe_iOS
+  MagicRecipe_AOS
+
+enum defWorkGachaOpenTreasure (3 values):
+  FREE
+  ADS
+  GEM
+
+enum eAdsContentType (2 values):
+  Jini
+  Frog
+
+enum eAquariumMenu (4 values):
+  None
+  Camera
+  ChangeTheme
+  FocusControl
+
+enum eAquariumTutorialFlag (6 values):
+  Tutorial_None
+  Tutorial_FishInven
+  Tutorial_DeployCat
+  Tutorial_ChangeTheme
+  Tutorial_Drag
+  Tutorial_Pinch
+
+enum eChopItemState (3 values):
+  Off
+  Fly
+  Slashed
+
+enum eCommandType (4 values):
+  None
+  MoveModeCommand
+  RoomEditModeCommand
+  ScreenshotStickerEditModeCommand
+
+enum eEnviSound (6 values):
+  None
+  ForestNight
+  SeaWave
+  HalloweenNight
+  LightRain
+  HalloweenLightning
+
+enum eFishingTutorialFlag (4 values):
+  Tutorial_None
+  Tutorial_CatchFish
+  Tutorial_FishInven
+  Tutorial_SpBait
+
+enum eFishingType (3 values):
+  Unknown
+  Normal
+  Special
+
+enum eGUILayer (6 values):
+  None
+  Fix1
+  Main1
+  Main2
+  Sub1
+  Sub2
+
+enum eGUISetID (395 values):
+  None
+  UnitInfo
+  Recipe
+  Build
+  EquipInven
+  Upgrade
+  Units
+  FishInven
+  Quest
+  FuctionInfo
+  HeartInfo
+  Popup_Item
+  Summon
+  SpecialOrder
+  UnitBuff
+  SkillInfo
+  BuffInfo
+  Frog
+  Tracking
+  UnitsEquip
+  OfflineGold
+  Collection
+  MiniPopUP
+  PurchaseConfirm
+  Notice
+  TicketAds
+  SelectBgm
+  Theme
+  QuickMenu
+  Buff_Bonus
+  ThemaGuestGuide
+  Fishing
+  Crane
+  Aquarium
+  FishPopUP
+  UnitGift
+  AquaInven
+  MiniPopUP_Sub2
+  UnitGoldBox
+  EventPlace
+  CollectGuest
+  MoreGame
+  Support
+  PlayGround
+  MoveMode
+  Observatory
+  Option
+  Mail
+  MailAds
+  FurnitureShop
+  FurnitureShopGuide
+  FurnitureShopCatalog
+  FurnitureShopSell
+  UnitStorage
+  PictureBook
+  OptionGraphicsGuide
+  MonthlyEvent
+  EventPass_Season
+  EventPass_Mission
+  ForestExpansion
+  StorageGuide
+  ChangeSelectCat
+  ProgressPopUp
+  EnterStorage
+  Storage
+  SummonKitty
+  PurchaseLink
+  EnterWishlist
+  Wishlist
+  WishlistGuide
+  Facility
+  Event_AttendanceReward
+  Event_ActiveReward
+  Event_Crane
+  BasketBall
+  ChangeForestSize
+  RemoveAds
+  SpecialShop
+  Observatory_Guide
+  Aquarium_Guide
+  Capture
+  Gacha
+  Shop
+  Guide
+  MailAni
+  CuriosShop
+  ShopAds
+  ButterflyShop
+  Kitty_Home
+  Select_TravelDest
+  Recommend_Reward
+  Emoticon_Reward
+  FurnitureList
+  iMessage_Banner
+  SurpriseShop
+  SurpriseShop_Guide
+  TraderReward
+  MusicPlayer
+  MusicShop
+  SouvenirShop
+  UnitDeploy
+  CatPlay
+  Telescope
+  Telescope_Guide
+  Telescope_FairytaleItemList
+  Telescope_SummonReward
+  TradeShopPreview
+  ShowSelectCat
+  MagnetBoard
+  MagnetInven
+  MagnetPopup
+  MagnetBoardGuide
+  NewDestination
+  TravelAlbum
+  TravelPhotoAgree
+  MiniPopup_Travel
+  TravelInfo
+  Preview
+  PreviewCat
+  UserProfile
+  UserProfilePrimaryImage
+  UserProfilePlayerTitle
+  UserProfileNickname
+  UserProfileIntroduction
+  CatTower_CatArrange
+  CatTower_EnterTower
+  CatTower_PropShop
+  CatTower_PropPurchase
+  CatTower_PropStorage
+  CatTower_ExpandTower
+  CatTower_VisitorLists
+  CatTower_LikeRank
+  LTV_PackagePopup
+  LTV_NodePopup
+  LTV_LowPricePopup
+  FittingRoom
+  FittingRoomFilter
+  FittingConfirm
+  UnitSwap
+  UnitSwapFilter
+  FittingRoomGuide
+  Collabo_Banner
+  UnitInfo_SaveRoomDataSelectSlot
+  UnitInfo_MyRoom
+  UnitInfo_ShowRoom
+  UnitInfo_PresetRoom_DetailView
+  UnitInfo_InputPopup
+  UnitInfo_FurnitureListPopup
+  UnitInfo_MyRoom_DetailView
+  UnitInfo_ShowRoom_DetailView
+  UnitInfo_TagListPopup
+  UnitInfo_Preset_GuidePopup
+  UnitInfo_RoomStorage
+  UnitInfo_RoomStorage_DetailView
+  UnitInfo_RoomStorage_ApplyView
+  UnitInfo_RoomStorage_NonFurnitureListView
+  ThemeShopGuide
+  ThemeMsg
+  HiddenNpc_Theme14
+  HiddenNpc_Theme15
+  ThemeShop
+  SurpriseShop_Immediate
+  SurpriseShop_Immediate_Info
+  SurpriseShop_Immediate_Arrive
+  Screenshot_ItemList
+  EventDailySeason
+  EventWelcome
+  ShopWelcome
+  EventWelcomeBooster
+  EventDailyDay
+  EventReturnMission
+  ReturnMissionGuide
+  EventWelcomeGuide
+  EventReturnMissionV2
+  MiniPopup_MissionGuide
+  EventWelcomeBoosterV2
+  EnterGuideBook
+  GuideBook
+  Coupon
+  Cheat
+  Quit
+  EventBeginner
+  SeasonEvent_Holloween
+  SeasonEvent_Xmas
+  SeasonEvent_NewYear
+  SeasonEvent_Valentine
+  SeasonEvent_Mission
+  SeasonEvent_Shop
+  SeasonEvent_Easter
+  SeasonEvent_Children
+  SeasonEvent_RouletteReward
+  SeasonEvent_DiceMap
+  SeasonEvent_CatGiftReward
+  SeasonEvent_Bingo
+  SeasonEvent_StepGacha
+  SeasonEvent_EventWork
+  SeasonEvent_ChapterMission
+  SeasonEvent_TravelDestination
+  SeasonEvent_Shop_Filter
+  SeasonEvent_BlockGame
+  Event_Extend
+  EventGuide_EventPass
+  SeasonEventGuide_Holloween
+  SeasonEventGuide_Valentine
+  EventGuide_MissionShop
+  SeasonEventGuide_Children
+  SeasonEventGuide_DiceMap
+  SeasonEventGuide_Easter
+  SeasonEventGuide_RouletteReward
+  EventGuide_MonthlyPass
+  EventGuide_CatGift
+  SeasonEventGuide_MissionShop
+  SeasonEventGuide_Bingo
+  SeasonEventGuide_StepGacha
+  SeasonEventGuide_EventWork
+  SeasonEventGuide_ChapterMission
+  SeasonEventGuide_TravelDestination
+  SeasonEventGuide_BlockGame
+  SeasonEvent_DiceBoardImageReward
+  SeasonEvent_DiceBoardImageRewardList
+  Enter_MiniGame
+  Guide_MiniGame
+  InGame_MiniGame_Seashore
+  InGame_MiniGame_Nightsky
+  InGame_MiniGame_Bicycleroad
+  InGame_MiniGame_Greenhouse
+  InGame_MiniGame_Cookinglab
+  InGame_MiniGame_Vegetable
+  InGame_MiniGame_Herbroom
+  InGame_MiniGame_Forest
+  InGame_MiniGame_Fishing
+  TopScore_MiniGame
+  Enter_SubGame
+  Guide_SubGame
+  CollectReward_SubGame
+  Ranking_SubGame
+  SubGame_InGame
+  SubGame_InGame_Butterfly
+  SubGame_InGame_Mole
+  BuildConfirm
+  LegalTermsAgreement
+  NoticeViewer
+  MailDetail
+  SoupPass
+  Guide_SoupPass
+  SoupPassGame
+  CloudGuide
+  LoginGuide
+  RecoveryAccount
+  RecoverySelect
+  RecoveryConfirm
+  DeleteAccount
+  OptionAdsTerm
+  PictureTest
+  ScrollTest
+  Age_Tip
+  NewSeasonEvent
+  NewSeasonEventShop
+  NewSeasonEventQuest
+  NewSeasonEventAds
+  NewEventDailySeason
+  PrivacyContract
+  BroadCast
+  WebView
+  ScreenShoting
+  LTV_Jar_PackagePopup
+  Artifact
+  NewSeasonEventPalaceDaily
+  NewSeasonEventPalaceStamp
+  ArtifactDetail
+  SeasonEvent_NewChapterMission
+  SeasonEvent_LuckyDraw
+  ArtifactBook
+  SeasonEventGuide_ChapterMissionNew
+  AccountMigration
+  ProbabilityView
+  GameCenter
+  CustomerService
+  NewSeasonEventGuidePalaceStamp
+  CustomPrivacyContract
+  SeasonEvent_LuckyDrawShow
+  SeasonEvent_LuckyDrawShowMsg
+  NewSeasonEventPalaceStampReward
+  WeixinInvitation
+  Fishpond
+  RewardPopup
+  FishPicture
+  FishUpgradePop
+  FishShop
+  FishBaitChose
+  FishPreview
+  FishRateUp
+  Magazine
+  MagazineInfo
+  MagazineFind
+  EventObservatory
+  EventObservatoryGuideView
+  CatChangeConfirm
+  ShopOptional
+  KittyFriendRateUp
+  CatRateUp
+  EventDailyReturn
+  ArtifactFlowerDetail
+  LTV_FirstPayShop
+  EventCardGame
+  EventCardGameOptional
+  EventCardGameTask
+  EventCardGameRecording
+  SeasonEventGuide_CardGame
+  EventCardSecondSelect
+  EquipOneKeyConfirm
+  TourTaskMain
+  TourTaskCat
+  TourTaskLevel
+  TourTaskBuySpirit
+  TourTaskCatSkillDesc
+  TourTaskCatSkill
+  TourTaskGuide
+  TourSouvenir
+  TourStoryDetail
+  TourSouvenirDetail
+  TourPass
+  TourPassGuide
+  TourTaskLevelDetail
+  TourLevelUpgrade
+  TourTaskCompleteOK
+  TourSouvenirRateUp
+  Cooking
+  Cooking_Guide
+  CookBook
+  CookDetail
+  CookChoice
+  HolidayShop
+  DesignDraw
+  DesignDrawInfo
+  QuickBuyFurniture
+  EventChristmas
+  NewEventDailyLogin
+  EventNewYear
+  SeasonEvent_Cxmas24
+  SeasonEventGuide_Cxmas24
+  Friend
+  PlayerInfo
+  ProxyPlayerInfo
+  GiftFriend
+  GiftResult
+  MiniPopUP_Simple
+  Medal
+  MedalItemDetail
+  Butterfly
+  ButterflyCountPopup
+  EventChapterInfoYear
+  EventChapterInfoYearGuide
+  MissionYear
+  MissionYearShop
+  GuideMissionYear
+  BlindBoxProbPreview
+  BlindBoxShop
+  BlindBoxRecord
+  GemBox
+  TTEvents
+  EventWishPool
+  EventWishPoolTask
+  EventWishPoolRecording
+  EventWishPoolGuide
+  TowerMagazine
+  TowerMagazineRewardPreview
+  TowerMagazineSubmit
+  TowerMagazineDetail
+  TowerMagazineShop
+  TowerMagazineReward
+  TowerMagazineGuide
+  New_EventPass
+  New_EventPass_Mission
+  EventGuide_NewEventPass
+  MagicWork
+  MagicWorkPlace
+  MagicWorkLevel
+  ExperienceShop
+  NativeInvitation
+  NativeInvitationGuide
+  ShopPackSell
+  TowerFloorSetting
+  LTV_NodePopupZq
+  PopInvitation
+  PopInvitationWishCardGame
+  PopInvitationChristmas
+  PopInvitationWishPool
+  PopInvitationTourTask
+  PopInvitationMissionYear
+  PopInvitationMontlyPass
+  PopInviation7Daygift
+  UnitBatching
+  TotalRecharge
+  HiddenNpc_Theme1007
+
+enum eGuideType (5 values):
+  None
+  LongPress
+  Upgrade
+  Tutorial_1
+  Tutorial_2
+
+enum eMandraType (3 values):
+  Normal
+  Bad
+  Escape
+
+enum eMiniGameInGameState (5 values):
+  None
+  GameReady
+  GameStart
+  GameEnd
+  GamePause
+
+enum eMiniGameResultType (4 values):
+  None
+  GameOver
+  Finish
+  Success
+
+enum eMiniGameRewardType (4 values):
+  None
+  SingleReward
+  SeasonReward
+  RecordReward
+
+enum eMiniGameType (10 values):
+  None
+  Seashore
+  NightSky
+  BicycleRoad
+  GreenHouse
+  CookingLab
+  VegetableGarden
+  HerbRoom
+  Forest
+  Fishing
+
+enum eMoveDir (2 values):
+  Right
+  Left
+
+enum eNpcRewardState (3 values):
+  none
+  ready
+  received
+
+enum eNpcRewardState (3 values):
+  none
+  ready
+  received
+
+enum eNpcType (3 values):
+  none
+  frog
+  snail
+
+enum eObservatoryMenuType (5 values):
+  Search_00_Random
+  Search_01_AnotherApper
+  Search_02_AnotherSkill
+  Search_03_ChangeSelectCat
+  Search_04_ChangeLimitCat
+
+enum ePetType (2 values):
+  Ground
+  Air
+
+enum ePhotoOutline_ConditionType (4 values):
+  None
+  Default
+  CatCount
+  Event
+
+enum ePhotoSticker_ConditionType (4 values):
+  None
+  Default
+  CatCount
+  Event
+
+enum ePopupType (39 values):
+  NONE
+  TOAST
+  CONFIRM
+  YESNO
+  ACTION
+  ADS
+  SHOWITEM
+  SHOWITEM2
+  SHOWITEM_MINI
+  YESNO2
+  YESNO_PRICE
+  TOAST_PRICE
+  PHOTO_AGREE
+  TOAST_MANUAL
+  TOAST_RESIZE
+  NOHAVE_WORK
+  CONFIRM_RESIZE
+  YESNO_TUTORIAL
+  YESNO_COUNT
+  YESNO_RESIZE
+  YESNO3
+  MAINTENANCE
+  GUIDE_TELESCOPE
+  STORE_LINK
+  ERROR_CONFIRM_RESIZE
+  ERROR_YESNO_RESIZE
+  ERROR_CONFIRM
+  FORCE_CONFIRM
+  FORCE_CONFIRM_ONLY_TOP
+  YESNO_PRIVACY_AUTHORIZE
+  YESNO_PRICE2
+  YESNO_DELAY_ASK
+  YESNO_PERMISSION_AUTHORIZE
+  VOUCHERS
+  YES
+  SHOW_COOKING
+  YESNO_CHECK_BOX
+  YESNO_CHECK_ICON
+  YESNO_COUNT_ZQ
+
+enum ePrimaryImageType (2 values):
+  Primary
+  Frame
+
+enum eQuickMenuGroup (5 values):
+  cat
+  mgr_forest
+  mini_game
+  shop
+  etc
+
+enum eResultCode (9 values):
+  Success
+  Error
+  Empty_Coupon
+  Already_Used_Coupon
+  Already_Rewarded_Coupon
+  NotExists_Coupon
+  Expire_Coupon
+  Empty_NeonMemberId
+  Invalid_NeonMemberId
+
+enum eReturnMissionShortCutErrorType (2 values):
+  None
+  ReturnMission
+
+enum eRoadObjectType (2 values):
+  Hurdle
+  Item
+
+enum eSFXSoundType (5 values):
+  Cook
+  Cat
+  Instant
+  Work
+  ETC
+
+enum eShopType (4 values):
+  SpecialLimit
+  Period
+  Item
+  PeriodLimit
+
+enum eShowAdsType (1 values):
+  Observatory_Kitty_AnotherAppearance
+
+enum eSortType (4 values):
+  Type
+  Grade
+  Heart
+  ID
+
+enum eSortType (4 values):
+  Type
+  Grade
+  Heart
+  ID
+
+enum eSoundType (4 values):
+  BGM
+  SFX
+  Environment
+  UI
+
+enum eSpaceObjectType (2 values):
+  Hurdle
+  Fuel
+
+enum eSubGameInGameState (5 values):
+  None
+  GameGuide
+  GameReady
+  GameStart
+  GameEnd
+
+enum eSubGameRewardType (3 values):
+  None
+  SingleReward
+  SeasonReward
+
+enum eSubGameType (3 values):
+  None
+  butterfly
+  mole
+
+enum eTelescopeState (5 values):
+  None
+  Openning
+  Opened
+  Getting
+  GetDone
+
+enum eThemeType (15 values):
+  Forest
+  Snow
+  Cherry
+  Beach_Standard
+  Halloween
+  Beach_Pink
+  Autumn
+  Cherry_Purple
+  Yellow_Autumn
+  Halloween2
+  Christmas
+  Green_Blossom
+  Coral
+  Jazz
+  HalloweenSpecial
+
+enum eTwinUI_Type (4 values):
+  Scale
+  Rotation
+  Position
+  Active
+
+enum eUIState (3 values):
+  None
+  Video
+  Picture
+
+enum eUnitPlacementResult (3 values):
+  None
+  Matching
+  NotMatching
+
+enum eUpgradeType (3 values):
+  max
+  lv1
+  lv10
+
+enum moveType (2 values):
+  Around
+  Orbits
+
+enum renderType (5 values):
+  None
+  Sprite
+  Mesh
+  Particle
+  SkinMesh
+
+enum CnS.BTState (3 values):
+  Success
+  Failure
+  Running
+
+enum CnS.NPCDebugMode (3 values):
+  None
+  Patrol
+  Hold
+
+enum CnS.NPCDebugState (8 values):
+  None
+  SelectingWaypoint
+  Moving
+  FacingDirection
+  Waiting
+  HoldPending
+  Holding
+  Idle
+
+enum CnS.PathAxisMask (4 values):
+  None
+  X
+  Y
+  Z
+
+enum CnS.PathPointType (2 values):
+  WayPoint
+  SpawnPoint
+
+enum CnS.ShowRoomTab (2 values):
+  RandomDaily
+  Recommend
+
+enum CnS.UIAnchorType (16 values):
+  StretchAll
+  TopLeft
+  TopCenter
+  TopRight
+  TopStretch
+  MiddleLeft
+  MiddleCenter
+  MiddleRight
+  MiddleStretch
+  BottomLeft
+  BottomCenter
+  BottomRight
+  BottomStretch
+  StretchLeft
+  StretchCenter
+  StretchRight
+
+enum CnS.eDateTimeParseOption (3 values):
+  Safety
+  ExactlyUtc
+  AssumeUtc
+
+enum CnS.eMapType (2 values):
+  Base
+  Sub01
+
+enum CnS.eNPCRotationMode (3 values):
+  MoveDirection
+  LookDirection
+  LookTarget
+
+enum CnS.eNpcPatrolMoveType (3 values):
+  Sequential
+  Random
+  PingPong
+
+enum CnS.ePathCoordinateSpace (2 values):
+  Local
+  World
+
+enum CnS.ePresetInputType (2 values):
+  CopyInput
+  LoadInput
+
+enum CnS.eRoomEditDataType (2 values):
+  Outline
+  Sticker
+
+enum CnS.eRoomStorageSlotState (3 values):
+  Empty
+  Normal
+  Lock
+
+enum CnS.eRoomStorageType (3 values):
+  PresetRoom
+  MyRoom
+  ShowRoom
+
+enum CnS.eSpawnConditionMode (2 values):
+  All
+  Any
+
+enum Engine.ASYNC_LOAD_STATE (4 values):
+  STATE_INIT
+  STATE_LOADING
+  STATE_LOADBUNDLEDONE
+  STATE_LOADED
+
+enum Engine.AdsResultStatus (4 values):
+  Start
+  Clicked
+  Closed
+  Rewarded
+
+enum Engine.ConnectStatus (8 values):
+  None
+  StartConnect
+  Connected
+  ConnectFail
+  Disconnect
+  Timeout
+  Receive
+  TryReconnect
+
+enum Engine.ConnectionState (5 values):
+  Idle
+  Connecting
+  Connected
+  Disconnect
+  Reconnect
+
+enum Engine.EN_LOAD_TYPE (6 values):
+  INIT
+  LOADING
+  LOADED
+  LOADERROR
+  LOADWAITCONTINUE
+  TERMINATION
+
+enum Engine.EN_TIMER_SOURCE (3 values):
+  NONE
+  ADS
+  COOK
+
+enum Engine.EVENT_PASS_REWARD_TYPE (2 values):
+  FREE
+  PREMIUM
+
+enum Engine.EVENT_PASS_TASK_TYPE (2 values):
+  NORMAL
+  ADS
+
+enum Engine.MODEL_LOAD_TYPE (8 values):
+  MODEL_LOAD_TYPE_NONE
+  MODEL_LOAD_TYPE_SCENE
+  MODEL_LOAD_TYPE_TEXTURE
+  MODEL_LOAD_TYPE_SPRITE
+  MODEL_LOAD_TYPE_NORMAL_PREFAB
+  MODEL_LOAD_TYPE_COMMON_PREFAB
+  MODEL_LOAD_TYPE_MATERIAL
+  MODEL_LOAD_TYPE_UI
+
+enum Engine.MedalReceivePath (2 values):
+  TaskAchievement
+  RewardItem
+
+enum Engine.MedalStatus (3 values):
+  NoHave
+  UnEquip
+  Equip
+
+enum Engine.MessageType (4 values):
+  MSG_REQUEST
+  MSG_NOTIFY
+  MSG_RESPONSE
+  MSG_PUSH
+
+enum Engine.PackageType (5 values):
+  PKG_HANDSHAKE
+  PKG_HANDSHAKE_ACK
+  PKG_HEARTBEAT
+  PKG_DATA
+  PKG_KICK
+
+enum Engine.PacketReliability (4 values):
+  UNRELIABLE
+  UNRELIABLE_SEQUENCED
+  RELIABLE
+  RELIABLE_ORDERED
+
+enum Engine.ProtocolState (4 values):
+  start
+  handshaking
+  working
+  closed
+
+enum Engine.ResponseCode (4 values):
+  Unknown
+  Success
+  Error
+  Send
+
+enum Engine.SHOW_TYPE (5 values):
+  NONE
+  LEFT_UP
+  RIGHT_UP
+  LEFT_DOWN
+  RIGHT_DOWN
+
+enum Engine.SOCKET_STATUS (4 values):
+  NONE
+  CONNECTING
+  CONNECTED
+  CLOSED
+
+enum Engine.SocketErrorType (18 values):
+  None
+  Connecting
+  Success
+  RemoteClose
+  ConnectionUnknow
+  ConnectionNotConnected
+  ConnectionAborted
+  ConnectionRefused
+  ConnectionReset
+  ConnectionNetworkUnreachable
+  ConnectionNetworkChanged
+  ConnectionAlreadyConnected
+  ConnectTimeout
+  SendTimeout
+  ReceriveTimeout
+  HeartBeatTimeout
+  ReceiveException
+  SocketException

@@ -1,0 +1,586 @@
+{
+  "so_files": [
+    {
+      "size": 51296,
+      "machine": 183,
+      "soname": "libFirebaseCppAnalytics.so",
+      "stripped": true,
+      "build_id": "",
+      "needed": [
+        "liblog.so",
+        "libFirebaseCppApp-13_8_0.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 84,
+      "sample_exports": [
+        "Firebase_Analytics_CSharp_Future_LongLong_SWIG_OnCompletion",
+        "Firebase_Analytics_CSharp_SetDefaultEventParameters",
+        "Firebase_Analytics_CSharp_IntIntMap_destroy_iterator",
+        "Firebase_Analytics_CSharp_SetDesktopDebugMode",
+        "Firebase_Analytics_CSharp_GetSessionId",
+        "_ZN8firebase8callback14CallbackValue1I27Future_LongLongCallbackDataED0Ev",
+        "_ZN8firebase10FutureBaseaSERKS0_",
+        "_Z18Future_LongLong_CBRKN8firebase6FutureIxEEPv",
+        "_ZNSt6__ndk127__tree_balance_after_insertIPNS_16__tree_node_baseIPvEEEEvT_S5_",
+        "Firebase_Analytics_CSharp_IntIntMap_getitem"
+      ],
+      "comment": "Android (7019983 based on r365631c3) clang version 9.0.9 (https://android.googlesource.com/toolchain/llvm-project a2a1e703c0edb03ba29944e529",
+      "name": "libFirebaseCppAnalytics.so"
+    },
+    {
+      "size": 4139608,
+      "machine": 183,
+      "soname": "libFirebaseCppApp-13_8_0.so",
+      "stripped": true,
+      "build_id": "",
+      "needed": [
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 10103,
+      "sample_exports": [
+        "_ZN8firebase9firestore7WrapperD0Ev",
+        "_ZN8firebase9app_check26DeviceCheckProviderFactory11GetInstanceEv",
+        "_ZNSt6__ndk16locale3allE",
+        "Firebase_Firestore_CSharp_FilterNotIn__SWIG_0",
+        "_ZNSt6__ndk112ctype_bynameIcED1Ev",
+        "Firebase_Firestore_CSharp_FilterNotIn__SWIG_1",
+        "_ZNSt6__ndk115__codecvt_utf16IDiLb1EED0Ev",
+        "_ZN8firebase18CppInstanceManagerINS_13installations13InstallationsEED0Ev",
+        "Firebase_Firestore_CSharp_SettingsProxy_is_persistence_enabled",
+        "_ZNSt6__ndk18numpunctIcED1Ev"
+      ],
+      "comment": "Android (7019983 based on r365631c3) clang version 9.0.9 (https://android.googlesource.com/toolchain/llvm-project a2a1e703c0edb03ba29944e529",
+      "name": "libFirebaseCppApp-13_8_0.so"
+    },
+    {
+      "size": 34912,
+      "machine": 183,
+      "soname": "libFirebaseCppCrashlytics.so",
+      "stripped": true,
+      "build_id": "",
+      "needed": [
+        "liblog.so",
+        "libFirebaseCppApp-13_8_0.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 61,
+      "sample_exports": [
+        "Firebase_Crashlytics_CSharp_StackFrames_RemoveRange",
+        "SWIGRegisterExceptionCallbacks_CrashlyticsInternal",
+        "Firebase_Crashlytics_CSharp_StackFrames_Insert",
+        "_ZNSt6__ndk16vectorIN8firebase11crashlytics5FrameENS_9allocatorIS3_EEE7reserveEm",
+        "Firebase_Crashlytics_CSharp_new_StackFrames__SWIG_0",
+        "Firebase_Crashlytics_CSharp_new_FirebaseCrashlyticsFrame",
+        "Firebase_Crashlytics_CSharp_FirebaseCrashlyticsFrame_symbol_get",
+        "Firebase_Crashlytics_CSharp_new_StackFrames__SWIG_1",
+        "_ZNSt6__ndk16vectorIN8firebase11crashlytics5FrameENS_9allocatorIS3_EEE21__push_back_slow_pathIRKS3_EEvOT_",
+        "Firebase_Crashlytics_CSharp_FirebaseCrashlyticsInternal_GetInstance__SWIG_0"
+      ],
+      "comment": "Android (7019983 based on r365631c3) clang version 9.0.9 (https://android.googlesource.com/toolchain/llvm-project a2a1e703c0edb03ba29944e529",
+      "name": "libFirebaseCppCrashlytics.so"
+    },
+    {
+      "size": 377400,
+      "machine": 183,
+      "soname": "",
+      "stripped": true,
+      "build_id": "1e82251666683341",
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 509,
+      "sample_exports": [
+        "cf1f55f4d0e7ff667d7f2d581f72d66e",
+        "burst.initialize.statics.444a077de582689b80065c15567a7b1a",
+        "89425a97f3f500fa810ad03f0c382542",
+        "UnityEngine.Rendering.InstanceDataSystemBurst+FreeInstances_000002A0$BurstDirectCall, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Invoke(Unity.Collections.NativeArray`1+ReadOnly[[UnityEngine.Rendering.InstanceHandle, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null instances, UnityEngine.Rendering.InstanceAllocators&, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null instanceAllocators, UnityEngine.Rendering.CPUInstanceData&, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null instanceData, UnityEngine.Rendering.CPUPerCameraInstanceData&, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null perCameraInstanceData, UnityEngine.Rendering.CPUSharedInstanceData&, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null sharedInstanceData, Unity.Collections.NativeParallelMultiHashMap`2[[System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089],[UnityEngine.Rendering.InstanceHandle, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null rendererGroupInstanceMultiHash) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_6de112328cbaa0b5be6961aae77f5ba1 from Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "burst.initialize.externals.43818c1b0c11124717e9257b630efd6f",
+        "UnityEngine.Rendering.CullingJob, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.CalculateLODVisibility(UnityEngine.Rendering.CullingJob*, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null this, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 instanceIndex, System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089 sharedInstanceIndex, UnityEngine.Rendering.InstanceFlags, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null instanceFlags) -> System.UInt32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_6de112328cbaa0b5be6961aae77f5ba1 from Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "UnityEngine.Rendering.GPUResidentDrawerBurst+FindUnsupportedRenderers_000000E9$BurstDirectCall, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null.Invoke(Unity.Collections.NativeArray`1[[UnityEngine.EntityId, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null unsupportedMaterials, Unity.Collections.NativeArray`1+ReadOnly[[UnityEngine.Rendering.SmallEntityIdArray, Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null materialIDArrays, Unity.Collections.NativeArray`1+ReadOnly[[UnityEngine.EntityId, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null rendererGroups, Unity.Collections.NativeList`1[[UnityEngine.EntityId, UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null]]&, Unity.Collections, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null unsupportedRenderers) -> System.Void, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089_6de112328cbaa0b5be6961aae77f5ba1 from Unity.RenderPipelines.GPUDriven.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null",
+        "burst.initialize.statics.64cd2249db1cd2827e4382c5f345d9c3",
+        "db6d8428411f96db68c6d896350dcfe8",
+        "burst.initialize.externals.b78f808503c8b5fe97a83e833bd5871d"
+      ],
+      "comment": "Linker: LLD 18.0.3 | Android (12470979, +pgo, -bolt, +lto, -mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/",
+      "name": "lib_burst_generated.so"
+    },
+    {
+      "size": 102256,
+      "machine": 183,
+      "soname": "libapminsighta.so",
+      "stripped": true,
+      "build_id": "e1173561eb3cf5b15b51",
+      "needed": [
+        "liblog.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "export_count": 1,
+      "sample_exports": [
+        "JNI_OnLoad"
+      ],
+      "comment": "Android (11349228, +pgo, +bolt, +lto, -mlgo, based on r487747e) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-projec",
+      "name": "libapminsighta.so"
+    },
+    {
+      "size": 124352,
+      "machine": 183,
+      "soname": "libapminsightb.so",
+      "stripped": true,
+      "build_id": "f6c18151abef35509322",
+      "needed": [
+        "liblog.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "export_count": 71,
+      "sample_exports": [
+        "CrcGenerateTable",
+        "LzmaDec_DecodeToDic",
+        "Crc64Calc",
+        "XzUnpacker_PrepareToRandomBlockDecoding",
+        "XzDecMt_Destroy",
+        "ARMT_Convert",
+        "LzmaDec_AllocateProbs",
+        "XzCheck_Init",
+        "XzCheck_Update",
+        "Crc64GenerateTable"
+      ],
+      "comment": "Android (11349228, +pgo, +bolt, +lto, -mlgo, based on r487747e) clang version 17.0.2 (https://android.googlesource.com/toolchain/llvm-projec",
+      "name": "libapminsightb.so"
+    },
+    {
+      "size": 843152,
+      "machine": 183,
+      "soname": "libapplovin-native-crash-reporter.so",
+      "stripped": true,
+      "build_id": "5780f2e9980bffd692d0",
+      "needed": [
+        "libandroid.so",
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 1994,
+      "sample_exports": [
+        "_ZTINSt6__ndk110moneypunctIcLb0EEE",
+        "_ZTSNSt6__ndk18numpunctIcEE",
+        "_ZTIPKDh",
+        "_ZTSPs",
+        "_ZNSt6__ndk117__assoc_sub_state16__on_zero_sharedEv",
+        "_ZTVNSt6__ndk110moneypunctIwLb0EEE",
+        "_ZTIPKDi",
+        "_ZTSPt",
+        "_ZNSt13runtime_errorC2EPKc",
+        "_ZNSt6__ndk114basic_iostreamIcNS_11char_traitsIcEEEC1EPNS_15basic_streambufIcS2_EE"
+      ],
+      "comment": "Linker: LLD 12.0.9 (/Volumes/Android/buildbot/src/android/llvm-r416183/out/llvm-project/lld c935d99d7cf2016289302412d708641d52d2f7ee) | Andr",
+      "name": "libapplovin-native-crash-reporter.so"
+    },
+    {
+      "size": 9000,
+      "machine": 183,
+      "soname": "libbuffer_pgl.so",
+      "stripped": true,
+      "build_id": "197328c3ea598c2ec416",
+      "needed": [
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 12,
+      "sample_exports": [
+        "Java_com_bykv_vk_openvk_preload_geckox_buffer_impl_MMapBuffer_nRelease",
+        "Java_com_bykv_vk_openvk_preload_geckox_buffer_impl_MemoryBuffer_nRead",
+        "_Z8readFulliPal",
+        "Java_com_bykv_vk_openvk_preload_geckox_buffer_impl_MMapBuffer_nFlush",
+        "Java_com_bykv_vk_openvk_preload_geckox_buffer_impl_MMapBuffer_nRead",
+        "Java_com_bykv_vk_openvk_preload_geckox_buffer_impl_MMapBuffer_nWrite",
+        "Java_com_bykv_vk_openvk_preload_geckox_buffer_impl_MReMapBuffer_nMReMap",
+        "Java_com_bykv_vk_openvk_preload_geckox_buffer_impl_MemoryBuffer_nRelease",
+        "Java_com_bykv_vk_openvk_preload_geckox_buffer_impl_MMapBuffer_nCreate",
+        "Java_com_bykv_vk_openvk_preload_geckox_buffer_impl_MemoryBuffer_nCreate"
+      ],
+      "comment": "Android (7155654, based on r399163b1) clang version 11.0.5 (https://android.googlesource.com/toolchain/llvm-project 87f1315dfbea7c137aa2e6d3",
+      "name": "libbuffer_pgl.so"
+    },
+    {
+      "size": 1292904,
+      "machine": 183,
+      "soname": "libc++_shared.so",
+      "stripped": true,
+      "build_id": "b04675a35ad96f8a9dca",
+      "needed": [
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "export_count": 2336,
+      "sample_exports": [
+        "_ZTIPe",
+        "_ZNSt6__ndk18to_charsEPcS0_eNS_12chars_formatE",
+        "_ZNSt6__ndk113basic_filebufIcNS_11char_traitsIcEEE5imbueERKNS_6localeE",
+        "_ZTINSt6__ndk120__time_get_c_storageIwEE",
+        "_ZTINSt6__ndk18time_putIwNS_19ostreambuf_iteratorIwNS_11char_traitsIwEEEEEE",
+        "_ZTIPf",
+        "_ZNSt6__ndk112placeholders2_5E",
+        "_ZNKSt6__ndk16locale9use_facetERNS0_2idE",
+        "_ZTTNSt6__ndk113basic_istreamIcNS_11char_traitsIcEEEE",
+        "_ZTIPg"
+      ],
+      "comment": "Android (11695104, +pgo, +bolt, +lto, +mlgo, based on r522817) clang version 18.0.1 (https://android.googlesource.com/toolchain/llvm-project",
+      "name": "libc++_shared.so"
+    },
+    {
+      "size": 864616,
+      "machine": 183,
+      "soname": "libcrashlytics-common.so",
+      "stripped": true,
+      "build_id": "9fcfe50436d33759b34c",
+      "needed": [
+        "liblog.so",
+        "libz.so",
+        "libdl.so",
+        "libc.so",
+        "libm.so"
+      ],
+      "export_count": 3,
+      "sample_exports": [
+        "CrashpadHandlerMain",
+        "install_signal_handler_linker",
+        "install_signal_handler_java"
+      ],
+      "comment": "Linker: LLD 18.0.3 | Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/",
+      "name": "libcrashlytics-common.so"
+    },
+    {
+      "size": 222056,
+      "machine": 183,
+      "soname": "libcrashlytics-handler.so",
+      "stripped": true,
+      "build_id": "69ddcfdf107218859277",
+      "needed": [
+        "liblog.so",
+        "libz.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "export_count": 2,
+      "sample_exports": [
+        "JNI_OnLoad",
+        "JNI_Init"
+      ],
+      "comment": "Linker: LLD 18.0.3 | Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/",
+      "name": "libcrashlytics-handler.so"
+    },
+    {
+      "size": 4744,
+      "machine": 183,
+      "soname": "",
+      "stripped": true,
+      "build_id": "a8bed1c6d879ca2a03a9",
+      "needed": [
+        "liblog.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "export_count": 0,
+      "sample_exports": [],
+      "comment": "Linker: LLD 18.0.3 | Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/",
+      "name": "libcrashlytics-trampoline.so"
+    },
+    {
+      "size": 231960,
+      "machine": 183,
+      "soname": "libcrashlytics.so",
+      "stripped": true,
+      "build_id": "e13b4e4b977b9cec393f",
+      "needed": [
+        "liblog.so",
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "export_count": 8,
+      "sample_exports": [
+        "JNI_OnLoad",
+        "external_api_initialize",
+        "external_api_set",
+        "external_api_log",
+        "external_api_set_user_id",
+        "CrashpadHandlerMain",
+        "JNI_Init",
+        "external_api_dispose"
+      ],
+      "comment": "Linker: LLD 18.0.3 | Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/",
+      "name": "libcrashlytics.so"
+    },
+    {
+      "size": 7112,
+      "machine": 183,
+      "soname": "libdatastore_shared_counter.so",
+      "stripped": true,
+      "build_id": "17db37bd6770ac00dd2d",
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 9,
+      "sample_exports": [
+        "_Z16ThrowIoExceptionP7_JNIEnvPKc",
+        "Java_androidx_datastore_core_NativeSharedCounter_nativeTruncateFile",
+        "_ZN9datastore27IncrementAndGetCounterValueEPNSt6__ndk16atomicIjEE",
+        "_ZN9datastore12TruncateFileEi",
+        "Java_androidx_datastore_core_NativeSharedCounter_nativeCreateSharedCounter",
+        "_ZN9datastore19CreateSharedCounterEiPPv",
+        "Java_androidx_datastore_core_NativeSharedCounter_nativeGetCounterValue",
+        "_ZN9datastore15GetCounterValueEPNSt6__ndk16atomicIjEE",
+        "Java_androidx_datastore_core_NativeSharedCounter_nativeIncrementAndGetCounterValue"
+      ],
+      "comment": "Linker: LLD 14.0.7 | Android (9352603, based on r450784d1) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c6",
+      "name": "libdatastore_shared_counter.so"
+    },
+    {
+      "size": 6312,
+      "machine": 183,
+      "soname": "libfile_lock_pgl.so",
+      "stripped": true,
+      "build_id": "d110cb6f3edbb540992a",
+      "needed": [
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 6,
+      "sample_exports": [
+        "Java_com_bykv_vk_openvk_preload_geckox_utils_FileLock_nGetFD",
+        "Java_com_bykv_vk_openvk_preload_geckox_utils_FileLock_nLockFile",
+        "Java_com_bykv_vk_openvk_preload_geckox_utils_FileLock_nLockFileSegment",
+        "Java_com_bykv_vk_openvk_preload_geckox_utils_FileLock_nRelease",
+        "Java_com_bykv_vk_openvk_preload_geckox_utils_FileLock_nTryLock",
+        "Java_com_bykv_vk_openvk_preload_geckox_utils_FileLock_nUnlockFile"
+      ],
+      "comment": "Android (7155654, based on r399163b1) clang version 11.0.5 (https://android.googlesource.com/toolchain/llvm-project 87f1315dfbea7c137aa2e6d3",
+      "name": "libfile_lock_pgl.so"
+    },
+    {
+      "size": 106146968,
+      "machine": 183,
+      "soname": "libil2cpp.so",
+      "stripped": true,
+      "build_id": "2c6be3cc6eb998d101a2",
+      "needed": [
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 2416,
+      "sample_exports": [
+        "il2cpp_string_intern",
+        "mono_class_get_checked",
+        "_ZNKSt6__ndk110error_code7messageEv",
+        "_ZNSt6__ndk113basic_istreamIwNS_11char_traitsIwEEErsERd",
+        "_ZNSt6__ndk113basic_ostreamIwNS_11char_traitsIwEEElsEf",
+        "_ZNSt6__ndk17codecvtIDsc9mbstate_tED1Ev",
+        "_ZNSt6__ndk18numpunctIcED1Ev",
+        "_ZNSt6__ndk16locale8messagesE",
+        "_ZTINSt6__ndk17codecvtIDic9mbstate_tEE",
+        "_ZTSPDs"
+      ],
+      "comment": "Linker: LLD 18.0.3 | Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/",
+      "name": "libil2cpp.so"
+    },
+    {
+      "size": 6696,
+      "machine": 183,
+      "soname": "libmain.so",
+      "stripped": true,
+      "build_id": "c5498ab8c791f1473a54",
+      "needed": [
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 1,
+      "sample_exports": [
+        "JNI_OnLoad"
+      ],
+      "comment": "Linker: LLD 18.0.3 | Android (12470979, +pgo, +bolt, +lto, +mlgo, based on r522817c) clang version 18.0.3 (https://android.googlesource.com/",
+      "name": "libmain.so"
+    },
+    {
+      "size": 317336,
+      "machine": 183,
+      "soname": "libnms.so",
+      "stripped": true,
+      "build_id": "e01be8b42332b5928b12",
+      "needed": [
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 1,
+      "sample_exports": [
+        "JNI_OnLoad"
+      ],
+      "comment": "Linker: LLD 14.0.7 | Android (9352603, based on r450784d1) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c6",
+      "name": "libnms.so"
+    },
+    {
+      "size": 68776,
+      "machine": 183,
+      "soname": "libpglarmor.so",
+      "stripped": true,
+      "build_id": "4f077535b1a4fa29682c",
+      "needed": [
+        "liblog.so",
+        "libz.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 1,
+      "sample_exports": [
+        "Java_com_bytedance_sdk_component_pglcrypt_PglCryptUtils_bc"
+      ],
+      "comment": "Linker: LLD 14.0.7 | Android (9352603, based on r450784d1) clang version 14.0.7 (https://android.googlesource.com/toolchain/llvm-project 4c6",
+      "name": "libpglarmor.so"
+    },
+    {
+      "size": 226400,
+      "machine": 183,
+      "soname": "libswappywrapper.so",
+      "stripped": true,
+      "build_id": "b324c28d7908ab2d4b1c",
+      "needed": [
+        "libandroid.so",
+        "liblog.so",
+        "libc++_shared.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 497,
+      "sample_exports": [
+        "_ZN6swappy11setAffinityEi",
+        "_ZN6swappy8SwappyGL9isEnabledEv",
+        "_ZN6swappy8SwappyVk19SetAutoPipelineModeEb",
+        "_ZN6swappy12SwappyVkBase20destroyVkSyncObjectsEv",
+        "_ZNSt6__ndk15dequeINS_4pairINS_6chrono10time_pointINS2_12steady_clockENS2_8durationIxNS_5ratioILl1ELl1000000000EEEEEEEN6swappy12SwappyCommon13FrameDurationEEENS_9allocatorISD_EEE19__add_back_capacityEv",
+        "_ZN6swappy20vkDestroyCommandPoolE",
+        "_ZN6swappy9to_stringEi",
+        "_ZN6swappy12SwappyCommon25setPreferredDisplayModeIdEi",
+        "_ZN6swappy17FrameStatisticsGL11enableStatsEb",
+        "_ZN6swappy12SwappyVkBaseD2Ev"
+      ],
+      "comment": "Linker: LLD 18.0.3 | Android (7714059, based on r416183c1) clang version 12.0.8 (https://android.googlesource.com/toolchain/llvm-project c93",
+      "name": "libswappywrapper.so"
+    },
+    {
+      "size": 440672,
+      "machine": 183,
+      "soname": "libtt_ugen_layout.so",
+      "stripped": true,
+      "build_id": "0b79305d4f4aecc6960a",
+      "needed": [
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 708,
+      "sample_exports": [
+        "_ZNK8facebook4yoga4Node16processFlexBasisEv",
+        "_ZN8facebook4yoga16SmallValueBufferILm4EE4pushEj",
+        "_ZNSt10bad_typeidD0Ev",
+        "_Znam",
+        "_ZNK8facebook4yoga4Node20getResolvedDimensionENS0_9DirectionENS0_9DimensionEff",
+        "YGNodeStyleSetAlignItems",
+        "YGNodeStyleGetFlexShrink",
+        "_ZTVSt10bad_typeid",
+        "_ZTSDn",
+        "__cxa_guard_acquire"
+      ],
+      "comment": "Linker: LLD 17.0.2 | Android (10552028, +pgo, +bolt, +lto, -mlgo, based on r487747d) clang version 17.0.2 (https://android.googlesource.com/",
+      "name": "libtt_ugen_layout.so"
+    },
+    {
+      "size": 23680928,
+      "machine": 183,
+      "soname": "libunity.so",
+      "stripped": true,
+      "build_id": "65794101abd5157a",
+      "needed": [
+        "libmain.so",
+        "libandroid.so",
+        "liblog.so",
+        "libz.so",
+        "libEGL.so",
+        "libmediandk.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 7,
+      "sample_exports": [
+        "JNI_OnLoad",
+        "JNI_OnUnload",
+        "UnitySendMessage",
+        "UnitySwappy_version",
+        "UnitySwappy_injectTracer",
+        "UnityInitialize",
+        "UnityShutdown"
+      ],
+      "comment": "",
+      "name": "libunity.so"
+    },
+    {
+      "size": 514424,
+      "machine": 183,
+      "soname": "libunitycoherencenative.so",
+      "stripped": true,
+      "build_id": "a1e5b073dc33114b4db0",
+      "needed": [
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "export_count": 13,
+      "sample_exports": [
+        "Java_com_unity3d_coherence_CoherenceBridge_getCommonAttributes",
+        "Java_com_unity3d_coherence_CoherenceBridge_getVersions",
+        "Java_com_unity3d_coherence_CoherenceBridge_vmInvokeMain",
+        "Java_com_unity3d_coherence_CoherenceBridge_vmDrop",
+        "unity_coherence_library_init",
+        "Java_com_unity3d_coherence_CoherenceBridge_vmCreate",
+        "Java_com_unity3d_coherence_CoherenceBridge_vmLastError",
+        "JNI_OnLoad",
+        "Java_com_unity3d_coherence_CoherenceBridge_init",
+        "Java_com_unity3d_coherence_CoherenceBridge_isInitialized"
+      ],
+      "comment": "Android (8490178, based on r450784d) clang version 14.0.6 (https://android.googlesource.com/toolchain/llvm-project 4c603efb0cca074e9238af8b4",
+      "name": "libunitycoherencenative.so"
+    }
+  ]
+}

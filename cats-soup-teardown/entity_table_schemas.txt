@@ -1,0 +1,194 @@
+Entity_Ability+Param (8 cols): index, category, description, type, subIndex, initValue, maxLv, eventType
+Entity_AcceType+Param (4 cols): index, hideAcce, 메모, unableType
+Entity_AdsFactor+Param (2 cols): index, value
+Entity_AdsList+Param (5 cols): id, placeId, value, value2, pathways
+Entity_App_Achievement+Param (6 cols): index, name, value, valueType, type_aos, type_ios
+Entity_Artifact+Param (9 cols): id, name, eventId, area, resName, artifactName, artifactInfo, toolNum, repairTime
+Entity_ArtifactReward+Param (6 cols): id, eventId, repairNum, rewardType, rewardValue, resName
+Entity_AvatarFrame+Param (4 cols): index, name, resName, effect
+Entity_AvatarIcon+Param (3 cols): index, name, resName
+Entity_BGM+Param (8 cols): index, resName, cost, costType, eventType, howAquire, priority, length
+Entity_Ball+Param (6 cols): index, resName, probability, rewardType, rewardValue, eventType
+Entity_BalloonSkin+Param (14 cols): index, name, resName, howAquire, howAquire_Value, exposePeriod, exposePeriod_Event, exposePeriod_Package, exposePeriod_Begin, exposePeriod_End, uiQuickOpen, displayPriority, itemTag, addEvent
+Entity_BasketBall+Param (4 cols): index, score, rewardType, rewardValue
+Entity_BlindBox+Param (6 cols): index, group, rewardType, rewardValue, enableCount, odds
+Entity_BlindBoxExchange+Param (6 cols): index, islimit, enableCount, requireValue, rewardType, rewardValue
+Entity_BlockGroup+Param (79 cols): index, groupNumber, level, target1Block, reward1Type, reward1Value, target2Block, reward2Type, reward2Value, target3Block, reward3Type, reward3Value, target4Block, reward4Type, reward4Value, target5Block, reward5Type, reward5Value, target6Block, reward6Type, reward6Value, target7Block, reward7Type, reward7Value, target8Block, reward8Type, reward8Value, target9Block, reward9Type, reward9Value, target10Block, reward10Type, reward10Value, target11Block, reward11Type, reward11Value, target12Block, reward12Type, reward12Value, target13Block, reward13Type, reward13Value, target14Block, reward14Type, reward14Value, target15Block, reward15Type, reward15Value, target16Block, reward16Type, reward16Value, target17Block, reward17Type, reward17Value, target18Block, reward18Type, reward18Value, target19Block, reward19Type, reward19Value, target20Block, reward20Type, reward20Value, target21Block, reward21Type, reward21Value, target22Block, reward22Type, reward22Value, target23Block, reward23Type, reward23Value, target24Block, reward24Type, reward24Value, target25Block, reward25Type, reward25Value, slotInfos
+Entity_BlockGroup+Param+SlotInfo (6 cols): index, level, num, targetBlock, rewardType, rewardValue
+Entity_BlockReward+Param (6 cols): index, name, season, level, rewardType, rewardValue
+Entity_CatGift+Param (8 cols): index, resName, probability, rewardType, rewardValue, isLimited, dataIndex, season
+Entity_CatType+Param (31 cols): index, resName, fatFactor, earSizeX, earSizeY, earSizeZ, headSize, neckSize, cheekSize, eyeColor, skill, type, tail, tailLength, tailWidth, tailHeight, eventType, alphaFactor, glowColor, glowFactor, rimColor, rimFactor, tourSkill, taste, isKitty, isFirst, toy, _glowColorHash, _glowColor, _rimColorHash, _rimColor
+Entity_ChannelMapping+Param (4 cols): id, parentID, channelName, magicRecipeUrl
+Entity_ChapterInfo+Param (9 cols): index, name, season, chapter, resName, catType, chapterNameKey, chapterRewardKey, unlockPrice
+Entity_ChapterInfoYear+Param (8 cols): id, name, chapter, resName, catType, chapterNameKey, rewardType, rewardValue
+Entity_ChapterMission+Param (9 cols): index, name, season, chapter, missiontype, langtype, rewardType, rewardValue, maxValue
+Entity_ChapterMissionYear+Param (7 cols): id, name, chapter, missiontype, rewardType, rewardValue, maxValue
+Entity_CleanReward+Param (4 cols): index, rewardType, rewardValue, probability
+Entity_CodeMsg+Param (2 cols): id, name
+Entity_Collection+Param (7 cols): index, resName, type, value, subindex, ability, abilityLv
+Entity_Compensation+Param (4 cols): index, rewardType, rewardValue, subIndex
+Entity_CookBook+Param (6 cols): index, cookType, rewardType, rewardValue, special, resName
+Entity_CookMenu+Param (4 cols): index, fish, spice, random
+Entity_CookRandom+Param (4 cols): index, group, food, probability
+Entity_CookSpice+Param (3 cols): index, resName, type
+Entity_CookType+Param (8 cols): index, type, rarity, taste, skillValue, heartValue, resName, special
+Entity_DailyPlayPoint+Param (4 cols): index, playTime, rewardType, rewardValue
+Entity_DailyReward+Param (5 cols): index, resName, probability, rewardType, rewardValue
+Entity_DiceBoard+Param (6 cols): index, name, season, type, rewardType, rewardValue
+Entity_DouyinQuest+Param (6 cols): index, name, desc, type, value, rewards
+Entity_ElephantShop+Param (10 cols): index, name, pool, category, isNew, rewardType, rewardValue, costType, costValue, weight
+Entity_ElephantShopSlotAdd+Param (3 cols): index, costType, addPrice
+Entity_Equip+Param (14 cols): index, type, resName, ability, hideEar, hideAcce, eventType, travel_snackType, itemTag, hideTail, fitting_room_show_owned, fitting_room_filter_type1, fitting_room_filter_type2, addEvent
+Entity_EquipSet+Param (4 cols): index, name, slot, set
+Entity_EquipUp+Param (3 cols): id, lv, exp
+Entity_Equip_Featured+Param (8 cols): index, cat_type, head, body, acc1, acc2, friend1, friend2
+Entity_EventBeginner+Param (11 cols): index, season, needUnitCount, requireValue, rewardType, rewardValue, rewardTypeP1, rewardValueP1, rewardTypeP2, rewardValueP2, isAd
+Entity_EventCardGame+Param (8 cols): index, pool, type, rewardType, rewardValue, limit, isNew, probability
+Entity_EventCardGameMission+Param (5 cols): index, name, type, pool, requireValue
+Entity_EventDaily_Day+Param (10 cols): index, group, needUnitCount, requireValue, rewardType, rewardValue, rewardTypeP1, rewardValueP1, rewardTypeP2, rewardValueP2
+Entity_EventDaily_Season+Param (10 cols): index, season, needUnitCount, requireValue, rewardType, rewardValue, rewardTypeP1, rewardValueP1, rewardTypeP2, rewardValueP2
+Entity_EventObservatory+Param (5 cols): index, requireValue, rewardType, rewardValue, season
+Entity_EventPassMission+Param (8 cols): index, name, season, type, rewardPoint, rewardType, rewardValue, maxValue
+Entity_EventPlace+Param (6 cols): index, resName, baseTile, ability, itemTag, addEvent
+Entity_EventSeasonPass+Param (9 cols): index, season, unlockValue, costType, costValue, rewardType, rewardValue, rewardTypeP, rewardValueP
+Entity_EventTwoFesMission+Param (9 cols): index, eventType, unlock, name, type, requireValue, rewardType, rewardValue, resName
+Entity_EventWelcome+Param (10 cols): index, season, needUnitCount, requireValue, rewardType, rewardValue, rewardTypeP1, rewardValueP1, rewardTypeP2, rewardValueP2
+Entity_EventWishPool+Param (5 cols): index, rewardType, rewardValue, isNew, probability
+Entity_EventWishPoolMission+Param (5 cols): index, name, type, pool, requireValue
+Entity_EventWork+Param (8 cols): index, resName, workIndex, season, level, requireValue, costType, costValue
+Entity_Event_Group+Param (11 cols): index, group, type, startDay, midtermDay, endDay, isActive, eventPush, freeCount, adsCount, maxCurrency
+Entity_ExRewards+Param (6 cols): index, conditionType, param, rewardType, rewardValue, subIndex
+Entity_Fish+Param (15 cols): index, type, probability, heartValue, grade, size, group, rewardType, rewardValue, exp, rarity, firstReward, review, show, move
+Entity_FishPond+Param (10 cols): index, name, level, exp, levelpoint1, levelreward1, levelpoint2, levelreward2, levelpoint3, levelreward3
+Entity_FishRandom+Param (4 cols): index, fishpond, fish, probability
+Entity_FishShop+Param (4 cols): index, requireValue, rewardType, rewardValue
+Entity_Food+Param (8 cols): index, type, resName, grade, cost, price, costDigit, workIndex
+Entity_Furniture+Param (14 cols): index, theme, resName, type, onTable, eventType, subType, cost, itemTag, layerType, previewY, room_base_wall, room_base_floor, addEvent
+Entity_GMList+Param (3 cols): severID, gmopen, userID
+Entity_GatchaTable+Param (8 cols): index, name, season, type, level, rewardType, rewardValue, enableCount
+Entity_GraphicsQuality+Param (4 cols): id, value, cpu_name, score
+Entity_Guest+Param (8 cols): index, resName, targetLevel, eventType, collectType, collectValue, itemTag, addEvent
+Entity_IllegalWord+Param (1 cols): word
+Entity_Illustrated+Param (8 cols): index, group, icon, name, desc, picture, type, items
+Entity_IllustratedGroup+Param (9 cols): index, name, desc, picture, rewards_desc, neednum1, rewards1, neednum2, rewards2
+Entity_Init+Param (3 cols): index, value, value2
+Entity_InstantEvent+Param (9 cols): index, shopIndex, name, resName, uiIndex, otherValue, startDay, endDay, isActive
+Entity_Invitation+Param (3 cols): id, requireValue, reward
+Entity_Item+Param (6 cols): index, name, resName, type, itemValue, price
+Entity_ItemTag+Param (7 cols): index, tag1, labelcolor1, tag2, labelcolor2, etc1, etc2
+Entity_ItemTransform+Param (3 cols): rewardType, rewardValue, subIndex
+Entity_LFactor+Param (2 cols): index, value
+Entity_Lamp+Param (6 cols): index, resName, cost, costType, itemTag, addEvent
+Entity_LikeReward+Param (4 cols): index, requireValue, rewardType, rewardValue
+Entity_Lottery+Param (4 cols): id, season, level, num
+Entity_MagazineTime+Param (5 cols): index, startDay, endDay, coverPic1, coverPic2
+Entity_MagicWork+Param (11 cols): index, resName, workIndex, season, name, level, requireValue, costType, costValue, startDay, endDay
+Entity_Magnet+Param (9 cols): index, resName, displayName, type, region, travelDestination_id, sell, probability, name
+Entity_MagnetBoard+Param (4 cols): index, resName, cost, costType
+Entity_MainTask+Param (9 cols): index, name, type, taskValue1, taskValue2, rewardPackage, guideType, guideID, nextTask
+Entity_MapSize_Main+Param (5 cols): index, rewardGold, rewardGoldDigit, rewardType, rewardValue
+Entity_Medal+Param (5 cols): index, name, resName, unlockType, unlockNum
+Entity_MiniGame+Param (6 cols): index, name, gameType, resType, startDay, endDay
+Entity_MiniGameReward+Param (9 cols): index, rewardGroup, name, needCount, actionType, requireValue, rewardType, rewardValue, _actionType
+Entity_Mission+Param (6 cols): index, type, rewardType, rewardValue, maxValue, displayorder
+Entity_MissionYear+Param (5 cols): index, name, type, rewardScore, maxValue
+Entity_MonthlyTime+Param (5 cols): index, month, season, startDay, endDay
+Entity_Montly28Rewards+Param (7 cols): index, month, season, costType, costValue, rewardType, rewardValue
+Entity_MontlyPass+Param (9 cols): index, month, season, costType, costValue, rewardType, rewardValue, rewardTypeP, rewardValueP
+Entity_NewContents+Param (5 cols): index, type, param, icon, stringKey
+Entity_NewEventPassMission+Param (5 cols): index, name, type, rewardPoint, maxValue
+Entity_NewEventSeasonPass+Param (9 cols): index, season, unlockValue, costType, costValue, rewardType, rewardValue, rewardTypeP, rewardValueP
+Entity_New_ChapterInfo+Param (10 cols): id, eventId, chapter, resName, catType, chapterNameKey, rewardType, rewardValue, unlockType, unlockValue
+Entity_New_ChapterMission+Param (7 cols): id, eventId, chapter, missiontype, rewardType, rewardValue, maxValue
+Entity_New_DailyAds+Param (4 cols): id, eventId, adsCount, rewardValue
+Entity_New_DailyLogin+Param (9 cols): id, round, rewardType, rewardValue, rewardTypeP1, rewardValueP1, rewardTypeP2, rewardValueP2, requireValue
+Entity_New_DailyQuest+Param (8 cols): id, eventId, name, type, rewardType, rewardValue, subIndex, questValue
+Entity_New_DailySeason+Param (10 cols): id, eventId, requireValue, rewardType, rewardValue, rewardTypeP1, rewardValueP1, rewardTypeP2, rewardValueP2, pic
+Entity_New_EventDailyLogin+Param (7 cols): index, rewardType, rewardValue, rewardTypeP1, rewardValueP1, rewardTypeP2, rewardValueP2
+Entity_New_EventList+Param (7 cols): id, type, eventName, info1, info2, banner, eventUi
+Entity_New_Exchange+Param (8 cols): id, eventId, enableCount, requireValue, rewardType, rewardValue, subIndex, limit
+Entity_New_SeasonList+Param (18 cols): id, name, timeType, param1, param2, eventId, seasonIcon, eventCoinIcon, snailReward, expireItem, repairToolNum, repairToolPic, lotteryStart, lotteryEnd, alternateNum, replaceChance, eventPush, startDay
+Entity_Notice_Group+Param (5 cols): group, name, pages, icon_image, dont_show_again
+Entity_Notice_Page+Param (15 cols): index, name, type, title_text, body_text, main_image, external_link_site, external_link_text, tag, linkButton_Dest1, linkButton_Text1, linkButton_Dest2, linkButton_Text2, rewardType, rewardValue
+Entity_Package+Param (6 cols): index, name, rewardType, rewardValue, period, subIndex
+Entity_PetCatReward+Param (4 cols): index, rewardType, rewardValue, probability
+Entity_PhotoOutline+Param (6 cols): index, name, image, conditionType, value, conditionDesc
+Entity_PhotoSticker+Param (8 cols): index, name, image, conditionType, value, conditionDesc, horizontally, placeLimit
+Entity_PictureBook+Param (6 cols): index, type, limitValue, textIndex, rewardType, rewardValue
+Entity_PictureInfo+Param (7 cols): index, pose, zoom, pos, petsite, petminpos, petmaxpos
+Entity_PlaceId+Param (5 cols): id, name, category, subclass, parameter
+Entity_PlatformQuest+Param (6 cols): index, platform, desc, type, value, rewards
+Entity_PlayPoint+Param (6 cols): index, grade, costType, cost, rewardType, rewardValue
+Entity_PlayerTitle+Param (5 cols): index, titleName, conditionDesc, conditionType, value
+Entity_Popup+Param (6 cols): index, resName, popUpType, subIndex, startTime, endTime
+Entity_PrimaryImage+Param (7 cols): index, type, image, name, conditionDesc, conditionType, value
+Entity_PrimaryOutline+Param (6 cols): index, name, image, conditionType, value, conditionDesc
+Entity_PushEvent+Param (6 cols): index, rewardType, rewardValue, startTime, endTime, dayIndex
+Entity_Quest+Param (9 cols): index, type, maxValue, addFactor, subFactor, rewardType, rewardValue, maxLv, rewardValues
+Entity_Questionnaire+Param (12 cols): index, qid, path, requirements, sort, rewardType, rewardValue, subIndex, serverId, placeId, startTime, endTime
+Entity_Recommend+Param (7 cols): index, season, rewardType1, rewardValue1, rewardType2, rewardValue2, items
+Entity_Recommend02+Param (41 cols): index, season, rewardType1, rewardValue1, rewardType2, rewardValue2, resultType1, resultValue1, resultType2, resultValue2, resultType3, resultValue3, link_01, link_02, link_03, link_icon_1, link_icon_2, link_icon_3, link_namekey_1, link_namekey_2, link_namekey_3, link_01_JP, link_02_JP, link_03_JP, link_icon_1_JP, link_icon_2_JP, link_icon_3_JP, link_namekey_1_JP, link_namekey_2_JP, link_namekey_3_JP, link_01_KR, link_02_KR, link_03_KR, link_icon_1_KR, link_icon_2_KR, link_icon_3_KR, link_namekey_1_KR, link_namekey_2_KR, link_namekey_3_KR, shareRewardInfos, resultRewardInfos
+Entity_Reservation+Param (10 cols): index, path, needCatNum, rewardType, rewardValue, subIndex, serverId, platform, startTime, endTime
+Entity_ReturnDailyLogin+Param (7 cols): index, rewardType1, rewardValue1, rewardType2, rewardValue2, rewardType3, rewardValue3
+Entity_ReturnMission+Param (19 cols): index, name, activeDay, missionCatergory, missionType, missionValue, rewardType, rewardValue, returnVersion, descriptionPopup, descriptionPopupTitle, descriptionPopupDesc, descriptionPopupIcon, shortcut, param, gossip_before01, gossip_after01, gossip_after02, gossip_after03
+Entity_Sample+Param (9 cols): index, name, nation, catType, head, body, acce, bg, anim
+Entity_Sample_bk+Param (6 cols): index, name, head, body, acce, pet
+Entity_ScoreYear+Param (5 cols): index, requireScore, rewardType, rewardValue, eventType
+Entity_SeasonEvent+Param (14 cols): index, season, name, actionType, enableCount, requireValue, rewardType, rewardValue, subIndex, costType, costValue, shopType, sort_order, new_product
+Entity_SeasonMission+Param (7 cols): index, name, season, type, rewardType, rewardValue, maxValue
+Entity_SeasonSubGame+Param (6 cols): index, name, gameType, titleImage, startDay, endDay
+Entity_SeasonSubGameCollect+Param (10 cols): index, name, rewardGroup, collect1, collect2, collect3, rewardType, rewardValue, spawnProbability, collections
+Entity_SeasonSubGameReward+Param (8 cols): index, name, rewardGroup, needCount, actionType, requireValue, rewardType, rewardValue
+Entity_SeasonTime+Param (15 cols): index, resName, type, startDay, midtermDay, endDay, isActive, eventPush, freeCount, adsCount, maxCurrency, snailImageIndex, eventDaily, eventShop, _resName
+Entity_ServerInfo+Param (12 cols): serverID, serverName, placeId, placeName, parameter, gmOpen, gmAccountID, whiteListAccountID, whiteListIP, openTime, broadcastUrl, servergmid
+Entity_SharePath+Param (9 cols): index, path, picId, picaddress, smallIcon, shareType, channelWays, channelPath, isPic
+Entity_Shop+Param (27 cols): index, name, resName, cost, slotIndex, costType, shopType, rewardType, rewardIndex, productID, duration, bonus, subIndex, startDay, endDay, needWork, eventType, vipPoint, specialEffect, withdrawal, purchaseLimit, bannerIndex, shopIndex, auditing, itemTag, _priority, _lstShopIndex
+Entity_ShopAds+Param (7 cols): index, name, equipegory, requireValue, rewardType, rewardValue, slotIndex
+Entity_ShopSYOrder+Param (2 cols): product_id, shop_index
+Entity_ShopSouvenir+Param (7 cols): index, name, type, requireValue, rewardType, rewardValue, slotIndex
+Entity_ShopYear+Param (6 cols): index, enableCount, requireValue, rewardType, rewardValue, eventType
+Entity_SignSkin+Param (12 cols): index, name, resName, howAquire, howAquire_Value, exposePeriod, exposePeriod_Event, exposePeriod_Package, exposePeriod_Begin, exposePeriod_End, uiQuickOpen, displayPriority
+Entity_SlotTable+Param (6 cols): index, name, season, level, rewardType, rewardValue
+Entity_SoupPassInit+Param (2 cols): index, value
+Entity_SoupPassMinigame+Param (3 cols): index, name, resName
+Entity_SoupPassReward+Param (11 cols): index, month, season, pointType, pointValue, costType, costValue, rewardType, rewardValue, rewardTypeP, rewardValueP
+Entity_SouvenirPackage+Param (4 cols): id, packageID, souvenirID, souvenirOdds
+Entity_StampCollect+Param (6 cols): id, name, eventId, missionType, missionParam1, missionParam2
+Entity_StepGacha+Param (8 cols): index, name, season, type, level, rewardType, rewardValue, enableCount
+Entity_Storage_item+Param (7 cols): index, itemtype, name, displayAtZero, linkButtonDest, linkButtonText, text
+Entity_StringForbidden+Param (10 cols): StringKey, StringKey_KR, StringKey_JP, StringKey_EN, StringKey_TW, StringKey_CH, StringKey_GE, StringKey_PO, StringKey_SP, StringKey_FR
+Entity_Subscribe+Param (10 cols): index, open, sendType, sendName, sendParams, template_id, douyin_tp, thing1, thing2, thing3
+Entity_SurpriseStoreSlotAdd+Param (3 cols): index, costType, addPrice
+Entity_Telescope+Param (8 cols): index, name, type, isSpecialItem, rewardType, rewardValue, season, quarter
+Entity_TelescopeProbability+Param (4 cols): index, haveSpecialItem, type, probability
+Entity_TelescopeSeason+Param (6 cols): index, season, startDay, seasonEndDay, quarter1EndDay, quarter2EndDay
+Entity_Theme+Param (16 cols): index, name, resName, cost, costType, eventType, height, grassFactor, edgeGrassWidth, base_matIndex, back_matIndex, effectWind, effectFoot, effectFootRain, theme_type, addEvent
+Entity_ThemeAqua+Param (6 cols): index, resName, cost, costType, eventType, name
+Entity_ThemeDecorate+Param (10 cols): index, theme, mapSize, x, y, diffx, diffy, res, resMask, _maskArea
+Entity_ThemeHiddenNpc+Param (11 cols): index, theme_type, question_title, question_correct, question_wrong1, question_wrong2, correct_rewardType, correct_rewardValue, wrong_rewardType, wrong_rewardValue, question_type
+Entity_ThemeMagnet+Param (5 cols): index, resName, cost, costType, eventType
+Entity_ThemeShop+Param (7 cols): index, theme_type, isLimit, requireValue, rewardType, rewardValue, enableCount
+Entity_ThemeSpecial+Param (22 cols): index, theme_type, goodsRewardType, goodsKey, goodsName, npcIconName, npcName, tableName, jarName, jiniBodyName, jiniHandName, frogIconName, frogName, specailMissionName, hiddenguestIconName, hiddenguestName, hiddenguestsetName, shopIconName, shopName, guestName, guestIndex, guestShowRate
+Entity_TimerSkin+Param (17 cols): index, name, resName, howAquire, howAquire_Value, exposePeriod, exposePeriod_Event, exposePeriod_Package, exposePeriod_Begin, exposePeriod_End, uiQuickOpen, displayPriority, posDiffX, posDiffY, posDiffZ, itemTag, addEvent
+Entity_ToolReceive+Param (5 cols): id, rewardType, rewardValue, startTime, endTime
+Entity_TotalRecharge+Param (3 cols): index, needPoint, rewardPackage
+Entity_TourDrop+Param (8 cols): index, group, score, rewardType, value, minNum, maxNum, odds
+Entity_TourLV+Param (6 cols): index, lv, addAttr, desc, resName, attribute_desc
+Entity_TourPass+Param (7 cols): index, season, unlockValue, rewardType, rewardValue, rewardTypeP1, rewardValueP1
+Entity_TourPassTime+Param (7 cols): season, startDay, endDay, activeTime, story, rewards, ltActiveTime
+Entity_TourSouvenir+Param (6 cols): index, resName, type, season, isActive, ability
+Entity_TourStory+Param (11 cols): index, seasonID, souvenirID, storyTitle, storyName, storyDesc, storyPic, weather, isActive, storyDay, rewards
+Entity_TourTask+Param (18 cols): index, name, skillType, catType, completeTime, odds, lvMin, lvMax, goldDrop, foodDrop, souvenirDrop1, souvenirDrop2, souvenirDrop3, exrewards, resName, seasonActive, isActive, _ltReward
+Entity_TowerInfo+Param (18 cols): index, name, type, targetlayer, maxLevel, levelValue_0, costType_1, costValue_1, levelValue_1, costType_2, costValue_2, levelValue_2, costType_3, costValue_3, levelValue_3, _costTypes, _costValues, _levelValues
+Entity_TowerMagazine+Param (9 cols): index, submitStart, submitEnd, siftEnd, voteEnd, seasonEnd, namePic, picAddress, recommendTowerProp
+Entity_TowerMagazineReward+Param (5 cols): index, type, season, needNum, rewards
+Entity_TowerMagazineShop+Param (8 cols): index, page, startTime, endTime, rewardType, rewardValue, costType, costValue
+Entity_TowerProp+Param (27 cols): index, resName, theme, name, type, detailsType, x, y, z, reversal, maxStorage, actionType, clips, sticktoWallFloor, shopScale, shopPositionX, shopPositionY, shopPositionZ, costType, cost, eventType, navSupport, discountStartTime, discountEndTime, discountPrice, itemTag, addEvent
+Entity_TravelDestination+Param (15 cols): index, resName, displayName, type, colorHash, unlockprice, eventseason, eventIndex, pictureInfos, movie, img, msg, show, _lightColorHash, _lightColor
+Entity_TravelItem+Param (7 cols): index, resName, type, itemValue, price, startDay, endDay
+Entity_TravelPictureInfo+Param (13 cols): index, pose, zoom, pos, petsite, petminpos, petmaxpos, _p_Pos, InitPos, pet_MinPos, pet_MaxPos, _petPos_Default, _petPos_Diff
+Entity_UnitHeart+Param (10 cols): index, exp, level, materialUp, energyUp, priceUp, criticalUp, tokenUp, butterflyUp, magnetUp
+Entity_WebLink+Param (4 cols): index, KR, JP, Etc
+Entity_WishList+Param (6 cols): index, 메모, resName, icon, eventString, addYear
+Entity_Work+Param (28 cols): index, completeTime, needUnit, type, maxValue, cost, costDigit, costGem, workAnim, reloadAnim, riding, dailyCount, baseTile, eventType, needWork, hasSound, hasLamp, existWorkSkins, existSignSkins, existTimerSkins, hidebutterfly, priority, itemTag, soundKey, addEvent, _existWorkSkins, _existSignSkins, _existTimerSkins
+Entity_WorkSkin+Param (15 cols): index, resName, howAquire, howAquire_Value, exposePeriod, exposePeriod_Event, exposePeriod_Package, exposePeriod_Begin, exposePeriod_End, uiQuickOpen, displayPriority, is_Open, baseTile, itemTag, addEvent

@@ -1,0 +1,192 @@
+{
+  "pity_threshold": 10,
+  "pity_min_rarity": "epic",
+  "pools": [
+    {
+      "rarity": "common",
+      "weight": 50,
+      "items": [
+        {
+          "type": "collectible",
+          "id": "badge_mint_latte",
+          "amount": 1,
+          "name": "薄荷拿铁拉花吧唧"
+        },
+        {
+          "type": "collectible",
+          "id": "badge_cinnamon_roll",
+          "amount": 1,
+          "name": "肉桂糖霜卷吧唧"
+        },
+        {
+          "type": "collectible",
+          "id": "badge_macaron_tower",
+          "amount": 1,
+          "name": "三层马卡龙塔吧唧"
+        },
+        {
+          "type": "collectible",
+          "id": "badge_honey_waffle",
+          "amount": 1,
+          "name": "蜂蜜华夫饼吧唧"
+        },
+        {
+          "type": "sweetness",
+          "id": "macaron_sweetness_pack",
+          "amount": 60,
+          "name": "星星马卡龙礼盒 (甜度点 x60)"
+        },
+        {
+          "type": "decor_points",
+          "id": "decor_pouch_small",
+          "amount": 120,
+          "name": "绘本装饰礼袋 (装饰点 x120)"
+        },
+        {
+          "type": "arcade_ticket",
+          "id": "arcade_ticket_pair",
+          "amount": 2,
+          "name": "糖果街机券 x2"
+        }
+      ]
+    },
+    {
+      "rarity": "rare",
+      "weight": 32,
+      "items": [
+        {
+          "type": "collectible",
+          "id": "standee_cream_parfait",
+          "amount": 1,
+          "name": "奶油芭菲圣代立牌"
+        },
+        {
+          "type": "collectible",
+          "id": "standee_peach_picnic",
+          "amount": 1,
+          "name": "蜜桃野餐篮兔立牌"
+        },
+        {
+          "type": "collectible",
+          "id": "standee_matcha_teapot",
+          "amount": 1,
+          "name": "抹茶茶壶兔立牌"
+        },
+        {
+          "type": "collectible",
+          "id": "badge_cherry_soda",
+          "amount": 1,
+          "name": "樱桃气泡水吧唧"
+        },
+        {
+          "type": "collectible",
+          "id": "badge_truffle_box",
+          "amount": 1,
+          "name": "黑巧松露礼盒吧唧"
+        },
+        {
+          "type": "furniture",
+          "id": "fo_mint_espresso_cart",
+          "amount": 1,
+          "name": "薄荷手冲咖啡推车"
+        },
+        {
+          "type": "furniture",
+          "id": "fo_berry_macaron_table",
+          "amount": 1,
+          "name": "草莓马卡龙下午茶桌"
+        },
+        {
+          "type": "divination_ticket",
+          "id": "divination_ticket_single",
+          "amount": 1,
+          "name": "星光占卜券 x1"
+        }
+      ]
+    },
+    {
+      "rarity": "epic",
+      "weight": 14,
+      "items": [
+        {
+          "type": "collectible",
+          "id": "standee_cinnamoroll_barista",
+          "amount": 1,
+          "name": "玉桂兔手冲咖啡立牌"
+        },
+        {
+          "type": "collectible",
+          "id": "standee_strawberry_princess",
+          "amount": 1,
+          "name": "草莓奶霜公主立牌"
+        },
+        {
+          "type": "collectible",
+          "id": "standee_caramel_chef",
+          "amount": 1,
+          "name": "焦糖布丁主厨立牌"
+        },
+        {
+          "type": "collectible",
+          "id": "badge_sakura_moon",
+          "amount": 1,
+          "name": "樱花新月流沙吧唧"
+        },
+        {
+          "type": "collectible",
+          "id": "badge_lavender_prism",
+          "amount": 1,
+          "name": "薰衣草星尘镭射吧唧"
+        },
+        {
+          "type": "furniture",
+          "id": "arcade_candy_console",
+          "amount": 1,
+          "name": "糖果复古游戏机"
+        },
+        {
+          "type": "furniture",
+          "id": "fo_cinnamoroll_plush_sofa",
+          "amount": 1,
+          "name": "玉桂云朵毛绒沙发"
+        },
+        {
+          "type": "divination_ticket",
+          "id": "divination_ticket_bundle",
+          "amount": 3,
+          "name": "星光占卜券礼盒 x3"
+        }
+      ]
+    },
+    {
+      "rarity": "legendary",
+      "weight": 4,
+      "items": [
+        {
+          "type": "collectible",
+          "id": "standee_starry_observatory",
+          "amount": 1,
+          "name": "星夜观星兔幻彩立牌"
+        },
+        {
+          "type": "collectible",
+          "id": "standee_goldleaf_crown",
+          "amount": 1,
+          "name": "金箔星糖皇冠立牌"
+        },
+        {
+          "type": "star_candy",
+          "id": "star_candy_jackpot",
+          "amount": 350,
+          "name": "璀璨星星糖罐 (星星糖 x350)"
+        },
+        {
+          "type": "gacha_ticket",
+          "id": "gacha_ticket_pack",
+          "amount": 5,
+          "name": "梦幻扭蛋券礼袋 x5"
+        }
+      ]
+    }
+  ]
+}

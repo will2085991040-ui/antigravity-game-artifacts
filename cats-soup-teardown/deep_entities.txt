@@ -1,0 +1,666 @@
+=== ALL Entity_* TABLES (193 types) ===
+
+[class] Entity_Ability : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (6): FindAll(subIndex), FindAll(type, subIndex), FindAllByIndex(type, index), FindAllByEventType(type, eventType), Find(type, subIndex), Find(index)
+
+[class] Entity_AcceType : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): FindHideAcce(hideAcce)
+
+[class] Entity_AdsFactor : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_AdsList : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_App_Achievement : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Artifact : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_ArtifactReward : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_AvatarFrame : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_AvatarIcon : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_BGM : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_Ball : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (2): FindAll(season), Find(index)
+
+[class] Entity_BalloonSkin : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_BasketBall : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_BlindBox : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_BlindBoxExchange : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_BlockGroup : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_BlockReward : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_CatGift : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_CatType : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_ChannelMapping : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_ChapterInfo : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): FindAll(seasonIndex)
+
+[class] Entity_ChapterInfoYear : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (2): GetMaxChapterId(), Find(index)
+
+[class] Entity_ChapterMission : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (2): FindAll(seasonIndex, unlockChapter), FindAll(seasonIndex)
+
+[class] Entity_ChapterMissionYear : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): FindAll(chapter)
+
+[class] Entity_CleanReward : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_CodeMsg : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Collection : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (2): FindAllByType(type), Find(index)
+
+[class] Entity_Compensation : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_CookBook : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_CookMenu : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_CookRandom : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_CookSpice : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_CookType : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_DailyPlayPoint : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_DailyReward : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_DiceBoard : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_DouyinQuest : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_ElephantShop : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (2): FindAllByPool(pool), Find(index)
+
+[class] Entity_ElephantShopSlotAdd : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Equip : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (3): Find(index, typeKind), FindAllByNotIndex(eventType, notIndex), Find(index)
+
+[class] Entity_EquipSet : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_EquipUp : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_Equip_Featured : UnityEngine.ScriptableObject
+  Fields (2): list, catGroupDatas
+  Methods (1): GetDatasByCatType(cat_type, excludeIndex)
+
+[class] Entity_EventBeginner : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_EventCardGame : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_EventCardGameMission : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_EventDaily_Day : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_EventDaily_Season : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): FindAll(seasonIndex)
+
+[class] Entity_EventObservatory : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): FindAllBySeason(seasonId)
+
+[class] Entity_EventPassMission : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): FindAll(seasonIndex)
+
+[class] Entity_EventPlace : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_EventSeasonPass : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): FindAll(seasonIndex)
+
+[class] Entity_EventTwoFesMission : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_EventWelcome : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_EventWishPool : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_EventWishPoolMission : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_EventWork : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): FindAll(seasonIndex)
+
+[class] Entity_Event_Group : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_ExRewards : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Fish : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_FishPond : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_FishRandom : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_FishShop : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Food : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (3): Find(type, grade), FindAllByType(type), Find(index)
+
+[class] Entity_Furniture : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_GMList : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_GatchaTable : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_GraphicsQuality : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Guest : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_IllegalWord : UnityEngine.ScriptableObject
+  Fields (2): param, wordList
+  Methods (1): GetWords()
+
+[class] Entity_Illustrated : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (2): FindByIndex(ground, index), FindAllByGround(groundIndex)
+
+[class] Entity_IllustratedGroup : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_Init : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_InstantEvent : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Invitation : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Item : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_ItemTag : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_ItemTransform : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_LFactor : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Lamp : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_LikeReward : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_Lottery : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_MagazineTime : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_MagicWork : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (3): FindDefault(), FindAllBySeason(season), Find(index)
+
+[class] Entity_Magnet : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_MagnetBoard : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_MainTask : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_MapSize_Main : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Medal : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_MiniGame : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_MiniGameReward : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_Mission : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_MissionYear : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_MonthlyTime : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Montly28Rewards : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): GetMonthList(month)
+
+[class] Entity_MontlyPass : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): FindAll(month, seasonIndex)
+
+[class] Entity_NewContents : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_NewEventPassMission : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_NewEventSeasonPass : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (2): FindAllBySeason(seasonIndex), Find(index)
+
+[class] Entity_New_ChapterInfo : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_New_ChapterMission : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_New_DailyAds : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_New_DailyLogin : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_New_DailyQuest : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_New_DailySeason : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_New_EventDailyLogin : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_New_EventList : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_New_Exchange : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_New_SeasonList : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Notice_Group : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Notice_Page : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Package : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (2): Find(rewardType, rewardValue), Find(index)
+
+[class] Entity_PetCatReward : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_PhotoOutline : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_PhotoSticker : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_PictureBook : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_PictureInfo : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_PlaceId : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_PlatformQuest : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_PlayPoint : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_PlayerTitle : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Popup : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (3): FindActivate(), CheckIgnorePopInvitation(index), IgnorePopInvitation(index)
+
+[class] Entity_PrimaryImage : UnityEngine.ScriptableObject
+  Fields (2): list, listByType
+  Methods (1): GetDatasByType(type)
+
+[class] Entity_PrimaryOutline : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_PushEvent : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Quest : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Questionnaire : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Recommend : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Recommend02 : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Reservation : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_ReturnDailyLogin : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_ReturnMission : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (5): MaxActiveDay(version), GetList(version), GetCompleteMissions(version), GetRelayMissions(version), GetDatasByDay(day, version)
+
+[class] Entity_Sample : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Sample_bk : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_ScoreYear : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_SeasonEvent : UnityEngine.ScriptableObject
+  Fields (2): list, _dicIsCatGiftEvents
+  Methods (7): IsCatGiftEvent(index), FindAll(seasonIndex), FindAllByActionType(seasonIndex, actionType), Find(seasonIndex, index), Find(seasonIndex, actionType), Find(seasonIndex, actionType, requireValue), Find(index)
+
+[class] Entity_SeasonMission : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (3): FindAll(seasonIndex), Find(seasonIndex, index), Find(index)
+
+[class] Entity_SeasonSubGame : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_SeasonSubGameCollect : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_SeasonSubGameReward : UnityEngine.ScriptableObject
+  Fields (2): list, mapRewardGroup
+  Methods (1): GetDatasByRewardGroup(rewardGroup)
+
+[class] Entity_SeasonTime : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_ServerInfo : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_SharePath : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Shop : UnityEngine.ScriptableObject
+  Fields (3): list, dict, _haveTimeCapsule
+  Methods (2): ResetHaveTimeCapsule(), Find(index)
+
+[class] Entity_ShopAds : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_ShopSYOrder : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_ShopSouvenir : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_ShopYear : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_SignSkin : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_SlotTable : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_SoupPassInit : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_SoupPassMinigame : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_SoupPassReward : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_SouvenirPackage : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_StampCollect : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_StepGacha : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Storage_item : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_StringForbidden : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): GetStringKey(language)
+
+[class] Entity_Subscribe : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_SurpriseStoreSlotAdd : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): TryGetPrevSlotIndex(slotIndex, prevSlotIndex)
+
+[class] Entity_Telescope : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_TelescopeProbability : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_TelescopeSeason : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): GetTelescopeSeason(_curTime)
+
+[class] Entity_Theme : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_ThemeAqua : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_ThemeDecorate : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): FindAllBytheme(theme, mapSize)
+
+[class] Entity_ThemeHiddenNpc : UnityEngine.ScriptableObject
+  Fields (2): list, mapThemeType
+  Methods (1): GetDatasByThemeType(themeType)
+
+[class] Entity_ThemeMagnet : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_ThemeShop : UnityEngine.ScriptableObject
+  Fields (2): list, mapThemeType
+  Methods (2): GetDatasByThemeType(themeType), Find(index)
+
+[class] Entity_ThemeSpecial : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(type)
+
+[class] Entity_TimerSkin : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_ToolReceive : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_TotalRecharge : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_TourDrop : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_TourLV : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (3): FindAllByNotIndex(index), FindAllByLv(lv), Find(index)
+
+[class] Entity_TourPass : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_TourPassTime : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_TourSouvenir : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_TourStory : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (2): FindStoryBySeason(season), Find(index)
+
+[class] Entity_TourTask : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_TowerInfo : UnityEngine.ScriptableObject
+  Fields (2): list, _dicLevelValues
+  Methods (2): GetLevelValue(type, level), GetLength(type)
+
+[class] Entity_TowerMagazine : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_TowerMagazineReward : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): FindAllByType(season, type)
+
+[class] Entity_TowerMagazineShop : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_TowerProp : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_TravelDestination : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (2): IsShowByType(type, currTime), Find(index)
+
+[class] Entity_TravelItem : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (2): FindAllByKType(kType), Find(index)
+
+[class] Entity_TravelPictureInfo : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_UnitHeart : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)
+
+[class] Entity_WebLink : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): GetURL(webLink, languageIndex)
+
+[class] Entity_WishList : UnityEngine.ScriptableObject
+  Fields (1): list
+
+[class] Entity_Work : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (2): FindAllByEventType(), Find(index)
+
+[class] Entity_WorkSkin : UnityEngine.ScriptableObject
+  Fields (1): list
+  Methods (1): Find(index)

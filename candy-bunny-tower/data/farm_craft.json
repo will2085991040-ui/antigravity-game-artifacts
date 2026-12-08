@@ -1,0 +1,318 @@
+{
+  "plots": [
+    {
+      "plot_id": "plot_sugar",
+      "name": "白云甘蔗糖田",
+      "default_crop_id": "crop_sugar",
+      "unlock_floor": 1,
+      "unlock_cost_decor": 0,
+      "initial_state": "empty",
+      "is_crystal_mine": false,
+      "color_hex": "#FFF1C9"
+    },
+    {
+      "plot_id": "plot_cocoa",
+      "name": "暖阳可可豆圃",
+      "default_crop_id": "crop_cocoa",
+      "unlock_floor": 1,
+      "unlock_cost_decor": 0,
+      "initial_state": "empty",
+      "is_crystal_mine": false,
+      "color_hex": "#D6A577"
+    },
+    {
+      "plot_id": "plot_fruit",
+      "name": "草莓蜜果花坛",
+      "default_crop_id": "crop_fruit",
+      "unlock_floor": 1,
+      "unlock_cost_decor": 60,
+      "initial_state": "unlockable",
+      "is_crystal_mine": false,
+      "color_hex": "#F9B8CE"
+    },
+    {
+      "plot_id": "plot_mint",
+      "name": "清露薄荷花廊",
+      "default_crop_id": "crop_mint_petal",
+      "unlock_floor": 2,
+      "unlock_cost_decor": 100,
+      "initial_state": "locked",
+      "is_crystal_mine": false,
+      "color_hex": "#DCECE5"
+    },
+    {
+      "plot_id": "plot_rainbow",
+      "name": "彩虹糖露温室",
+      "default_crop_id": "crop_rainbow_clover",
+      "unlock_floor": 2,
+      "unlock_cost_decor": 150,
+      "initial_state": "locked",
+      "is_crystal_mine": false,
+      "color_hex": "#E8DDF8"
+    },
+    {
+      "plot_id": "plot_crystal_mine",
+      "name": "星光糖晶晶洞",
+      "default_crop_id": "crop_sugar_crystal",
+      "unlock_floor": 3,
+      "unlock_cost_decor": 200,
+      "initial_state": "locked",
+      "is_crystal_mine": true,
+      "color_hex": "#FFE28A"
+    }
+  ],
+  "crops": [
+    {
+      "crop_id": "crop_sugar",
+      "name": "云朵甜蔗",
+      "yield_type": "ingredient",
+      "yield_id": "sugar",
+      "yield_amount": 6,
+      "grow_seconds": 45,
+      "winter_dormant": false,
+      "color_hex": "#FFF1C9",
+      "icon_emoji": "🎋"
+    },
+    {
+      "crop_id": "crop_cocoa",
+      "name": "香醇可可果",
+      "yield_type": "ingredient",
+      "yield_id": "cocoa",
+      "yield_amount": 5,
+      "grow_seconds": 60,
+      "winter_dormant": true,
+      "color_hex": "#B88456",
+      "icon_emoji": "🍫"
+    },
+    {
+      "crop_id": "crop_fruit",
+      "name": "红颜蜜草莓",
+      "yield_type": "ingredient",
+      "yield_id": "fruit",
+      "yield_amount": 5,
+      "grow_seconds": 75,
+      "winter_dormant": true,
+      "color_hex": "#F48FB1",
+      "icon_emoji": "🍓"
+    },
+    {
+      "crop_id": "crop_mint_petal",
+      "name": "薄荷花瓣草",
+      "yield_type": "ingredient",
+      "yield_id": "mint_petal",
+      "yield_amount": 5,
+      "grow_seconds": 90,
+      "winter_dormant": false,
+      "color_hex": "#A8E6CF",
+      "icon_emoji": "🌿"
+    },
+    {
+      "crop_id": "crop_rainbow_clover",
+      "name": "彩虹蜜糖四叶草",
+      "yield_type": "currency",
+      "yield_id": "sweetness",
+      "yield_amount": 15,
+      "grow_seconds": 120,
+      "winter_dormant": false,
+      "color_hex": "#D8C8F2",
+      "icon_emoji": "🍀"
+    },
+    {
+      "crop_id": "crop_sugar_crystal",
+      "name": "星光冰糖晶簇",
+      "yield_type": "currency",
+      "yield_id": "sugar_crystal",
+      "yield_amount": 4,
+      "grow_seconds": 180,
+      "winter_dormant": false,
+      "color_hex": "#FFE28A",
+      "icon_emoji": "💎"
+    }
+  ],
+  "weather_multipliers": {
+    "sunny": 1.0,
+    "windy": 1.1,
+    "rainy": 1.35,
+    "snowy": 0.75
+  },
+  "crafting_skills": [
+    {
+      "id": "tailoring",
+      "name": "裁缝工坊",
+      "xp_per_level": 100,
+      "bonus_per_level": 0.05,
+      "blueprints": [
+        {
+          "id": "bp_tailor_cinna_hat",
+          "name": "缝制·玉桂垂耳咖啡帽",
+          "req_skill_level": 1,
+          "result_type": "costume",
+          "result_id": "costume_cinna_hat",
+          "cost_ingredients": {
+            "sugar": 4,
+            "mint_petal": 2
+          },
+          "cost_sugar_crystal": 2,
+          "xp_reward": 45
+        },
+        {
+          "id": "bp_tailor_baker_outfit",
+          "name": "缝制·焦糖格子烘焙小礼服",
+          "req_skill_level": 1,
+          "result_type": "costume",
+          "result_id": "costume_baker_outfit",
+          "cost_ingredients": {
+            "sugar": 5,
+            "cocoa": 4
+          },
+          "cost_sugar_crystal": 3,
+          "xp_reward": 55
+        },
+        {
+          "id": "bp_tailor_berry_hat",
+          "name": "缝制·草莓奶油蝴蝶结贝雷帽",
+          "req_skill_level": 2,
+          "result_type": "costume",
+          "result_id": "costume_berry_hat",
+          "cost_ingredients": {
+            "sugar": 6,
+            "fruit": 6
+          },
+          "cost_sugar_crystal": 4,
+          "xp_reward": 65
+        },
+        {
+          "id": "bp_tailor_sakura_hand",
+          "name": "缝制·樱花三色团子油纸伞",
+          "req_skill_level": 2,
+          "result_type": "costume",
+          "result_id": "costume_sakura_hand",
+          "cost_ingredients": {
+            "fruit": 6,
+            "mint_petal": 6
+          },
+          "cost_sugar_crystal": 6,
+          "xp_reward": 80
+        },
+        {
+          "id": "bp_tailor_winter_outfit",
+          "name": "缝制·奶油毛领红丝绒大衣",
+          "req_skill_level": 3,
+          "result_type": "costume",
+          "result_id": "costume_winter_outfit",
+          "cost_ingredients": {
+            "sugar": 8,
+            "cocoa": 8,
+            "fruit": 6
+          },
+          "cost_sugar_crystal": 8,
+          "xp_reward": 95
+        },
+        {
+          "id": "bp_tailor_star_hand",
+          "name": "缝制·星星糖星座魔杖",
+          "req_skill_level": 4,
+          "result_type": "costume",
+          "result_id": "costume_star_hand",
+          "cost_ingredients": {
+            "sugar": 10,
+            "cocoa": 8,
+            "fruit": 8,
+            "mint_petal": 8
+          },
+          "cost_sugar_crystal": 12,
+          "xp_reward": 120
+        }
+      ]
+    },
+    {
+      "id": "woodworking",
+      "name": "木工工坊",
+      "xp_per_level": 100,
+      "bonus_per_level": 0.05,
+      "blueprints": [
+        {
+          "id": "bp_wood_cloud_bed",
+          "name": "手作·玉桂云朵午睡小床",
+          "req_skill_level": 1,
+          "result_type": "furniture",
+          "result_id": "fo_cinnamoroll_cloud_bed",
+          "cost_ingredients": {
+            "sugar": 4,
+            "mint_petal": 3
+          },
+          "cost_sugar_crystal": 2,
+          "xp_reward": 45
+        },
+        {
+          "id": "bp_wood_macaron_table",
+          "name": "手作·草莓马卡龙下午茶桌",
+          "req_skill_level": 1,
+          "result_type": "furniture",
+          "result_id": "fo_berry_macaron_table",
+          "cost_ingredients": {
+            "sugar": 5,
+            "fruit": 4
+          },
+          "cost_sugar_crystal": 3,
+          "xp_reward": 55
+        },
+        {
+          "id": "bp_wood_brick_oven",
+          "name": "手作·焦糖布丁迷你烤炉",
+          "req_skill_level": 2,
+          "result_type": "furniture",
+          "result_id": "fo_caramel_brick_oven",
+          "cost_ingredients": {
+            "cocoa": 6,
+            "sugar": 6
+          },
+          "cost_sugar_crystal": 5,
+          "xp_reward": 70
+        },
+        {
+          "id": "bp_wood_sakura_kotatsu",
+          "name": "手作·樱花暖桌茶几",
+          "req_skill_level": 2,
+          "result_type": "furniture",
+          "result_id": "fo_sakura_kotatsu_table",
+          "cost_ingredients": {
+            "fruit": 6,
+            "mint_petal": 5
+          },
+          "cost_sugar_crystal": 6,
+          "xp_reward": 80
+        },
+        {
+          "id": "bp_wood_moon_chair",
+          "name": "手作·新月星光摇篮椅",
+          "req_skill_level": 3,
+          "result_type": "furniture",
+          "result_id": "fo_moon_cradle_chair",
+          "cost_ingredients": {
+            "sugar": 8,
+            "cocoa": 6,
+            "mint_petal": 6
+          },
+          "cost_sugar_crystal": 8,
+          "xp_reward": 95
+        },
+        {
+          "id": "bp_wood_plush_sofa",
+          "name": "手作·玉桂云朵毛绒沙发",
+          "req_skill_level": 4,
+          "result_type": "furniture",
+          "result_id": "fo_cinnamoroll_plush_sofa",
+          "cost_ingredients": {
+            "sugar": 10,
+            "cocoa": 8,
+            "fruit": 8,
+            "mint_petal": 8
+          },
+          "cost_sugar_crystal": 12,
+          "xp_reward": 120
+        }
+      ]
+    }
+  ]
+}

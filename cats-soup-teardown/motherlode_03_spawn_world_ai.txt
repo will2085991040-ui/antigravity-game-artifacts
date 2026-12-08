@@ -1,0 +1,799 @@
+
+======================================================================
+CLASS Spawn
+======================================================================
+--- Fields (98) ---
+  instance
+  WindLength = 4
+  mapCombineComp
+  butterfly
+  trees
+  treeAddRange
+  decorates
+  works
+  WorksWorker
+  navMeshBuilder
+  pool_ptMaterial
+  pool_grid
+  pt_fireFly
+  pt_heavySnow
+  pt_snow
+  pt_rain
+  pt_seaShine
+  pt_ghost
+  pt_ghost2
+  pt_dandelionseeds
+  pt_tropicalFish
+  pt_jellyFish
+  pt_seaBubbleRain
+  pt_seaBubbleNormal
+  pt_jazzConfetti
+  pt_jazzFirework1
+  pt_jazzFirework2
+  pt_halloweenFog
+  pt_halloweenLightning
+  pt_aurora
+  pt_butterfly
+  pt_skyIslandStar
+  pt_skyIslandCloud
+  waterEffect
+  curWind
+  pt_wind
+  pt_windCircle
+  dic_fishTex
+  balloonContainer
+  gameController
+  windOrderIndex
+  circleWindPos
+  penguin
+  redPanda
+  pirateMonkey
+  basketBallSeal
+  scatterObj
+  _balloonCoroutine
+  _ui_Ground_Base_Material
+  _ui_Ground_Base2_Material
+  _ui_Ground_Out_Material
+  isShowEventWelcome
+  ShowEventWelcomeAction
+  welcomeCat
+  d_magazineSampleBody1
+  d_magazineSampleBody2
+  d_magazineSampleBody3
+  d_magazineSampleBody4
+  nCameraMainCullingMask
+  _defaultWorkIndex
+  SpawnButterfly_Diff
+  bird
+  coRain
+  rainBigScale
+  rainNormalScale
+  m_WeatherMode
+  cachedFootStep
+  handLightOn_Coroutine
+  m_SurpriseTime
+  m_LastSurpriseShopOpenState
+  m_HasSurpriseShopOpenState
+  m_End_SurpriseTime
+  consumeWorks
+  specialGuests
+  upgradeGuideTime
+  pt_upgrade
+  _autoTouchTerm
+  set_bg
+  tree_Root
+  scatterParent
+  pt_magic
+  isKittyCatSpawning
+  pt_field_fallingstart_og
+  tr_field_fallingstar
+  coSpawnAddKitty
+  creatAniTrans
+  _lastTexWorkId
+  _dic_UIPlace
+  _dic_Ground
+  temp_impact_rest_target_index
+  tex_Material
+  tex_Split
+  tempTrans
+  tempRoundPos
+  Travel_orthographicSize = 0.5
+  sample
+  picture_renderTexture
+  _restWorksAction
+--- Methods (301) ---
+  OnEnable()
+  OnDisable()
+  Awake()
+  OnOptionChanged()
+  OnDestroy()
+  UpdateCameraMain(bRender)
+  SetPushAlarm()
+  SetFocusOnAction(_action)
+  UpdateData(isCalledFromOnApplicationFocus)
+  Start()
+  OnStart()
+  GetButterflyTrans()
+  IsActiveButterfly()
+  SpawnButterfly(_work)
+  SpawnButterflyCenter()
+  SpawnButterflyOff(direction)
+  SpawnButterflyOff_Cor()
+  SpawnBird()
+  Bird_ForceMagnitude()
+  BirdMoveTargetPos(_work, check)
+  SpawnPirateMonkey()
+  DespawnPirateMonkey()
+  DiscoveredOn()
+  DiscoveredOff()
+  Monkey_Exciting()
+  SpawnPenguin()
+  DespawnPenguin()
+  PenguinFishingStart()
+  PenguinFishingHard()
+  PenguinFishingImpact(_fishIndex)
+  PenguinFishingFinish()
+  SpawnRedpanda()
+  DespawnRedpanda()
+  RedpandaCraningStart()
+  RedpandaCraningHard()
+  RedpandaCraningImpact(_ballIndex)
+  RedpandaCraningFinish()
+  SpawnBasketballSeal()
+  DespawnBasketballSeal()
+  BasketballSealStart()
+  BasketballSealHard()
+  BasketballSealImpact(_scoreIndex)
+  BasketballSealFinish()
+  BasketballSealEnd()
+  GetUIColor()
+  SetByUIColor(uiColor)
+  GetTargetAmbientColor()
+  UsesPtRainForWeather(themeType)
+  ShouldPlayLightRain(themeType)
+  StopRainEffectAndSound()
+  PlayEnvironmentSoundIfNeeded(soundType)
+  StopUnusedThemeLoopSounds(keepSound)
+  ShowRainStart()
+  ShowRainStop()
+  IsRainy()
+  SetRainSize(isScaled)
+  InitWeather()
+  SetRainWeather()
+  SetFlowWeather()
+  JudgeWeather(_random, _start)
+  Show_WorksUmbrella(_on)
+  IsPossibleGhostIncome()
+  CheckNight(_direct, _isChange, start)
+  HandLightOn(_direct)
+  PlayEnviEffect()
+  WorkTorchOn(work, on)
+  WorkEventPlaceLampOn(_work, _on)
+  WorkPlace64LampOn(_work, _on)
+  HandLightOn_Direct(_on)
+  HandLightOn_Direct(_work)
+  HandLightOn_Coroutine(_on)
+  GetNextPushEvent()
+  GetDiffHour(hour, offsetHour)
+  GetDiffTime(dateTime, hour, offsetHour)
+  RefreshSurpriseShopVisualState()
+  RefreshSurpriseShopAnimationState(open)
+  TryTradeShopAnimChange(open)
+  AddConsumeWork(_work)
+  IsActiveConsumeWork()
+  SledOn(_index, name)
+  CheckGuest()
+  SpecialThemeGuest(forceRate)
+  GetUpgradeGuideTime()
+  ResetUpgradeGuideTime()
+  TimeFlow(isFirstLoop)
+  ForceRefreshDay(_count)
+  WindEffect()
+  WindEffect2(_pos)
+  RefreshDayWorkCount(checkNotice)
+  CheckReturnMissionPopup(isIntro)
+  RefreshWeekWorkCount()
+  GetFishTex(_id, texAction)
+  CloseAllUIDelay()
+  SetFlagRender(_work)
+  SetFlagRender(sign, level, delay)
+  EtcWork_Coroutine(_work)
+  ShowUpgradeWorkEf(_work)
+  CreateBalloon()
+  ShowBalloon(_super)
+  GetBalloonTransform()
+  Start_Auto_Balloon()
+  Auto_Balloon_Touch()
+  EquipBalloonSkin(kind)
+  MouseRun(_trans, _anim)
+  MouseRun_Coroutine(_trans, _anim)
+  GetWorkAll()
+  GetCookWorkCount()
+  GetWork(_assetIndex)
+  GetWorks(_assetIndex)
+  GetCookCount()
+  GetUnits()
+  GetUnit(_unitIndex)
+  GetKitties()
+  FindWork(_pos)
+  FindWork(_data)
+  FindWork(_workIndex)
+  FindWorkById(_workId)
+  RefreshNavMesh()
+  CreatUIPlace(_parent, _work)
+  IsContinuousNumber(a, b)
+  IsContinuousNumber(_a, _b, _c)
+  ChangeThemeType(_type)
+  Check_dPlace_ChangeSprite(curThemeType)
+  ChangeMainCamBgColor(curTheme)
+  SetGround_Material(trans, targetMat, uiMat, isBase, isWaveTex)
+  SetThemeGround(_targetGround, _isThemeChange, changeMesh)
+  CriticalFood(_work)
+  CastingMagic(_pos, _shakeCam)
+  SetWorkAll()
+  SetStorageCats()
+  RefreshTargetWork()
+  LoadWorkByIndex(_index, _unitAdd)
+  LoadWorkByData(_data, _unitAdd, onlyData)
+  GetLargerTypeWork(a, b)
+  AddUnit(_work, unitData, firstUnit)
+  AddKitty(_work, useShowKittySummon)
+  CoSpawnAddKitty(catType, _work, kittyData)
+  AddUnitFromUnitStorage(unitData)
+  CheckAfterUnitAdd(newUnit, firstUnit)
+  LeaveRestWork_Force(_restWork)
+  RemoveWork(_assetIndex)
+  LeaveKittyRest_Force(_restWork)
+  KeepBuild(_work, save, showGrid)
+  KeepBuildWithEssentialWork(_work, save)
+  AllBuildInactive()
+  KeepUnit(unit)
+  InitScreenShotMissionOn(catIndex)
+  RemoveWork(_work)
+  AddWork(_asset, _pos, _forceAdd)
+  CheckBuildWork()
+  SetSampleBodyResetHeadDir(_duration)
+  SetPortraitRender(_unit)
+  ShowUIWorkPlace(work, view)
+  ShowUIWorkPlace(workId, view)
+  Checked_UI_MeshShader(shader)
+  SetD_Place(workId)
+  OnRealSetD_Place(workId)
+  SettingMaterial(trans)
+  ShowFoodParticle(_pt)
+  GetWorkCount(_work)
+  GetRotationAngle(_unit)
+  GetAnimationEvent(_unit)
+  GetAnimationEvent_Special(_unit)
+  PlayExtraParticle(_unit, _index)
+  RollingCorn(_targetUnit, _index)
+  CornSliceCoroutine(_mat, _wait, _step, _startValue, _reduceFactor, _speedValue)
+  PutUpPan(_targetUnit, _index)
+  Impact_Rest(_targetUnit, _index)
+  Impact_Slice(_targetUnit, _index)
+  Impact_Default(_unit, _index)
+  EyeControl(_unit, _index)
+  Impact_Honey(_unit, _index)
+  Impact_Rolling(_unit, _index)
+  ExtractStart(_unit, _index)
+  Impact_Extract(_unit, _index)
+  Impact_Extract2(_unit, _index)
+  Impact_BambooShoots(_unit, _index)
+  Impact_FigCut(_unit, _index)
+  Impact_Grape(_unit, _index)
+  Impact_Strawberry(_unit, _index)
+  Impact_Pineapple(_unit, _index)
+  Impact_Apple(_unit, _index)
+  Impact_Redbean(_unit, _index)
+  Impact_Pomegranate(_unit, _index)
+  Impact_Avocado(_unit, _index)
+  Impact_WaterMelon(_unit, _index)
+  Impact_Cut(_unit, _index)
+  Impact_GrindCoffeeBeans(_unit, _index)
+  Impact_Memile(_unit, _index)
+  Impact_BananaPeel(_unit, _index)
+  Impact_GrindChickpeas(_unit, _index)
+  Impact_Vioilet(_unit, _index)
+  Impact_Cook(_targetUnit, _index)
+  Impact_Cook_Coroutine(_work)
+  DeliverCoroutine(_unit)
+  CoDeliverCoroutine(_unit, callback)
+  GetMaterialTex(_workAssetIndex)
+  GetSplitTex(_workAssetIndex)
+  CheckUnitEntire(_unit, strLog)
+  Deliver(_unit)
+  Check_KittyState(work, kitty)
+  Impact_Kitty(kitty, _index)
+  Kitty_PlayCoroutine(_unit)
+  Kitty_Play(_kitty)
+  Start_Behavior_Kitty_Play(_unit)
+  Behavior_Kitty_Play(_kitty)
+  Start_Behavior_Kitty_Rest(_unit, prevBehavior)
+  Behavior_Kitty_Rest(_kitty, prevBehavior)
+  KittyGotoButterfly()
+  KittyGotoButterfly_Inner(kitty, direct)
+  KittyGotoButterfly_Coroutine(kitty)
+  ResetUnitPos(_unit)
+  ReturnPtMaterialCashe(_trans, _pt)
+  LoadEquipAll(_unit)
+  RemovePortrait(_unit)
+  ChangeEquip(_unit, _asset, slotIndex, _otherCheck, doSortEquip)
+  RefreshTempWork(_pos)
+  GetTempTrans(go, assetIndex, pos, workId)
+  GetEmptyFieldPos()
+  ReadyRebuildWork(_work)
+  RebuildWork(_work, _pos)
+  RebuildAllStoredWork(storedWorks)
+  WorkPositionChange(selectWork, roundPos, needCommand)
+  SwapWorkPosition(selectWork, roundPos, newSelectWork, newRoundPos, needCommand)
+  ReadyAddWork(_workAsset)
+  DestoryTempPlace()
+  CancelReadyBuild()
+  CancelRebuild(_wait, ignore)
+  ChechkSubMenuCancel()
+  AddEventPlace(_work)
+  ShowGridOff()
+  ShowGridOn()
+  IsEmptyBuildPlace(_work)
+  ChangeEquipMotion(_equipType, _equipIndex)
+  ClothMotionInvoke()
+  Find_EmptyWorkPlace_InField(fieldData)
+  Find_WorkPlace_OutField(fieldData)
+  Fill_WorkPlace(emptyAreas, outWorkPlaces)
+  Gather_WorkPlace()
+  Set_SrcDest_Texture(data, usePopup, mode)
+  Set_TravelPictureSetting(data, complete)
+  Set_TravelPictureRender(data)
+  Get_SrcDest_Texture()
+  Sample_Picture()
+  Sample_Picture_Coroutine()
+  SetSamplePictureRender(asset)
+  MergeTexture(_a, _b)
+  GotoKittyTravel(workId)
+  ReturnKittyFromTravel(work)
+  MatchCompleteWork(work)
+  GetCompleteTripWork()
+  GetCompleteTripWorks()
+  CreateNewSampleCat(_name)
+  CreateNewSampleCat(_name, _isKitty)
+  RefreshSampleCat(_unit, sampleBody)
+  RefreshSampleCat(_catTypeIndex, _isKitty, hatEquipAssetIndex, clothEquipAssetIndex, accessoryEquipAssetIndex)
+  ResetSampleCat(_catTypeIndex, _isKitty)
+  CheckShowEventWelcome()
+  OnThemeChanged()
+  FindSpawnThemeNpc()
+  OnReconnect()
+  RefreshCoroutine()
+  ResetWorksWorker()
+  ResetWorks(bConnect)
+  ResetWorksImp()
+  ResetWorksByReconnect()
+  IsHasReconnectHook()
+  ClearBuild(_work)
+  CheckCatGiftOrPhoto(timeCount)
+  ResetCatGiftOrPhoto()
+  ResetCheckAutoBalloon()
+  RefreshCatBody(_unit)
+  UpdateWindEffect()
+  AddNewDecorate(tfRoot, posDec, posSpr, _pos, _resIndex)
+  AddUnitLocal(_work, firstUnit)
+  GetPortrait(_index, uiTex, complete)
+  SetTargetCamPos(pos)
+  SetCursorOn(pos)
+  ShowButterflyGameObject(butterflyTrans, pos)
+  ForceStopControlMode()
+  GetUnitByIndex(index)
+  GetKittiesByIndex(index)
+  AddUnitLocalStorage(_work, firstUnit, catCallType)
+  GetBalloonActiveState()
+  AddPetGameObject(go, data)
+  ActiveAllCatUnit(active)
+  CreateMagazineSampleBody(isKitty, objName, is_D_Sample, _sampleBodyTrans)
+  MagazineRefreshSampleCat(_unit, ambientException, magazineCatBody, hideAmbient)
+  FindUnstoredWorks(type, onlyWithUnit)
+  FindWorks(type, onlyWithUnit)
+  FindWorksInternal(type, onlyWithUnit, unstoredOnly)
+  FindAllWorkWithStorage(id, storage)
+  FindTree(trans)
+  FindTree(pos)
+  FindDecorate(resIndex, isActive)
+  SetPlainTxtRender(sign, txt)
+  CheckSpawnButterfly(_work)
+  ReplayAllFuncAudio()
+  AddMagicWorkPlace(_work)
+  RemoveLampAllChild(parent)
+  AddKittyToServer(workId, kittyId, kittyType, useShowKittySummon)
+
+======================================================================
+CLASS SpawnRoot
+======================================================================
+--- Fields (51) ---
+  instance
+  unitFactory
+  controller
+  d_sampleBody
+  txt_render
+  cam_render
+  vcam_Phase3
+  rect_renderTexture
+  place_renderTexture
+  _d_PlaceWork
+  _d_Place
+  _ui_SpriteApplyShader
+  _ui_SpriteTargetShader
+  _ui_FlowerApplyShader
+  _ui_FlowerTargetShader
+  _ui_TimerTargetShader
+  _ui_TimerApplyShader
+  _ui_ParticleShader
+  _ui_ParticleShader2
+  _outlineGround_Shader
+  _seaWave_Shader
+  _ui_MeshShader
+  _lastSignIndex
+  _lastTorchIndex
+  focusOnAction
+  sleepMode
+  sleepModeCount
+  footStepRoot
+  curFootStepTransNormal
+  curFootStepTransRain
+  curFootStepTrans
+  pt_footStep
+  pt_footStep_kitty
+  sampleBody_Cat
+  portraitBody_Cat
+  sampleBody_Kitty
+  portraitBody_Kitty
+  dummyUnit
+  clothMotion
+  dic_portrait
+  UI_MeshShader_Names
+  UI_Mesh_AmbientFactors
+  isNight
+  coTimeFlow
+  _kitty_FootStep
+  Default_SampleBody_Scale
+  m_DayNightMode
+  rainyColor
+  nightColor
+  coChangeAmbient
+  sampleBodyUnit
+--- Methods (66) ---
+  Awake()
+  Start()
+  OnDestroy()
+  UpdateData(isCalledFromOnApplicationFocus)
+  OnApplicationFocus(_focus)
+  SetPushAlarm()
+  InitScreenShotMissionOn(catIndex)
+  DeleteUnitBody(_unit)
+  CreateSampleBody(isKitty, objName, is_D_Sample, parentTrans)
+  ResetSampleBody(isKitty, catTypeIndex)
+  ReadySampleCat()
+  SetRendererMaterial(renderer, changeAmbient, ambientFactor, changeOutline)
+  SetRendererMaterial_Inner(material, changeAmbient, ambientFactor, changeOutline)
+  SetRendererInHeadOrAcce(trans, ambientException, useAlpha, ambientFactor, alphaFactor, shaderOffset, changeOutline)
+  RefreshSampleCat(_unit, ambientException, sampleBody, hideAmbient)
+  TryRefreshSampleCat(catTypeIndex, isKitty, hatEquipAsset, clothEquipAsset, accessoryEquipAsset)
+  RefreshSampleCat(catTypeIndex, isKitty, hatEquipAsset, clothEquipAsset, accessoryEquipAsset)
+  RefreshSampleCatEquipTrans(_unit, ambientException, sampleBody, hideAmbient, ambientFactor, fatFactor, alphaFactor)
+  SetHideTail(_unit, sampleBody)
+  AddFriend_SampleBody(sampleBody, assetIndex, slot, ambientFactor)
+  SetPortraitRender(_index, isKitty)
+  BreakSleepMode()
+  IsSleepMode()
+  FootStep(_unit)
+  GetUnits()
+  GetInstanceCatBody(isKitty)
+  RefreshSampleCat(_unit, isSampleBody, hideAmbient, ambientException)
+  OnRefreshSampleCat(_unit, isSampleBody, hideAmbient, ambientException)
+  SetSampleBodyTransform(_pos, _rot, _animOn, _childRot, _worldPos, _showPet)
+  SetSampleBodyScale(_isKitty, _scale)
+  SetSampleCatTransform(_pos, _rot, _animOn, _childRot, _worldPos, _showPet, _isKitty)
+  SetSampleBody_Active(isKitty)
+  SetSampleBodyMotion(_animAnme, _duration, isKitty)
+  SetSampleBodySpecialMotion(_on)
+  SetSampleBodyGiftMode(_on, skipMotion)
+  SetSampleBodyEyeControl(_index)
+  GetSampleBody(isKitty)
+  GetSampleBodyUnitIndex(isKitty)
+  GetPortrait(_index, uiTex, complete)
+  GetPortrait(_index)
+  LoadEquipAll(_unit)
+  UnEquipAndRefreshBody(_unit, _dataReset)
+  UnEquipAndRefreshBody(_unit)
+  RemovePortrait(_unit)
+  ChangeEquip(_unit, _asset, slotIndex, _otherCheck, doSortEquip)
+  ChangeEquipSimply(_unit, _asset, slotIndex)
+  RefreshUnitHeartLevel(_unit)
+  ChangeEquipMotion(_equipType, _equipIndex)
+  ClothMotionInvoke()
+  InitWeather()
+  ChangeNight()
+  CheckNight(_direct, _isChange, start)
+  ChangeAmbientColor(_direct, _force)
+  ChangeAmbientColor_Coroutine(_ambientColor, _uiColor)
+  GetUIColor()
+  SetByUIColor(uiColor)
+  GetTargetAmbientColor()
+  StartTimeFlow(forceRestart)
+  StopTimeFlow()
+  TimeFlow(isFirstLoop)
+  AddSleepModeCount()
+  OnPortraitLoadEquip(_index, uiTex, onComplete)
+  PrepareLoadEquip(_unit, onComplete)
+  OnPrepareLoadEquip_Coroutine(_unit, onComplete)
+  GetPortrait_Coroutine(_unit, uiTex, complete)
+  GetSampleBodyUnit()
+
+======================================================================
+CLASS UnitFactory
+======================================================================
+--- Fields (8) ---
+  units
+  kitties
+  controller
+  _outlineWidth
+  CatNameFormat = 'Cat_{0:D2}'
+  KittyNameFormat = 'Kitty_{0:D2}'
+  CatShadowFormat = 'Cat_{0:D2}_Shadow'
+  KittyShadowFormat = 'Kitty_{0:D2}_Shadow'
+--- Methods (53) ---
+  SetUnit(_unitData)
+  GetUnit(_unitData)
+  Set_CatTowerDummyUnit(_unitData, _unit)
+  Set_CatTowerCats()
+  SetUnit(_unitData, _work, _unitAdd, lazycoroutine)
+  StartMoveAndWork(_unit, _direct)
+  ReturnWorkCoroutine(_unit, _direct)
+  ReturnWork(_unit, _direct)
+  CheckUnitIsNull(_unit)
+  GetReloadAnimation(_unit, _direct)
+  WorkStart(_unit)
+  WorkStart_Coroutine(_work)
+  SpawnBody(_unit, mul, isKitty)
+  SpawnShadow(_unit, isKitty)
+  ApplyOption()
+  SpawnCat(_unit, _isAdd, _instance, mul, _loadEquipOrigin)
+  SpawnKitty(_unit, _instance, mul)
+  GetInstanceCatBody(isKitty, isSampleBody)
+  Twinkle(_unit)
+  LoadEquipAll(_unit, _loadEquipOrigin)
+  LoadEquip(_unit, _slot, _equipAssetIndex, _loadEquipOrigin)
+  SetRendererInHeadOrAcce(trans, alphaFactor, shaderOffset)
+  SetAppearance(_unit, _asset, slotIndex, hidePetAndAcce)
+  SetAccessoryMoveType(_unit, hideAcce, distance, slotIndex)
+  GetAccessoryMoveType(hideAcce)
+  SetAccessory(_unit, _asset, slotIndex, assetIndex, hidePetAndAcce)
+  RideSetting(_unit, distance, moveType, slot)
+  SetEquip(_unit, _asset, slotIndex, _isChange, _otherCheck, _loadEquipOrigin)
+  OnSetEquip(_unit, _asset, slotIndex, _isChange, _otherCheck, _loadEquipOrigin)
+  SetEquipSimply(_unit, _asset, slotIndex, _isChange)
+  ChangeEquip(_unit, _assetIndex, slotIndex, _otherCheck)
+  UnEquipAll(_unit)
+  IsEmptyBuildPlace(_unit)
+  Delete_Unit(unitIndex)
+  SetKitty(_unitData, _work)
+  StartMoveAndPlay(_unit)
+  ReturnHouseCoroutine(_unit, _direct)
+  ChoiceKittyBehavior(_kitty, prevBehavior, bPlay)
+  PlayKittyBehavior(behavior, prevBehavior, _kitty)
+  CheckStart_Coroutine(_work)
+  ReturnHouse(_kitty, _direct)
+  GetReadyAnimation(_kitty, _direct)
+  Kitty_ExitHouse(_kitty)
+  KittyGotoButterflyCoroutine(_unit, trans, _direct)
+  KittyGotoButterfly(_kitty, trans, _direct)
+  KittyStopAndHide(_unit)
+  StartMoveAndWorkForWelcomeEvent(unit)
+  OnReconnect()
+  ResetUnitsData()
+  GetUnitByIndex(index)
+  GetKittiesByIndex(index)
+  ResetKittysData()
+  FindUnitData(_unit, _asset)
+
+======================================================================
+CLASS Pet
+======================================================================
+--- Fields (25) ---
+  miniRoom_Diff
+  rangeX
+  minY
+  maxY
+  rotationSpeed
+  moveSpeed
+  rndRotation
+  type
+  _line_StartTrans
+  _line_EndTrans
+  m_ID
+  m_MoveType
+  curType
+  target
+  targetBody
+  arroundPos
+  line
+  orbits
+  isRoom
+  isKitty
+  _scaleDiff
+  renderers
+  targetRot
+  oldPosFactor
+  dir
+--- Methods (21) ---
+  Awake()
+  SetScale(scale, isKitty)
+  SetTarget(_trans, _type, _isRoom)
+  RefreshTargetDirectly()
+  MakeLine(_isRoom, hideLine)
+  SetOrbitsPos(isRoom)
+  SetAroundPos()
+  SetAroundPosRoom()
+  GetRandWait()
+  SpriteSpecialMotion()
+  OnBecameInvisible()
+  OnBecameVisible()
+  AddLineRenderQueue(queue)
+  ResetPosition()
+  OnDestroy()
+  Update()
+  Show()
+  Hide()
+  PictureFix(isRight)
+  HideLine()
+  ShowLine()
+
+======================================================================
+CLASS Pet_Ground
+======================================================================
+--- Fields (26) ---
+  myTransform
+  _myAnim
+  pt_impact
+  pt_move
+  pt_day
+  pt_night
+  targetRot
+  myAgent
+  tex_normal
+  tex_alt
+  rndMotionRate
+  rndMotionDuration
+  runInRoomDuration
+  myRenderer
+  petDir
+  altTexCor
+  moveFieldCor
+  moveRootCor
+  pet_special_ani_duration
+  pet_special_wait
+  animFadeFactor
+  petType
+  idleRotation
+  targetUnit
+  moveOn
+  isNight
+--- Methods (18) ---
+  Awake()
+  OnDestroy()
+  SetTarget(_unit)
+  SetPetDir(dir)
+  SetTargetRoom(_body, isLeft)
+  SetDestination(_pos)
+  GetWorkAroundPos()
+  SetAltToNormal(motionAction)
+  SetAroundPos()
+  SetAltTex()
+  SetAroundPosRoom()
+  CheckArriveDestination()
+  GetRandWait()
+  GetDuration(_index)
+  OffAllEnvironmentParticle()
+  Update()
+  LateUpdate()
+  CheckEnvironmentParticlePlay()
+
+======================================================================
+CLASS CnS.GameMapManager
+======================================================================
+--- Fields (27) ---
+  Max_Trees = 120
+  FarTreeEffectRootNames
+  DEFAULT_MAP_DISTANCE = 14
+  ADD_SUB_MAP_NEED_SIZE = 8
+  m_mapControllers
+  m_fieldColor
+  m_bridgeStartColor
+  m_bridgeEndColor
+  m_bufferZoneColor
+  roadSignToBasePrefab
+  roadSignToSub01Prefab
+  setFarTreeEffect_Coroutine
+  aroundField
+  edgeArea
+  roadField
+  ignoreField
+  workField
+  field
+  visualField
+  isExistEmptyField
+  isShowGuideNewForest
+  _treeGridMap
+  m_Conrol
+  CurrentMap [prop]
+  Ground [prop]
+  roadSign
+  IsMapMoviong [prop]
+--- Methods (69) ---
+  SetAsInstance()
+  InitManager()
+  DestroyManager()
+  OnSceneChanged(sceneName)
+  GetMapController(mapID)
+  GetBaseMapController()
+  GetMapDistance()
+  IsActiveFieldMap(id)
+  CanAddSubMap()
+  IsActiveSubMapField()
+  CreateRoadSign()
+  GetAvailableField()
+  GetMaxMapSize()
+  LoadColorMap()
+  SetFieldAll(changeThemeGround)
+  MakeFieldAll(changeThemeGround)
+  GetWorkFieldData()
+  GetFieldData()
+  GetVisualFieldData()
+  GetIgnoreFieldData()
+  GetAroundFieldData()
+  GetEdgeArea()
+  ClearFieldData()
+  CombineAllFieldData(param)
+  CombineAllVisualFieldData(param)
+  CombineAllIgnoreFieldData(param)
+  ClassifyFieldAndVisualData()
+  CheckEmptyField()
+  IsExistEmptyField()
+  AddBaseTile(index, fieldParent)
+  SetField(_targetPos, fieldData, _parentField)
+  SetEdge(_targetPos, fieldData, _parentEdge, _edgeArea, _aroundField)
+  SetField(_targetPos, fieldData, _parentField, _parentEdge, _edgeArea, _aroundField)
+  PerpendicularRotation(_index, _trans)
+  GetAroundArea_Perpendicular(_center, _outArea)
+  GetAroundArea(_center, _outArea)
+  RefreshField(showGrid)
+  GetTreeObj(index)
+  GetTreeCount()
+  DeleteAllTree()
+  RefreshBgObj(_center)
+  FillTreeRndPosScale(themeIdx, rndScale, rndPos)
+  ApplyTreeRndPosScale(tree, gridPos, rndScale, rndPos)
+  GetTreeGridPos(treeWorldPos, treeDistance)
+  IsNearFieldByWorldDistance(treeWorldPos, fieldGridPos, fieldSet, minDistSqr)
+  AddNewTree(_pos, _isEdge, _worldPos, _recycleWorldDist, _treeDistance)
+  FindRecycleTree(_worldPos, _recycleWorldDistSqr)
+  TreeDistance(curThemeType)
+  SetFarTreeSprite(renderer, curThemeType)
+  SetFarTreeEffect(renderer, curThemeType)
+  SetFarTreeEffect_Coroutine(curThemeType)
+  HasFarTreeEffectRoot(spriteTrans)
+  SetTreeHiddenForRefresh(tree, hidden)
+  SyncFarTreeEffect(tree, themeIdx)
+  DisableAllFarTreeEffectRoots(spriteTrans)
+  CheckFarTreeEffect(parent, effectRootName, effectIndex, curThemeType, checkNight)
+  SetTreeRange(range)
+  GetPath4Dir(start, end)
+  GetPath4DirInterleaved(start, end, preferYOnTies)
+  GetPath8Dir(start, end)
+  CheckCameraMapPosition()
+  GetCameraMapRange()
+  MoveFieldMap()
+  MoveToBase(targetPos)
+  MoveToSub01(targetPos)
+  GetCenterSub01()
+  ShowGuideNewForestPopup()
+  ConvertWorldToMapPosition(_worldPos)
+  ConvertMapPositionToWorld(_mapPos)
